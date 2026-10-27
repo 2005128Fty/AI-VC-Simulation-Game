@@ -1018,8 +1018,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
     "research_notes": "Entry = the May 2012 seed ($3.3M, outside angels). Failure under the mix rule (0.5x funding = $1.65M < $3.3M). Acquisition price rule: 'less than $10M' -> upper_bound -> min($10M, 0.5 x funding). Wikipedia dates founding to 2012 (launched Feb 29, 2012); the Form D lists an earlier year of incorporation."
   },
@@ -1089,8 +1089,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
     "research_notes": "Included only because the outside-investor part of the seed (about $505K) is at or just above the $500K line; the verifier should treat the inclusion test as a judgment call. YC S11 batch; first launch (Aug 2011) drew cease-and-desist letters from insurers; relaunched March 2012 using state regulatory filings."
   },
@@ -1135,18 +1135,19 @@
       {
         "date": "2014-03",
         "type": "Seed",
-        "amount": 4050000,
+        "amount": 3300000,
         "amount_estimated": true,
-        "post_money": 20250000,
+        "post_money": 16500000,
         "post_money_estimated": true,
         "post_money_basis": "estimate_rule",
         "leads": [],
         "sources": [
+          "https://web.archive.org/web/2013id_/http://www.geekwire.com/2013/circa-2-breaking-news/",
           "https://web.archive.org/web/2015/https://www.niemanlab.org/2014/12/the-newsonomics-of-circas-uncertain-future-and-new-competition-from-aj/",
           "https://tech.co/news/matt-galligan-circa-news-shuts-down-2015-06",
           "https://techcrunch.com/2013/01/19/circa-raises-750k-from-group-including-lerer-ventures-to-revolutionize-mobile-news-delivery/"
         ],
-        "notes": "Amount worked out from reported totals (rules v1.8): Nieman Lab (Dec 2014) says Circa was seeking an $8M Series A 'following $5.7 million in largely angel startup funding'; TechCrunch (Jan 2013) gives $900K + $750K = $1.65M raised by then; so the next round = 5,700,000 - 1,650,000 = 4,050,000. Tech.co (June 2015): Circa's 'latest round' was 'back in March of 2014' (no press report of the round itself was found; the March 2014 date comes from this article). Not a Series A (the $8M Series A never closed per Fortune, 2015-04-30), so it is labeled Seed. Other outlets give 'around $6M' (Mashable, Business Insider) and Failory $4.7M; the Nieman figure is the only one that is a clear cumulative total. Post-money = estimate rule max(4,050,000 / 0.20, 4,500,000 + 4,050,000) = 20,250,000. Lerer Hippeau and Quotidian are named as investors by Fortune; no lead found."
+        "notes": "Amount derived (rules v1.8, amount_estimated): $5.7M total raised (Nieman Lab, Dec 2014) - $2.4M raised to date by Oct 3, 2013 (GeekWire) = $3.3M; dated March 2014. The ~$750K raised in 2013 beyond the two earlier rounds has no reported round and is left out. Corrected by the verifier 2026-10-27 (was $4.05M = $5.7M - $1.65M, which missed money raised in 2013)."
       }
     ],
     "outcome": {
@@ -1187,8 +1188,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks). Derived 2014 round corrected to $3.3M."
     },
     "research_notes": "Pre-launch at the entry date (iOS app launched Oct 16, 2012), so few traction facts exist. The Circa Inc. Form Ds in EDGAR (New York) belong to a different company. Circa went offline June 2015 after failing to raise a Series A; Sinclair bought the IP and relaunched it in 2016."
   },
@@ -1452,20 +1453,33 @@
           "https://techcrunch.com/2015/11/18/plangrid-lands-40-million-investment-to-expand-product/"
         ],
         "notes": "TechCrunch (Nov 18, 2015): $40M led by Tenaya Capital with Sequoia, Founders Fund, YC Continuity and Northgate; 'brings the total to over $58 million'. (Clay's dossier lists this round as $50M; the TechCrunch figure is used.) No valuation reported: post-money = estimate rule max(40,000,000 / 0.18, 81,818,182 + 40,000,000) = 222,222,222."
+      },
+      {
+        "date": "2017-09",
+        "type": "Series B (extension)",
+        "amount": 6875002,
+        "post_money": 229097224,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1657871/000165787117000002/primary_doc.xml"
+        ],
+        "notes": "Form D (filed 2017-09-27): $6,875,002 of Series B Preferred Stock sold to 2 investors, first sale 2017-09-12; no press report found, so the Form D date is used. Found by the verifier 2026-10-27; adds a 2017 follow-on offer."
       }
     ],
     "outcome": {
       "type": "acquired",
       "year": 2018,
       "date": "2018-12",
-      "value": 772400000,
+      "value": 777600000,
       "value_basis": "sec_filing",
       "estimated": false,
       "sources": [
         "https://www.sec.gov/Archives/edgar/data/769397/000076939719000016/adsk-0131201910xk.htm",
         "https://techcrunch.com/2018/11/20/autodesk-agrees-to-buy-plangrid-for-875-million/"
       ],
-      "notes": "Autodesk FY2019 10-K (acquisition note): on Dec 19, 2018 Autodesk acquired PlanGrid; 'acquisition-date fair value of the consideration transferred totaled $777.6 million, which consisted of $772.4 million of cash and $5.2 million attributed to the fair value of assumed PlanGrid equity awards for pre-combination services'. Used the $772.4M cash (the $5.2M is employee equity awards). The press headline of $875M was announced as 'net of cash' and includes items not in the 10-K consideration (TechCrunch headline: $875M). Verifier: please confirm which 10-K figure fits the rule (772.4 vs 777.6)."
+      "notes": "Verification 2026-10-27: Autodesk FY2019 10-K consideration transferred = $772.4M cash + $5.2M fair value of assumed awards for pre-combination services = $777.6M (same reading as Quip and Anchor). Autodesk FY2019 10-K (acquisition note): on Dec 19, 2018 Autodesk acquired PlanGrid; 'acquisition-date fair value of the consideration transferred totaled $777.6 million, which consisted of $772.4 million of cash and $5.2 million attributed to the fair value of assumed PlanGrid equity awards for pre-combination services'. Used the $772.4M cash (the $5.2M is employee equity awards). The press headline of $875M was announced as 'net of cash' and includes items not in the 10-K consideration (TechCrunch headline: $875M). Verifier: please confirm which 10-K figure fits the rule (772.4 vs 777.6)."
     },
     "real_investors": [
       "Sequoia Capital",
@@ -1502,8 +1516,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks). Value corrected to $777.6M; Sept 2017 Series B extension added from Form D."
     },
     "research_notes": "Strong performer (YC W12). The known rounds sum to $59.1M but TechCrunch (Nov 2018) says PlanGrid raised $69M in total; the roughly $10M gap has no sourced round (Clay lists the Series B as $50M and a Sept 2017 secondary sale), so no extra round is included and total_funding uses the $69M. Autodesk's 10-K price is below the $875M press figure."
   }

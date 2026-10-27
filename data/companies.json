@@ -6765,5 +6765,387 @@
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
     "research_notes": "Strong performer (unicorn: seed at an estimated $6.5M post to $1.725B at Series D). Productboard was founded in Prague in 2014 and is HQ'd in San Francisco (TechCrunch 2019-02-04: 'San Francisco and Prague-based'); the seed was reported with Index Ventures and Credo Ventures. Weak spots: seed, Series A, A-1 and Series C post-moneys are estimates; Series B ($350M) and Series D ($1.725B) are 'valuation' figures taken as post-money. Sum of listed rounds is $261.3M versus the $262M total funding reported by tech.eu (the gap is likely the small earlier funding noted in the seed round)."
+  },
+  {
+    "id": "c0090",
+    "real_name": "Exec",
+    "founded": 2012,
+    "hq": "San Francisco, CA",
+    "sector": "Consumer / On-Demand Services",
+    "entry_round_index": 0,
+    "total_funding": 3304865,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1550864/000155086412000002/primary_doc.xml",
+      "https://techcrunch.com/2012/05/25/exec-the-yc-backed-mobile-app-for-instantly-doing-your-errands-raises-3-3m/"
+    ],
+    "rounds": [
+      {
+        "date": "2012-05",
+        "type": "Seed",
+        "amount": 3304865,
+        "post_money": 16524325,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Sam Altman"
+        ],
+        "sources": [
+          "https://techcrunch.com/2012/05/25/exec-the-yc-backed-mobile-app-for-instantly-doing-your-errands-raises-3-3m/",
+          "https://techcrunch.com/2012/05/31/exec-the-mobile-app-for-errands-adds-messaging-oh-and-sam-altman-led-their-round/",
+          "https://www.sec.gov/Archives/edgar/data/1550864/000155086412000002/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (May 25, 2012): Exec 'has raised $3.3 million, according to an SEC filing'; about 25 individuals in the round. TechCrunch (May 31, 2012): a 'YC family-style' round led by Sam Altman, no large venture firms (investors named: Patrick Collison, Tikhon Bernstam, Paul Buchheit, Ram Shriram, Matt Ocko, Josh Schachter and others). Form D (Exec, Inc., filed 2012-05-25): first sale 2012-05-18, $3,304,865 sold of $3,795,888 offered; press date and Form D are within 6 months of each other, so the press date (2012-05) stands. Exec's YC Winter 2012 standard deal is not counted. No valuation found anywhere (Forge page not checked: forgeglobal.com blocks automated fetches with a bot check), so post-money = estimate rule: max(3,304,865 / 0.20, none before) = 16,524,325."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2014,
+      "date": "2014-01",
+      "value": 1652433,
+      "value_basis": "upper_bound",
+      "estimated": true,
+      "sources": [
+        "https://techcrunch.com/2014/01/15/handybook-sweeps-up-exec-for-under-10m-to-expand-west-coast-footprint/"
+      ],
+      "notes": "Handybook acquired Exec on 2014-01-15 'in an equity deal valued at less than $10 million, according to the companies' (TechCrunch). Only an upper limit is reported, so value = lower of $10,000,000 and 0.5 x total funding (0.5 x 3,304,865 = 1,652,433) per rules v1.8. Handybook (Handy) was private, so no SEC filing. Exec had folded its errand service in Sept 2013 and was reported to be struggling before the sale (TechCrunch)."
+    },
+    "real_investors": [
+      "Sam Altman",
+      "Patrick Collison",
+      "Tikhon Bernstam",
+      "Paul Buchheit",
+      "Ram Shriram",
+      "Matt Ocko",
+      "Josh Schachter",
+      "Y Combinator"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2012-05",
+        "metric": "Execs (contract workers) active in San Francisco",
+        "value": "about 100",
+        "quote": "there are about 100 'Execs' running errands in San Francisco",
+        "sources": [
+          "https://techcrunch.com/2012/05/31/exec-the-mobile-app-for-errands-adds-messaging-oh-and-sam-altman-led-their-round/"
+        ]
+      },
+      {
+        "date": "2012-05",
+        "metric": "Jobs completed",
+        "value": "a couple thousand",
+        "quote": "after doing a couple thousand jobs",
+        "sources": [
+          "https://techcrunch.com/2012/05/31/exec-the-mobile-app-for-errands-adds-messaging-oh-and-sam-altman-led-their-round/"
+        ]
+      },
+      {
+        "date": "2012-05",
+        "metric": "Price",
+        "value": "flat $25 per hour",
+        "quote": "It also has a flat rate of $25 an hour",
+        "sources": [
+          "https://techcrunch.com/2012/05/25/exec-the-yc-backed-mobile-app-for-instantly-doing-your-errands-raises-3-3m/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
+    },
+    "research_notes": "Entry = the May 2012 seed ($3.3M, outside angels). Failure under the mix rule (0.5x funding = $1.65M < $3.3M). Acquisition price rule: 'less than $10M' -> upper_bound -> min($10M, 0.5 x funding). Wikipedia dates founding to 2012 (launched Feb 29, 2012); the Form D lists an earlier year of incorporation."
+  },
+  {
+    "id": "c0091",
+    "real_name": "Leaky",
+    "founded": 2011,
+    "hq": "San Francisco, CA",
+    "sector": "Fintech / Insurance",
+    "entry_round_index": 0,
+    "total_funding": 675000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2012/12/05/leaky-national-launch-seed-funding/"
+    ],
+    "rounds": [
+      {
+        "date": "2012-12",
+        "type": "Seed",
+        "amount": 675000,
+        "post_money": 3375000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2012/12/05/leaky-national-launch-seed-funding/"
+        ],
+        "notes": "TechCrunch (Dec 5, 2012): 'the company is also announcing that it has raised $675,000 in seed funding from YC, 500 Startups, Start Fund, Box Group, and several angel investors' (the headline says $670K; the body says $675,000, used here). No valuation or per-investor split found; post-money = estimate rule 675,000 / 0.20 = 3,375,000. No Form D found in EDGAR full-text search (2011-2013). OUTSIDE-INVESTOR ARITHMETIC (Tianyun's v1.8 test, YC money excluded): 675,000 total - 150,000 (Start Fund $100K + SV Angel $50K convertible note given to every YC Summer 2011 company; TechCrunch 2011-08-01 'Start Fund And SV Angel Invest $9 Million In New Y Combinator Startups') - about 20,000 (YC's original standard deal 'about $20,000 for 6%'; YC blog 'A New Standard Deal') = about 505,000, which is at least 500,000. The margin is only about $5K and the per-investor split is not public, so this is a judgment call. If TechCrunch's headline figure of $670K were used the result would be about $500K (exactly at the line)."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2013,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://www.dig-in.com/opinion/lessons-in-disruption-expedia-for-car-insurance-shuts-down",
+        "https://www.ycombinator.com/companies/leaky"
+      ],
+      "notes": "Digital Insurance (Oct 2, 2013) says Leaky 'just folded up its tent' and cites PandoDaily that it 'has been absorbed into Navion, a California insurance broker' (no price, not clear the service continues). YC's directory lists it as Inactive, 'Acquired 2013'. Coded as a shutdown at $0 per Tianyun's rules v1.8 decision #2 (the team joined a broker; no price named). Tianyun's brief puts the fold in Sept 2013; year 2013 is what the sources support."
+    },
+    "real_investors": [
+      "Y Combinator",
+      "500 Startups",
+      "Start Fund (Yuri Milner)",
+      "SV Angel",
+      "Box Group"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2012-12",
+        "metric": "Insurers supported",
+        "value": "grew from 7 to more than 100",
+        "quote": "The site has also grown from supporting seven insurers to more than 100",
+        "sources": [
+          "https://techcrunch.com/2012/12/05/leaky-national-launch-seed-funding/"
+        ]
+      },
+      {
+        "date": "2012-12",
+        "metric": "Coverage",
+        "value": "California only until the nationwide launch",
+        "quote": "Leaky was only available in California, so this is a big expansion",
+        "sources": [
+          "https://techcrunch.com/2012/12/05/leaky-national-launch-seed-funding/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
+    },
+    "research_notes": "Included only because the outside-investor part of the seed (about $505K) is at or just above the $500K line; the verifier should treat the inclusion test as a judgment call. YC S11 batch; first launch (Aug 2011) drew cease-and-desist letters from insurers; relaunched March 2012 using state regulatory filings."
+  },
+  {
+    "id": "c0092",
+    "real_name": "Circa",
+    "founded": 2012,
+    "hq": "San Francisco, CA",
+    "sector": "Media / News",
+    "entry_round_index": 0,
+    "total_funding": 5700000,
+    "total_funding_sources": [
+      "https://web.archive.org/web/2015/https://www.niemanlab.org/2014/12/the-newsonomics-of-circas-uncertain-future-and-new-competition-from-aj/"
+    ],
+    "rounds": [
+      {
+        "date": "2012-04",
+        "type": "Seed",
+        "amount": 750000,
+        "post_money": 3750000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2012/04/27/all-star-cast-invests-750k-in-ben-huh-and-matt-galligans-mobile-news-startup-circa/"
+        ],
+        "notes": "TechCrunch (Apr 27, 2012): Circa 'has just raised 750K in seed funding from eonCapital, Quotidian Ventures, Techstars' David Cohen and David Tisch, Tumblr's David Karp, Eric Norlin's SK Ventures' and angels; no lead named. No valuation reported; post-money = estimate rule 750,000 / 0.20 = 3,750,000. The 50% limit allows a $375K check, so a $250K check fits."
+      },
+      {
+        "date": "2013-01",
+        "type": "Seed",
+        "amount": 750000,
+        "post_money": 4500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2013/01/19/circa-raises-750k-from-group-including-lerer-ventures-to-revolutionize-mobile-news-delivery/"
+        ],
+        "notes": "TechCrunch (Jan 19, 2013): Circa 'has raised another $750K on top of the $900K raised previously' (new investors Lerer Ventures, Advancit Capital, Menlo Talent Fund, Alex Bard, Eamon Leonard). Described as an up-round, but no valuation reported: post-money = estimate rule max(750,000 / 0.20, 3,750,000 + 750,000) = 4,500,000. The $900K 'raised previously' is $150K more than the $750K April 2012 seed; that extra $150K has no reported date or source, so it is not a separate round."
+      },
+      {
+        "date": "2014-03",
+        "type": "Seed",
+        "amount": 3300000,
+        "amount_estimated": true,
+        "post_money": 16500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://web.archive.org/web/2013id_/http://www.geekwire.com/2013/circa-2-breaking-news/",
+          "https://web.archive.org/web/2015/https://www.niemanlab.org/2014/12/the-newsonomics-of-circas-uncertain-future-and-new-competition-from-aj/",
+          "https://tech.co/news/matt-galligan-circa-news-shuts-down-2015-06",
+          "https://techcrunch.com/2013/01/19/circa-raises-750k-from-group-including-lerer-ventures-to-revolutionize-mobile-news-delivery/"
+        ],
+        "notes": "Amount derived (rules v1.8, amount_estimated): $5.7M total raised (Nieman Lab, Dec 2014) - $2.4M raised to date by Oct 3, 2013 (GeekWire) = $3.3M; dated March 2014. The ~$750K raised in 2013 beyond the two earlier rounds has no reported round and is left out. Corrected by the verifier 2026-10-27 (was $4.05M = $5.7M - $1.65M, which missed money raised in 2013)."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2015,
+      "date": "2015-08",
+      "value": 800000,
+      "value_basis": "reported",
+      "estimated": false,
+      "sources": [
+        "https://www.fortune.com/2015/12/08/circa-relaunch",
+        "https://thedesk.net/2015/12/circa-sinclair-relaunch-buzzfeed-mobile-news-website-circanews/"
+      ],
+      "notes": "Fortune (Dec 8, 2015): Sinclair Digital Ventures 'acquired the technology and other assets of Circa, apart from all the people, earlier this year for $800,000 after the company ran out of money'; The Desk: Sinclair said it 'acquired Circa's technology in August for a mere $800,000'. Sinclair's FY2015 10-K mentions the Circa relaunch but does not state a price, so there is no SEC price; reported price used. Asset sale below total funding, so a failure."
+    },
+    "real_investors": [
+      "Quotidian Ventures",
+      "Lerer Hippeau",
+      "eonCapital",
+      "SK Ventures",
+      "Advancit Capital",
+      "Menlo Talent Fund",
+      "David Cohen",
+      "David Tisch",
+      "David Karp",
+      "Ben Huh"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2012-04",
+        "metric": "Team size",
+        "value": "five people",
+        "quote": "The five person company plans on using the funding to hire more engineers",
+        "sources": [
+          "https://techcrunch.com/2012/04/27/all-star-cast-invests-750k-in-ben-huh-and-matt-galligans-mobile-news-startup-circa/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks). Derived 2014 round corrected to $3.3M."
+    },
+    "research_notes": "Pre-launch at the entry date (iOS app launched Oct 16, 2012), so few traction facts exist. The Circa Inc. Form Ds in EDGAR (New York) belong to a different company. Circa went offline June 2015 after failing to raise a Series A; Sinclair bought the IP and relaunched it in 2016."
+  },
+  {
+    "id": "c0094",
+    "real_name": "PlanGrid",
+    "founded": 2011,
+    "hq": "San Francisco, CA",
+    "sector": "Enterprise Software / Construction Tech",
+    "entry_round_index": 0,
+    "total_funding": 69000000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2018/11/20/autodesk-agrees-to-buy-plangrid-for-875-million/"
+    ],
+    "rounds": [
+      {
+        "date": "2012-05",
+        "type": "Seed",
+        "amount": 1100000,
+        "post_money": 5500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2012/05/29/plangrid-ipad-construction-seed-funding-bo/"
+        ],
+        "notes": "TechCrunch (May 29, 2012): PlanGrid 'has raised $1.1 million' from Suleman Ali, Sam Altman, Paul Buchheit, Matt Cutts, Ray Levitt, Navitas Capital, Box (its first investment), 500 Startups and Y Combinator; no lead named. The round includes YC and 500 Startups money but is mostly outside investors. No valuation reported: post-money = estimate rule 1,100,000 / 0.20 = 5,500,000. The 50% limit allows $550K, so a $250K or $500K check fits."
+      },
+      {
+        "date": "2015-05",
+        "type": "Series A",
+        "amount": 18000000,
+        "post_money": 81818182,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Sequoia Capital"
+        ],
+        "sources": [
+          "https://fortune.com/2015/05/13/sequoia-plangrid-funding-blueprints",
+          "https://www.constructiondive.com/news/construction-tech-startup-plangrid-snags-18m-in-funding/397982/"
+        ],
+        "notes": "Fortune (May 13, 2015, exclusive): $18M led by Sequoia Capital (Doug Leone joins the board; also Ron Conway, David Sacks). Construction Dive (May 14, 2015) confirms. Some aggregators date this round July 2014; the press reports are May 2015. No valuation reported: post-money = estimate rule max(18,000,000 / 0.22, 5,500,000 + 18,000,000) = 81,818,182."
+      },
+      {
+        "date": "2015-11",
+        "type": "Series B",
+        "amount": 40000000,
+        "post_money": 222222222,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Tenaya Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/11/18/plangrid-lands-40-million-investment-to-expand-product/"
+        ],
+        "notes": "TechCrunch (Nov 18, 2015): $40M led by Tenaya Capital with Sequoia, Founders Fund, YC Continuity and Northgate; 'brings the total to over $58 million'. (Clay's dossier lists this round as $50M; the TechCrunch figure is used.) No valuation reported: post-money = estimate rule max(40,000,000 / 0.18, 81,818,182 + 40,000,000) = 222,222,222."
+      },
+      {
+        "date": "2017-09",
+        "type": "Series B (extension)",
+        "amount": 6875002,
+        "post_money": 229097224,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1657871/000165787117000002/primary_doc.xml"
+        ],
+        "notes": "Form D (filed 2017-09-27): $6,875,002 of Series B Preferred Stock sold to 2 investors, first sale 2017-09-12; no press report found, so the Form D date is used. Found by the verifier 2026-10-27; adds a 2017 follow-on offer."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2018,
+      "date": "2018-12",
+      "value": 777600000,
+      "value_basis": "sec_filing",
+      "estimated": false,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/769397/000076939719000016/adsk-0131201910xk.htm",
+        "https://techcrunch.com/2018/11/20/autodesk-agrees-to-buy-plangrid-for-875-million/"
+      ],
+      "notes": "Verification 2026-10-27: Autodesk FY2019 10-K consideration transferred = $772.4M cash + $5.2M fair value of assumed awards for pre-combination services = $777.6M (same reading as Quip and Anchor). Autodesk FY2019 10-K (acquisition note): on Dec 19, 2018 Autodesk acquired PlanGrid; 'acquisition-date fair value of the consideration transferred totaled $777.6 million, which consisted of $772.4 million of cash and $5.2 million attributed to the fair value of assumed PlanGrid equity awards for pre-combination services'. Used the $772.4M cash (the $5.2M is employee equity awards). The press headline of $875M was announced as 'net of cash' and includes items not in the 10-K consideration (TechCrunch headline: $875M). Verifier: please confirm which 10-K figure fits the rule (772.4 vs 777.6)."
+    },
+    "real_investors": [
+      "Sequoia Capital",
+      "Tenaya Capital",
+      "Founders Fund",
+      "Y Combinator",
+      "Box",
+      "500 Startups",
+      "Navitas Capital",
+      "Sam Altman",
+      "Paul Buchheit",
+      "Ron Conway",
+      "David Sacks"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2012-05",
+        "metric": "Construction projects using the app",
+        "value": "over 2,900 worldwide",
+        "quote": "it is now being used by over 2,900 construction projects worldwide",
+        "sources": [
+          "https://techcrunch.com/2012/05/29/plangrid-ipad-construction-seed-funding-bo/"
+        ]
+      },
+      {
+        "date": "2012-05",
+        "metric": "App age",
+        "value": "first app launched in March 2012",
+        "quote": "since launching its first app in March",
+        "sources": [
+          "https://techcrunch.com/2012/05/29/plangrid-ipad-construction-seed-funding-bo/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks). Value corrected to $777.6M; Sept 2017 Series B extension added from Form D."
+    },
+    "research_notes": "Strong performer (YC W12). The known rounds sum to $59.1M but TechCrunch (Nov 2018) says PlanGrid raised $69M in total; the roughly $10M gap has no sourced round (Clay lists the Series B as $50M and a Sept 2017 secondary sale), so no extra round is included and total_funding uses the $69M. Autodesk's 10-K price is below the $875M press figure."
   }
 ]

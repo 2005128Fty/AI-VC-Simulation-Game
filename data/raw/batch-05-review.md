@@ -65,6 +65,12 @@ Confirmed: Phantom Cyber $303.8M (Splunk; founder retention excluded) and Auth0 
 | c0093 | Coursera | 2012-04 Series A $22.167M (424B4 total; press said $16M) | IPO 2021-03-31; lock-up end 2021-08-06; $40.05 → $5.517B | no | **held: decision 9** |
 | c0094 | PlanGrid | 2012-05 seed $1.1M | acquired 2018 by Autodesk, $772.4M cash (10-K) | no | to verify |
 
+**Verification of part C (2026-10-27):** 4 verified and merged: Exec, Leaky, Circa, and PlanGrid.
+- **Circa:** the derived 2014 round is corrected to **$3.3M** ($5.7M − $2.4M raised by Oct 2013 per GeekWire).
+- **PlanGrid:** the value is **$777.6M** (cash + assumed awards, like Quip and Anchor), and a **Sept 2017 Series B extension** ($6.875M, Form D) is added.
+- **Exec:** "less than $10M" and "$3.3M to date" are confirmed (TechCrunch).
+- **Leaky:** $675K, with outside money ≥ $500K however the YC-linked note is counted.
+
 **Notes:**
 - **Leaky (decision 2 applied):** outside money ≈ $675K − $150K Start Fund note − ~$20K YC = **~$505K**. Using TechCrunch's $670K headline it's exactly $500K. Either way it's ≥ $500K, so it's included as a shutdown. YC's directory says "Acquired 2013" (absorbed into broker Navion; no price).
 - **Coursera:** held with Root, because it's the same question as decision 9 (the first press amount vs. the SEC total for a round raised in several closings). No Form D before 2015, so the April 2012 press date stands.

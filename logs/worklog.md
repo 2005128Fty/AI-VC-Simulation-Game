@@ -184,8 +184,29 @@
     - Batch 02's default-model agents averaged about 73K per record.
   - **Verification:** 133K + 132K (batch 02), 160K + 188K (batch 03); about 20K per record.
   - **Plan usage:** the 5-hour window went from 0% to about 40% between 05:10 and 06:40 UTC.
-- **Sonnet vs. default-model research quality (for Tianyun's presentation):**
+- **Sonnet vs. default-model research quality (for Tianyun's presentation, first data point):**
   - Batch 02 (default model): 1 correction in 14 records.
   - Batch 03 (Sonnet): 5 corrections in 17 records.
   - 2 of Sonnet's 5 came from a rule detail I only clarified mid-batch (use the gross acquisition price, not the price net of cash acquired). The other 3 (Checkr's missed 2022 round, FlightCar's missed 2015 round, and Plastiq's date) are real research misses.
+- **Tianyun's time:** 
+
+## 2026-10-27 (06:30–07:50 UTC) — Rules v1.8; batches 04 and 05 (parts A–C)
+- **What I did:**
+  - Applied Tianyun's batch-02 decisions as rules v1.8:
+    - undisclosed price at 0.5× funding (or a lower reported upper limit)
+    - the SEC date when the press date is more than 6 months later
+    - derived round amounts allowed (flagged)
+  - Added the `pitch_facts` field (validate.js checks each fact predates the entry round) and the strong-performer direction.
+  - Re-coded Couple, Skurt, FlightCar, and Imzy under the new rules.
+  - Batch 04 (parts B–D) and batch 05 (parts A–C): 6 Sonnet research runs, at most 2 agents at once, and 5 fresh verifiers. All merged records are verified.
+  - **70 verified in `data/companies.json`;** the mix rule is ok in every year.
+- **What went wrong:**
+  - Verifiers found 6 more research errors (Auth0 and Maple dates; Circa's derived round; PlanGrid's missed round and cash-only value; plus the ones logged earlier).
+  - New rule questions came up (decisions 10–14). Following Tianyun's instruction, those records are held and not merged.
+- **How it was fixed:** Each correction is logged in `errors.md` and each question is written up in the review sheets.
+- **Cost:**
+  - **Research:** Sonnet runs used 216K–297K tokens each and returned 3–5 records (about 50K per record, better than the night's ~61K now that strong performers are allowed).
+  - **Verification:** 114K–142K per run (about 25K per record).
+  - **Plan usage:** the 5-hour window went from ~40% to ~80%.
+- **Research quality (cumulative):** the Sonnet researchers needed corrections in 11 of 52 records (about 21%). Most were dates and missed later rounds, and the fresh verifiers caught all of them before merging. The default-model researchers needed corrections in 1 of 14 (batch 02).
 - **Tianyun's time:** 
