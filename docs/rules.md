@@ -1,7 +1,7 @@
 # Power Law — Game Rules
 
-> **Status: DRAFT v0.3 — waiting for Tianyun's approval.**
-> v0.3 adds Tianyun's answers to the 3 v0.2 questions. There are no open questions left. Every rule here comes from CLAUDE.md or from Tianyun's answers (see section 9).
+> **Status: v1.0 — APPROVED by Tianyun on 2026-10-26.**
+> Every rule here comes from CLAUDE.md or from Tianyun's answers (see section 9). Any change needs her approval and a new version number.
 > Tianyun owns this file. Claude may not change it after approval without asking.
 
 ---
@@ -228,6 +228,7 @@ There are no open questions. Tianyun's answers are listed below.
 ---
 
 ## Changelog
+- v1.0 (2026-10-26): Tianyun approved v0.3 with no changes.
 - v0.3 (2026-10-26): added Tianyun's answers to the 3 v0.2 questions (investment tracker and $40M warning before 2016, no floor for IRR, random-fund edge cases). No open questions. Waiting for approval.
 - v0.2 (2026-10-26): added Tianyun's answers to the 9 v0.1 questions. Added 3 new [PROPOSED] details. Waiting for approval.
 - v0.1 (2026-10-26): first draft from CLAUDE.md section 2.

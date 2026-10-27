@@ -18,3 +18,9 @@
 - **What went wrong:** Nothing. My proposed $16M-a-year pace line would have pushed players to spend money they should keep for follow-ons. Tianyun replaced it.
 - **How it was fixed:** n/a
 - **Tianyun's time:** 
+
+## 2026-10-26 — Rules v1.0 approved; CLAUDE.md sections 3 and 6 synced
+- **What I did:** Marked `docs/rules.md` v1.0, approved by Tianyun. Updated CLAUDE.md section 3: added the `latest_close` value basis (with `price_date`) and the estimation rule for IPOs whose lock-up hasn't ended when the data is collected. Rewrote the section 6 pseudocode for the approved rules: check sizes, next-year offers for same-year rounds, cash-limited follow-on options, the investment tracker and 2016 warning, no recycling, realized vs. unrealized values, the $80M floor (not for IRR), random funds copying the player's deal counts and check sizes, and the hindsight fund. Added tests for each new rule.
+- **What went wrong:** Writing the pseudocode found 2 cases the approved rules don't cover. (1) A round offered the next year: does its cash flow go in the real round year or the year the player pays? This changes IRR. (2) An IPO before 2021 puts the IPO raise inside the follow-on window: is it offered as a follow-on or applied with $0?
+- **How it was fixed:** Not fixed yet. Both are marked OPEN QUESTION in CLAUDE.md section 6 and asked of Tianyun. Answering them will need rules v1.1, so I didn't decide them myself.
+- **Tianyun's time:** 

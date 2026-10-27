@@ -6,9 +6,10 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 ## Week 1 — Rules, repo, pilot batch
 - [x] Set up git repo and folder structure
 - [x] Create PROGRESS.md
-- [~] Draft `docs/rules.md`: v0.3 has all of Tianyun's answers and no open questions; waiting on her full review
-- [ ] **(Tianyun)** Approve `docs/rules.md` (no game code until this is done)
-- [ ] After approval: update CLAUDE.md section 3 (add a `value_basis` for IPOs whose lock-up hasn't ended) and section 6 (IPO cash flow timing, $80M floor in metrics, random funds copy the player's check sizes)
+- [x] Draft `docs/rules.md` (v0.1 → v0.3)
+- [x] **(Tianyun)** Approve `docs/rules.md`: v1.0 approved 2026-10-26
+- [x] Update CLAUDE.md sections 3 and 6 to match rules v1.0
+- [~] 2 open questions from the engine pseudocode (marked OPEN QUESTION in CLAUDE.md section 6): cash flow year for a round offered the next year; IPO raises before 2021. Answers will need rules v1.1.
 - [ ] Define the data schema (company, IPO outcome, benchmark records) and write `scripts/validate.js`
 - [ ] Build `data/candidates.csv` (long list, 2012–2016 entry rounds, follows the mix rule)
 - [ ] Pilot batch: research 20 companies → `data/raw/batch-01.json`

@@ -93,7 +93,7 @@ Rounds after 2020, including the IPO raise, are applied automatically with amoun
 - **Acquisitions:** acquisition news; YC companies marked "Acquired"
 - **Failures:** YC directory companies marked "Inactive" (batches 2012–2016), startup post-mortem collections, shutdown news
 
-**Where to find the numbers:** Wikipedia, company press releases, tech news, SEC S-1 filings (these list pre-IPO round history), SEC Form D filings, acquisition announcements, and historical stock prices for lock-up end dates. Do not use paid databases (PitchBook, Crunchbase Pro). Free Crunchbase pages can only be a secondary source.
+**Where to find the numbers:** Wikipedia, company press releases, tech news, SEC S-1 filings (these list pre-IPO round history), SEC Form D filings, acquisition announcements, and historical stock prices for lock-up end dates (or the latest closing price, if the lock-up hasn't ended). Do not use paid databases (PitchBook, Crunchbase Pro). Free Crunchbase pages can only be a secondary source.
 
 **Estimation rules (use only when the real number isn't public; always flag as estimates):**
 - **Unknown post-money:** post-money = round amount ÷ standard dilution. Seed 20%, Series A 22%, Series B 18%, Series C and later 15%.
@@ -101,6 +101,7 @@ Rounds after 2020, including the IPO raise, are applied automatically with amoun
 - **Missing round between entry and exit:** apply standard dilution for that stage.
 - **Still-private companies:** use the last post-money valuation. If the last round was before 2022, apply a 50% haircut.
 - **Lock-up price not found:** use the IPO price.
+- **Lock-up not ended when the data is collected:** use the latest closing price on the collection date. This counts as unrealized value in 2026.
 
 **Company record (JSON):**
 ```json
@@ -130,7 +131,10 @@ Rounds after 2020, including the IPO raise, are applied automatically with amoun
             "value": 5200000000, "value_basis": "lockup_close",
             "estimated": false, "sources": ["https://…"]}
 ```
-`value_basis` is either `lockup_close` or `ipo_price` (the fallback).
+`value_basis` is one of:
+- `lockup_close`: market cap at the close on the lock-up end date. Realized in the lock-up end year.
+- `ipo_price`: the fallback when the lock-up close can't be found. Realized in the lock-up end year. `estimated: true`.
+- `latest_close`: the lock-up hasn't ended when the data is collected. Market cap at the latest close on the collection date. Unrealized in 2026. `estimated: true`, and add `"price_date": "YYYY-MM-DD"` (the collection date).
 
 **Verification status** is one of: unverified, verified, mismatch, unsupported. Only records that are verified, or verified with labeled estimates, go into the game.
 
@@ -194,56 +198,106 @@ power-law/
 ## 6. Engine Pseudocode
 
 ```
+CHECK_SIZES = [250K, 500K, 1M, 2M, 3M, 5M]
+FLOOR = 80M          // scoring floor for TVPI, DPI, net TVPI (not IRR)
+
 newGame(companies, config, seed):
-  state = {year: 2012, cash: 100M, holdings: [], cashflows: {}, rng: seeded(seed)}
-  pools = group companies by entry-round year
+  state = {year: 2012, cash: 100M, invested: 0, holdings: [], shown: {},
+           cashflows: {}, realized: {}, unrealized: 0, rng: seeded(seed)}
+  pools = group companies by entry-round year     // small rounds stay in
+
+offerYear(h, round):
+  // a round in the same year as entry is offered the next year
+  return max(round.year, h.entry_year + 1)
 
 startTurn(state):
-  offers = follow-on offers: for each holding, each round dated this year
-           → pro_rata = h.own × round.amount
+  offers = for each holding h, each round r after h's entry round
+           with offerYear(h, r) == state.year and state.year ≤ 2020:
+             pro_rata = h.own × r.amount
+             options  = [full: pro_rata, half: 0.5 × pro_rata, skip: 0],
+                        keeping only those ≤ state.cash
+           // exited companies have no more rounds, so their offers just stop
   deals  = state.year ≤ 2016 ? sample(pools[state.year], 10, rng) : []
-  return {offers, deals}
+  shown[state.year] = deals                       // for random funds and hindsight
+  tracker = "Invested so far: $" + state.invested + " of $80M"
+  warning = state.year == 2016 and state.invested < 40M   // never blocks
+  return {offers, deals, tracker, warning}
 
 invest(state, company, check):
-  require check ≤ state.cash and check ≤ 0.5 × entry.amount
-  holdings.add({id, own: check / entry.post_money, invested: check})
-  cash −= check; cashflows[year] −= check
+  require check in CHECK_SIZES, check ≤ state.cash, check ≤ 0.5 × entry.amount
+  holdings.add({id, entry_year, own: check / entry.post_money, invested: check})
+  cash −= check; invested += check; cashflows[year] −= check
 
-applyRound(h, round, amountIn):
+applyRound(state, h, round, amountIn):
+  require amountIn ≤ state.cash
   h.own = h.own × (1 − round.amount / round.post_money) + amountIn / round.post_money
-  h.invested += amountIn; cash −= amountIn; cashflows[round.year] −= amountIn
+  h.invested += amountIn; cash −= amountIn; invested += amountIn
+  cashflows[CF_YEAR] −= amountIn
+  // CF_YEAR: OPEN QUESTION for Tianyun. For a round offered the next year,
+  // is it the real round year or the year the player pays (offerYear)?
+  // Every other round has round.year == offerYear, so the answer is the same.
 
 endTurn(state):
-  any offer the player skipped → applyRound(h, r, 0)
+  any offer the player skipped → applyRound(state, h, r, 0)
   year += 1
   if year > 2020: fastForward(state)
 
 fastForward(state):
+  // no recycling: exit proceeds never add to state.cash
   for each holding h:
-    apply all rounds after 2020 with amountIn = 0
-    ipo      → cashflows[year(outcome.lockup_end)] += h.own × outcome.value
-    acquired → cashflows[outcome.year] += h.own × outcome.value
+    apply all rounds after 2020 (including the IPO raise) with amountIn = 0
+    // OPEN QUESTION for Tianyun: an IPO before 2021 puts the IPO raise in the
+    // 2013–2020 offer window. Is it offered as a follow-on, or applied with 0?
+    ipo, value_basis lockup_close or ipo_price
+             → realized at year(outcome.lockup_end): h.own × outcome.value
+    ipo, value_basis latest_close
+             → unrealized at 2026: h.own × outcome.value
+    acquired → realized at outcome.year: h.own × outcome.value
     shutdown → 0
-    private  → cashflows[2026] += h.own × last_post_money × haircut
+    private  → unrealized at 2026: h.own × last_post_money × haircut
+    realized and unrealized amounts are also added to cashflows[year]
 
 metrics(state):
-  TVPI, DPI, IRR (bisection: find r where Σ cf[y] / (1+r)^(y−2012) = 0),
-  netTVPI (formula in section 2),
-  quartile = lookup netTVPI in benchmarks[2012],
-  top-deal share, number of deals returning the fund
+  scored  = max(invested, FLOOR)
+  TVPI    = (Σ realized + unrealized) / scored
+  DPI     = Σ realized / scored
+  IRR     = bisection: find r where Σ cf[y] / (1+r)^(y−2012) = 0, y = 2012…2026
+            (actual cash flows, no floor)
+  netTVPI = formula in section 2, with paid_in = max(invested, FLOOR) + 20M
+  quartile = lookup netTVPI in benchmarks[2012]
+  top-deal share = best deal's value / total value
+  fund returners = deals with proceeds ≥ 100M
+  every number based on an estimate keeps its flag
 
-randomBenchmark(n = 1000):
-  play n games with random picks and check sizes on the same seed
-  → player's percentile by TVPI
+randomBenchmark(state, n = 1000):
+  for i in 1..n, with its own seeded rng (seed, i):
+    same deals as the player (state.shown)
+    each year: same number of new investments, same check sizes as the player
+      each check → a random shown company that can take it under the 50% limit,
+                   never the same company twice in a year; skip if none can
+    each follow-on offer → random among the affordable full / half / skip
+  → player's percentile by TVPI (with the floor)
+
+hindsight(state):
+  best possible TVPI (with the floor) from the deals in state.shown,
+  under the same rules (check sizes, 50% limit, cash, follow-ons)
 ```
 
 **Tests:**
 - Pro rata keeps ownership the same
 - Skipping a round dilutes correctly
+- A round in the same year as entry is offered the next year
+- Only allowed check sizes are accepted, including $250K and $500K, and the 50% limit holds
 - IRR on a known cash flow example
+- IRR ignores the $80M floor
+- TVPI, DPI, and net TVPI use max(invested, $80M) (example: $50M invested, $120M value → 1.50x TVPI, 1.16x net)
 - IPO cash lands in the lock-up end year, not the IPO year
+- IPO with `latest_close` counts as unrealized in 2026
+- Exit proceeds don't add to cash (no recycling)
+- The 2016 warning shows when invested < $40M and never blocks a choice
 - Net TVPI formula on a known example
 - Cash can never go negative
+- Random funds use the player's number of deals and check sizes per year, with no repeated company
 - Estimate flags carry through to the results
 
 ## 7. Agent Workflow
