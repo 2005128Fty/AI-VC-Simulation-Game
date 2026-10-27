@@ -949,5 +949,611 @@
       "notes": "Waiting on Tianyun (decision 11, batch-04 sheet): ~$3.5B of 2021 convertible notes converted at the IPO but are not modeled as a round, which overstates fund ownership by ~12%. Proposed: add them as a 2021 round priced at the 424B4 conversion terms."
     },
     "research_notes": "Strong performer (IPO, about $20.8B at lock-up end, but far below the $32B IPO market cap; the early-seed investor still makes a huge multiple). total_funding $2.122B = sum of the eight priced preferred rounds (3+13+50+110+363+323+600+660, $M); the 2021 convertible notes (about $3.5B) are excluded from total_funding and from rounds. Series F/G are each combined from two closings. Press 'valuation' figures for Series C-G are treated as post-money (TechCrunch states post-money for F ($8.6B) and G ($11.7B)). Series F lead is unconfirmed; D1 Partners led the Series G opening. Forge Global returned 403. HQ: Palo Alto at entry; Menlo Park since 2018 (Wikipedia). Founded April 2013 (Wikipedia). Lock-up: complex staged release; used the final 126-day date."
+  },
+  {
+    "id": "c0075",
+    "real_name": "Triplebyte",
+    "founded": 2015,
+    "hq": "San Francisco, CA",
+    "sector": "Enterprise / HR Tech",
+    "entry_round_index": 0,
+    "total_funding": 49500000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2018/02/28/triplebyte-has-raised-more-money-for-its-background-blind-tech-recruiting-platform/",
+      "https://techcrunch.com/2019/04/11/triplebyte-raises-35m-for-its-online-coding-test-and-credentialing-service-for-hiring-engineers/",
+      "https://techcrunch.com/2023/03/16/technical-recruitment-platform-karat-snaps-up-triplebyte-to-add-ai-based-quizzes-for-engineers/"
+    ],
+    "rounds": [
+      {
+        "date": "2015-09",
+        "type": "Seed",
+        "amount": 3000000,
+        "post_money": 15000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Initialized Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/09/28/triplebyte-3m/"
+        ],
+        "notes": "TechCrunch (Sept 28, 2015): Triplebyte 'just raised $3 million from a long list of investors in the YC family', including Initialized Capital, Caffeinated Capital, SV Angel, Felicis Ventures and many angels. No lead named in the article (Initialized listed first), no valuation stated; post_money = 3M / 0.20 (estimate rule). Forge Global page not checked (Forge returns HTTP 403 to scripted requests). TechCrunch (Feb 2018) says the seed later totaled $4.5M; the $3M reported in Sept 2015 is used for the round. EDGAR full-text search found no Form D for Triplebyte, so the press date is used."
+      },
+      {
+        "date": "2018-02",
+        "type": "Series A",
+        "amount": 10000000,
+        "post_money": 45454545,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Initialized Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2018/02/28/triplebyte-has-raised-more-money-for-its-background-blind-tech-recruiting-platform/"
+        ],
+        "notes": "TechCrunch (Feb 28, 2018): 'just closed on a fresh $10 million in Series A funding', led by seed investor Initialized Capital; Marissa Mayer and Xavier Niel joined. No valuation stated; post_money = max(10M/0.22, 3M/0.20+10M)."
+      },
+      {
+        "date": "2019-04",
+        "type": "Series B",
+        "amount": 35000000,
+        "post_money": 135000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Founders Fund",
+          "Y Combinator Continuity"
+        ],
+        "sources": [
+          "https://techcrunch.com/2019/04/11/triplebyte-raises-35m-for-its-online-coding-test-and-credentialing-service-for-hiring-engineers/",
+          "https://techcrunch.com/2023/03/16/technical-recruitment-platform-karat-snaps-up-triplebyte-to-add-ai-based-quizzes-for-engineers/"
+        ],
+        "notes": "TechCrunch (Apr 11, 2019): $35M Series B co-led by Ali Rowghani (YC Continuity) and Brian Singerman (Founders Fund); the company did not disclose its valuation. TechCrunch (Mar 16, 2023): 'PitchBook puts it at a more modest-sounding $135 million' (news citing PitchBook counts as a normal source). The article does not say 'post-money' explicitly; it is taken as the valuation after the 2019 round. The estimate rule would give 35M/0.18 = 194M, so the PitchBook figure is lower; used as reported."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2023,
+      "date": "2023-03",
+      "value": 24750000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://techcrunch.com/2023/03/16/technical-recruitment-platform-karat-snaps-up-triplebyte-to-add-ai-based-quizzes-for-engineers/"
+      ],
+      "notes": "TechCrunch (Mar 16, 2023): Karat is acquiring Triplebyte (core assessment products and content library; the 'Magnet' talent network was to be wound down). 'Financial terms of the deal are not being disclosed' and 'Triplebyte appears to have gotten to the end of its funding runway'. Undisclosed price, so 0.5 x total funding = 0.5 x 49.5M = 24.75M (rules v1.8). Karat is private, so no SEC filing."
+    },
+    "real_investors": [
+      "Initialized Capital",
+      "Caffeinated Capital",
+      "SV Angel",
+      "Felicis Ventures",
+      "Founders Fund",
+      "Y Combinator Continuity"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2015-05",
+        "metric": "Revenue model",
+        "value": "Takes a 25 percent cut of an engineer's first-year salary, with a six-month refund guarantee",
+        "quote": "TripleByte takes a 25 percent cut of an engineer's first-year salary",
+        "sources": [
+          "https://techcrunch.com/2015/05/07/triplebyte/"
+        ]
+      },
+      {
+        "date": "2015-09",
+        "metric": "Profitability",
+        "value": "Already profitable on a monthly basis",
+        "quote": "We're already placing enough people to profitable per month",
+        "sources": [
+          "https://techcrunch.com/2015/09/28/triplebyte-3m/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "YC S15. Entry = Sept 2015 $3M seed (YC's standard deal does not count). total_funding 49.5M = 4.5M seed (TechCrunch 2018: 'originally sealed up $4.5 million in seed funding') + 10M Series A + 35M Series B; consistent with TechCrunch 2019 '$50 million to date' and 2023 'just under $50 million'. The listed rounds add to 48M because only $3M of the seed was reported in 2015. Karat bought the products (assets) and wound down Magnet, so no price is public. Failure under the mix rule (24.75M < 49.5M)."
+  },
+  {
+    "id": "c0076",
+    "real_name": "SigOpt",
+    "founded": 2014,
+    "hq": "San Francisco, CA",
+    "sector": "Enterprise / AI Software",
+    "entry_round_index": 0,
+    "total_funding": 8600000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2015/06/16/sigopt-seed-funding/",
+      "https://techcrunch.com/2016/08/24/sigopt-series-a/",
+      "https://techcrunch.com/2020/10/29/intel-acquires-sigopt-a-specialist-in-modeling-optimization-to-boost-its-ai-business/"
+    ],
+    "rounds": [
+      {
+        "date": "2015-06",
+        "type": "Seed",
+        "amount": 2000000,
+        "post_money": 10000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Andreessen Horowitz"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/06/16/sigopt-seed-funding/",
+          "https://techcrunch.com/2016/08/24/sigopt-series-a/"
+        ],
+        "notes": "TechCrunch (June 16, 2015): YC-incubated SigOpt 'has raised $2 million in seed funding' from Andreessen Horowitz and Data Collective. The 2016 TechCrunch Series A article says a16z 'also led SigOpt's seed round'. No valuation stated; post_money = 2M / 0.20 (estimate rule). Forge page not checked (HTTP 403 to scripted requests). EDGAR full-text search found no Form D."
+      },
+      {
+        "date": "2016-08",
+        "type": "Series A",
+        "amount": 6600000,
+        "post_money": 30000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Andreessen Horowitz"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/08/24/sigopt-series-a/"
+        ],
+        "notes": "TechCrunch (Aug 24, 2016): '$6.6 million in Series A funding', led by Andreessen Horowitz; Data Collective, SV Angel, Stanford University and Blumberg Capital participated. No valuation stated; post_money = max(6.6M/0.22, 10M + 6.6M) (the dilution term governs)."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2020,
+      "date": "2020-10",
+      "value": 4300000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://techcrunch.com/2020/10/29/intel-acquires-sigopt-a-specialist-in-modeling-optimization-to-boost-its-ai-business/"
+      ],
+      "notes": "TechCrunch (Oct 29, 2020): Intel acquires SigOpt; 'Terms of the deal were not disclosed'; SigOpt 'had raised less than $10 million'. Undisclosed price, so 0.5 x total funding = 0.5 x 8.6M = 4.3M (rules v1.8). EDGAR full-text search for 'SigOpt' in 10-K/10-Q/8-K returned no Intel filing naming the price."
+    },
+    "real_investors": [
+      "Andreessen Horowitz",
+      "Data Collective",
+      "SV Angel",
+      "Blumberg Capital",
+      "In-Q-Tel",
+      "Y Combinator"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "YC S15 (TechCrunch 2015: 'Y Combinator-incubated'). Total funding 8.6M = 2M seed + 6.6M Series A, consistent with TechCrunch 2020 'less than $10 million'. In-Q-Tel's investment amount and date were not found; TechCrunch 2020 lists In-Q-Tel among investors, so some of the 8.6M may include it, or there may be a small extra amount (still under $10M). Real-world outcome is not a disaster, but under the rules an undisclosed price is 0.5x funding, so it counts as a failure for the mix rule. A verifier should confirm no earlier institutional round exists."
+  },
+  {
+    "id": "c0077",
+    "real_name": "Pachyderm",
+    "founded": 2014,
+    "hq": "San Francisco, CA",
+    "sector": "Enterprise / Data & AI Software",
+    "entry_round_index": 0,
+    "total_funding": 28100000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2023/01/12/hpe-acquires-pachyderm-as-looks-to-bolster-its-ai-dev-offerings/"
+    ],
+    "rounds": [
+      {
+        "date": "2015-06",
+        "type": "Seed",
+        "amount": 2000000,
+        "post_money": 10000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2015/06/10/pachyderm-raises-2-million-seed-round/"
+        ],
+        "notes": "TechCrunch (June 10, 2015): Pachyderm 'has raised $2 million in a new round of funding... Pachyderm's seed round' from Data Collective, Foundation Capital, Blumberg Capital, Susa Ventures, Crunchfund, Caffeinated Capital, Soma Capital, Ace & Company and angels. No lead named and no valuation; post_money = 2M / 0.20 (estimate rule). Forge page not checked (HTTP 403 to scripted requests). EDGAR full-text search found no Form D."
+      },
+      {
+        "date": "2018-11",
+        "type": "Series A",
+        "amount": 10000000,
+        "post_money": 45454545,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Benchmark"
+        ],
+        "sources": [
+          "https://jabrams.com/?p=148"
+        ],
+        "notes": "Source is a blog post by angel investor Jonathan Abrams (an investor in Pachyderm): 'On November 15, 2018, they announced a Series A funding of $10m, led by Benchmark Capital.' A Pachyderm fact sheet also lists a $10M Series A in 2018 but was not opened. No valuation stated; post_money = max(10M/0.22, 2M/0.20 + 10M)."
+      },
+      {
+        "date": "2020-08",
+        "type": "Series B",
+        "amount": 16000000,
+        "post_money": 88888889,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "M12"
+        ],
+        "sources": [
+          "https://www.helpnetsecurity.com/2020/08/24/pachyderm-series-b/"
+        ],
+        "notes": "Help Net Security (Aug 24, 2020): 'raised $16 million in Series B financing led by M12, Microsoft's venture fund', with Decibel Ventures, Benchmark and Y Combinator. The BusinessWire release is dated 2020-08-19 per its URL (not opened). No valuation stated; post_money = max(16M/0.18, previous post + 16M) (the dilution term governs)."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2023,
+      "date": "2023-01",
+      "value": 14050000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://techcrunch.com/2023/01/12/hpe-acquires-pachyderm-as-looks-to-bolster-its-ai-dev-offerings/"
+      ],
+      "notes": "TechCrunch (Jan 12, 2023): HPE announced it acquired Pachyderm; 'The terms of the deal weren't disclosed nor was the purchase price.' Undisclosed price, so 0.5 x total funding = 0.5 x 28.1M = 14.05M (rules v1.8). HPE's SEC filings were not found naming a price."
+    },
+    "real_investors": [
+      "Benchmark",
+      "M12",
+      "Y Combinator",
+      "Data Collective",
+      "Foundation Capital",
+      "Blumberg Capital",
+      "Decibel Ventures",
+      "Hewlett Packard Pathfinder"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "YC W15 (YC directory mirror: batch w15). total_funding 28.1M from TechCrunch 2023 ('$28.1 million in venture capital'); the three listed rounds add to 28M, and the remaining ~0.1M is probably the Feb 2022 HPE Pathfinder investment (amount not found). Founded 2014 per TechCrunch 2023. Failure under the mix rule (14.05M < 28.1M). A verifier should confirm the Series A date/amount with a second source, since only an investor's blog was opened."
+  },
+  {
+    "id": "c0078",
+    "real_name": "Rubrik, Inc.",
+    "founded": 2014,
+    "hq": "Palo Alto, CA",
+    "sector": "Enterprise / Data Security",
+    "entry_round_index": 0,
+    "total_funding": 715100000,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1943896/000119312524118478/d359771d424b4.htm"
+    ],
+    "rounds": [
+      {
+        "date": "2015-03",
+        "type": "Series A",
+        "amount": 10255000,
+        "post_money": 46613636,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Lightspeed Venture Partners"
+        ],
+        "sources": [
+          "https://www.theregister.com/2015/03/24/rubrik_gets_10_million_and_silicon_valley_elite_funding/",
+          "https://www.sec.gov/Archives/edgar/data/1943896/000119312524118478/d359771d424b4.htm"
+        ],
+        "notes": "The Register (Mar 24, 2015): Rubrik 'has come out of stealth with $10 million funding', Lightspeed the backing VC, with angels John Thompson, Mark Leslie and Frank Slootman. First press report of the round (Mar 24, 2015). The 424B4 preferred-stock table shows Series A liquidation preference/proceeds of $10,255K (15,255,884 shares); used the SEC figure as the amount actually received. EDGAR full-text search found no Form D for Rubrik's early rounds. No valuation found; post_money = max(10.255M / 0.22, 10.255M). Forge page returned HTTP 403."
+      },
+      {
+        "date": "2015-05",
+        "type": "Series B",
+        "amount": 41000000,
+        "post_money": 227777778,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Greylock Partners"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/05/26/rubrik-raises-40m-for-enterprise-hybrid-backup-play/",
+          "https://www.sec.gov/Archives/edgar/data/1943896/000119312524118478/d359771d424b4.htm"
+        ],
+        "notes": "TechCrunch (May 26, 2015): '$40 million in Series B', led by Greylock, Lightspeed participating; total $51M over two rounds. 424B4 table: Series B proceeds $41,000K (16,751,780 shares); used the SEC figure. No valuation found; post_money = max(41M / 0.18, previous post + 41M)."
+      },
+      {
+        "date": "2016-08",
+        "type": "Series C",
+        "amount": 61250000,
+        "post_money": 408333333,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Khosla Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/08/16/rubrik-snares-61-million-series-c-led-by-khosla-ventures/",
+          "https://www.sec.gov/Archives/edgar/data/1943896/000119312524118478/d359771d424b4.htm"
+        ],
+        "notes": "TechCrunch (Aug 16, 2016): '$61 million Series C round', led by Khosla Ventures; total raised $112M. 424B4 table: Series C proceeds $61,250K. No valuation found; post_money = max(61.25M / 0.15, previous post + 61.25M)."
+      },
+      {
+        "date": "2017-04",
+        "type": "Series D",
+        "amount": 182600000,
+        "post_money": 1300000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "IVP"
+        ],
+        "sources": [
+          "https://techcrunch.com/2017/04/28/data-management-startup-rubrik-confirms-180m-round-at-a-1-3b-valuation/",
+          "https://www.sec.gov/Archives/edgar/data/1943896/000119312524118478/d359771d424b4.htm"
+        ],
+        "notes": "TechCrunch headline (Apr 28, 2017): 'Rubrik confirms $180M round at a $1.3B valuation' (the Apr 24 TechCrunch story said it was raising up to $200M on a $1B valuation). TechCrunch: 'IVP ... led the round, with Lightspeed and Greylock also participating'; the round 'closed a $180 million round of funding that values the company at $1.3 billion'. 424B4 table: Series D proceeds $182,600K (15,406,551 shares); used the SEC figure. $1.3B taken as post-money."
+      },
+      {
+        "date": "2019-01",
+        "type": "Series E",
+        "amount": 261000000,
+        "post_money": 3300000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Bain Capital Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2019/01/15/data-management-startup-rubrik-gets-261m-at-a-3-1b-valuation-as-it-moves-into-security-and-compliance/",
+          "https://techcrunch.com/2024/04/02/rubriks-ipo-filing-hints-at-thawing-public-markets-for-tech-companies/"
+        ],
+        "notes": "TechCrunch (Apr 2, 2024): 'last raised a lettered round in 2019 when it closed $261 million at a $3.3 billion post-money valuation, according to Crunchbase data'. TechCrunch Jan 15, 2019 body: 'raised $261 million in funding at a $3.3 billion valuation from Bain Capital Ventures and previous investors Lightspeed, Greylock, Khosla Ventures and IVP' (the URL slug says 3.1B, a typo). Led by Bain Capital Ventures (per TechCrunch 2024: BCV 'led the company's Series E')."
+      },
+      {
+        "date": "2021-08",
+        "type": "Series E",
+        "amount": 158995000,
+        "amount_estimated": true,
+        "post_money": 4000000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Microsoft"
+        ],
+        "sources": [
+          "https://securitybrief.com.au/story/microsoft-announces-new-equity-investment-in-rubrik",
+          "https://www.fxstreet.com/news/microsoft-trends-higher-as-rubrik-earnings-expected-after-close-202409091657",
+          "https://www.sec.gov/Archives/edgar/data/1943896/000119312524118478/d359771d424b4.htm"
+        ],
+        "notes": "JUDGMENT CALL. SecurityBrief (Aug 19, 2021): Microsoft announced an equity investment in Rubrik. FXStreet: 'Microsoft invested tens of millions of dollars into Rubrik back in the summer of 2021 at a valuation near $4 billion.' The 424B4 shows Series E preferred at $419,995K in total, vs $261M reported in Jan 2019, so about $159M of Series E money was raised after the Jan 2019 announcement. Amount = 419,995K - 261,000K = 158,995K (derived, flagged). Whether all of it closed in Aug 2021 is unverified; 'tens of millions' from Microsoft suggests other investors or closings are included. If the verifier prefers, drop this round and treat total_funding 715.1M as unexplained. $4B taken as post-money ('near')."
+      },
+      {
+        "date": "2024-04",
+        "type": "IPO",
+        "amount": 752000000,
+        "post_money": 5629830784,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1943896/000119312524118478/d359771d424b4.htm"
+        ],
+        "notes": "424B4: Rubrik sold 23,500,000 Class A shares at $32.00 (gross $752,000,000; underwriters' option for 3,525,000 more not counted). post_money = 175,932,212 shares (Class A + Class B) outstanding after the offering x $32."
+      }
+    ],
+    "outcome": {
+      "type": "ipo",
+      "ipo_date": "2024-04-25",
+      "lockup_end": "2024-09-11",
+      "lockup_basis": "filing",
+      "value_basis": "lockup_close",
+      "price_used": 33.5,
+      "price_date": "2024-09-11",
+      "shares_outstanding": 181653211,
+      "value": 6085382568,
+      "estimated": false,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1943896/000119312524118478/d359771d424b4.htm",
+        "https://www.sec.gov/Archives/edgar/data/1943896/000194389624000018/rbrk-20240731.htm",
+        "https://www.sec.gov/Archives/edgar/data/1943896/000194389624000014/rbrk-20240909.htm",
+        "https://srnnews.com/rubrik-shares-fall-as-microsoft-backed-firm-nears-ipo-lockup-expiry/",
+        "https://query1.finance.yahoo.com/v8/finance/chart/RBRK?period1=1725580800&period2=1726272000&interval=1d&events=split"
+      ],
+      "notes": "424B4 lock-up: holders of substantially all shares may not sell 'during the period ending the earlier of (i) the date on which an open trading window period commences following our release of earnings for the quarter ending July 31, 2024, or (ii) the date that is 180 days after the date of this prospectus'. About 5.8M employee shares had an earlier release (not counted). Rubrik released those earnings on Sept 9, 2024 (8-K). A syndicated Reuters report dated Sept 10, 2024 (SRN News) says 'The lockup period expires on Wednesday' and 'the pending IPO share-lockup expiry on Sept. 11', so lockup_end = 2024-09-11 (the 180-day alternative would be Oct 22, 2024, later). CONVENTION FLAG: the filing says the period 'ends on the date' the window commences; I treated that date as the first day sales are allowed (Reuters agrees). If the rule is 'day after the period ends', the date would be 2024-09-12 and the close $30.75. Price: close on Wed 2024-09-11 = $33.50 (Yahoo, no splits; Sept 10 close $31.58, Sept 12 $30.75). Shares: Q2 FY25 10-Q cover (as of Aug 31, 2024): 69,118,119 Class A + 112,535,092 Class B = 181,653,211. First trading day Apr 25, 2024 (priced Apr 24 at $32; closed $37)."
+    },
+    "real_investors": [
+      "Lightspeed Venture Partners",
+      "Greylock Partners",
+      "Khosla Ventures",
+      "IVP",
+      "Bain Capital Ventures",
+      "Microsoft",
+      "Frank Slootman",
+      "John Thompson",
+      "Mark Leslie"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "STRONG PERFORMER (IPO Apr 2024, lock-up close market cap about $6.1B vs $715M raised). Entry = Series A, first reported Mar 24, 2015 (The Register). Series A and B are 2 months apart, both in 2015. total_funding 715.1M = sum of preferred-stock proceeds in the 424B4 (A 10.255 + B 41.0 + C 61.25 + D 182.6 + E 420.0); the 2024 bridge notes are debt and excluded. Press amounts differ slightly from the SEC table (A $10M, B $40M, C $61M, D $180M); the SEC amounts are used. Round valuations for A, B, C are estimates (none found; Forge returned HTTP 403). Series E extension (2021) is a judgment call, see that round's notes. The game's priced rounds before the IPO: A, B, C, D, E, E-ext."
+  },
+  {
+    "id": "c0079",
+    "real_name": "GitLab Inc.",
+    "founded": 2014,
+    "hq": "San Francisco, CA",
+    "sector": "Enterprise / Developer Tools",
+    "entry_round_index": 0,
+    "total_funding": 425146000,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1653482/000162828021020056/gitlab-424b4.htm"
+    ],
+    "rounds": [
+      {
+        "date": "2015-07",
+        "type": "Seed",
+        "amount": 1500000,
+        "post_money": 7500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Khosla Ventures"
+        ],
+        "sources": [
+          "https://tech.co/news/github-competitor-gitlab-raise-khosla-ventures-500-startups-2015-07",
+          "https://about.gitlab.com/blog/1-5m-raised-in-seed-funding-for-gitlab-to-accelerate-growth-and-expand-operations"
+        ],
+        "notes": "Tech.co: GitLab 'announced today that it has raised $1.5 million in seed funding led by Khosla Ventures, 500 Startups, Crunchfund, Ashton Kutcher's Sound Ventures, and Liquid 2 Ventures'; the GitLab blog post is dated July 9, 2015 (per search result; its body did not load). The 424B4 shows seed-stage 'Series safe A1/A2/A3' preferred totaling about $1.7M carrying value, so some seed money may have come as SAFEs. No valuation stated; post_money = 1.5M / 0.20 (estimate rule). EDGAR full-text search found no Form D for the seed (Form Ds exist for Sept 2015 and Sept 2016). Forge page returned HTTP 403."
+      },
+      {
+        "date": "2015-09",
+        "type": "Series A",
+        "amount": 4000000,
+        "post_money": 18181818,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Khosla Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/09/17/gitlab-raises-4m-series-a-round-from-khosla-ventures-for-its-open-source-collaboration-platform/"
+        ],
+        "notes": "TechCrunch (Sept 17, 2015): $4M Series A from Khosla Ventures. No valuation; post_money = max(4M/0.22, 1.5M/0.20 + 4M). Offered in the next year's turn per the same-year rule. A Form D was filed 2015-09-24 (not opened)."
+      },
+      {
+        "date": "2016-09",
+        "type": "Series B",
+        "amount": 20000000,
+        "post_money": 111111111,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "August Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/09/13/gitlab-secures-20-million-series-b/"
+        ],
+        "notes": "TechCrunch (Sept 13, 2016): $20M Series B led by August Capital; Khosla and Y Combinator participated; total raised over $25M. No valuation; post_money = max(20M/0.18, previous post + 20M)."
+      },
+      {
+        "date": "2017-10",
+        "type": "Series C",
+        "amount": 20000000,
+        "post_money": 133333333,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "GV"
+        ],
+        "sources": [
+          "https://techcrunch.com/2017/10/09/gitlab-raises-20m-series-c-round-led-by-gv/"
+        ],
+        "notes": "TechCrunch (Oct 9, 2017): $20M Series C led by GV; total funding just over $45.5M. (The 424B4 shows Series C carrying value $21.9M; the announced $20M is used.) No valuation; post_money = max(20M/0.15, previous post + 20M)."
+      },
+      {
+        "date": "2018-09",
+        "type": "Series D",
+        "amount": 115600000,
+        "post_money": 1100000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "ICONIQ Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2018/09/19/gitlab-raises-100m/",
+          "https://www.sec.gov/Archives/edgar/data/1653482/000162828021020056/gitlab-424b4.htm"
+        ],
+        "notes": "TechCrunch (Sept 19, 2018): '$100 million Series D funding round at a valuation of $1.1 billion', led by Iconiq. The 424B4 says 'From August to October 2018, we sold an aggregate of 13,196,848 shares of our Series D... at $8.7599 per share for an aggregate purchase price of $115.6 million', so the SEC amount $115.6M is used (the round was upsized after the announcement). $1.1B taken as post-money."
+      },
+      {
+        "date": "2019-09",
+        "type": "Series E",
+        "amount": 268500000,
+        "post_money": 2750000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2019/09/17/gitlab-hauls-in-268m-series-e-on-2-768b-valuation/",
+          "https://www.sec.gov/Archives/edgar/data/1653482/000162828021020056/gitlab-424b4.htm"
+        ],
+        "notes": "TechCrunch (Sept 17, 2019): '$268 million Series E on a tidy $2.75 billion valuation' (investors Adage, Alkeon, Altimeter, Capital Group, Coatue, D1, Franklin Templeton, Light Street, Tiger Management, Two Sigma; the article text opened does not name a lead). 424B4: 14,412,851 Series E shares at $18.6294 = $268.5M. $2.75B taken as post-money. The Dec 2020 $40/share event in the 424B4 was a tender offer (secondary), not a priced round."
+      },
+      {
+        "date": "2021-10",
+        "type": "IPO",
+        "amount": 648340000,
+        "post_money": 11012141217,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1653482/000162828021020056/gitlab-424b4.htm"
+        ],
+        "notes": "424B4: GitLab sold 8,420,000 Class A shares at $77.00 (selling stockholder sold 1,980,000 more; underwriters' options not counted). post_money = 143,014,821 Class A + Class B shares outstanding after the offering x $77."
+      }
+    ],
+    "outcome": {
+      "type": "ipo",
+      "ipo_date": "2021-10-14",
+      "lockup_end": "2022-03-16",
+      "lockup_basis": "filing",
+      "value_basis": "lockup_close",
+      "price_used": 42.74,
+      "price_date": "2022-03-16",
+      "shares_outstanding": 147600000,
+      "value": 6308424000,
+      "estimated": false,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1653482/000162828021020056/gitlab-424b4.htm",
+        "https://www.sec.gov/Archives/edgar/data/1653482/000162828022006052/gtlb-20220314.htm",
+        "https://www.sec.gov/Archives/edgar/data/1653482/000162828022008836/gtlb-20220131.htm",
+        "https://query1.finance.yahoo.com/v8/finance/chart/GTLB?period1=1646870400&period2=1647907200&interval=1d&events=split"
+      ],
+      "notes": "424B4 lock-up: the company, directors, officers and holders of a substantial majority of capital stock may not sell 'during the period ending on the earlier of (i) the second trading day immediately following our public release of earnings for the fourth quarter of our fiscal year ending January 31, 2022 and (ii) the date that is 180 days after the date of this prospectus'. Earlier partial releases (20% of insider holdings and employee shares from the second trading day after Q3 earnings) are not the last release. Q4 FY22 earnings were released Mar 14, 2022 (8-K, Item 2.02). Second trading day after = Wed Mar 16, 2022 (180 days would be about Apr 11, 2022, later). CONVENTION FLAG: treated Mar 16 as the first day sales are allowed (same wording as the early-release clause 'beginning on the second trading day'); under 'day after the period ends' it would be Mar 17 (close $49.40, value about $7.29B). Price: close 2022-03-16 = $42.74 (Yahoo; no splits). Shares: 10-K cover as of April 1, 2022: 52.3 million Class A + 95.3 million Class B = 147.6 million (cover is rounded to 0.1M). First trading day Oct 14, 2021 (priced Oct 13 at $77)."
+    },
+    "real_investors": [
+      "Khosla Ventures",
+      "500 Startups",
+      "Crunchfund",
+      "Sound Ventures",
+      "Y Combinator",
+      "August Capital",
+      "GV",
+      "ICONIQ Capital",
+      "Goldman Sachs",
+      "Altimeter Capital",
+      "Coatue Management",
+      "Tiger Management"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2015-07",
+        "metric": "Organizations using the product",
+        "value": "More than 100,000 organizations (including NASA, CERN, Alibaba, SpaceX, IBM)",
+        "quote": "More than 100,00 organizations and companies currently use GitLab",
+        "sources": [
+          "https://tech.co/news/github-competitor-gitlab-raise-khosla-ventures-500-startups-2015-07"
+        ]
+      },
+      {
+        "date": "2015-07",
+        "metric": "Profitability",
+        "value": "Already profitable before entering Y Combinator",
+        "quote": "the company had actually already been profitable prior to entering Y Combinator",
+        "sources": [
+          "https://tech.co/news/github-competitor-gitlab-raise-khosla-ventures-500-startups-2015-07"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "STRONG PERFORMER (IPO Oct 2021; lock-up close market cap about $6.3B vs $425M raised). YC W15 (Tech.co). Entry = July 2015 seed of $1.5M (above $500K, so it is the entry; the YC deal does not count). HQ: GitLab is remote-only with no headquarters (10-K); San Francisco is used because Form D filings and the seed announcement name San Francisco. Founded 2014 per the company (Wikipedia); not opened. total_funding 425,146,000 = sum of preferred-stock net carrying values in the 424B4 (safe A1-A3 1.7M + A 3.954M + B 19.94M + C 21.935M + D 109.44M + E 268.177M); this is lower than the gross round amounts used in `rounds` (about 429.6M), so validate.js gives a warning that rounds exceed total_funding by under 1%. Valuations for seed, A, B, C are estimates (none found)."
   }
 ]

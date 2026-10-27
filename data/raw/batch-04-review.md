@@ -61,6 +61,26 @@ Which should it be? A third option is to skip Pebble.
 - DoorDash: check the lock-up end (8-K) against the last-release rule.
 - Ouya: confirm Razer's price was never disclosed.
 
+## Part D (2015, mixed): 5 records, validated with 0 errors
+
+| id | Company | Entry round | Outcome | Failure |
+|---|---|---|---|---|
+| c0075 | Triplebyte | 2015-09 seed $3M | acquired 2023 by Karat, undisclosed → 0.5× = $24.75M | yes |
+| c0076 | SigOpt | 2015-06 seed $2M | acquired 2020 by Intel, undisclosed → 0.5× = $4.3M | yes (only through the 0.5× rule) |
+| c0077 | Pachyderm | 2015-06 seed $2M | acquired 2023 by HPE, undisclosed → 0.5× = $14.05M | yes (only through the 0.5× rule) |
+| c0078 | Rubrik | 2015-03 Series A $10.255M (SEC amounts) | IPO 2024-04-25; lock-up close $33.50 on 2024-09-11 → ~$6.09B | no |
+| c0079 | GitLab | 2015-07 seed $1.5M | IPO 2021-10-14; lock-up close $42.74 on 2022-03-16 → ~$6.31B | no |
+
+**Weak spots for the verifier:**
+- **Lock-up day (Rubrik, GitLab):** the earnings-linked lock-ups end "on" a date, and the researcher used that date as the first sellable day. Under the rule's "day after the restricted period ends" reading, it would be Sept 12 ($30.75) and Mar 17 ($49.40 → ~$7.29B). Blue Apron used the day after. **The verifier will decide from the filing wording (and news on when shares became sellable), applying one consistent reading.**
+- **Rubrik:** the derived 2021 Series E extension ($159M = $420M per 424B4 − $261M reported in 2019) is valued at ~$4B; check that valuation's source. Round amounts follow the SEC table, not press round numbers.
+- **Pachyderm:** the Series A ($10M, Nov 2018) is sourced only by an angel investor's blog.
+- **GitLab:** HQ "San Francisco, CA" (it's a remote company).
+
+**Reassigned by the SEC-date exception (for other years' agents):**
+- **Phantom Cyber:** Form D first sale 2014-08-11, press 2015-04, so it's a **2014** entry.
+- **Meerkat/Life on Air (Houseparty):** Form D first sale 2013-12-17, press 2015-03, so it's a **2013** entry. Epic bought it in 2019 at an undisclosed price → 0.5×.
+
 ## Not included
 
 **Phantom Cyber:**
