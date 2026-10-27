@@ -1055,8 +1055,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
     "research_notes": "YC S15. Entry = Sept 2015 $3M seed (YC's standard deal does not count). total_funding 49.5M = 4.5M seed (TechCrunch 2018: 'originally sealed up $4.5 million in seed funding') + 10M Series A + 35M Series B; consistent with TechCrunch 2019 '$50 million to date' and 2023 'just under $50 million'. The listed rounds add to 48M because only $3M of the seed was reported in 2015. Karat bought the products (assets) and wound down Magnet, so no price is public. Failure under the mix rule (24.75M < 49.5M)."
   },
@@ -1128,8 +1128,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
     "research_notes": "YC S15 (TechCrunch 2015: 'Y Combinator-incubated'). Total funding 8.6M = 2M seed + 6.6M Series A, consistent with TechCrunch 2020 'less than $10 million'. In-Q-Tel's investment amount and date were not found; TechCrunch 2020 lists In-Q-Tel among investors, so some of the 8.6M may include it, or there may be a small extra amount (still under $10M). Real-world outcome is not a disaster, but under the rules an undisclosed price is 0.5x funding, so it counts as a failure for the mix rule. A verifier should confirm no earlier institutional round exists."
   },
@@ -1169,7 +1169,8 @@
           "Benchmark"
         ],
         "sources": [
-          "https://jabrams.com/?p=148"
+          "https://jabrams.com/?p=148",
+          "https://news.crunchbase.com/?p=16372"
         ],
         "notes": "Source is a blog post by angel investor Jonathan Abrams (an investor in Pachyderm): 'On November 15, 2018, they announced a Series A funding of $10m, led by Benchmark Capital.' A Pachyderm fact sheet also lists a $10M Series A in 2018 but was not opened. No valuation stated; post_money = max(10M/0.22, 2M/0.20 + 10M)."
       },
@@ -1213,8 +1214,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
     "research_notes": "YC W15 (YC directory mirror: batch w15). total_funding 28.1M from TechCrunch 2023 ('$28.1 million in venture capital'); the three listed rounds add to 28M, and the remaining ~0.1M is probably the Feb 2022 HPE Pathfinder investment (amount not found). Founded 2014 per TechCrunch 2023. Failure under the mix rule (14.05M < 28.1M). A verifier should confirm the Series A date/amount with a second source, since only an investor's blog was opened."
   },
@@ -1375,8 +1376,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks). Open minor question (not game-driving, ~4% dilution after 2020): keep the derived $159M Aug 2021 round at ~$4B (SiliconANGLE citing Bloomberg), or fold it into the 2019 Series E."
     },
     "research_notes": "STRONG PERFORMER (IPO Apr 2024, lock-up close market cap about $6.1B vs $715M raised). Entry = Series A, first reported Mar 24, 2015 (The Register). Series A and B are 2 months apart, both in 2015. total_funding 715.1M = sum of preferred-stock proceeds in the 424B4 (A 10.255 + B 41.0 + C 61.25 + D 182.6 + E 420.0); the 2024 bridge notes are debt and excluded. Press amounts differ slightly from the SEC table (A $10M, B $40M, C $61M, D $180M); the SEC amounts are used. Round valuations for A, B, C are estimates (none found; Forge returned HTTP 403). Series E extension (2021) is a judgment call, see that round's notes. The game's priced rounds before the IPO: A, B, C, D, E, E-ext."
   },
@@ -1395,6 +1396,7 @@
       {
         "date": "2015-07",
         "type": "Seed",
+        "instrument": "safe",
         "amount": 1500000,
         "post_money": 7500000,
         "post_money_estimated": true,
@@ -1406,7 +1408,7 @@
           "https://tech.co/news/github-competitor-gitlab-raise-khosla-ventures-500-startups-2015-07",
           "https://about.gitlab.com/blog/1-5m-raised-in-seed-funding-for-gitlab-to-accelerate-growth-and-expand-operations"
         ],
-        "notes": "Tech.co: GitLab 'announced today that it has raised $1.5 million in seed funding led by Khosla Ventures, 500 Startups, Crunchfund, Ashton Kutcher's Sound Ventures, and Liquid 2 Ventures'; the GitLab blog post is dated July 9, 2015 (per search result; its body did not load). The 424B4 shows seed-stage 'Series safe A1/A2/A3' preferred totaling about $1.7M carrying value, so some seed money may have come as SAFEs. No valuation stated; post_money = 1.5M / 0.20 (estimate rule). EDGAR full-text search found no Form D for the seed (Form Ds exist for Sept 2015 and Sept 2016). Forge page returned HTTP 403."
+        "notes": "Tech.co: GitLab 'announced today that it has raised $1.5 million in seed funding led by Khosla Ventures, 500 Startups, Crunchfund, Ashton Kutcher's Sound Ventures, and Liquid 2 Ventures'; the GitLab blog post is dated July 9, 2015 (per search result; its body did not load). The 424B4 shows seed-stage 'Series safe A1/A2/A3' preferred totaling about $1.7M carrying value, so some seed money may have come as SAFEs. No valuation stated; post_money = 1.5M / 0.20 (estimate rule). EDGAR full-text search found no Form D for the seed (Form Ds exist for Sept 2015 and Sept 2016). Forge page returned HTTP 403. Verifier 2026-10-27: the 424B4 shows \"Series safe A1-A3\" stock, so this round was SAFEs; no cap reported (estimate rule)."
       },
       {
         "date": "2015-09",
@@ -1552,8 +1554,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
     "research_notes": "STRONG PERFORMER (IPO Oct 2021; lock-up close market cap about $6.3B vs $425M raised). YC W15 (Tech.co). Entry = July 2015 seed of $1.5M (above $500K, so it is the entry; the YC deal does not count). HQ: GitLab is remote-only with no headquarters (10-K); San Francisco is used because Form D filings and the seed announcement name San Francisco. Founded 2014 per the company (Wikipedia); not opened. total_funding 425,146,000 = sum of preferred-stock net carrying values in the 424B4 (safe A1-A3 1.7M + A 3.954M + B 19.94M + C 21.935M + D 109.44M + E 268.177M); this is lower than the gross round amounts used in `rounds` (about 429.6M), so validate.js gives a warning that rounds exceed total_funding by under 1%. Valuations for seed, A, B, C are estimates (none found)."
   }
