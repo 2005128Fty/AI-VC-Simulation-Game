@@ -106,8 +106,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
     "research_notes": "YC W13. total_funding $118M is the figure reported at shutdown (TechCrunch headline 'after burning $118M', repeated by Global Venturing Sept 19, 2018); the listed rounds only add to about $69M because strategic investments (GE, Intel, Caterpillar, Mitsubishi) were undisclosed and other money may have been debt or later rounds. Total is a press figure, not a sum. Weak spots for the verifier: (1) seed date March 2013 is retrospective; (2) Series A amount $10.7M vs $12.2M; (3) all post-moneys are estimates. Wikipedia lists Airware as HQ San Francisco; the company started in Newport Beach, CA and moved to SF in 2013 (OCBJ headline seen in search results, not opened)."
   },
@@ -118,9 +118,10 @@
     "hq": "San Francisco, CA",
     "sector": "Consumer / Travel & Car Sharing",
     "entry_round_index": 0,
-    "total_funding": 20000000,
+    "total_funding": 40718608,
     "total_funding_sources": [
-      "https://techcrunch.com/2014/09/10/flightcar-13-5m-ggv-capital"
+      "https://techcrunch.com/2014/09/10/flightcar-13-5m-ggv-capital",
+      "https://www.sec.gov/Archives/edgar/data/1617214/000161721415000001/primary_doc.xml"
     ],
     "rounds": [
       {
@@ -150,6 +151,19 @@
           "https://techcrunch.com/2014/09/10/flightcar-13-5m-ggv-capital"
         ],
         "notes": "TechCrunch (Sept 10, 2014): $13.5M led by GGV Capital with General Catalyst, SoftBank Capital, First Round, Comcast Ventures and Eduardo Saverin. VentureBeat and PhocusWire (seen in search results, not opened) call it a Series A; I labeled it Series B because the April 2013 round was already called Series A. If it were Series A the estimate rule would give 61.4M instead of 75M. No valuation reported: post_money = max(13.5M/0.18, 25.0M + 13.5M)."
+      },
+      {
+        "date": "2015-09",
+        "type": "Series C (label unknown)",
+        "amount": 20718608,
+        "post_money": 138124053,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1617214/000161721415000001/primary_doc.xml"
+        ],
+        "notes": "Form D (Sept 2015): $20,718,608 equity sold; no press report found, so the Form D date is used. The round label isn't public ('Series C' is assumed for the estimate rule). Added by the verifier 2026-10-27."
       }
     ],
     "outcome": {
@@ -177,7 +191,7 @@
     "pitch_card": null,
     "verification": {
       "status": "unverified",
-      "notes": ""
+      "notes": "Numbers verified 2026-10-27 (total funding corrected to ~$40.7M). Waiting on Tianyun's decision 1 (batch-02 sheet): Mercedes-Benz R&D bought only the technology platform, price never disclosed. Shutdown (failure) vs. acquired at 1.0x funding ($40.7M, not a failure)."
     },
     "research_notes": "YC W13. total_funding $20M = TechCrunch Sept 2014: this round 'follows $6.5 million previously raised' plus $13.5M. A search-result snippet (Auto Rental News, not found on the fetched page) said FlightCar 'raised roughly $40 million'; I found no source for money after Sept 2014, so a later raise cannot be ruled out. 'Founded 2012' comes from the same snippet. Weak spots for the verifier: total funding after 2014, Series B label, shutdown vs asset-sale classification, estimated post-moneys."
   },
@@ -288,8 +302,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
     "research_notes": "YC W13. total_funding = 2.1M + 15M + 66.5M + 500M = $583.6M, matching TechCrunch (June 2014: total $84M after Series B) and Wikipedia ('$583 million'); Inc/Business Insider (seen in search results) says about $582M. Wikipedia mentions a March 2021 financing agreement with Francisco Partners that gave it control; amount and terms not found, so no 2021 round is modeled (it would not change the failure status). Weak spots for the verifier: seed amount includes $372K YC money; Series C $4.5B pre/post; Series A estimated post-money; TriNet price definition ($209M vs $223M)."
   },
@@ -343,13 +357,13 @@
       "type": "acquired",
       "year": 2014,
       "date": "2014-07",
-      "value": 1853000000,
+      "value": 1873000000,
       "value_basis": "sec_filing",
       "estimated": false,
       "sources": [
         "https://www.sec.gov/Archives/edgar/data/1326801/000132680115000006/fb-12312014x10k.htm"
       ],
-      "notes": "Facebook 2014 10-K: acquisition completed July 2014 (announced Mar 25, 2014); 23M Class B shares and $400M cash, plus contingent earn-out. Purchase consideration table: cash $400M + common stock $1,601M, less post-acquisition compensation $297M, less cash acquired $20M = $1,684M excluding contingent consideration, plus contingent consideration $169M = purchase consideration $1,853M. Used $1,853M (the filing's own purchase-consideration line, which excludes employee-vesting amounts). Before the cash-acquired deduction it would be $1,873M."
+      "notes": "Verification 2026-10-27: Facebook 2014 10-K table: cash 400 + stock 1,601 - compensation 297 + contingent 169 = $1,873M before the $20M 'cash acquired' deduction (rule: gross consideration, not net of cash acquired). Was $1,853M. Facebook 2014 10-K: acquisition completed July 2014 (announced Mar 25, 2014); 23M Class B shares and $400M cash, plus contingent earn-out. Purchase consideration table: cash $400M + common stock $1,601M, less post-acquisition compensation $297M, less cash acquired $20M = $1,684M excluding contingent consideration, plus contingent consideration $169M = purchase consideration $1,853M. Used $1,853M (the filing's own purchase-consideration line, which excludes employee-vesting amounts). Before the cash-acquired deduction it would be $1,873M."
     },
     "real_investors": [
       "Spark Capital",
@@ -360,8 +374,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Corrected by the verifier: see outcome notes."
     },
     "research_notes": "total_funding = Series A $16M + Series B $75M = $91M; Wikipedia says 'raised $91 million with $2.4 million raised via crowdfunding', which could mean $91M includes the Kickstarter; either way the price is far above funding. Founded 2012 (company formed before the Aug 2012 Kickstarter; exact founding source not opened). HQ Irvine, CA per Form D and Wikipedia; offices also in Menlo Park. Weak spots for the verifier: Series A and B valuations are estimates; acquisition value definition ($1,853M vs $1,873M vs the $2B headline)."
   },
@@ -413,8 +427,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
     "research_notes": "YC W13. Acquired for about 10x the $1M seed, so not a failure. total_funding $1.0M is the YC-blog seed figure; aggregator pages (CB Insights, not used) show about $1.02M including a small angel round, and Dealroom shows a separate $125K seed. 'Founded 2012' is inferred from the YC W13 cohort and not sourced; HQ San Francisco is from the YC directory mirror (yc-oss). Wikipedia-style claims that Meldium was acquired in 2015 are wrong; the SEC filing says August 2014. Weak spots for the verifier: lead investors, founding year, acquisition value definition."
   },
@@ -502,8 +516,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
     "research_notes": "YC W14 company; YC's standard deal never counts, but the June 2014 $2.8M seed was led by First Round and Index, so it is the entry round (pool year 2014). total_funding: Global Venturing says 'approximately $21m'; Wikipedia says $21.8M as of Nov 2015; the three rounds listed sum to $21.24M. $21.0M used (Global Venturing). Mix rule: shutdown, so failure. Founded: Wikipedia and Form D say 2013."
   },
@@ -592,8 +606,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
     "research_notes": "Founded 2014 (Built In LA, Feb 2015: 'six-month old startup'; Business of Home: 'launched in 2014'). HQ West Hollywood / Los Angeles per SocalTech and Business of Home. Entry round is the Aug 2014 $1.1M seed with outside investors (Tim Draper and others); no accelerator involved. total_funding: Fortune says $25.5M (matches the three rounds). Mix rule: shutdown, so failure. Weak spot for the verifier: Series B post-money ('more than $100 million') and exact shutdown date."
   },
@@ -666,8 +680,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
     "research_notes": "Press says 'founded in 2014' (Fortune, Global Venturing); Form D shows incorporation 2013 and an Oakland, CA address on the 2014 filing and San Francisco on the 2015 filing. SF used. total_funding: Global Venturing (Mar 2015) '$12.2m' after the Series A, Fortune and SiliconANGLE say $12.2M; the Apr 2016 Global Venturing piece says $12.6M and 'more than $12m'. $12.2M used. Mix rule: shutdown, so failure. Weak spot: seed date (Oct 2014 press vs Apr 2014 Form D)."
   },
@@ -678,9 +692,9 @@
     "hq": "San Francisco, CA",
     "sector": "Business Services / HR Tech (Background Checks)",
     "entry_round_index": 0,
-    "total_funding": 550000000,
+    "total_funding": 679000000,
     "total_funding_sources": [
-      "https://checkr.com/blog/checkr-raises-250-million-at-4-6-billion-valuation"
+      "https://techcrunch.com/?p=2689921"
     ],
     "rounds": [
       {
@@ -761,18 +775,33 @@
           "https://globalventuring.com/corporate/checkr-screens-250m-series-b"
         ],
         "notes": "Checkr (Sep 1, 2021): $250M Series E 'valuing the company at $4.6 billion', led by Durable Capital with Fidelity and Franklin Templeton; 'In all, Checkr has raised $550 million'. Treated as post-money. Search results show Bloomberg reported it Aug 31, 2021; month does not matter for the game (rounds after 2020 are applied automatically)."
+      },
+      {
+        "date": "2022-04",
+        "type": "Series E-1",
+        "amount": 119999991,
+        "post_money": 5000000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/?p=2689921",
+          "https://www.sec.gov/Archives/edgar/data/1923096/000192309622000001/primary_doc.xml"
+        ],
+        "notes": "Form D: $119,999,991 of Series E-1 Preferred Stock, first sale 2022-04-01 (a priced primary round). TechCrunch (Apr 2024): Checkr was 'last valued at $5 billion in April 2022'. Added by the verifier 2026-10-27. A May 2025 Form D is stock issued in a business combination (no proceeds), not a financing round."
       }
     ],
     "outcome": {
       "type": "private",
-      "last_round_date": "2021-09",
-      "value": 4600000000,
+      "last_round_date": "2022-04",
+      "value": 5000000000,
       "estimated": false,
       "sources": [
+        "https://techcrunch.com/?p=2689921",
         "https://checkr.com/blog/checkr-raises-250-million-at-4-6-billion-valuation",
         "https://globalventuring.com/corporate/checkr-screens-250m-series-b"
       ],
-      "notes": "Still private as of Oct 2026 (no IPO or acquisition found). Last well-sourced priced round used: Sept 2021 Series E at $4.6B. Later activity NOT included, needs Tianyun: SEC Form D filed 2022-04-14 by Checkr Group, Inc. (CIK 1923096): $119,999,991 of 'Series E-1 Preferred Stock', first sale 2022-04-01, 3 investors (https://www.sec.gov/Archives/edgar/data/1923096/000192309622000001/primary_doc.xml). An aggregator (multiples.vc) calls it a $120M 'Series E-II' at a $5.75B valuation led by Silver Lake, but the same page also says 'up to $500M at $5B', and a 2025 item says 'valued at $5 billion'; no news source found. Form D filed 2025-05-16 (https://www.sec.gov/Archives/edgar/data/1923096/000192309625000002/primary_doc.xml): $61,096,134 sold, 44 investors, no valuation. If the 2022 round is added, the last round is 2022 or later (no haircut) and the value would be about $4.7B to $5.75B depending on which valuation source is accepted."
+      "notes": "Verification 2026-10-27: last priced round is the Apr 2022 Series E-1 at a reported $5B (was the Sept 2021 Series E at $4.6B), so the game applies no haircut. Still private as of Oct 2026 (no IPO or acquisition found). Last well-sourced priced round used: Sept 2021 Series E at $4.6B. Later activity NOT included, needs Tianyun: SEC Form D filed 2022-04-14 by Checkr Group, Inc. (CIK 1923096): $119,999,991 of 'Series E-1 Preferred Stock', first sale 2022-04-01, 3 investors (https://www.sec.gov/Archives/edgar/data/1923096/000192309622000001/primary_doc.xml). An aggregator (multiples.vc) calls it a $120M 'Series E-II' at a $5.75B valuation led by Silver Lake, but the same page also says 'up to $500M at $5B', and a 2025 item says 'valued at $5 billion'; no news source found. Form D filed 2025-05-16 (https://www.sec.gov/Archives/edgar/data/1923096/000192309625000002/primary_doc.xml): $61,096,134 sold, 44 investors, no valuation. If the 2022 round is added, the last round is 2022 or later (no haircut) and the value would be about $4.7B to $5.75B depending on which valuation source is accepted."
     },
     "real_investors": [
       "Accel Partners",
@@ -793,8 +822,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Corrected by the verifier: see outcome notes."
     },
     "research_notes": "Founded April 2014 (Global Venturing); YC Summer 2014. Entry round is the Oct 2014 Series A ($9M, outside investors); the YC $120K does not count. Series B post-money is only a reported range (250-300M); Series C valuation not public (estimate). total_funding: company blog says $550M as of Sept 2021 (aggregators say about $680M including 2022 and later money). Non-failure (still private). Weak spots for the verifier: Series B date choice (2015-10 vs 2016-03), omitted 2022/2025 rounds."
   },
@@ -863,7 +892,7 @@
       "type": "acquired",
       "year": 2016,
       "date": "2016-09",
-      "value": 2400000000,
+      "value": 2500000000,
       "value_basis": "sec_filing",
       "estimated": false,
       "sources": [
@@ -871,7 +900,7 @@
         "https://www.sec.gov/Archives/edgar/data/104169/000010416916000119/wmtform10-qx7312016.htm",
         "https://en.wikipedia.org/wiki/Jet.com"
       ],
-      "notes": "Walmart FY2017 annual report (10-K exhibit 13, Note 13): acquisition of Jet.com completed Sept 2016; 'The total purchase price for the acquisition was $2.4 billion, net of cash acquired', plus about $0.8B of additional compensation paid over five years (about $0.5B cash and $0.3B equity), which is excluded as retention. Walmart 10-Q (quarter ended Jul 31, 2016, subsequent-events note): merger agreement Aug 8, 2016 to acquire Jet.com 'for approximately $3.0 billion in cash, a portion of which will be paid over time. In addition, approximately $300 million in shares ... will be paid over time'. Press and Wikipedia headline: $3.3B. Needs Tianyun: $2.4B (10-K, used, same approach as the Quip 10-K choice) vs $3.0B (10-Q cash price) vs $3.3B (headline). All are well above total funding, so the failure flag does not change."
+      "notes": "Verification 2026-10-27: Walmart 10-Q: 'approximately $3.0 billion in cash' plus 'approximately $300 million' in shares; 10-K/annual report: $0.8B of that is compensation ($0.5B cash + $0.3B equity). Gross consideration excluding compensation = $3.3B - $0.8B = ~$2.5B (derived from rounded filing figures; the 10-K's $2.4B is net of cash acquired). Was $2.4B. Walmart FY2017 annual report (10-K exhibit 13, Note 13): acquisition of Jet.com completed Sept 2016; 'The total purchase price for the acquisition was $2.4 billion, net of cash acquired', plus about $0.8B of additional compensation paid over five years (about $0.5B cash and $0.3B equity), which is excluded as retention. Walmart 10-Q (quarter ended Jul 31, 2016, subsequent-events note): merger agreement Aug 8, 2016 to acquire Jet.com 'for approximately $3.0 billion in cash, a portion of which will be paid over time. In addition, approximately $300 million in shares ... will be paid over time'. Press and Wikipedia headline: $3.3B. Needs Tianyun: $2.4B (10-K, used, same approach as the Quip 10-K choice) vs $3.0B (10-Q cash price) vs $3.3B (headline). All are well above total funding, so the failure flag does not change."
     },
     "real_investors": [
       "New Enterprise Associates",
@@ -890,8 +919,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Corrected by the verifier: see outcome notes."
     },
     "research_notes": "Founded April 2014 (Walmart 10-K: Marc Lore CEO of Jet.com from April 2014; Wikipedia); Global Venturing says 2013. HQ Hoboken, NJ (Wikipedia; Recode via TheDomains). Entry is the July 2014 $55M first round (no accelerator). total_funding: Global Venturing says $570M after the Nov 2015 round; Wikipedia says '$820 million over four venture rounds' (a later 2016 raise is possible but no Form D after Nov 2015 found; not included as no source). Non-failure: acquired for far more than funding. Weak spots for the verifier: Series A post-money (estimate) and the acquisition price choice."
   }

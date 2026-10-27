@@ -3297,5 +3297,846 @@
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
     "research_notes": "Fills the one 'any outcome' slot. Not a Y Combinator company; no accelerator mentioned in any source. founded = 2015 per Business Insider ('Founded in 2015, Skurt...'). HQ Los Angeles per TechCrunch 2017 and socaltech 2015. total_funding $11.3M per TechCrunch 2018 ('had raised around $11.3 million'), which equals $1.3M seed + $10M Series A."
+  },
+  {
+    "id": "c0041",
+    "real_name": "Airware",
+    "founded": 2011,
+    "hq": "San Francisco, CA",
+    "sector": "Hardware / Drones",
+    "entry_round_index": 0,
+    "total_funding": 118000000,
+    "total_funding_sources": [
+      "https://globalventuring.com/blog/2018/09/19/airware-comes-crashing-down/?format=md"
+    ],
+    "rounds": [
+      {
+        "date": "2013-03",
+        "type": "Seed",
+        "amount": 3000000,
+        "post_money": 15000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Google Ventures"
+        ],
+        "sources": [
+          "https://globalventuring.com/blog/2014/07/24/airware-raises-25m-for-commercial-drone-system/?format=md",
+          "https://techcrunch.com/2014/07/23/airware-drone-operating-system",
+          "https://globalventuring.com/blog/2018/09/19/airware-comes-crashing-down/?format=md"
+        ],
+        "notes": "$3M seed, March 2013 (Global Venturing 2014 and 2018). Investors: Google Ventures (TechCrunch and the 2018 Global Venturing piece say GV led), First Round Capital, RRE Ventures, Firelake Capital, Shasta Ventures, Promus Ventures, Y Combinator (W13 batch). Outside investors put in money, so this is the entry round, not the accelerator's standard deal. I did not find a contemporaneous March 2013 press article (the sources above report the date retrospectively; the May 2013 Series A coverage calls it a prior seed). No valuation public: post_money = 3.0M / 0.20. Forge Global page returned HTTP 403 and was not checked further."
+      },
+      {
+        "date": "2013-05",
+        "type": "Series A",
+        "amount": 10700000,
+        "post_money": 48636364,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Andreessen Horowitz"
+        ],
+        "sources": [
+          "https://techcrunch.com/2013/05/15/airware-raises-10-7m-to-build-brains-for-unmanned-drones",
+          "https://globalventuring.com/airware-drones-on-with-10-7m"
+        ],
+        "notes": "TechCrunch (May 15, 2013): $10.7M Series A led by Andreessen Horowitz with Google Ventures (body text also says $10.4M). Later Global Venturing (2014) and TechCrunch (2014) cite $12.2M for the Series A, probably an extension (First Round, Felicis). I used the $10.7M reported at the time. No valuation public: post_money = max(10.7M/0.22, 15.0M + 10.7M)."
+      },
+      {
+        "date": "2014-07",
+        "type": "Series B",
+        "amount": 25000000,
+        "post_money": 138888889,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Kleiner Perkins"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/07/23/airware-drone-operating-system",
+          "https://globalventuring.com/blog/2014/07/24/airware-raises-25m-for-commercial-drone-system/?format=md"
+        ],
+        "notes": "$25M Series B led by Kleiner Perkins, with Andreessen Horowitz and First Round (TechCrunch, July 23, 2014). No valuation public: post_money = max(25M/0.18, previous post + 25M). GE Ventures (Nov 2014) and Intel Capital (Apr 2015) made undisclosed investments; no amounts found, so they are not modeled."
+      },
+      {
+        "date": "2016-03",
+        "type": "Series C",
+        "amount": 30000000,
+        "post_money": 200000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Next World Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/03/31/allware",
+          "https://globalventuring.com/blog/2018/09/19/airware-comes-crashing-down/?format=md"
+        ],
+        "notes": "$30M Series C led by Next World Capital with Andreessen Horowitz, Kleiner Perkins and John Chambers (TechCrunch, Mar 31, 2016). Global Venturing (2018) says the round was extended to $39.1M the next month per a regulatory filing; I did not open that filing, so $30M is used. No valuation public: post_money = max(30M/0.15, previous post + 30M). Caterpillar Ventures (Feb 2017) and Mitsubishi invested undisclosed amounts; not modeled."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2018,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Airware",
+        "https://globalventuring.com/blog/2018/09/19/airware-comes-crashing-down/?format=md"
+      ],
+      "notes": "Wikipedia: Airware announced on September 14, 2018 that it was ceasing operations effective immediately. Its assets were later acquired by Delair (terms not found). Treated as a shutdown with value 0."
+    },
+    "real_investors": [
+      "Google Ventures",
+      "Andreessen Horowitz",
+      "First Round Capital",
+      "RRE Ventures",
+      "Shasta Ventures",
+      "Promus Ventures",
+      "Firelake Capital",
+      "Felicis Ventures",
+      "Kleiner Perkins",
+      "Next World Capital",
+      "Y Combinator",
+      "GE Ventures",
+      "Intel Capital",
+      "Caterpillar Ventures"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
+    },
+    "research_notes": "YC W13. total_funding $118M is the figure reported at shutdown (TechCrunch headline 'after burning $118M', repeated by Global Venturing Sept 19, 2018); the listed rounds only add to about $69M because strategic investments (GE, Intel, Caterpillar, Mitsubishi) were undisclosed and other money may have been debt or later rounds. Total is a press figure, not a sum. Weak spots for the verifier: (1) seed date March 2013 is retrospective; (2) Series A amount $10.7M vs $12.2M; (3) all post-moneys are estimates. Wikipedia lists Airware as HQ San Francisco; the company started in Newport Beach, CA and moved to SF in 2013 (OCBJ headline seen in search results, not opened)."
+  },
+  {
+    "id": "c0043",
+    "real_name": "Zenefits",
+    "founded": 2013,
+    "hq": "San Francisco, CA",
+    "sector": "Enterprise Software / HR & Benefits",
+    "entry_round_index": 0,
+    "total_funding": 583600000,
+    "total_funding_sources": [
+      "https://techcrunch.com/?p=1011142",
+      "https://techcrunch.com/2015/05/06/zenefits-rising-hrs-hottest-startup-just-raised-500-million-at-a-4-5-billion-valuation",
+      "https://en.wikipedia.org/wiki/TriNet_Zenefits"
+    ],
+    "rounds": [
+      {
+        "date": "2013-07",
+        "type": "Seed",
+        "amount": 2100000,
+        "post_money": 10500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Venrock",
+          "Maverick Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/?p=852335"
+        ],
+        "notes": "TechCrunch (July 26, 2013): $2.1M seed led by Venrock and Maverick Capital with angels (Aaron Levie, Charlie Cheever and others). The article says the $2.1M INCLUDES an initial $372K raised through Y Combinator (a16z, Yuri Milner, General Catalyst, others), so the non-YC money is about $1.73M. I kept $2.1M as the reported round; the entry check limit would be $1.05M vs $0.86M if the YC part were removed. Decision for Tianyun if she wants the smaller number. No valuation reported: post_money = 2.1M / 0.20."
+      },
+      {
+        "date": "2014-01",
+        "type": "Series A",
+        "amount": 15000000,
+        "post_money": 68181818,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Andreessen Horowitz"
+        ],
+        "sources": [
+          "https://techcrunch.com/?p=944803",
+          "https://fortune.com/2014/01/22/zenefits-raises-15-million-the-hottest-deal-in-silicon-valley"
+        ],
+        "notes": "TechCrunch and Fortune (Jan 22, 2014): $15M led by Andreessen Horowitz with Maverick and Venrock; valuation not disclosed. post_money = max(15M/0.22, 10.5M + 15M)."
+      },
+      {
+        "date": "2014-06",
+        "type": "Series B",
+        "amount": 66500000,
+        "post_money": 566500000,
+        "post_money_estimated": false,
+        "post_money_basis": "pre_plus_amount",
+        "leads": [
+          "Andreessen Horowitz",
+          "IVP"
+        ],
+        "sources": [
+          "https://techcrunch.com/?p=1011142"
+        ],
+        "notes": "TechCrunch (June 3, 2014): $66.5M led by Andreessen Horowitz and IVP; 'valued at $500 million pre-money' per sources (CEO declined to comment). post_money = 500M + 66.5M."
+      },
+      {
+        "date": "2015-05",
+        "type": "Series C",
+        "amount": 500000000,
+        "post_money": 4500000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Fidelity",
+          "TPG"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/05/06/zenefits-rising-hrs-hottest-startup-just-raised-500-million-at-a-4-5-billion-valuation"
+        ],
+        "notes": "TechCrunch (May 6, 2015): $500M led by Fidelity and TPG at a '$4.5 billion valuation'; the article does not say pre or post. Treated as post-money (BenefitsPRO/Bloomberg also say 'values the startup at $4.5 billion')."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2022,
+      "date": "2022-02",
+      "value": 209000000,
+      "value_basis": "sec_filing",
+      "estimated": false,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/937098/000093709823000028/tnet-20221231.htm"
+      ],
+      "notes": "TriNet 2022 10-K, Acquisitions note: on Feb 15, 2022 TriNet acquired all outstanding equity of Zenefits. Cash and stock consideration per agreement $220M plus closing adjustments $3M = $223M, less $14M unvested restricted stock (treated as compensation) = total purchase price $209M. Used $209M (excludes the retention-like unvested stock). Below total funding, so a failure under the mix rule."
+    },
+    "real_investors": [
+      "Andreessen Horowitz",
+      "Venrock",
+      "Maverick Capital",
+      "IVP",
+      "Fidelity",
+      "TPG",
+      "Comcast Ventures",
+      "Sound Ventures",
+      "Insight Venture Partners",
+      "Founders Fund",
+      "Khosla Ventures",
+      "Y Combinator"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
+    },
+    "research_notes": "YC W13. total_funding = 2.1M + 15M + 66.5M + 500M = $583.6M, matching TechCrunch (June 2014: total $84M after Series B) and Wikipedia ('$583 million'); Inc/Business Insider (seen in search results) says about $582M. Wikipedia mentions a March 2021 financing agreement with Francisco Partners that gave it control; amount and terms not found, so no 2021 round is modeled (it would not change the failure status). Weak spots for the verifier: seed amount includes $372K YC money; Series C $4.5B pre/post; Series A estimated post-money; TriNet price definition ($209M vs $223M)."
+  },
+  {
+    "id": "c0044",
+    "real_name": "Oculus VR",
+    "founded": 2012,
+    "hq": "Irvine, CA",
+    "sector": "Hardware / Virtual Reality",
+    "entry_round_index": 0,
+    "total_funding": 91000000,
+    "total_funding_sources": [
+      "https://en.wikipedia.org/wiki/Oculus_VR"
+    ],
+    "rounds": [
+      {
+        "date": "2013-06",
+        "type": "Series A",
+        "amount": 16000000,
+        "post_money": 72727273,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Spark Capital",
+          "Matrix Partners"
+        ],
+        "sources": [
+          "https://www.meta.com/blog/vr-gets-vc/",
+          "https://tech.co/news/oculu-receives-16-million-in-funding-for-rift-a-virtual-reality-gaming-headset-2013-06"
+        ],
+        "notes": "Oculus blog 'VR Gets VC' (June 17, 2013): $16M Series A co-led by Spark Capital and Matrix Partners with Founders Fund and Formation 8. Before this the company had only the Aug 2012 Kickstarter ($2.4M, not equity, not a seed round). No valuation reported: post_money = 16M / 0.22."
+      },
+      {
+        "date": "2013-12",
+        "type": "Series B",
+        "amount": 75000000,
+        "post_money": 416666667,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Andreessen Horowitz"
+        ],
+        "sources": [
+          "https://techcrunch.com/2013/12/12/oculus-vr-raises-75-million-to-help-bring-virtual-reality-goggles-to-the-masses/",
+          "https://www.sec.gov/Archives/edgar/data/1595054/000114036113047602/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (Dec 12, 2013): $75M Series B led by Andreessen Horowitz with Spark, Matrix and Formation 8; the company declined to discuss valuation. Form D (first sale 2013-12-12): $74.3M sold of $75.0M. Press guesses of the valuation ($200M-$400M per a TechCrunch estimate; Wired about $250M via Dice, which I could not open) are not reported figures, so the estimate rule is used: post_money = max(75M/0.18, previous post + 75M)."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2014,
+      "date": "2014-07",
+      "value": 1873000000,
+      "value_basis": "sec_filing",
+      "estimated": false,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1326801/000132680115000006/fb-12312014x10k.htm"
+      ],
+      "notes": "Verification 2026-10-27: Facebook 2014 10-K table: cash 400 + stock 1,601 - compensation 297 + contingent 169 = $1,873M before the $20M 'cash acquired' deduction (rule: gross consideration, not net of cash acquired). Was $1,853M. Facebook 2014 10-K: acquisition completed July 2014 (announced Mar 25, 2014); 23M Class B shares and $400M cash, plus contingent earn-out. Purchase consideration table: cash $400M + common stock $1,601M, less post-acquisition compensation $297M, less cash acquired $20M = $1,684M excluding contingent consideration, plus contingent consideration $169M = purchase consideration $1,853M. Used $1,853M (the filing's own purchase-consideration line, which excludes employee-vesting amounts). Before the cash-acquired deduction it would be $1,873M."
+    },
+    "real_investors": [
+      "Spark Capital",
+      "Matrix Partners",
+      "Founders Fund",
+      "Formation 8",
+      "Andreessen Horowitz"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Corrected by the verifier: see outcome notes."
+    },
+    "research_notes": "total_funding = Series A $16M + Series B $75M = $91M; Wikipedia says 'raised $91 million with $2.4 million raised via crowdfunding', which could mean $91M includes the Kickstarter; either way the price is far above funding. Founded 2012 (company formed before the Aug 2012 Kickstarter; exact founding source not opened). HQ Irvine, CA per Form D and Wikipedia; offices also in Menlo Park. Weak spots for the verifier: Series A and B valuations are estimates; acquisition value definition ($1,853M vs $1,873M vs the $2B headline)."
+  },
+  {
+    "id": "c0045",
+    "real_name": "Meldium (BBA, Inc.)",
+    "founded": 2012,
+    "hq": "San Francisco, CA",
+    "sector": "Enterprise Software / Security",
+    "entry_round_index": 0,
+    "total_funding": 1000000,
+    "total_funding_sources": [
+      "https://ycombinator.com/blog/meldium-yc-w13-raises-1m-in-seed-funding-to-help-teams-manage-their-passwords-securely/"
+    ],
+    "rounds": [
+      {
+        "date": "2013-07",
+        "type": "Seed",
+        "amount": 1000000,
+        "post_money": 5000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Draper Associates",
+          "Founders' Co-op"
+        ],
+        "sources": [
+          "https://ycombinator.com/blog/meldium-yc-w13-raises-1m-in-seed-funding-to-help-teams-manage-their-passwords-securely/"
+        ],
+        "notes": "Y Combinator blog (July 17, 2013): Meldium (YC W13) raises $1M seed; the blog does not name investors. Investor names (Draper Associates and Founders' Co-op as leads) come from search-result snippets of GeekWire and Xconomy; those pages could not be opened (403 / certificate error), so the leads are unconfirmed. No valuation reported: post_money = 1.0M / 0.20. $1M fits a $250K or $500K check (50% limit = $500K)."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2014,
+      "date": "2014-08",
+      "value": 10853000,
+      "value_basis": "sec_filing",
+      "estimated": false,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1420302/000119312515351327/d80000d10q.htm"
+      ],
+      "notes": "LogMeIn 10-Q (Q3 2015), Note 4: on August 27, 2014 LogMeIn acquired BBA, Inc. d/b/a Meldium by merger for a cash purchase price of $10.6M plus contingent retention bonuses of up to $4.6M. Purchase-price table: total purchase price $10,853K (cash paid $10,637K plus $216K contingent consideration to non-employee holders). Used $10,853K; the retention bonuses are compensation and are excluded."
+    },
+    "real_investors": [
+      "Draper Associates",
+      "Founders' Co-op",
+      "Y Combinator"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
+    },
+    "research_notes": "YC W13. Acquired for about 10x the $1M seed, so not a failure. total_funding $1.0M is the YC-blog seed figure; aggregator pages (CB Insights, not used) show about $1.02M including a small angel round, and Dealroom shows a separate $125K seed. 'Founded 2012' is inferred from the YC W13 cohort and not sourced; HQ San Francisco is from the YC directory mirror (yc-oss). Wikipedia-style claims that Meldium was acquired in 2015 are wrong; the SEC filing says August 2014. Weak spots for the verifier: lead investors, founding year, acquisition value definition."
+  },
+  {
+    "id": "c0046",
+    "real_name": "Move Loot",
+    "founded": 2013,
+    "hq": "San Francisco, CA",
+    "sector": "Consumer / Furniture Resale Marketplace",
+    "entry_round_index": 0,
+    "total_funding": 21000000,
+    "total_funding_sources": [
+      "https://globalventuring.com/blog/2016/07/04/move-loot-shuts-down/"
+    ],
+    "rounds": [
+      {
+        "date": "2014-06",
+        "type": "Seed",
+        "amount": 2800000,
+        "post_money": 14000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "First Round Capital",
+          "Index Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/06/09/move-loot-raises-2-8m-seed-round-to-expand-its-online-furniture-consignment-store/",
+          "https://globalventuring.com/blog/2015/02/11/move-loot-furnishes-series-a/"
+        ],
+        "notes": "TechCrunch (June 9, 2014): $2.8M seed 'led by First Round Capital and Index Ventures', with Google Ventures, SV Angel and Y Combinator. YC took part alongside outside investors, so this is the first institutional round (not a YC-standard-deal-only round). No valuation published, so post_money = 2.8M / 0.20 (estimate). Forge Global page (forgeglobal.com/move_loot_stock/) returned a Cloudflare block (403) and could not be checked. SEC Form D (first sale 2014-03-31, $2,494,273 sold of $2.5M, 15 investors; https://www.sec.gov/Archives/edgar/data/1604975/000114420414021310/primary_doc.xml) is smaller than the press figure; press figure used."
+      },
+      {
+        "date": "2015-02",
+        "type": "Series A",
+        "amount": 9000000,
+        "post_money": 40909091,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Metamorphic Ventures"
+        ],
+        "sources": [
+          "https://globalventuring.com/blog/2015/02/11/move-loot-furnishes-series-a/",
+          "https://www.sec.gov/Archives/edgar/data/1604975/000160497515000003/primary_doc.xml"
+        ],
+        "notes": "Global Venturing (Feb 11, 2015): $9M Series A led by Metamorphic Ventures with IDG, First Round, Index, Great Oaks, Sherpa Ventures. No valuation published; post_money = max(9M/0.22, seed post + 9M). Form D filed 2015-02-11 shows first sale 2015-01-28 and $5,958,483 sold of $6,265,000 (24 investors), less than the $9M press figure; press figure used."
+      },
+      {
+        "date": "2015-07",
+        "type": "Series A extension",
+        "amount": 9443662,
+        "post_money": 50352753,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://globalventuring.com/blog/2016/07/04/move-loot-shuts-down/",
+          "https://www.sec.gov/Archives/edgar/data/1604975/000160497515000004/primary_doc.xml"
+        ],
+        "notes": "Global Venturing (July 2016): 'adding $9.4m in July according to a regulatory filing'. Only source for this round is the SEC Form D (filed 2015-07-20; first sale 2015-07-06; $9,443,662 sold of $12,318,474 offered; 9 investors). No press report found, so the Form D date is used (rules). Round label not public; treated as a Series A extension for the estimate rule (22%). If it was really a Series B the estimated post-money would change."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2016,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://globalventuring.com/blog/2016/07/04/move-loot-shuts-down/",
+        "https://en.wikipedia.org/wiki/Move_Loot"
+      ],
+      "notes": "Global Venturing (July 4, 2016): Move Loot 'has now ceased operations' and sold its customer list to Handy (Handy did not buy the business, staff or other assets). Wikipedia: ceased operations July 2016. Shutdown date is only sourced as 'late June / early July 2016'; year 2016 is certain."
+    },
+    "real_investors": [
+      "First Round Capital",
+      "Index Ventures",
+      "Google Ventures",
+      "SV Angel",
+      "Y Combinator",
+      "Metamorphic Ventures",
+      "IDG",
+      "Great Oaks",
+      "Sherpa Ventures"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
+    },
+    "research_notes": "YC W14 company; YC's standard deal never counts, but the June 2014 $2.8M seed was led by First Round and Index, so it is the entry round (pool year 2014). total_funding: Global Venturing says 'approximately $21m'; Wikipedia says $21.8M as of Nov 2015; the three rounds listed sum to $21.24M. $21.0M used (Global Venturing). Mix rule: shutdown, so failure. Founded: Wikipedia and Form D say 2013."
+  },
+  {
+    "id": "c0047",
+    "real_name": "Laurel & Wolf",
+    "founded": 2014,
+    "hq": "West Hollywood, CA",
+    "sector": "Consumer / Interior Design Marketplace",
+    "entry_round_index": 0,
+    "total_funding": 25500000,
+    "total_funding_sources": [
+      "https://fortune.com/2016/04/06/startup-lessons"
+    ],
+    "rounds": [
+      {
+        "date": "2014-08",
+        "type": "Seed",
+        "amount": 1100000,
+        "post_money": 5500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Tim Draper"
+        ],
+        "sources": [
+          "https://web.archive.org/web/2014/https://www.finsmes.com/2014/08/laurel-wolf-receives-1-1m-in-seed-funding.html",
+          "https://socaltech.com/laurel_wolf_raises____m_for_interior_design_marketplace/s-0058946.html"
+        ],
+        "notes": "FinSMEs (Aug 22, 2014): $1.1M seed led by Tim Draper with Upside Partnership, Siemer Ventures, Paige Craig, Structure Capital and Jeff Lo. SocalTech (Feb 11, 2015) confirms $1.1M seed. No valuation published, so post_money = 1.1M / 0.20 (estimate). A third-party aggregator (Startup Intros) dates it July 1, 2014; FinSMEs date used (opened directly via archive.org copy). No Form D found in EDGAR full-text search for the company name."
+      },
+      {
+        "date": "2015-02",
+        "type": "Series A",
+        "amount": 4400000,
+        "post_money": 20000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Charles River Ventures"
+        ],
+        "sources": [
+          "https://www.builtinla.com/articles/laurel-wolf-secures-44m-continue-reinventing-online-interior-design",
+          "https://socaltech.com/laurel_wolf_raises____m_for_interior_design_marketplace/s-0058946.html"
+        ],
+        "notes": "Built In LA (Feb 12, 2015): $4.4M Series A led by Charles River Ventures with Karlin Ventures, Upside Partnership, Draper & Associates; $5.5M raised in total since launch. No valuation published; post_money = max(4.4M/0.22, seed post + 4.4M)."
+      },
+      {
+        "date": "2015-09",
+        "type": "Series B",
+        "amount": 20000000,
+        "post_money": 100000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Benchmark"
+        ],
+        "sources": [
+          "https://www.retaildive.com/news/interior-design-site-laurel-wolf-wins-additional-funding/405085",
+          "https://businessofhome.com/articles/laurel-wolf-goes-dark",
+          "https://fortune.com/2016/04/06/startup-lessons"
+        ],
+        "notes": "Retail Dive (Sept 3, 2015): Series B 'in a round led by Benchmark', 'places the site's valuation at approximately $100 million' and 'brings Laurel & Wolf's valuation to more than $100 million'; the article says '$20 to $30 million'. Business of Home: '$20 million round ... from Benchmark' in 2015. Fortune (Apr 2016): $25.5M raised in total (= 1.1 + 4.4 + 20) and 'reportedly valued at more than $100 million'. Amount $20M used. Post-money $100M is a floor ('more than'), and the source does not say pre or post; treated as post. Estimate-rule alternative would be 20M/0.18 = $111M. Press first reported Sept 3, 2015."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2019,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://businessofhome.com/articles/laurel-wolf-goes-dark",
+        "https://businessofhome.com/articles/the-unraveling-of-laurel-wolf"
+      ],
+      "notes": "Business of Home (Mar 5, 2019): the company shut down its website and disconnected its phones; Yelp page for its LA office marked 'Permanently Closed'. Business of Home (Apr 24, 2019): only a handful of employees were left, all of whom left around the New Year; the website shut down within weeks; the firm handling the sale of its assets 'has not yet found a buyer'. Failory (a post-mortem list, opened via search) notes a relaunch in early 2020 under new management; that is treated as a different venture. No bankruptcy filing or formal announcement found, so the exact shutdown month is uncertain (early 2019)."
+    },
+    "real_investors": [
+      "Tim Draper",
+      "Draper & Associates",
+      "Charles River Ventures",
+      "Karlin Ventures",
+      "Upside Partnership",
+      "Siemer Ventures",
+      "Structure Capital",
+      "Benchmark"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
+    },
+    "research_notes": "Founded 2014 (Built In LA, Feb 2015: 'six-month old startup'; Business of Home: 'launched in 2014'). HQ West Hollywood / Los Angeles per SocalTech and Business of Home. Entry round is the Aug 2014 $1.1M seed with outside investors (Tim Draper and others); no accelerator involved. total_funding: Fortune says $25.5M (matches the three rounds). Mix rule: shutdown, so failure. Weak spot for the verifier: Series B post-money ('more than $100 million') and exact shutdown date."
+  },
+  {
+    "id": "c0048",
+    "real_name": "Shuddle",
+    "founded": 2014,
+    "hq": "San Francisco, CA",
+    "sector": "Consumer / On-demand Transportation",
+    "entry_round_index": 0,
+    "total_funding": 12200000,
+    "total_funding_sources": [
+      "https://globalventuring.com/blog/2015/03/19/shuddle-takes-off-with-9-6m/",
+      "https://www.fortune.com/2016/04/14/shuddle-shutting-down"
+    ],
+    "rounds": [
+      {
+        "date": "2014-10",
+        "type": "Seed",
+        "amount": 2600000,
+        "post_money": 13000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Comcast Ventures",
+          "Forerunner Ventures",
+          "Accel Partners"
+        ],
+        "sources": [
+          "https://globalventuring.com/blog/2015/03/19/shuddle-takes-off-with-9-6m/",
+          "https://globalventuring.com/blog/2016/04/19/shuddle-comes-back-down-to-earth/"
+        ],
+        "notes": "Global Venturing (Mar 2015 and Apr 2016): '$2.6m seed round from Comcast Ventures, Forerunner and Accel in October last year, when it launched its service'. No contemporaneous (Oct 2014) press article was found, so the date rests on Global Venturing. SEC Form D (first sale 2014-04-14, $2,482,497 sold of $2,649,997 offered, 4 investors; https://www.sec.gov/Archives/edgar/data/1606166/000160616614000001/primary_doc.xml) probably covers the same seed, which would put the money in April 2014; both dates are in 2014, so the pool year is the same. No valuation published; post_money = 2.6M / 0.20 (estimate)."
+      },
+      {
+        "date": "2015-03",
+        "type": "Series A",
+        "amount": 9600000,
+        "post_money": 43636364,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "RRE Ventures"
+        ],
+        "sources": [
+          "https://globalventuring.com/blog/2015/03/19/shuddle-takes-off-with-9-6m/",
+          "https://www.sec.gov/Archives/edgar/data/1606166/000160616615000001/primary_doc.xml"
+        ],
+        "notes": "Global Venturing (Mar 19, 2015): $9.6M Series A led by RRE Ventures with Comcast Ventures, Forerunner, Accel and angels; the 2016 Global Venturing piece calls it '$10m'. SEC Form D (first sale 2015-03-06) shows $9,622,078 sold, 18 investors. $9.6M used. Valuation not public; post_money = max(9.6M/0.22, seed post + 9.6M)."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2016,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://www.fortune.com/2016/04/14/shuddle-shutting-down",
+        "https://globalventuring.com/blog/2016/04/19/shuddle-comes-back-down-to-earth/"
+      ],
+      "notes": "Fortune (Apr 14, 2016): Shuddle said it would cease operations that week after failing to raise more funding. Global Venturing (Apr 19, 2016): 'shut down on Friday' (Apr 15, 2016) after failing to find investors."
+    },
+    "real_investors": [
+      "Comcast Ventures",
+      "Forerunner Ventures",
+      "Accel Partners",
+      "RRE Ventures",
+      "Expansion Venture Capital",
+      "Semil Shah"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
+    },
+    "research_notes": "Press says 'founded in 2014' (Fortune, Global Venturing); Form D shows incorporation 2013 and an Oakland, CA address on the 2014 filing and San Francisco on the 2015 filing. SF used. total_funding: Global Venturing (Mar 2015) '$12.2m' after the Series A, Fortune and SiliconANGLE say $12.2M; the Apr 2016 Global Venturing piece says $12.6M and 'more than $12m'. $12.2M used. Mix rule: shutdown, so failure. Weak spot: seed date (Oct 2014 press vs Apr 2014 Form D)."
+  },
+  {
+    "id": "c0049",
+    "real_name": "Checkr",
+    "founded": 2014,
+    "hq": "San Francisco, CA",
+    "sector": "Business Services / HR Tech (Background Checks)",
+    "entry_round_index": 0,
+    "total_funding": 679000000,
+    "total_funding_sources": [
+      "https://techcrunch.com/?p=2689921"
+    ],
+    "rounds": [
+      {
+        "date": "2014-10",
+        "type": "Series A",
+        "amount": 9000000,
+        "post_money": 40909091,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Accel Partners"
+        ],
+        "sources": [
+          "https://globalventuring.com/blog/2014/10/16/checkr-jumps-to-9m-for-series-a/",
+          "https://globalventuring.com/blog/2015/10/15/checkr-investigates-30m-series-b/"
+        ],
+        "notes": "Global Venturing (Oct 16, 2014, citing the Wall Street Journal on Tuesday Oct 14): $9M raised, led by Accel with Google Ventures, Khosla Ventures, SV Angel, Data Collective and angels. The YC $120,000 seed (Aug 2014) is an accelerator deal and never counts, so this Series A is the entry round. No valuation published (Forge Global returned a 403 block); post_money = 9M / 0.22 (estimate)."
+      },
+      {
+        "date": "2015-10",
+        "type": "Series B",
+        "amount": 40000000,
+        "post_money": 275000000,
+        "post_money_estimated": true,
+        "post_money_basis": "range_midpoint",
+        "leads": [
+          "Y Combinator Continuity Fund"
+        ],
+        "sources": [
+          "https://globalventuring.com/blog/2015/10/15/checkr-investigates-30m-series-b/",
+          "https://techcrunch.com/?p=1295914"
+        ],
+        "notes": "First press report Oct 2015 (TechCrunch via Global Venturing, Oct 15, 2015): Checkr 'raising at least $30m', led by YC Continuity, 'said to value Checkr at more than $250m'. Formally announced Mar 23, 2016 (TechCrunch): 'a Series B of $40 million with a valuation that TechCrunch understands is between $250 million and $300 million'; investors YC Continuity, IVP, Accel, David Spector, Elad Gil. Date follows the first-press-report rule (2015-10), amount is the announced $40M, post-money is the midpoint of the range ($275M, assumed post). Judgment call: if the formal announcement date (2016-03) should be used instead, change the date only."
+      },
+      {
+        "date": "2018-04",
+        "type": "Series C",
+        "amount": 100000000,
+        "post_money": 666666667,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "T. Rowe Price"
+        ],
+        "sources": [
+          "https://globalventuring.com/blog/2018/04/13/checkr-fetches-100m-in-series-c-round/"
+        ],
+        "notes": "Global Venturing (Apr 13, 2018): $100M Series C led by funds and accounts managed by T. Rowe Price, with Accel and Y Combinator; total funding almost $150M. No valuation found in any source opened; post_money = max(100M/0.15, Series B post + 100M)."
+      },
+      {
+        "date": "2019-09",
+        "type": "Series D",
+        "amount": 160000000,
+        "post_money": 2200000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "T. Rowe Price Associates"
+        ],
+        "sources": [
+          "https://www.cooley.com/news/coverage/2019/2019-10-01-checkr-closes-160-million-series-d",
+          "https://globalventuring.com/blog/2019/09/23/checkr-leaps-to-160m/"
+        ],
+        "notes": "Cooley (Oct 1, 2019): $160M Series D 'brought the background check company's valuation to $2.2 billion', led by T. Rowe Price with Bond, Coatue, Accel, Y Combinator, IVP. Global Venturing (Sep 23, 2019): valued at $2.2bn according to Forbes. Treated as post-money."
+      },
+      {
+        "date": "2021-09",
+        "type": "Series E",
+        "amount": 250000000,
+        "post_money": 4600000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Durable Capital"
+        ],
+        "sources": [
+          "https://checkr.com/blog/checkr-raises-250-million-at-4-6-billion-valuation",
+          "https://globalventuring.com/corporate/checkr-screens-250m-series-b"
+        ],
+        "notes": "Checkr (Sep 1, 2021): $250M Series E 'valuing the company at $4.6 billion', led by Durable Capital with Fidelity and Franklin Templeton; 'In all, Checkr has raised $550 million'. Treated as post-money. Search results show Bloomberg reported it Aug 31, 2021; month does not matter for the game (rounds after 2020 are applied automatically)."
+      },
+      {
+        "date": "2022-04",
+        "type": "Series E-1",
+        "amount": 119999991,
+        "post_money": 5000000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/?p=2689921",
+          "https://www.sec.gov/Archives/edgar/data/1923096/000192309622000001/primary_doc.xml"
+        ],
+        "notes": "Form D: $119,999,991 of Series E-1 Preferred Stock, first sale 2022-04-01 (a priced primary round). TechCrunch (Apr 2024): Checkr was 'last valued at $5 billion in April 2022'. Added by the verifier 2026-10-27. A May 2025 Form D is stock issued in a business combination (no proceeds), not a financing round."
+      }
+    ],
+    "outcome": {
+      "type": "private",
+      "last_round_date": "2022-04",
+      "value": 5000000000,
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/?p=2689921",
+        "https://checkr.com/blog/checkr-raises-250-million-at-4-6-billion-valuation",
+        "https://globalventuring.com/corporate/checkr-screens-250m-series-b"
+      ],
+      "notes": "Verification 2026-10-27: last priced round is the Apr 2022 Series E-1 at a reported $5B (was the Sept 2021 Series E at $4.6B), so the game applies no haircut. Still private as of Oct 2026 (no IPO or acquisition found). Last well-sourced priced round used: Sept 2021 Series E at $4.6B. Later activity NOT included, needs Tianyun: SEC Form D filed 2022-04-14 by Checkr Group, Inc. (CIK 1923096): $119,999,991 of 'Series E-1 Preferred Stock', first sale 2022-04-01, 3 investors (https://www.sec.gov/Archives/edgar/data/1923096/000192309622000001/primary_doc.xml). An aggregator (multiples.vc) calls it a $120M 'Series E-II' at a $5.75B valuation led by Silver Lake, but the same page also says 'up to $500M at $5B', and a 2025 item says 'valued at $5 billion'; no news source found. Form D filed 2025-05-16 (https://www.sec.gov/Archives/edgar/data/1923096/000192309625000002/primary_doc.xml): $61,096,134 sold, 44 investors, no valuation. If the 2022 round is added, the last round is 2022 or later (no haircut) and the value would be about $4.7B to $5.75B depending on which valuation source is accepted."
+    },
+    "real_investors": [
+      "Accel Partners",
+      "Google Ventures",
+      "Khosla Ventures",
+      "SV Angel",
+      "Data Collective",
+      "Y Combinator",
+      "IVP",
+      "T. Rowe Price",
+      "Bond Capital",
+      "Coatue",
+      "Durable Capital",
+      "Fidelity",
+      "Franklin Templeton",
+      "Elad Gil",
+      "David Spector"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Corrected by the verifier: see outcome notes."
+    },
+    "research_notes": "Founded April 2014 (Global Venturing); YC Summer 2014. Entry round is the Oct 2014 Series A ($9M, outside investors); the YC $120K does not count. Series B post-money is only a reported range (250-300M); Series C valuation not public (estimate). total_funding: company blog says $550M as of Sept 2021 (aggregators say about $680M including 2022 and later money). Non-failure (still private). Weak spots for the verifier: Series B date choice (2015-10 vs 2016-03), omitted 2022/2025 rounds."
+  },
+  {
+    "id": "c0050",
+    "real_name": "Jet.com",
+    "founded": 2014,
+    "hq": "Hoboken, NJ",
+    "sector": "Consumer / E-commerce",
+    "entry_round_index": 0,
+    "total_funding": 570000000,
+    "total_funding_sources": [
+      "https://globalventuring.com/blog/2015/11/25/jet-com-lengthens-runway-with-350m/"
+    ],
+    "rounds": [
+      {
+        "date": "2014-07",
+        "type": "Series A",
+        "amount": 55000000,
+        "post_money": 250000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "New Enterprise Associates"
+        ],
+        "sources": [
+          "https://thedomains.com/2014/07/29/founder-of-diapers-com-buys-jet-com-from-chernoff-backed-by-55-million-to-take-on-amazon",
+          "https://techcrunch.com/2014/09/16/quidsi-co-founder-raises-an-additional-20m-for-a-new-e-commerce-biz/"
+        ],
+        "notes": "Recode (Jul 29, 2014, quoted by TheDomains): Marc Lore 'has raised $55 million'; 'The deal values Jet at well more than $100 million'. TechCrunch (Sep 16, 2014): 'Previously, Jet.com had raised $55 million from NEA with participation from Accel Partners, Bain Capital Ventures and MentorTech Ventures'. First round, with outside investors. Valuation not stated precisely (a search snippet of Business of Fashion said 'more than $200 million'; page could not be opened), so post_money = max(55M/0.22, none) = $250M (estimate), consistent with both snippets. The Sep 2014 $20M from Western Technology Investments (growth capital, venture debt) plus a $5M SVB facility is not listed as an equity round."
+      },
+      {
+        "date": "2015-02",
+        "type": "Series B",
+        "amount": 140000000,
+        "post_money": 600000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Bain Capital Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/02/11/e-commerce-site-jet-raises-another-140m/amp/",
+          "https://globalventuring.com/blog/2015/11/25/jet-com-lengthens-runway-with-350m/"
+        ],
+        "notes": "TechCrunch (Feb 11, 2015): company confirmed it raised another $140M led by Bain Capital Ventures (Accel, Coatue, General Catalyst, Goldman Sachs, Google Ventures, MentorTech, NEA, Norwest, SVB, Temasek, Thrive and others); 'the Wall Street Journal reported that the new round would bring Jet's valuation near $600 million'. $600M used as post-money (approximate; pre/post not stated). SEC Form Ds filed Feb 25 and Mar 23, 2015 show $119.5M and $4.99M sold (https://www.sec.gov/Archives/edgar/data/1634964/000163496415000001/primary_doc.xml), below the $140M press figure; press figure used."
+      },
+      {
+        "date": "2015-11",
+        "type": "Series C",
+        "amount": 350000000,
+        "post_money": 1350000000,
+        "post_money_estimated": false,
+        "post_money_basis": "pre_plus_amount",
+        "leads": [
+          "Fidelity"
+        ],
+        "sources": [
+          "https://globalventuring.com/blog/2015/11/25/jet-com-lengthens-runway-with-350m/",
+          "https://www.sec.gov/Archives/edgar/data/1634964/000163496415000003/primary_doc.xml"
+        ],
+        "notes": "Global Venturing (Nov 25, 2015, citing Re/code): $350M Series C led by Fidelity with Bain Capital Ventures, Alibaba, Google Ventures, 'at a $1bn pre-money valuation'; total funding $570M. Post = 1.0B + 0.35B. SEC Form D (first sale 2015-11-24): $349,999,946 sold of $500M offered, 36 investors."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2016,
+      "date": "2016-09",
+      "value": 2500000000,
+      "value_basis": "sec_filing",
+      "estimated": false,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/104169/000010416917000021/wmtars-1312017.htm",
+        "https://www.sec.gov/Archives/edgar/data/104169/000010416916000119/wmtform10-qx7312016.htm",
+        "https://en.wikipedia.org/wiki/Jet.com"
+      ],
+      "notes": "Verification 2026-10-27: Walmart 10-Q: 'approximately $3.0 billion in cash' plus 'approximately $300 million' in shares; 10-K/annual report: $0.8B of that is compensation ($0.5B cash + $0.3B equity). Gross consideration excluding compensation = $3.3B - $0.8B = ~$2.5B (derived from rounded filing figures; the 10-K's $2.4B is net of cash acquired). Was $2.4B. Walmart FY2017 annual report (10-K exhibit 13, Note 13): acquisition of Jet.com completed Sept 2016; 'The total purchase price for the acquisition was $2.4 billion, net of cash acquired', plus about $0.8B of additional compensation paid over five years (about $0.5B cash and $0.3B equity), which is excluded as retention. Walmart 10-Q (quarter ended Jul 31, 2016, subsequent-events note): merger agreement Aug 8, 2016 to acquire Jet.com 'for approximately $3.0 billion in cash, a portion of which will be paid over time. In addition, approximately $300 million in shares ... will be paid over time'. Press and Wikipedia headline: $3.3B. Needs Tianyun: $2.4B (10-K, used, same approach as the Quip 10-K choice) vs $3.0B (10-Q cash price) vs $3.3B (headline). All are well above total funding, so the failure flag does not change."
+    },
+    "real_investors": [
+      "New Enterprise Associates",
+      "Accel Partners",
+      "Bain Capital Ventures",
+      "MentorTech Ventures",
+      "Google Ventures",
+      "Goldman Sachs",
+      "Fidelity",
+      "Alibaba",
+      "Coatue",
+      "General Catalyst",
+      "Thrive Capital",
+      "Norwest Venture Partners",
+      "Temasek"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Corrected by the verifier: see outcome notes."
+    },
+    "research_notes": "Founded April 2014 (Walmart 10-K: Marc Lore CEO of Jet.com from April 2014; Wikipedia); Global Venturing says 2013. HQ Hoboken, NJ (Wikipedia; Recode via TheDomains). Entry is the July 2014 $55M first round (no accelerator). total_funding: Global Venturing says $570M after the Nov 2015 round; Wikipedia says '$820 million over four venture rounds' (a later 2016 raise is possible but no Form D after Nov 2015 found; not included as no source). Non-failure: acquired for far more than funding. Weak spots for the verifier: Series A post-money (estimate) and the acquisition price choice."
   }
 ]
