@@ -8,18 +8,18 @@
 
 | id | Company | Entry round | Amount | Post-money | Outcome | Value | Total funding | Failure |
 |---|---|---|---|---|---|---|---|---|
-| c0001 | Snap | 2013-02 Series A | $13.5M | $65.0M* | ipo (cash 2017) | $17.35B | $2.54B |  |
+| c0001 | Snap | 2013-02 Series A | $13.5M | $65.0M* | ipo (cash 2017) | $16.37B | $2.54B |  |
 | c0002 | Gusto | 2012-12 Seed | $6.1M | $30.5M* | private (last round 2022) | $9.50B | $746.0M |  |
 | c0003 | Homejoy | 2013-03 Seed | $1.7M | $8.5M* | shutdown 2015 | $0 | $40.0M | yes |
-| c0005 | Blue Apron | 2012-01† Seed (angels) | $900K | $4.5M* | ipo (cash 2017) | $771.3M | $193.0M |  |
+| c0005 | Blue Apron | 2012-01† Seed (angels) | $900K | $4.5M* | ipo (cash 2018) | $534.0M* | $193.0M |  |
 | c0006 | Yik Yak | 2014-04 Seed | $1.5M | $10.0M | acquired 2017 | $1.0M | $72.4M | yes |
 | c0007 | Secret | 2013-12 Seed (note) | $1.4M | $7.2M* | shutdown 2015 | $0 | $36.0M | yes |
 | c0008 | Quip | 2013-07 Series A | $15.0M | $68.2M* | acquired 2016 | $412.0M | $45.0M |  |
-| c0009 | Casper | 2014-02 Seed | $1.8M | $9.2M* | ipo (cash 2020) | $481.8M* | $340.0M |  |
+| c0009 | Casper | 2014-02 Seed | $1.8M | $9.2M* | ipo (cash 2020) | $370.6M* | $340.0M |  |
 | c0010 | Cruise | 2014-03† Seed | $4.3M | $21.5M* | acquired 2016 | $581.0M | $18.8M |  |
 | c0011 | Shyp | 2013-09 Seed | $2.1M | $6.04M | shutdown 2018 | $0 | $62.1M | yes |
 | c0012 | uBiome | 2014-01 Seed (note) | $1.5M | $7.5M* | shutdown 2019 | $0 | $105.0M | yes |
-| c0013 | Lemonade | 2015-12 Seed | $13.0M | $65.0M* | ipo (cash 2021) | $6.42B | $480.8M |  |
+| c0013 | Lemonade | 2015-12 Seed | $13.0M | $65.0M* | ipo (cash 2020) | $6.70B | $480.8M |  |
 | c0014 | Away | 2015-08 Seed | $2.5M | $7.2M | private (last round 2019) | $1.40B | $181.0M |  |
 | c0015 | Hyperloop One | 2015-02 Seed | $8.5M | $42.5M* | shutdown 2023 | $0 | $467.0M | yes |
 | c0016 | Lily Robotics | 2014-04 Seed | $1.0M | $5.0M* | shutdown 2017 | $0 | $15.0M | yes |
@@ -74,6 +74,19 @@ Only entry-round dates were re-checked. Later rounds keep their researched dates
 | Casper: lock-up price | **Not found.** The flagged IPO-price fallback ($481.8M) stays. |
 | YC companies | Gusto, Homejoy, and Cruise: the YC deals were already left out. No change. |
 | Brandless total funding | **Fixed:** $290M → $168M (Series C actually received: $117M). |
+
+## Lock-up re-check under rules v1.7 (from Tianyun's Lemonade spot check)
+
+All 4 lock-up dates come from the 424B4 prospectuses, and a fresh agent verified them.
+
+| Company | Lock-up terms (filing) | Lock-up end | Price | Value | Cash year |
+|---|---|---|---|---|---|
+| Snap | 150 days after the Mar 1, 2017 prospectus; the trading-window clause didn't apply; the one-year lock-up on ~50M IPO-bought shares is excluded | 2017-07-30 | $13.67 (Jul 31) | $16.37B (was $17.35B) | 2017 |
+| Blue Apron | 20% at 120 days, the rest at 180 days; the 180-day date fell in the year-end blackout, so the end moved to after Q4 earnings (Feb 13, 2018) | 2018-02-17 | $2.79 (Feb 28; Tianyun's lookup, nearest available) | $534.0M* (was $771.3M) | **2018** (was 2017) |
+| Casper | 180 days after the Feb 5, 2020 prospectus | 2020-08-04 | $9.23 (Jul 31; Tianyun's lookup, nearest available) | $370.6M* (was $481.8M) | 2020 |
+| Lemonade | 180 days after the Jul 1, 2020 prospectus; 33% released early on Nov 12, 2020 (confirmed in the Q3 10-Q); the rest on Dec 29 | 2020-12-29 | $118.34 (Dec 29) | $6.70B (was $6.42B) | **2020** (was 2021) |
+
+**Decision for Tianyun: Blue Apron's price.** The verifier found the actual close on Feb 20, 2018, the exact date the rule asks for: **$3.39**, from an [archived MarketWatch page](https://web.archive.org/web/20180221063819/https://www.marketwatch.com/investing/stock/aprn) (an unadjusted same-day quote). It would value Blue Apron at **$648.8M** and need no estimate flag. The record still uses your $2.79 (Feb 28, nearest available) → $534.0M. Say which one to keep.
 
 ## Tianyun's spot check (2026-10-26)
 

@@ -1,5 +1,189 @@
 [
   {
+    "id": "c0001",
+    "real_name": "Snap Inc.",
+    "founded": 2011,
+    "hq": "Los Angeles, CA",
+    "sector": "Consumer / Social Media",
+    "entry_round_index": 1,
+    "total_funding": 2535285000,
+    "total_funding_sources": [
+      "https://fortune.com/2017/03/02/snap-ipo-venture-capital-shares/amp"
+    ],
+    "rounds": [
+      {
+        "date": "2012-05",
+        "type": "Seed",
+        "amount": 485000,
+        "post_money": 4735000,
+        "post_money_estimated": false,
+        "post_money_basis": "pre_plus_amount",
+        "leads": [
+          "Lightspeed Venture Partners"
+        ],
+        "sources": [
+          "https://vator.tv/2015-09-14-jeremy-liew-to-join-us-at-splash-la-oct-15/",
+          "https://fortune.com/2017/03/02/snap-ipo-venture-capital-shares/amp",
+          "https://techcrunch.com/2013/02/08/snapchat-raises-13-5m-series-a-led-by-benchmark-now-sees-60m-snaps-sent-per-day"
+        ],
+        "notes": "Vator (seen in search results; the page now returns 404 when fetched) says Liew invested $485,000 in 2012 at a $4.25M pre-money valuation; post_money = 4,250,000 + 485,000. Fortune's table (from the S-1) labels this 'Series A-1 (Seed round), May 2012', total investment '$485,000 – $518,000'. Axios dates it April 2012. Used May 2012 per Fortune/S-1."
+      },
+      {
+        "date": "2013-02",
+        "type": "Series A",
+        "amount": 13500000,
+        "post_money": 65000000,
+        "post_money_estimated": true,
+        "post_money_basis": "range_midpoint",
+        "leads": [
+          "Benchmark"
+        ],
+        "sources": [
+          "https://techcrunch.com/2013/02/08/snapchat-raises-13-5m-series-a-led-by-benchmark-now-sees-60m-snaps-sent-per-day"
+        ],
+        "notes": "TechCrunch: 'Snapchat is now valued between $60 and $70 million' (citing NYT). post_money is the midpoint of that reported range, not the dilution rule. Fortune's S-1 table gives total Series A investment of $14.7M. Range midpoint flagged as an estimate (rules v1.3)."
+      },
+      {
+        "date": "2013-06",
+        "type": "Series B",
+        "amount": 60000000,
+        "post_money": 860000000,
+        "post_money_estimated": false,
+        "post_money_basis": "pre_plus_amount",
+        "leads": [
+          "Institutional Venture Partners"
+        ],
+        "sources": [
+          "https://builtin.com/articles/snapchat-snaps-80m-ivp-800m-valuation"
+        ],
+        "notes": "Built In: '$60 million Series B round at an $800 million pre-money valuation'; post_money = 800M + 60M (Wikipedia also cites a July 2013 report valuing the company at $860M). Fortune's S-1 table gives total Series B of $80M."
+      },
+      {
+        "date": "2013-12",
+        "type": "Series C",
+        "amount": 50000000,
+        "post_money": 2000000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Coatue Management"
+        ],
+        "sources": [
+          "https://fortune.com/2013/12/11/snapchat-confirms-50-million-in-new-funding",
+          "https://www.fortune.com/2013/12/12/behind-snapchats-disappearing-valuation/"
+        ],
+        "notes": "Fortune: $50M from Coatue 'at a valuation shy of $2 billion'; state filings authorized Series C at up to a $2B valuation. Used $2B. Fortune's S-1 table gives total Series C of $54.5M."
+      },
+      {
+        "date": "2014-12",
+        "type": "Series D",
+        "amount": 51700000,
+        "post_money": 10000000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Kleiner Perkins"
+        ],
+        "sources": [
+          "https://fortune.com/2017/03/02/snap-ipo-venture-capital-shares/amp",
+          "https://fortune.com/2014/08/26/snapchat-10-billion-value-kleiner-investment"
+        ],
+        "notes": "Amount and date from Fortune's S-1-based table (Series D, Dec 2014, total $51.7M, lead KPCB, also Yahoo). Valuation: Fortune Aug 2014 (citing WSJ) says Kleiner committed up to $20M in a Series D 'at a lofty $10 billion valuation'."
+      },
+      {
+        "date": "2015-03",
+        "type": "Series E",
+        "amount": 433900000,
+        "post_money": 15000000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Alibaba",
+          "Kleiner Perkins"
+        ],
+        "sources": [
+          "https://fortune.com/2017/03/02/snap-ipo-venture-capital-shares/amp",
+          "https://www.cnbc.com/2015/03/11/alibaba-to-invest-in-snapchat-at-15-billion-valuation--report.html"
+        ],
+        "notes": "Amount and date from Fortune's S-1-based table (Series E, March 2015, total $433.9M). Valuation: CNBC/Bloomberg report Alibaba investing $200M 'at $15 billion valuation'. Press reports of this period (e.g. $537M/'Series E' at $15–16B in May 2015) use different round labels than the S-1."
+      },
+      {
+        "date": "2016-05",
+        "type": "Series F",
+        "amount": 1810000000,
+        "post_money": 20000000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Fidelity Investments"
+        ],
+        "sources": [
+          "https://techcrunch.com/?p=1327627",
+          "https://www.entrepreneur.com/article/276500"
+        ],
+        "notes": "Form D (May 26, 2016) showed $1.81B raised; this total includes tranches from 2015 (Fortune's S-1 table: Series F July 2015–May 2016, $1.9B). TechCrunch: some investments at 'about a $17.5 billion pre-money' and a 'targeted post-money valuation ... of around $20 billion'; another source told TechCrunch just under $18B. Used $20B; reported range about $17.8B–$20B."
+      },
+      {
+        "date": "2017-03",
+        "type": "IPO",
+        "amount": 2465000000,
+        "post_money": 19672624944,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/0001564408/000119312517068848/d270216d424b4.htm",
+          "https://investor.snap.com/news/news-details/2017/Snap-Inc-Announces-Pricing-of-Initial-Public-Offering/default.aspx"
+        ],
+        "notes": "424B4: Snap sold 145,000,000 Class A shares (selling stockholders sold another 55,000,000) at $17; amount = 145M × $17 gross. post_money = 1,157,213,232 shares outstanding after the offering (Class A 661,834,416 + Class B 279,490,968 + Class C 215,887,848, per 424B4 'The Offering') × $17. Press reported ~$24B, which is a fully diluted figure."
+      }
+    ],
+    "outcome": {
+      "type": "ipo",
+      "ipo_date": "2017-03-02",
+      "lockup_end": "2017-07-30",
+      "value_basis": "lockup_close",
+      "price_used": 13.67,
+      "price_date": "2017-07-31",
+      "shares_outstanding": 1197154521,
+      "value": 16365102302,
+      "estimated": false,
+      "sources": [
+        "https://query1.finance.yahoo.com/v8/finance/chart/SNAP?period1=1501200000&period2=1501804800&interval=1d&events=split",
+        "https://query1.finance.yahoo.com/v8/finance/chart/SNAP?period1=1504224000&period2=1505001600&interval=1d&events=split",
+        "https://query1.finance.yahoo.com/v8/finance/chart/SNAP?period1=1504051200&period2=1504483200&interval=1d",
+        "https://finance.yahoo.com/quote/SNAP/history/",
+        "https://www.sec.gov/Archives/edgar/data/0001564408/000156459017017303/snap-10q_20170630.htm",
+        "https://www.sec.gov/Archives/edgar/data/1564408/000119312517068848/d270216d424b4.htm",
+        "https://fortune.com/2017/07/31/snapchat-stocks-fall-investors-sell"
+      ],
+      "notes": "Rules v1.7 (2026-10-26): Lock-up from the 424B4: holders agreed 'until 150 days after the date of this prospectus' (Mar 1, 2017), so through July 29, 2017; the trading-window clause didn't shorten it, because the shorter date would be under 120 days. The Q2 2017 10-Q (as of July 31, 2017) says all outstanding shares are eligible for sale except ~50M IPO-purchased shares under a separate one-year lock-up and affiliates' Rule 144 volume limits. The one-year lock-up covers shares bought in the IPO, not pre-IPO shares, so it's excluded. Employees' Aug 14, 2017 start (after earnings) was the trading window, not the lock-up. Price: close on Mon July 31, 2017 = $13.67 (Yahoo). Previously: lockup_end 2017-09-02, price $14.49 on 2017-09-05, value 17,346,769,009. First trading day March 2, 2017 (priced March 1 at $17). lockup_end = ipo_date + 6 months = Saturday Sept 2, 2017; Monday Sept 4 was Labor Day, so price_used is the close on Friday Sept 1, 2017 ($14.27, Yahoo Finance daily data; Snap has had no splits). shares_outstanding = Class A 811,114,684 + Class B 170,151,989 + Class C 215,887,848 as of July 31, 2017 (Q2 2017 10-Q cover). The real lock-up was staggered (main insider lock-ups expired around late August 2017); not used, per game rule. Rules v1.3: price is the close on the first trading day on or after lockup_end: 2017-09-05 close $14.49 (Yahoo Finance daily data, no splits). Previously $14.27 on 2017-09-01 (value 17,083,395,015).",
+      "lockup_basis": "filing"
+    },
+    "real_investors": [
+      "Lightspeed Venture Partners",
+      "Benchmark",
+      "Institutional Venture Partners",
+      "General Catalyst",
+      "SV Angel",
+      "Tencent",
+      "Coatue Management",
+      "Kleiner Perkins",
+      "Yahoo",
+      "Alibaba",
+      "Fidelity Investments",
+      "General Atlantic",
+      "Sequoia Capital",
+      "T. Rowe Price"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-26 by a fresh subagent: lock-up end per the 424B4 (and the 10-Q for stepped or early releases), price on the first trading day on or after it (Yahoo), and shares outstanding from the nearest 10-Q cover all confirmed."
+    },
+    "research_notes": "HQ: Venice (a Los Angeles neighborhood) at IPO, later Santa Monica; recorded as Los Angeles, CA. total_funding = sum of Fortune's S-1-based table (485,000 + 14.7M + 80M + 54.5M + 51.7M + 433.9M + 1.9B); other reports give $2.4B–$2.65B. The round amounts listed for Series A–C come from press reports (matching their valuation source) and are below the S-1 totals, which included extensions. Later-round press labels and S-1 labels differ, so dates and amounts for D–F are approximate groupings. Post-money values are all press-reported, never confirmed by the company. Entry round is the Feb 2013 Series A under rules v1.3: the May 2012 seed ($485K) is too small for any check under the 50% limit, so Snap is in the 2013 pool."
+  },
+  {
     "id": "c0002",
     "real_name": "Gusto",
     "founded": 2011,
@@ -242,6 +426,144 @@
       "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.date: confirmed."
     },
     "research_notes": "The assignment expected a 2012 entry. The company launched in July 2012, and the founders took YC money in 2010 for an earlier idea. Homejoy was bootstrapped until the March 2013 seed, so the entry round is 2013. Founded year: Wikipedia says 2010 (YC), while Fortune and Global Venturing say 2012; used 2012. total_funding: BetaKit says '$40 million in total' (the $1.7M seed plus $38M is $39.7M)."
+  },
+  {
+    "id": "c0005",
+    "real_name": "Blue Apron Holdings, Inc.",
+    "founded": 2012,
+    "hq": "New York, NY",
+    "sector": "Consumer / Meal Kits",
+    "entry_round_index": 0,
+    "total_funding": 193000000,
+    "total_funding_sources": [
+      "https://globalaginvesting.com/brief-blue-apron-announces-135-million-close/"
+    ],
+    "rounds": [
+      {
+        "date": "2012-01",
+        "date_estimated": true,
+        "type": "Seed",
+        "amount": 900000,
+        "post_money": 4500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2013/02/19/blue-apron-series-a/"
+        ],
+        "notes": "TechCrunch (Feb 19, 2013): Blue Apron 'previously raised a $900,000 seed round' from angels; Vator (search snippet only, page gone) says about $800K in early 2012 from angels and Graph Investments, and that it was included in the $3M Series A (so it was probably notes that converted). Entry round under rules v1.5 (angel rounds and notes count). No announcement or Form D found, so the month is a placeholder (early 2012). No cap reported: post-money = $900K / 0.20 (estimate rule)."
+      },
+      {
+        "date": "2013-02",
+        "type": "Series A",
+        "amount": 3000000,
+        "post_money": 13636364,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2013/02/19/blue-apron-series-a/",
+          "https://legacy.xconomy.com/?p=221860"
+        ],
+        "notes": "TechCrunch (Feb 19, 2013): $3M Series A from First Round Capital, Bessemer Venture Partners, Dave Tisch and others; no lead named. Valuation not disclosed, so post_money = 3M / 0.22 (estimate)."
+      },
+      {
+        "date": "2013-08",
+        "type": "Series B",
+        "amount": 5000000,
+        "post_money": 27777778,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Bessemer Venture Partners"
+        ],
+        "sources": [
+          "https://fortune.com/2013/08/15/venture-capital-deals-389"
+        ],
+        "notes": "Fortune Term Sheet: $5M Series B led by Bessemer, with First Round Capital returning. Valuation not disclosed, so post_money = 5M / 0.18 (estimate)."
+      },
+      {
+        "date": "2014-04",
+        "type": "Series C",
+        "amount": 50000000,
+        "post_money": 500000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Stripes Group"
+        ],
+        "sources": [
+          "https://fortune.com/2014/04/30/blue-apron-raises-50-million-led-by-stripes-group",
+          "https://techcrunch.com/2014/04/30/blue-apron-closes-50m-led-by-stripes-group-at-450m-valuation"
+        ],
+        "notes": "Fortune: valuation $500M, 'Blue Apron's investors confirmed this number to VentureWire'. TechCrunch reported $450M. Used $500M; reported range $450M–$500M."
+      },
+      {
+        "date": "2015-06",
+        "type": "Series D",
+        "amount": 135000000,
+        "post_money": 2000000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Fidelity Management and Research"
+        ],
+        "sources": [
+          "https://globalaginvesting.com/brief-blue-apron-announces-135-million-close/",
+          "https://techcrunch.com/2015/06/09/blue-apron-cooks-up-135-million-in-series-d-funding/embed/"
+        ],
+        "notes": "$135M Series D led by Fidelity, valued at $2 billion (a company spokesperson confirmed it to TechCrunch). Announced June 9, 2015; the IPO prospectus dates the Series D financing to May 2015."
+      },
+      {
+        "date": "2017-06",
+        "type": "IPO",
+        "amount": 300000000,
+        "post_money": 1895838930,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1701114/000104746917004316/a2232581z424b4.htm"
+        ],
+        "notes": "424B4: all 30,000,000 Class A shares were sold by the company at $10.00; amount = gross proceeds (net about $278.5M). post_money = 189,583,893 shares outstanding after the offering (Class A 30,042,687 + Class B 159,541,206 + Class C 0) × $10."
+      }
+    ],
+    "outcome": {
+      "type": "ipo",
+      "ipo_date": "2017-06-29",
+      "lockup_end": "2018-02-17",
+      "value_basis": "nearest_close",
+      "price_used": 2.79,
+      "shares_outstanding": 191388001,
+      "value": 533972523,
+      "estimated": true,
+      "sources": [
+        "https://robinhood.com/us/en/stocks/APRN/",
+        "https://www.digrin.com/stocks/detail/APRN/price",
+        "https://companiesmarketcap.com/blue-apron-holdings/stock-price-history/",
+        "https://www.sec.gov/Archives/edgar/data/1701114/000155837018000955/aprn-20171231x10k.htm",
+        "https://www.sec.gov/Archives/edgar/data/1701114/000110465919035344/a19-11475_1ex99d1.htm",
+        "https://www.sec.gov/Archives/edgar/data/1701114/000170111423000101/aprn-20230630.htm",
+        "https://www.sec.gov/Archives/edgar/data/1701114/000104746917004316/a2232581z424b4.htm",
+        "https://www.sec.gov/Archives/edgar/data/1701114/000155837018000612/ex-99d1.htm"
+      ],
+      "notes": "Price (Tianyun's lookup, 2026-10-26): Robinhood price chart shows $41.85 on Feb 28, 2018, adjusted for the 1-for-15 reverse split (2019), so the actual close was $2.79. Nearest available close to the Feb 17, 2018 lock-up end (first trading day Feb 20); flagged as an estimate (nearest_close). Rules v1.7 (2026-10-26): Lock-up from the 424B4 (prospectus June 28, 2017): 20% of shares through 120 days, the rest 'continuing to and including' 180 days (Dec 25, 2017). The 180-day date fell within 14 days of fiscal year end, so the filing's blackout clause ends the restricted period 'on the day after the second full trading day following' the Q4 2017 earnings release (Feb 13, 2018, 8-K Ex. 99.1), i.e. Feb 16, 2018; first day the last shares may be sold = Feb 17, 2018 (first trading day Feb 20, after Presidents' Day). No allowed source found for the Feb 20, 2018 close (Yahoo has no data for the delisted ticker; companiesmarketcap has no daily table), so the IPO-price fallback ($10) is used. Previously: lockup_end 2017-12-29, price $4.03 on 2017-12-29, value 771,293,644. First trading day June 29, 2017. lockup_end = Friday Dec 29, 2017, a trading day. price_used is derived, because every free price source I could reach is split-adjusted: Digrin shows a December 2017 month-end price of $725.40 after a 1-for-15 reverse split (June 2019) and a 1-for-12 reverse split of Class A (June 2023), and 725.40 / 180 = $4.03. This matches CompaniesMarketCap's 2017 change of −59.70% from the $10 IPO price. No unadjusted daily quote for Dec 29, 2017 was found, so a verifier should confirm $4.03. shares_outstanding = Class A 39,693,154 + Class B 151,694,847 + Class C 0 as of Jan 31, 2018 (FY2017 10-K cover). The Sept 30, 2017 10-Q cover gives 190,140,065, which is ~0.7% lower. Real lock-up: 120 days for 20% of locked shares and 180 days for the rest. Blue Apron was later acquired by Wonder Group for $103M (closed Nov 2023), which the game ignores because the fund exits at lock-up. Verifier (2026-10-26) found the actual Feb 20, 2018 close: $3.39 (archived MarketWatch page https://web.archive.org/web/20180221063819/https://www.marketwatch.com/investing/stock/aprn), which would give $648,805,323. Kept Tianyun's $2.79 pending her decision (see the batch-01 review sheet).",
+      "lockup_basis": "filing",
+      "price_date": "2018-02-28"
+    },
+    "real_investors": [
+      "First Round Capital",
+      "Bessemer Venture Partners",
+      "BoxGroup",
+      "Stripes Group",
+      "Fidelity"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-26 by Tianyun: lock-up date per the 424B4 (rules v1.7); price from her Robinhood chart lookup, flagged as the nearest available close."
+    },
+    "research_notes": "Blue Apron raised about $800K–$900K of seed money in 2012 from angels (Invite Media cofounders, Seamless founder Jason Finger, the Gould brothers, Yipit's James Moran) and Graph Investments. That isn't an institutional VC round, so the entry round is the Feb 2013 $3M Series A (First Round, Bessemer). Vator says the earlier $800K was included in the $3M round; TechCrunch calls the seed $900K. The entry year is therefore 2013, not 2012. total_funding: Global AgInvesting says 'raised a total of $193 million', which equals 3 + 5 + 50 + 135. Founded 2012 (Wikipedia: August 2012; Global AgInvesting: launched April 2012). Name at outcome: Blue Apron Holdings, Inc. (IPO entity). 2026-10-26: entry moved to the 2012 angel seed under rules v1.5, so Blue Apron is in the 2012 pool. The Series A amount ($3M) may include the converted seed, like Secret's."
   },
   {
     "id": "c0006",
@@ -504,6 +826,157 @@
       "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.value: confirmed; outcome.date: confirmed."
     },
     "research_notes": "Founded 2012 (Form D year of incorporation 2012). total_funding from Fortune: 'brings the company's total funding to $45 million'. Choice of exit value needs Tianyun's attention: $412M (10-K accounting), $582M (8-K deal value, used), or $750M (press)."
+  },
+  {
+    "id": "c0009",
+    "real_name": "Casper Sleep Inc.",
+    "founded": 2013,
+    "hq": "New York, NY",
+    "sector": "Consumer / E-commerce",
+    "entry_round_index": 0,
+    "total_funding": 340000000,
+    "total_funding_sources": [
+      "https://globalventuring.com/casper-aims-for-public-markets"
+    ],
+    "rounds": [
+      {
+        "date": "2014-02",
+        "type": "Seed",
+        "amount": 1849998,
+        "post_money": 9249990,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Lerer Ventures"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1598674/000159867414000001/primary_doc.xml",
+          "https://techcrunch.com/2014/02/25/casper-seed-funding/",
+          "https://fortune.com/2021/11/16/casper-turns-painful-even-for-some-of-its-earliest-startup-investors"
+        ],
+        "notes": "Series Seed preferred. Form D: $1,849,998 offered, $1,599,998 sold at filing (first sale 2014-01-17). TechCrunch (Feb 25, 2014) reported $1.6M led by Lerer Ventures; Wikipedia gives $1.85M; Fortune (2021) says Lerer Hippeau led a 'nearly $1.9 million seed round'. No valuation: estimated at amount / 0.20."
+      },
+      {
+        "date": "2014-08",
+        "type": "Series A",
+        "amount": 13100000,
+        "post_money": 59545455,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "New Enterprise Associates"
+        ],
+        "sources": [
+          "https://www.prnewswire.com/news-releases/sleep-startup-casper-raises-131-million-in-series-a-funding-270328311.html",
+          "https://www.sec.gov/Archives/edgar/data/1598674/000159867414000002/primary_doc.xml"
+        ],
+        "notes": "Press release (Aug 7, 2014): '$13.1 million Series A funding round' led by NEA. Form D: $13,100,000 sold (first sale 2014-07-31). Valuation not disclosed: estimated at $13.1M / 0.22."
+      },
+      {
+        "date": "2015-06",
+        "type": "Series B",
+        "amount": 55000000,
+        "post_money": 555000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "IVP"
+        ],
+        "sources": [
+          "https://globalventuring.com/casper-aims-for-public-markets",
+          "https://www.sec.gov/Archives/edgar/data/1598674/000159867415000001/primary_doc.xml"
+        ],
+        "notes": "Global Venturing: 'IVP led the company's $55m series B round ... at a $555m valuation'. Fortune (May 2015) reported $500M pre-money, which is consistent. Form D: $54,999,991 sold (first sale 2015-06-05)."
+      },
+      {
+        "date": "2017-06",
+        "type": "Series C",
+        "amount": 170000000,
+        "post_money": 920000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Target"
+        ],
+        "sources": [
+          "https://globalventuring.com/casper-aims-for-public-markets",
+          "https://www.builtinnyc.com/articles/casper-raises-170m-series-c-led-target",
+          "https://www.sec.gov/Archives/edgar/data/1598674/000104746920000749/a2240682z424b4.htm"
+        ],
+        "notes": "$170M Series C led by Target ($75M via Red Cart Ventures). Global Venturing: after this round 'Casper was valued at $920m'. NYT reported $750M, which matches the pre-money ($920M - $170M). Prospectus: Series C sold May-July 2017 at $31.24715/share."
+      },
+      {
+        "date": "2019-03",
+        "type": "Series D",
+        "amount": 100000000,
+        "post_money": 1100000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Target",
+          "New Enterprise Associates",
+          "IVP",
+          "Norwest Venture Partners"
+        ],
+        "sources": [
+          "https://news.crunchbase.com/news/mattress-retailer-casper-raises-100m-at-1-1b-valuation-amid-ipo-rumors",
+          "https://techcrunch.com/2019/03/27/mattress-startup-casper-said-to-be-valued-at-1-1b-with-new-funding",
+          "https://globalventuring.com/casper-aims-for-public-markets"
+        ],
+        "notes": "$100M at a 'post-money valuation of $1.1 billion' (Crunchbase News), led by existing backers. Prospectus: Series D sold Feb-Apr 2019 at $31.24715/share, the same price as Series C. Not included as a round: a ~$13.0M Series D private placement (416,559 shares) concurrent with the IPO (per the prospectus)."
+      },
+      {
+        "date": "2020-02",
+        "type": "IPO",
+        "amount": 100200000,
+        "post_money": 476074944,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Morgan Stanley",
+          "Goldman Sachs"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1598674/000104746920000749/a2240682z424b4.htm"
+        ],
+        "notes": "424B4: 8,350,000 shares at $12.00 = $100,200,000 gross ($93,687,000 before expenses). 39,672,912 shares outstanding after the offering (no over-allotment) x $12.00 = market cap at IPO price. Over-allotment option of 1,252,500 shares is not included."
+      }
+    ],
+    "outcome": {
+      "type": "ipo",
+      "ipo_date": "2020-02-06",
+      "lockup_end": "2020-08-04",
+      "value_basis": "nearest_close",
+      "price_used": 9.23,
+      "shares_outstanding": 40151546,
+      "value": 370598770,
+      "estimated": true,
+      "sources": [
+        "https://robinhood.com/us/en/stocks/CSPR/",
+        "https://www.sec.gov/Archives/edgar/data/1598674/000104746920000749/a2240682z424b4.htm",
+        "https://www.sec.gov/Archives/edgar/data/1598674/000159867420000036/cspr-20200630.htm"
+      ],
+      "notes": "Price (Tianyun's lookup, 2026-10-26): Robinhood price chart shows $9.23 on Jul 31, 2020, 2 trading days before the Aug 4, 2020 lock-up end. Nearest available close; flagged as an estimate (nearest_close). Rules v1.7 (2026-10-26): Lock-up from the 424B4: 'during the period ending 180 days after the date of this prospectus' (Feb 5, 2020), so through Aug 3, 2020; first day shares may be sold = Aug 4, 2020. No allowed source found for the Aug 4, 2020 close, so the IPO-price fallback ($12) stays. Previously: lockup_end 2020-08-06, price $12.0 on None, value 481,818,552. NYSE: CSPR; priced Feb 5, first traded Feb 6, 2020. The real lock-up was 180 days from the Feb 5, 2020 prospectus (about Aug 3, 2020). Game lock-up end is 2020-08-06. I could not find the Aug 6, 2020 close from an allowed free source: CSPR was delisted after the Jan 2022 take-private, Yahoo/Nasdaq/stockanalysis no longer have it, and macrotrends/stooq are behind bot checks I did not bypass. Fallback rule used: IPO price $12.00 x 40,151,546 shares outstanding as of Aug 10, 2020 (Q2 2020 10-Q cover). For the verifier only, not used: marketcaphistory.com lists a market cap of $384.65M on 8/10/2020 (about $9.58/share), and Bloomberg/PYMNTS put the stock at $8.41 on Aug 18, 2020. The real lock-up value was likely 20-25% below the IPO-price figure.",
+      "lockup_basis": "filing",
+      "price_date": "2020-07-31"
+    },
+    "real_investors": [
+      "Lerer Hippeau Ventures",
+      "New Enterprise Associates",
+      "IVP",
+      "Norwest Venture Partners",
+      "Target",
+      "Crosslink Capital",
+      "Vaizra Investments",
+      "SV Angel",
+      "A-Grade Investments"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-26 by Tianyun: lock-up date per the 424B4 (rules v1.7); price from her Robinhood chart lookup, flagged as the nearest available close."
+    },
+    "research_notes": "Incorporated 2013 per the Jan 2014 Form D; the product launched April 22, 2014. Round dates are announcement months; Form D first-sale dates are in each round's notes. total_funding: Global Venturing says '$340m in funding' including the April 2019 round (the round amounts also sum to about $340M). It leaves out the ~$13.0M Series D placement at IPO. Taken private by Durational Capital in Jan 2022 at $6.90/share (Fortune), which is after the game's lock-up date and does not affect the outcome."
   },
   {
     "id": "c0010",
@@ -770,6 +1243,155 @@
       "notes": "Verified 2026-10-26. Entry corrected by the verifier: the 'Series A' of $4.5M was a $1.5M Jan 2014 AngelList note seed plus a $3M a16z Series A. Accelerators (500 Startups 2012, YC S14, StartX) don't count. Outcome (shutdown 2019) confirmed."
     },
     "research_notes": "Founded 2012; Indiegogo crowdfunding (~$350K) and Y Combinator (S14 per YC blog title) came before the entry round and do not count as institutional. Entry = Aug 2014 a16z-backed round. total_funding = $22M (TechCrunch cumulative to Nov 2016, includes crowdfunding/angels) + $83M Series C = $105M; Business Insider (search snippet) also reports $105M raised. BioSpace says 'more than $109 million' as of Jan 2019. Exact entry month uncertain (June vs Aug 2014); Aug 2014 is the public announcement."
+  },
+  {
+    "id": "c0013",
+    "real_name": "Lemonade, Inc.",
+    "founded": 2015,
+    "hq": "New York, NY",
+    "sector": "Fintech / Insurance",
+    "entry_round_index": 0,
+    "total_funding": 480800000,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1691421/000104746920003943/a2242013z424b4.htm",
+      "https://techcrunch.com/2019/04/11/lemonade-picks-up-300-million-series-d-led-by-softbank-group/"
+    ],
+    "rounds": [
+      {
+        "date": "2015-12",
+        "type": "Seed",
+        "amount": 13000000,
+        "post_money": 65000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Sequoia Capital",
+          "Aleph"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/12/08/sequoia-invests-13-million-in-a-seed-round-for-lemonade-which-is-looking-to-transform-insurance/",
+          "https://www.sec.gov/Archives/edgar/data/1691421/000104746920003943/a2242013z424b4.htm"
+        ],
+        "notes": "TechCrunch (Dec 8, 2015): Sequoia 'is committing to a $13 million round', called a seed round. 424B4: Series Seed Preferred, 7,905,140 shares, liquidation preference $13.0M; Sequoia and Aleph hold the Series Seed shares. No valuation published; post-money estimated at 20%."
+      },
+      {
+        "date": "2016-08",
+        "type": "Series A",
+        "amount": 13600000,
+        "post_money": 78600000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "XL Innovate"
+        ],
+        "sources": [
+          "https://www.prnewswire.com/news-releases/lemonade-announces-additional-funding-by-xl-innovate-591015041.html",
+          "https://www.sec.gov/Archives/edgar/data/1691421/000104746920003943/a2242013z424b4.htm"
+        ],
+        "notes": "PR Newswire (Aug 23, 2016) announces XL Innovate's 'significant investment' (no amount). Amount from 424B4 preferred stock table: Series A Preferred, 3,328,774 shares, liquidation preference $13.6M (Wikipedia says $13M). No valuation published; post-money estimated at 22% (the estimate is slightly below the seed estimate, an artifact of the dilution rule). Rules v1.3 estimate: max(amount / 0.22, previous post-money + amount) = 78,600,000 (was 61,818,182 under the old rule)."
+      },
+      {
+        "date": "2016-12",
+        "type": "Series B",
+        "amount": 34100000,
+        "post_money": 189444444,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "General Catalyst"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1691421/000104746920003943/a2242013z424b4.htm",
+          "https://en.wikipedia.org/wiki/Lemonade,_Inc."
+        ],
+        "notes": "Announced Dec 2016 as $34M led by General Catalyst (Thrive, Tusk, GV participating). 424B4: Series B SPA signed Nov 17, 2016, 4,379,117 shares at $7.5586 for $33.1M at initial closing plus a deferred closing; Series B liquidation preference $34.1M. No valuation published; post-money estimated at 18%."
+      },
+      {
+        "date": "2017-12",
+        "type": "Series C",
+        "amount": 120000000,
+        "post_money": 620000000,
+        "post_money_estimated": false,
+        "post_money_basis": "pre_plus_amount",
+        "leads": [
+          "SoftBank Group"
+        ],
+        "sources": [
+          "https://news.crunchbase.com/venture/lemonade-raises-120m-series-c-softbanks-third-investment-property-startup",
+          "https://www.sec.gov/Archives/edgar/data/1691421/000104746920003943/a2242013z424b4.htm"
+        ],
+        "notes": "Crunchbase News (Dec 19, 2017; free news article): the raise 'has put the company at a pre-money valuation of $500 million.' Post-money = $500M pre + $120M = $620M (arithmetic from the reported pre-money). Bloomberg via Digital Insurance said valuation would be 'more than $500 million'. 424B4: Series C SPA Dec 14, 2017, closed Mar 12, 2018, 8,700,224 shares at $13.80307 for $120.1M."
+      },
+      {
+        "date": "2019-04",
+        "type": "Series D",
+        "amount": 300000000,
+        "post_money": 2000000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "SoftBank Group"
+        ],
+        "sources": [
+          "https://techcrunch.com/2019/04/11/lemonade-picks-up-300-million-series-d-led-by-softbank-group/",
+          "https://en.globes.co.il/en/article-lossmaking-lemonade-defies-the-skeptics-1001335804"
+        ],
+        "notes": "TechCrunch (Apr 11, 2019): '$300 million Series D financing led by the SoftBank Group'. Globes: 'the $2 billion valuation, on which the company's last $300 million financing round was based in April 2019.' Forbes (anonymous source) reported 'more than $2 billion'. 424B4: up to 7,107,930 Series D shares at $42.20639; closings June 26 and Sept 9, 2019."
+      },
+      {
+        "date": "2020-07",
+        "type": "IPO",
+        "amount": 366850000,
+        "post_money": 1639841134,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1691421/000104746920003943/a2242013z424b4.htm",
+          "https://www.sec.gov/Archives/edgar/data/1691421/000169142120000008/lmda-20200930.htm"
+        ],
+        "notes": "Q3 2020 10-Q: company 'issued and sold 12,650,000 shares of its common stock at a public offering price of $29.00 per share' (incl. 1,650,000 over-allotment shares). amount = gross 12,650,000 x $29 = $366.85M (net ~ $338M). post_money = $29 x 56,546,246 shares (424B4: 43,896,246 shares pre-offering as of Mar 31, 2020, + 12,650,000 sold)."
+      }
+    ],
+    "outcome": {
+      "type": "ipo",
+      "ipo_date": "2020-07-02",
+      "lockup_end": "2020-12-29",
+      "value_basis": "lockup_close",
+      "price_used": 118.34,
+      "shares_outstanding": 56590529,
+      "price_date": "2020-12-29",
+      "value": 6696923202,
+      "estimated": false,
+      "sources": [
+        "https://query1.finance.yahoo.com/v8/finance/chart/LMND?period1=1609113600&period2=1609545600&interval=1d&events=split",
+        "https://query1.finance.yahoo.com/v8/finance/chart/LMND?period1=1609459200&period2=1610236800&interval=1d&events=split",
+        "https://finance.yahoo.com/quote/LMND/history/?period1=1608768000&period2=1609891200",
+        "https://www.sec.gov/Archives/edgar/data/1691421/000169142120000008/lmda-20200930.htm",
+        "https://www.sec.gov/Archives/edgar/data/1691421/000104746920003943/a2242013z424b4.htm"
+      ],
+      "notes": "Rules v1.7 (2026-10-26): Lock-up from the 424B4 (prospectus July 1, 2020): 'until at least 180 days after the date of this prospectus'; locked shares eligible for sale 'beginning 181 days after' = Dec 29, 2020. Released in steps: 33% early on Nov 12, 2020 and the rest on Dec 29, 2020 (per Tianyun's spot check); the last release counts. Price: close on Tue Dec 29, 2020 = $118.34 (Yahoo). Cash lands in 2020, not 2021. Previously: lockup_end 2021-01-02, price $113.36 on 2021-01-04, value 6,415,102,367. IPO priced July 1, 2020 at $29 (NYSE: LMND); first trading day July 2, 2020. Game lock-up end = 2021-01-02 (Saturday); Jan 1 is a market holiday, so the last trading day before is Thursday 2020-12-31, close $122.50 (Yahoo Finance; digrin.com monthly table also shows Dec 2020 = $122.50). Shares outstanding: 56,590,529 as of Nov 12, 2020 (Q3 2020 10-Q cover; nearest cover page before the date; the 10-K cover shows 61,281,841 as of Mar 8, 2021, after a Jan 2021 follow-on offering). Real lock-up: 180 days after the July 1, 2020 prospectus (~Dec 28, 2020). Rules v1.3: price is the close on the first trading day on or after lockup_end: 2021-01-04 close $113.36 (Yahoo Finance daily data, no splits). Previously $122.5 on 2020-12-31 (value 6,932,339,802).",
+      "lockup_basis": "filing"
+    },
+    "real_investors": [
+      "Sequoia Capital",
+      "Aleph",
+      "XL Innovate",
+      "General Catalyst",
+      "Thrive Capital",
+      "GV",
+      "Tusk Ventures",
+      "SoftBank Group",
+      "Allianz",
+      "Sound Ventures",
+      "OurCrowd"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-26 by a fresh subagent: lock-up end per the 424B4 (and the 10-Q for stepped or early releases), price on the first trading day on or after it (Yahoo), and shares outstanding from the nearest 10-Q cover all confirmed."
+    },
+    "research_notes": "Entry = Dec 2015 seed led by Sequoia and Aleph (first institutional round; company founded April 2015). total_funding = 424B4 'aggregate liquidation preference of $480.8 million' for Series Seed-D (TechCrunch: total financing $480M). Seed/A/B post-money are estimates; preferred share prices from the 424B4 are in round notes for anyone who wants to cross-check."
   },
   {
     "id": "c0014",
