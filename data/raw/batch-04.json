@@ -183,8 +183,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "mismatch",
+      "notes": "Waiting on Tianyun (decision 12, batch-04 sheet): Form D and D/A for VREAL INC (CIK 1649106) show a $3M debt/convertible offering, first sale 2015-07-10, only $150K sold by 2015-10-07. If it began the $3.3M round reported Apr 2016, the SEC-date rule moves Vreal to 2015; if it was a separate small note, 2016 stands. Amount, 2019 shutdown and $0 value confirmed."
     },
     "research_notes": "Entry round is the April 2016 $3.3M seed (first reported institutional money; no earlier round found). Founded 2015 per TechCrunch. Total funding $15M = $3.3M seed + $11.7M Series A (UploadVR: 'total funding raised to $15 million'). GeekWire (HTTP 403 on fetch) was seen only in search snippets and is not cited."
   },
@@ -223,6 +223,7 @@
       "value": 0,
       "estimated": false,
       "sources": [
+        "https://www.cnbc.com/2019/01/03/naya-health-the-breast-pump-company-that-went-dark-has-officially-shut-down.html",
         "https://news.crunchbase.com/?p=19868",
         "https://techcrunch.com/?p=1736590"
       ],
@@ -234,8 +235,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
     "research_notes": "Total funding sources conflict: TechCrunch (citing Crunchbase) '$4.6 million in angel and seed funding'; Fortune (citing Bloomberg) '$6.5 million'; CNBC (search snippet only) about $5M. Used $4.6M. Founded 2013 per TechCrunch Oct 2018. Entry is the April 2016 $3.9M seed; the ~$0.7M of earlier angel money implied by the $4.6M total has no found date or amount, and it is not an identified round. A verifier should confirm no earlier institutional round of at least $500K exists. Kickstarter (smart bottle) is crowdfunding, ignored."
   },
@@ -285,8 +286,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
     "research_notes": "Founded 2015: taken from a search-result snippet (GeekWire says Atlas came out of stealth in Nov 2015 as the first spin-out of Ivy Softworks); that page was not opened, so a verifier should confirm. CB Insights (not opened) reportedly attributes the round to Maveron and calls it a Series A; TechCrunch and Global Venturing do not name Maveron. Earlier funding was the founder's own money (TechCrunch: CEO's 'open-ended funding' gave him carte blanche), no outside round found. Investor list is uncertain across sources; only the three named by TechCrunch and Global Venturing are listed."
   },
@@ -356,8 +357,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
     "research_notes": "Failure (shutdown 2016, Chapter 7). Entry round uses the SEC-date exception: Form D first sale 2013-05-24 vs first press 2015-01-14 (about 20 months later). Round is a $1.53M convertible security, no cap known, estimated post-money $7.65M. total_funding = $1.53M note + $11M Series A (announced) = $12.53M equity; excludes the Indiegogo campaign (about $2.4-2.5M, pre-orders) and unreported pre-order cash. The Series A Form D shows only $9M sold, so total equity may be $10.53M; this does not change the outcome (shutdown). TechCrunch Aug 2014 articles describe the Indiegogo product launch (no round). No pitch_facts: the company was formed in 2013 and no business numbers pre-date the May 2013 note. Forge Global returned 403 (not checked). Verifier: confirm Form D first sale date and amount; confirm no earlier press report of the note before Nov 2013."
   },
@@ -526,8 +527,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
     "research_notes": "Failure (acqui-hire/software sale 2015, undisclosed price, 0.5x funding = $12.5M < $25M). total_funding = $15M + $10M equity; TechCrunch 2015-07-27 quotes $33.6M from Crunchbase, which includes the $8.6M Kickstarter (not equity) - excluded. Venture debt from TriplePoint (Fortune, cited by TechCrunch 2015-06-10) excluded; amount unknown. Total raised at the time of the Series A article: TechCrunch said $23.5M including Kickstarter ($8.6M + $15M = $23.6M, matches). HQ Santa Monica per Wikipedia (company then Boxer8, Inc., renamed Ouya Inc. Aug 2012). Founded 2012 (announced July 2012). No Form D found on EDGAR for Ouya/Boxer8 via full-text search."
   },
@@ -743,8 +744,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
     "research_notes": "Strong performer (IPO, $45.1B at lock-up end). total_funding $2.485B from TechCrunch 2020-11-13 ('raised a combined $2.485 billion in capital across a seed round and eight rounds Series A-H', from the S-1). Sum of listed round amounts is $2.37B (press amounts differ from S-1 totals). Valuations for Series B-G are press 'valuation' figures where pre/post is not stated; treated as post-money and noted. Series B date: first press March 2015 (Fortune). Forge Global returned 403 for every company, so no Forge cross-check. Lock-up: staged early release in March 2021 is not used (last release rule). Check: the 8-K and 10-Q text quoted in the outcome notes."
   },

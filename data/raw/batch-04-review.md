@@ -61,6 +61,10 @@ Which should it be? A third option is to skip Pebble.
 - DoorDash: check the lock-up end (8-K) against the last-release rule.
 - Ouya: confirm Razer's price was never disclosed.
 
+**Verification of parts B and C (2026-10-27):** 5 verified and merged: Naya Health, Atlas Informatics, Skully, Ouya, and DoorDash. No corrections.
+
+**Decision 12: Vreal (c0066).** The researcher missed a Form D and an amended D for VREAL INC: a **$3M debt/convertible offering, first sale 2015-07-10**, with only $150K sold by 2015-10-07. If this offering was the start of the $3.3M round reported in April 2016, the v1.8 rule (SEC date when the press is more than 6 months later) dates it **2015-07**, so Vreal goes in the 2015 pool. If it was a separate small note (under $500K), the April 2016 entry stands. The sources can't tell which. Which should it be?
+
 ## Part D (2015, mixed): 5 records, validated with 0 errors
 
 | id | Company | Entry round | Outcome | Failure |
