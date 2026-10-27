@@ -36,6 +36,13 @@
 - **Penny:** total funding $1.2M (trackers say $1.32M, but no allowed source).
 - **Estimates:** Penny, Heptio, and Blackmore post-moneys.
 
+**Verification of part B (2026-10-27):** all 5 verified and merged, with no corrections.
+- **Heptio:** VMware's $420M net + $15M cash = $435M gross; $117M retention and $47M unvested awards excluded.
+- **Blackmore:** $74.7M (includes $2M of assumed liabilities; a success either way).
+- **Productboard:** a 2015 $400K note is under $500K, so the 2016 seed stands as the entry round.
+
+**Decision 13 (a general rule question, not blocking): should estimates be capped at the next reported pre-money?** Drive.ai's June 2017 Series B has no reported valuation, so the estimate rule gives $277.8M. But the Sept 2017 round was reported at a **$200M** post-money ($185M pre). That makes the estimate imply a down round no source reports. Proposed rule: an estimated post-money may not exceed the next reported round's pre-money (here **$185M**). It would also catch similar cases in other records. The record is merged under the current rules for now.
+
 **Questions for Tianyun (candidates, not records):**
 - **Cerebras:** IPO'd 2026-05-14, lock-up not yet ended. Include later as a `latest_close` outcome? Its early rounds are ambiguous.
 - **Sixa:** went silent in 2020 amid fraud allegations. Does that count as a shutdown?

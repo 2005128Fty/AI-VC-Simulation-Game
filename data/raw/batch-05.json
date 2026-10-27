@@ -561,8 +561,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
     "research_notes": "Failure under the mix rule (acqui-hire style sale, undisclosed price, treated as 0.5x funding). Total funding: TechCrunch says $1.2M seed. Free trackers (CB Insights page, not opened as a source) show about $1.32M total, probably the $1.2M seed plus a YC investment of about $120K; I did not use that figure because no allowed source states it. If the verifier prefers $1.32M, the acquisition value becomes $660,000 (still below funding, still a failure). HQ: YC's company page lists San Francisco (American Banker gives no city). TechCrunch 2016 article has no numeric traction facts, so pitch_facts is empty."
   },
@@ -649,8 +649,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks). Open rule question 13 (batch-05 sheet): cap the estimated June 2017 Series B post-money ($277.8M) at the next reported round's pre-money ($185M)?"
     },
     "research_notes": "Failure under the mix rule (exit $38.5M estimated vs $77M funding; company was days from closing). Weak spots for the verifier: (1) entry date: The Verge says the $12M came 'last year' (2015), press first reported it 2016-08; (2) the 2017 valuation of $200M is assigned to the Sept 2017 round (see round notes); (3) Series A post-money is an estimate. HQ Mountain View per TechCrunch 2019 ('Mountain View headquarters'). No numeric business traction facts before Aug 2016 in the articles (pre-launch), so pitch_facts is empty."
   },
@@ -723,8 +723,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
     "research_notes": "Strong performer: Series A $8.5M (est. post $38.6M) to a $435M exit (excluding $117M employee retention); 13x total funding of $33.5M. Total funding = $8.5M + $25M (TechCrunch). Weak spots for the verifier: Series A post-money is an estimate; the exit price uses the 10-K net figure plus cash acquired; close date is inferred from Dec 2018 coverage. At entry (Nov 2016) the company was two founders (Kubernetes co-creators Craig McLuckie and Joe Beda) with no product yet (TechCrunch: 'the company likely won't have any services on the market for the next few months'; 'For now, the Heptio team is just McLuckie and Beda'). No numeric pitch facts."
   },
@@ -794,8 +794,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
     "research_notes": "Moderate success: $74.7M exit vs $21.5M funding (3.5x), so not a failure under the mix rule. Founded 2016 as a spin-out of Bridger Photonics (TechCrunch 2016 and 2019: 'spun out of ... Bridger Photonics'; 'founded in January 2016' comes from a search-result summary of a trade article that I did not open). Series A and Series B post-moneys are estimates (no valuation reported). Total funding $21.5M is TechCrunch/Crunchbase News (3.5 + 18). No numeric pitch facts (pre-revenue lidar developer)."
   },
@@ -936,8 +936,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
     "research_notes": "Strong performer (unicorn: seed at an estimated $6.5M post to $1.725B at Series D). Productboard was founded in Prague in 2014 and is HQ'd in San Francisco (TechCrunch 2019-02-04: 'San Francisco and Prague-based'); the seed was reported with Index Ventures and Credo Ventures. Weak spots: seed, Series A, A-1 and Series C post-moneys are estimates; Series B ($350M) and Series D ($1.725B) are 'valuation' figures taken as post-money. Sum of listed rounds is $261.3M versus the $262M total funding reported by tech.eu (the gap is likely the small earlier funding noted in the seed round)."
   }
