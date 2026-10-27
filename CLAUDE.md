@@ -1,0 +1,317 @@
+# CLAUDE.md — Power Law (VC Fund Simulation Game)
+
+## 0. Read This First
+
+You are helping Tianyun build **Power Law**, a VC fund simulation game. This is her final project for a course on managing agentic AI. Tianyun is the manager: she sets the rules and makes the decisions. You do the research, writing, and coding.
+
+**At the start of every session:**
+1. Read this file and `PROGRESS.md`. If `PROGRESS.md` does not exist, create it as a checklist based on the milestones in section 8.
+2. Pick one task from `PROGRESS.md`, or do the task Tianyun gives you.
+3. Finish it, run `scripts/validate.js` or the tests, update `PROGRESS.md` and `logs/worklog.md`, and commit.
+
+**Communication:**
+- Keep updates short and in plain language.
+
+**Stop and ask Tianyun before you:**
+- Change `docs/rules.md` or anything in section 11
+- Research more than the first batch of 20 companies (she reviews it first)
+- Write more than the first 10 pitch cards (she approves the style first)
+- Use a data source that is not listed in section 3
+- Act on any rule here that is unclear
+
+## 1. Overview
+
+**What it is:** A browser game where the player runs a $100M venture fund. From 2012 to 2016, the player sees anonymous pitch cards from real US startups and decides whether to invest and how much. From 2017 to 2020, they decide on follow-on investments. Then the game jumps to 2026 and reveals each company's real outcome. The player sees their fund's returns, how they compare to real VC funds from the same vintage, how they rank against 1,000 random funds, and which real investors backed each company.
+
+**Goals:**
+1. Playable and fun. A full game should take 15–20 minutes.
+2. Accurate. Every number has a source, and every estimate is labeled.
+3. Shows real VC mechanics: ownership, dilution, follow-ons, reserves, lock-ups, power law, and TVPI/DPI/IRR.
+4. Free to host on GitHub Pages, so there is a link for Tianyun's resume.
+
+**Done means:** 300 verified companies (minimum 100), every game mechanic working, fund math confirmed by an independent spreadsheet check, and at least 2 players have playtested it.
+
+## 2. Game Rules
+
+**Fund setup**
+- Fund size: $100M.
+- The game shows gross returns, plus a simple net TVPI for the benchmark comparison.
+- New investments happen only from 2012 to 2016 (the investment period).
+- Follow-on decisions happen from 2017 to 2020.
+- All companies are valued as of 2026.
+
+**Each turn (one year)**
+- Show 10 random companies whose entry round happened that year. Each year has a pool of about 60 companies, so every game is different.
+- Check sizes are $1M, $2M, $3M, or $5M. A check can't be more than 50% of the round or more than the cash left.
+- Entry price is the real round's post-money valuation, so ownership = check ÷ post-money.
+- At the start of each year, show follow-on offers for any portfolio company raising a new round that year. The options are full pro rata, half pro rata, or skip.
+
+**Ownership math (one formula for every round)**
+```
+new_ownership = old_ownership × (1 − round_amount / post_money) + amount_invested / post_money
+pro_rata_amount = old_ownership × round_amount   // investing this keeps ownership the same
+```
+Rounds after 2020, including the IPO raise, are applied automatically with amount_invested = 0.
+
+**Outcomes (revealed in 2026)**
+- **IPO:** The fund can't sell until the 6-month lock-up ends. Proceeds = final ownership × market cap on the lock-up end date (closing price × shares outstanding). Cash comes back in the year the lock-up ends. If that price can't be found, use the IPO price and flag it as an estimate.
+- **Acquired:** proceeds = final ownership × acquisition price. Cash comes back in that year.
+- **Shut down:** proceeds = 0.
+- **Still private:** value = final ownership × last post-money × haircut (see section 3). This counts as unrealized value in 2026.
+- No liquidation preferences in v1. They are a stretch feature.
+
+**Scoring**
+- TVPI = (realized + unrealized) ÷ invested
+- DPI = realized ÷ invested
+- IRR from yearly cash flows, 2012–2026
+- Power-law stats: the share of total value that came from the best deal, and the number of deals that returned the whole fund
+- **Historical benchmark:** compare the player's fund to real US VC funds of vintage 2012, and show which quartile the player lands in: top quartile, above median, below median, or bottom quartile.
+  - The benchmark cutoffs come from public reports, such as Cambridge Associates, Carta, or free PitchBook summaries, with a source for each number. Never use numbers from memory.
+  - Real fund benchmarks are net of fees and carry, so the quartile is based on a simple net TVPI:
+  ```
+  paid_in  = invested + 20M                       // 2% fee × $100M × 10 years
+  carry    = 0.2 × max(0, total_value − paid_in)
+  net_TVPI = (total_value − carry) / paid_in
+  ```
+  - Example end screen: *"Your fund: 3.1x net TVPI → Top quartile vs. 2012 US VC funds (top-quartile cutoff: X.Xx)"*
+- **Random benchmark:** the player's percentile rank against 1,000 simulated random funds with the same budget. The historical benchmark answers "Would you be a good VC?" This one answers "Did you beat luck?"
+- **Hindsight fund:** the best possible result, shown for comparison.
+
+## 3. Data Plan
+
+**Universe:** US startups whose first institutional round (seed or Series A) happened from 2012 to 2016. The target is 300 companies, about 60 per year.
+
+**Mix rule:** Each year's pool should look like a real early-stage cohort. At least half the companies must have shut down or exited for less than their total funding. Research failures as carefully as successes. Otherwise the game is too easy and the data has survivorship bias. The only outcome types are IPO, acquired, shut down, and still private.
+
+**Where to find candidates:**
+- **Successes:** unicorn lists, IPO lists, large acquisitions
+- **Acquisitions:** acquisition news; YC companies marked "Acquired"
+- **Failures:** YC directory companies marked "Inactive" (batches 2012–2016), startup post-mortem collections, shutdown news
+
+**Where to find the numbers:** Wikipedia, company press releases, tech news, SEC S-1 filings (these list pre-IPO round history), SEC Form D filings, acquisition announcements, and historical stock prices for lock-up end dates. Do not use paid databases (PitchBook, Crunchbase Pro). Free Crunchbase pages can only be a secondary source.
+
+**Estimation rules (use only when the real number isn't public; always flag as estimates):**
+- **Unknown post-money:** post-money = round amount ÷ standard dilution. Seed 20%, Series A 22%, Series B 18%, Series C and later 15%.
+- **Undisclosed acquisition price:** use the reported range if there is one. Otherwise use 1.0× total capital raised.
+- **Missing round between entry and exit:** apply standard dilution for that stage.
+- **Still-private companies:** use the last post-money valuation. If the last round was before 2022, apply a 50% haircut.
+- **Lock-up price not found:** use the IPO price.
+
+**Company record (JSON):**
+```json
+{
+  "id": "c0142",
+  "real_name": "…",
+  "founded": 2011,
+  "hq": "San Francisco, CA",
+  "sector": "Consumer / Marketplace",
+  "entry_round_index": 0,
+  "rounds": [
+    {"date": "2013-05", "type": "Series A", "amount": 8000000,
+     "post_money": 40000000, "post_money_estimated": false,
+     "leads": ["…"], "sources": ["https://…"]}
+  ],
+  "outcome": {"type": "acquired", "year": 2019, "value": 250000000,
+              "estimated": false, "sources": ["https://…"]},
+  "real_investors": ["…"],
+  "pitch_card": { … },
+  "verification": {"status": "verified", "notes": ""}
+}
+```
+
+**IPO outcome record:**
+```json
+"outcome": {"type": "ipo", "ipo_date": "2019-11", "lockup_end": "2020-05",
+            "value": 5200000000, "value_basis": "lockup_close",
+            "estimated": false, "sources": ["https://…"]}
+```
+`value_basis` is either `lockup_close` or `ipo_price` (the fallback).
+
+**Verification status** is one of: unverified, verified, mismatch, unsupported. Only records that are verified, or verified with labeled estimates, go into the game.
+
+**Benchmark record (`data/benchmarks.json`):**
+```json
+{"vintage": 2012, "metric": "net_TVPI",
+ "bottom_quartile_cutoff": null, "median": null, "top_quartile_cutoff": null,
+ "as_of": "…", "source": "https://…"}
+```
+
+## 4. Pitch Cards
+
+**Template (80–120 words):**
+```json
+"pitch_card": {
+  "codename": "Project Falcon",
+  "year": 2013, "stage": "Series A", "region": "SF Bay Area", "sector": "…",
+  "problem": "…", "product": "…", "business_model": "…",
+  "traction": "…",        // only facts from before the round date
+  "team": "…",            // generic, e.g. "two former Google engineers"
+  "terms": "Raising $8M at a $40M post-money valuation",
+  "risk": "…"
+}
+```
+
+**No-hindsight rules:**
+- No company, product, or founder names
+- No facts from after the round date
+- No famous slogans or other unique identifying details
+- Failed companies get the same template and the same tone as successes. A card should not make a failure look obviously weak.
+
+**Leak test:** A separate session reads each card and tries to guess the company. If it guesses correctly with high confidence, rewrite the card with more generic details.
+
+## 5. Technical Setup
+
+- Plain HTML, CSS, and JavaScript, with no build step. Chart.js loads from a CDN.
+- Game logic goes in `engine.js` as pure functions with no screen code, so it can be tested in Node.
+- Game data is exported to `data.js` (`window.COMPANIES = …`, `window.BENCHMARKS = …`). This lets `index.html` open directly from the computer without a server.
+- Use a seeded random number generator, so a seed can replay the exact same game.
+- Host on GitHub Pages.
+
+**Folder structure:**
+```
+power-law/
+  CLAUDE.md             # this file: always loaded
+  PROGRESS.md           # task list and status, updated every session
+  docs/rules.md         # game rules (Tianyun owns this file)
+  data/candidates.csv   # long list of companies
+  data/raw/batch-NN.json
+  data/companies.json   # master dataset
+  data/benchmarks.json  # historical VC fund benchmarks
+  scripts/validate.js   # checks schema, sources, number logic
+  scripts/merge.js
+  scripts/export.js     # builds game/data.js from verified records only
+  game/index.html  engine.js  ui.js  style.css  data.js
+  tests/engine.test.js
+  checks/math-check.xlsx  # independent spreadsheet recalculation of one game
+  logs/worklog.md  logs/spotcheck.csv  logs/errors.md
+```
+
+## 6. Engine Pseudocode
+
+```
+newGame(companies, config, seed):
+  state = {year: 2012, cash: 100M, holdings: [], cashflows: {}, rng: seeded(seed)}
+  pools = group companies by entry-round year
+
+startTurn(state):
+  offers = follow-on offers: for each holding, each round dated this year
+           → pro_rata = h.own × round.amount
+  deals  = state.year ≤ 2016 ? sample(pools[state.year], 10, rng) : []
+  return {offers, deals}
+
+invest(state, company, check):
+  require check ≤ state.cash and check ≤ 0.5 × entry.amount
+  holdings.add({id, own: check / entry.post_money, invested: check})
+  cash −= check; cashflows[year] −= check
+
+applyRound(h, round, amountIn):
+  h.own = h.own × (1 − round.amount / round.post_money) + amountIn / round.post_money
+  h.invested += amountIn; cash −= amountIn; cashflows[round.year] −= amountIn
+
+endTurn(state):
+  any offer the player skipped → applyRound(h, r, 0)
+  year += 1
+  if year > 2020: fastForward(state)
+
+fastForward(state):
+  for each holding h:
+    apply all rounds after 2020 with amountIn = 0
+    ipo      → cashflows[year(outcome.lockup_end)] += h.own × outcome.value
+    acquired → cashflows[outcome.year] += h.own × outcome.value
+    shutdown → 0
+    private  → cashflows[2026] += h.own × last_post_money × haircut
+
+metrics(state):
+  TVPI, DPI, IRR (bisection: find r where Σ cf[y] / (1+r)^(y−2012) = 0),
+  netTVPI (formula in section 2),
+  quartile = lookup netTVPI in benchmarks[2012],
+  top-deal share, number of deals returning the fund
+
+randomBenchmark(n = 1000):
+  play n games with random picks and check sizes on the same seed
+  → player's percentile by TVPI
+```
+
+**Tests:**
+- Pro rata keeps ownership the same
+- Skipping a round dilutes correctly
+- IRR on a known cash flow example
+- IPO cash lands in the lock-up end year, not the IPO year
+- Net TVPI formula on a known example
+- Cash can never go negative
+- Estimate flags carry through to the results
+
+## 7. Agent Workflow
+
+**Research loop:**
+```
+for each batch of 20 candidates:
+  research rounds + outcome → data/raw/batch-NN.json (every number with a URL)
+  run validate.js → fix errors
+  NEW session: verify each number against its source → set status
+  merge verified records into companies.json
+  report counts by year and outcome type, and check the mix rule
+```
+
+**Rules for you:**
+- Never invent a number or a URL. If a number can't be found, write null and add a note.
+- Every estimate uses the rules in section 3 and is flagged.
+- Don't use paywalled sources, and don't hit websites too fast.
+- Keep real names out of pitch card fields. `validate.js` checks for this.
+- A task is not done until validation or tests pass.
+- If something is unclear, ask instead of guessing.
+- Log every error with its type: invented number, bad source, wrong date, wrong outcome, hindsight leak, or code bug.
+- **Math check:** A separate session builds a spreadsheet from `docs/rules.md` (not from `engine.js`), recalculates one complete game, and compares TVPI, DPI, IRR, and net TVPI with the game's results. Any difference is logged as a code bug.
+
+**Tianyun's checkpoints (she does these herself; don't do them for her):**
+1. Approves `docs/rules.md` before any code is written.
+2. Fully reviews the first batch of 20 before scaling up.
+3. Spot-checks 10–15% of records each week and logs the results in `logs/spotcheck.csv`.
+4. Approves the card style after the first 10 cards.
+5. Checks the benchmark numbers against their sources.
+6. Playtests every milestone.
+7. Researches 5 companies by hand in week 1 and times herself. This is the baseline for showing the project is impossible without AI, so don't help with it.
+
+## 8. Milestones
+
+Track status in `PROGRESS.md`.
+
+| Week | Work | Deliverable |
+|---|---|---|
+| 1 | Draft `docs/rules.md` from section 2 for Tianyun to approve. Set up the repo and data schema. Run a pilot batch of 20. | Approved rules; pilot data |
+| 2–4 | Research up to 300 companies; verification runs alongside. Collect benchmark data. | 100 verified by week 3 |
+| 3–4 | Engine with tests, plus the simplest playable version (100 companies, invest and reveal) | Working game |
+| 4–5 | Pitch cards and leak tests | All cards approved |
+| 5–7 | Follow-ons, lock-ups, IRR/DPI/net TVPI, benchmark quartile, power-law chart, random-fund benchmark, reveal screen | v1 complete |
+| 8–9 | Playtests (at least 2 players), fixes, spreadsheet math check, deploy | Live link |
+| 10 | Tianyun prepares the presentation from the logs | Slides |
+
+**Stretch features:** liquidation preferences, a shared leaderboard, a China mode.
+
+## 9. Logging
+
+After every task, add an entry to `logs/worklog.md`:
+- Date and task
+- What you did
+- What went wrong
+- How it was fixed
+- Tianyun's time (leave blank; Tianyun fills this in)
+
+Log every error in `logs/errors.md` with its type (see section 7).
+Do not edit `logs/spotcheck.csv`. Tianyun fills it in.
+
+## 10. Known Risks
+
+- Valuations and lock-up prices are often missing. Use the estimation rules in section 3 and flag them.
+- Sources may not support the number. Never skip the verification step.
+- Failures are easy to under-sample. Check the mix rule after every batch.
+- Pitch cards may reveal the company. Run the leak test on every card.
+- If time runs short, finish the 100-company version before adding features.
+
+## 11. Fixed Decisions
+
+Do not change these without Tianyun's approval:
+- Still-private companies: last post-money valuation, with a 50% haircut if the last round was before 2022
+- Undisclosed acquisition price: 1.0× total funding
+- No liquidation preferences in v1
+- Company count: target 300, minimum 100
