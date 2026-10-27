@@ -18,6 +18,28 @@
 - **Vessel:** the round labels aren't public (Series A/B assumed for the estimate rule), and the founding year is uncertain.
 - **Auth0:** the Series E and F valuations are single reported figures, treated as post-money.
 
+## Part B (2016, mostly winners): 5 records, validated with 0 errors
+
+| id | Company | Entry round | Outcome | Failure |
+|---|---|---|---|---|
+| c0085 | Penny (SF) | 2016-05 seed $1.2M | acquired 2018-03 by Credit Karma, undisclosed → 0.5× = $600K | yes |
+| c0086 | Drive.ai (Mountain View) | 2016-08 Series A $12M | acquired 2019-06 by Apple, undisclosed → 0.5× $77M = $38.5M | yes |
+| c0087 | Heptio (Seattle) | 2016-11 Series A $8.5M | acquired 2018-12 by VMware, $435M (VMware 10-K: $420M net + $15M cash; $117M retention excluded) | no |
+| c0088 | Blackmore Sensors (Bozeman, MT) | 2016-12 Series A $3.5M | acquired 2019-08 by Aurora, $74.7M (Aurora S-4) vs. $21.5M raised | no |
+| c0089 | Productboard (SF) | 2016-10 seed $1.3M | private; Series D Feb 2022 at $1.725B (no haircut) | no |
+
+**Weak spots for the verifier:**
+- **Drive.ai:**
+  - Its entry date: the press first reported it in Aug 2016, but The Verge later said "last year". No Form D was found.
+  - A valuation ordering problem: a "$200M valued in 2017" figure was put on the Sept 2017 round, which makes the June 2017 Series B estimate ($278M) higher than the later round.
+- **Productboard:** the Series B ($350M, unnamed sources) and Series D are taken as post-money; the other rounds are estimates.
+- **Penny:** total funding $1.2M (trackers say $1.32M, but no allowed source).
+- **Estimates:** Penny, Heptio, and Blackmore post-moneys.
+
+**Questions for Tianyun (candidates, not records):**
+- **Cerebras:** IPO'd 2026-05-14, lock-up not yet ended. Include later as a `latest_close` outcome? Its early rounds are ambiguous.
+- **Sixa:** went silent in 2020 amid fraud allegations. Does that count as a shutdown?
+
 **Reassigned or skipped:**
 - **CoreOS:** its first outside round was a 2013-10 seed, so it's a **2013** entry. Red Hat bought it for $250M; check Red Hat's SEC filing.
 - **Coin:** undated seed, probably 2013 (YC W13).
