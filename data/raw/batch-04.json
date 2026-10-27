@@ -289,5 +289,665 @@
       "notes": ""
     },
     "research_notes": "Founded 2015: taken from a search-result snippet (GeekWire says Atlas came out of stealth in Nov 2015 as the first spin-out of Ivy Softworks); that page was not opened, so a verifier should confirm. CB Insights (not opened) reportedly attributes the round to Maveron and calls it a Series A; TechCrunch and Global Venturing do not name Maveron. Earlier funding was the founder's own money (TechCrunch: CEO's 'open-ended funding' gave him carte blanche), no outside round found. Investor list is uncertain across sources; only the three named by TechCrunch and Global Venturing are listed."
+  },
+  {
+    "id": "c0070",
+    "real_name": "Skully",
+    "founded": 2013,
+    "hq": "San Francisco, CA",
+    "sector": "Consumer / Hardware (Wearables)",
+    "entry_round_index": 0,
+    "total_funding": 12530000,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1574404/000157440415000001/primary_doc.xml",
+      "https://techcrunch.com/2015/02/27/smart-motorcycle-helmet-maker-skully-lands-11-million-in-series-a-to-start-manufacturing-the-ar-1/"
+    ],
+    "rounds": [
+      {
+        "date": "2013-05",
+        "type": "Seed",
+        "amount": 1530000,
+        "post_money": 7650000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1574404/000157440415000001/primary_doc.xml",
+          "https://techcrunch.com/2015/01/14/smart-helmet-maker-skully-has-raised-another-1-5-million/"
+        ],
+        "notes": "SEC EXCEPTION (rules v1.8): Form D (filed 2015-01-14, issuer Skully Helmets, Inc., CIK 1574404) shows date of first sale 2013-05-24, total offering and amount sold $1,530,000, 27 investors, convertible securities (clarification: 'Convertible Securities, the capital stock issuable upon conversion...'). First press report is TechCrunch 2015-01-14, which says Skully 'raised another $1.5 million' per an SEC filing, 'took the form of convertible securities', investors not disclosed. Press date is more than 6 months after first sale, so the Form D date (2013-05) is used. The TechCrunch '$1.5M' is the same Form D (it is the 2013 note, not a new 2015 round). A Skully spokesperson told TechCrunch the company had raised total raised was $5.8M 'in both pre-orders and angel investment' (Indiegogo pre-orders are not equity and are excluded). No valuation cap reported: post_money = 1.53M / 0.20 = 7.65M (seed estimate rule; no earlier priced round). Instrument recorded as convertible_note per 'convertible securities'; exact security type (note vs SAFE) not stated. Form D lists no lead. A $250K-$500K check fits under the 50% limit.",
+        "instrument": "convertible_note"
+      },
+      {
+        "date": "2015-02",
+        "type": "Series A",
+        "amount": 11000000,
+        "post_money": 50000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Walden Riverwood Ventures",
+          "Intel Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/02/27/smart-motorcycle-helmet-maker-skully-lands-11-million-in-series-a-to-start-manufacturing-the-ar-1/",
+          "https://www.sec.gov/Archives/edgar/data/1574404/000157440415000004/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (2015-02-27): '$11 million Series A' led by Walden Riverwood Ventures and Intel Capital, with Formation 8, Techstars and Western Technology Investments. No valuation disclosed. post_money = max(11M / 0.22 = 50.0M, 7.65M + 11M = 18.65M) = 50.0M (Series A estimate rule). Conflict: the related Form D (filed 2015-03-04, first sale 2015-02-18) shows $9,000,000 offered and sold (9 investors, equity), vs $11M announced. Press amount used; the $2M gap may be a later tranche."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2016,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/2016/08/06/skully-officially-admits-its-over/",
+        "https://techcrunch.com/2016/07/26/once-promising-ar-motorcycle-helmet-startup-skully-has-crashed-and-burned/"
+      ],
+      "notes": "TechCrunch (2016-07-26): Skully ceased operations, website taken down, ~50 employees laid off, vendors unpaid. TechCrunch (2016-08-06): Skully told customers it was 'filing for Chapter 7 bankruptcy' after a bridge round (~$6M) failed; board had earlier forced out founders Marcus and Mitch Weller (TechCrunch 2016-07-12). Chapter 7 means assets liquidated by a trustee, so $0 to equity. A different company later revived the Skully brand (TechCrunch 2018-10-17); that is unrelated to this entity's investors."
+    },
+    "real_investors": [
+      "Intel Capital",
+      "Riverwood Venture Partners (Walden Riverwood Ventures)",
+      "Formation 8",
+      "Techstars",
+      "Western Technology Investments"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "Failure (shutdown 2016, Chapter 7). Entry round uses the SEC-date exception: Form D first sale 2013-05-24 vs first press 2015-01-14 (about 20 months later). Round is a $1.53M convertible security, no cap known, estimated post-money $7.65M. total_funding = $1.53M note + $11M Series A (announced) = $12.53M equity; excludes the Indiegogo campaign (about $2.4-2.5M, pre-orders) and unreported pre-order cash. The Series A Form D shows only $9M sold, so total equity may be $10.53M; this does not change the outcome (shutdown). TechCrunch Aug 2014 articles describe the Indiegogo product launch (no round). No pitch_facts: the company was formed in 2013 and no business numbers pre-date the May 2013 note. Forge Global returned 403 (not checked). Verifier: confirm Form D first sale date and amount; confirm no earlier press report of the note before Nov 2013."
+  },
+  {
+    "id": "c0071",
+    "real_name": "Pebble Technology Corp. (Pebble Industries, Inc.)",
+    "founded": 2012,
+    "hq": "Palo Alto, CA",
+    "sector": "Consumer / Hardware (Wearables)",
+    "entry_round_index": 0,
+    "total_funding": 41375000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2013/05/16/pebble-nabs-15m-in-funding-outs-pebblekit-sdk-and-pebble-sports-api-to-spur-smartwatch-app-development",
+      "https://techcrunch.com/2016/03/23/smartwatch-firm-pebble-lays-off-25-of-its-staff/",
+      "https://betakit.com/pebble-lays-off-25-percent-of-its-staff-after-raising-26-million-over-last-eight-months/"
+    ],
+    "rounds": [
+      {
+        "date": "2013-05",
+        "type": "Series A",
+        "amount": 15000000,
+        "post_money": 68181818,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Charles River Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2013/05/16/pebble-nabs-15m-in-funding-outs-pebblekit-sdk-and-pebble-sports-api-to-spur-smartwatch-app-development"
+        ],
+        "notes": "TechCrunch (2013-05-16): $15M Series A, Charles River Ventures 'funded the majority', several angels also took part; CRV's George Zachary joined the board. No valuation stated. post_money = 15M / 0.22 = 68,181,818 (Series A estimate rule; no earlier priced round). The earlier $375K from four angels (Paul Buchheit, Tim Draper/DFJ and others) was under $500K and unpriced, so it is not the entry round; Kickstarter ($10.27M in 2012) is not equity. Wikipedia mentions earlier venture money under the former name Allerta with no figures. Forge Global returned 403."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2016,
+      "date": "2016-12",
+      "value": 23400000,
+      "estimated": false,
+      "value_basis": "sec_filing",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1447599/000144759917000010/fitbit1231201610k.htm",
+        "https://techcrunch.com/2016/12/07/pebble-confirms-its-shutting-down-devs-and-software-going-to-fitbit/"
+      ],
+      "notes": "Fitbit 10-K for FY2016, Note 12 Acquisitions: 'In December 2016, the Company completed a purchase of certain assets from Pebble Industries, Inc., a privately-held company... for total cash consideration of $23.4 million' (about $3.5M held back until March 2018 for indemnification). This was an asset sale (software, IP, some assets; not hardware, inventory or debt), and Pebble then stopped operations. Press had reported $34-40M (TechCrunch 2016-11-30) before the filing. Wikipedia: Pebble's debt reportedly exceeded the price, so equity holders likely received little or nothing in reality; the game still applies ownership x $23.4M per the rules."
+    },
+    "real_investors": [
+      "Charles River Ventures",
+      "Y Combinator",
+      "Tim Draper (Draper Fisher Jurvetson)",
+      "Paul Buchheit"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2013-05",
+        "metric": "Kickstarter orders",
+        "value": "85,000 Kickstarter orders placed, 70,000 delivered to early supporters; tens of thousands more orders since; Kickstarter raised $10.3M",
+        "quote": "85,000 Kickstarter orders",
+        "sources": [
+          "https://techcrunch.com/2013/05/16/pebble-nabs-15m-in-funding-outs-pebblekit-sdk-and-pebble-sports-api-to-spur-smartwatch-app-development"
+        ]
+      },
+      {
+        "date": "2013-05",
+        "metric": "developer ecosystem",
+        "value": "SDK downloaded over 8,000 times after its April release; over 5,000 unique watchapps built, driving 300,000 installs in the last month",
+        "quote": "over 5,000 unique watchapps",
+        "sources": [
+          "https://techcrunch.com/2013/05/16/pebble-nabs-15m-in-funding-outs-pebblekit-sdk-and-pebble-sports-api-to-spur-smartwatch-app-development"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": "Waiting on Tianyun (decision 10, batch-04 sheet): total funding includes a ~$26M 2015-16 raise that mixed debt and equity in an unreported split. All counted → $41.4M (failure); equity only → $15.4M (the $23.4M sale is a 1.5x success)."
+    },
+    "research_notes": "Failure under the mix rule (asset sale $23.4M < total funding $41.375M). total_funding is a judgment call: $375K angel + $15M Series A + about $26M raised 'over the last eight months' (Jul 2015-Mar 2016) as a mix of debt and venture financing, split unknown (Migicovsky told Tech Insider $26M, TechCrunch wrote $28M; used the lower $26M). If only equity counts, total_funding could be as low as $15.375M and the $23.4M exit would be 1.5x funding (not a failure) - DECISION FOR TIANYUN. The 2015-16 raise is NOT included in rounds: no date, split, lead or valuation was ever reported, and it was largely debt (the Q1 2015 $5M loan/$5M credit line from a bank, TechCrunch 2015-05-20, is also excluded). Therefore the game will not offer or apply any follow-on for it. Kickstarters ($10.27M 2012, $20.34M 2015, $12.8M 2016 per Wikipedia) are pre-orders, excluded. No Form D found on EDGAR for Pebble (efts search returned none). Founded year: 2012 used (Kickstarter launch April 2012; Wikipedia gives no incorporation year, and the predecessor Allerta dates to 2009). HQ Palo Alto at entry; moved to Redwood City in March 2016."
+  },
+  {
+    "id": "c0072",
+    "real_name": "Ouya Inc.",
+    "founded": 2012,
+    "hq": "Santa Monica, CA",
+    "sector": "Consumer / Gaming Hardware",
+    "entry_round_index": 0,
+    "total_funding": 25000000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2013/05/09/ouya-closes-15-million-in-funding-led-by-kleiner-perkins-boasts-12000-game-developer-sign-ups/",
+      "https://globalventuring.com/alibaba-invests-10m-to-play-with-ouya"
+    ],
+    "rounds": [
+      {
+        "date": "2013-05",
+        "type": "Series A",
+        "amount": 15000000,
+        "post_money": 68181818,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Kleiner Perkins Caufield & Byers"
+        ],
+        "sources": [
+          "https://techcrunch.com/2013/05/09/ouya-closes-15-million-in-funding-led-by-kleiner-perkins-boasts-12000-game-developer-sign-ups/"
+        ],
+        "notes": "TechCrunch (2013-05-09): OUYA closes $15M led by Kleiner Perkins, with Mayfield Fund, NVIDIA, Shasta Ventures and Occam Partners; Bing Gordon joins board; round type not named in the article (later press, Global Venturing 2015-01-30, calls it 'a $15m Series A'). No valuation stated. post_money = 15M / 0.22 = 68,181,818 (Series A estimate rule; no earlier priced round, the $8.6M Kickstarter is not equity). Forge Global returned 403."
+      },
+      {
+        "date": "2015-01",
+        "type": "Series B",
+        "amount": 10000000,
+        "post_money": 70000000,
+        "post_money_estimated": true,
+        "post_money_basis": "range_midpoint",
+        "leads": [
+          "Alibaba"
+        ],
+        "sources": [
+          "https://globalventuring.com/alibaba-invests-10m-to-play-with-ouya",
+          "https://techcrunch.com/2015/06/10/android-game-console-maker-ouya-in-talks-to-be-acquired-by-razer/"
+        ],
+        "notes": "Global Venturing (2015-01-30): Ouya 'raised $10m in series B funding from' Alibaba. TechCrunch (2015-06-10): sources said the Alibaba deal valued Ouya 'somewhere between $60 million and $80 million'; midpoint $70M used as post-money (not stated whether pre or post). This is roughly flat versus the estimated Series A post-money (68.2M), so it is not flagged as a down round (no source calls it one)."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2015,
+      "date": "2015-06",
+      "value": 12500000,
+      "estimated": true,
+      "value_basis": "funding_0_5x",
+      "sources": [
+        "https://techcrunch.com/2015/07/27/razer-confirms-ouya-acquisition/",
+        "https://techcrunch.com/2015/06/10/android-game-console-maker-ouya-in-talks-to-be-acquired-by-razer/"
+      ],
+      "notes": "Razer acquired Ouya's software assets and acqui-hired the technical and developer-relations teams (not the hardware); Razer says it closed June 12, 2015 (TechCrunch 2015-07-27). Price never disclosed ('couldn't learn the terms'); Razer CEO called it 'an all-cash deal' and said Ouya's VC investors 'cashed out' (no amounts). Undisclosed price: 0.5 x total_funding ($25M equity) = $12.5M per rules v1.8. Fortune (2015-04-28) had reported Ouya needed to find a buyer quickly after failing to renegotiate its debt."
+    },
+    "real_investors": [
+      "Kleiner Perkins Caufield & Byers",
+      "Mayfield Fund",
+      "NVIDIA",
+      "Shasta Ventures",
+      "Occam Capital",
+      "Alibaba",
+      "Jay Adelson"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2013-05",
+        "metric": "developer sign-ups",
+        "value": "Over 12,000 developers signed up (up from 8,000 in March 2013); retail launch with GameStop, Best Buy and Amazon planned",
+        "quote": "over 12,000 developers sign up",
+        "sources": [
+          "https://techcrunch.com/2013/05/09/ouya-closes-15-million-in-funding-led-by-kleiner-perkins-boasts-12000-game-developer-sign-ups/"
+        ]
+      },
+      {
+        "date": "2013-05",
+        "metric": "Kickstarter raised",
+        "value": "$8.6 million raised on Kickstarter against a goal of about $950K-$1M",
+        "quote": "$8.6 million",
+        "sources": [
+          "https://techcrunch.com/2013/05/09/ouya-closes-15-million-in-funding-led-by-kleiner-perkins-boasts-12000-game-developer-sign-ups/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "Failure (acqui-hire/software sale 2015, undisclosed price, 0.5x funding = $12.5M < $25M). total_funding = $15M + $10M equity; TechCrunch 2015-07-27 quotes $33.6M from Crunchbase, which includes the $8.6M Kickstarter (not equity) - excluded. Venture debt from TriplePoint (Fortune, cited by TechCrunch 2015-06-10) excluded; amount unknown. Total raised at the time of the Series A article: TechCrunch said $23.5M including Kickstarter ($8.6M + $15M = $23.6M, matches). HQ Santa Monica per Wikipedia (company then Boxer8, Inc., renamed Ouya Inc. Aug 2012). Founded 2012 (announced July 2012). No Form D found on EDGAR for Ouya/Boxer8 via full-text search."
+  },
+  {
+    "id": "c0073",
+    "real_name": "DoorDash, Inc.",
+    "founded": 2013,
+    "hq": "San Francisco, CA",
+    "sector": "Consumer / Logistics (Delivery)",
+    "entry_round_index": 0,
+    "total_funding": 2485000000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2020/11/13/the-vc-and-founder-winners-of-doordashs-ipo/"
+    ],
+    "rounds": [
+      {
+        "date": "2013-09",
+        "type": "Seed",
+        "amount": 2400000,
+        "post_money": 12000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Khosla Ventures",
+          "Charles River Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2013/09/30/door-dash-raises-2-4m/"
+        ],
+        "notes": "TechCrunch (2013-09-30): $2.4M led by Keith Rabois (Khosla Ventures) and Saar Gur (CRV), with SV Angel's David Lee, Paul Buchheit, Andy Rachleff, Russell Siegelman and Pejman Mar Ventures; 'Terms of the deal were not disclosed'. post_money = 2.4M / 0.20 = 12.0M (seed estimate rule; YC's standard deal is not an entry round). Forge Global returned 403. Company was then PaloAltoDelivery.com / DoorDash, based in Palo Alto."
+      },
+      {
+        "date": "2014-05",
+        "type": "Series A",
+        "amount": 17300000,
+        "post_money": 78636364,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Sequoia Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/05/22/doordash-17-3m-sequoia/"
+        ],
+        "notes": "TechCrunch (2014-05-22): $17.3M Series A led by Sequoia; Khosla, CRV, Pejman Mar Ventures and Ted Zagat also in. Valuation not disclosed. post_money = max(17.3M/0.22 = 78.64M, 12M + 17.3M = 29.3M) = 78,636,364 (estimate rule)."
+      },
+      {
+        "date": "2015-03",
+        "type": "Series B",
+        "amount": 40000000,
+        "post_money": 600000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Kleiner Perkins Caufield & Byers"
+        ],
+        "sources": [
+          "https://fortune.com/2015/03/17/exclusive-doordash-raises-new-vc-from-kleiner-perkins",
+          "https://www.pymnts.com/news/2015/on-demand-delivery-firm-doordash-grabs-40m/"
+        ],
+        "notes": "Fortune (2015-03-17): 'around $35 million' in new VC at a valuation of 'nearly $600 million' (pre/post not stated); PYMNTS (2015-03-27): $40M led by Kleiner with Sequoia, Khosla, CRV. $40M used; $600M treated as post-money (ambiguous). Later press (YourStory 2018) dated the round May 2015; first press date March 2015 used."
+      },
+      {
+        "date": "2016-03",
+        "type": "Series C",
+        "amount": 127000000,
+        "post_money": 700000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Sequoia Capital"
+        ],
+        "sources": [
+          "https://www.pymnts.com/news/investment-tracker/2016/doordash-raises-127m-to-invest-in-delivery-tech/"
+        ],
+        "notes": "PYMNTS (2016-03-24): $127M Series C led by Sequoia, with Kleiner and Khosla; citing WSJ, Sequoia first proposed a $1B valuation and it was cut to $700M (pre/post not stated; TechCrunch 2018 says the prior valuation was 'more than $700 million'). $700M used as post-money (ambiguous)."
+      },
+      {
+        "date": "2018-03",
+        "type": "Series D",
+        "amount": 535000000,
+        "post_money": 1400000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "SoftBank Group"
+        ],
+        "sources": [
+          "https://techcrunch.com/2018/03/01/doordash-series-d/"
+        ],
+        "notes": "TechCrunch (2018-03-01): $535M Series D led by SoftBank, with Sequoia, GIC and Wellcome Trust; $1.4B post-money 'per a source close to DoorDash'. S-1 shows $475.0M of cash plus $30.2M of notes converted into Series D (Mar-May 2018)."
+      },
+      {
+        "date": "2018-08",
+        "type": "Series E",
+        "amount": 250000000,
+        "post_money": 4000000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Coatue Management",
+          "DST Global"
+        ],
+        "sources": [
+          "https://techcrunch.com/2018/08/16/doordash-4-billion/"
+        ],
+        "notes": "TechCrunch (2018-08-16): $250M led by Coatue and DST Global, valuation grew 'from $1.4 billion to $4 billion' (pre/post not stated; treated as post-money)."
+      },
+      {
+        "date": "2019-02",
+        "type": "Series F",
+        "amount": 400000000,
+        "post_money": 7100000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Temasek",
+          "Dragoneer Investment Group"
+        ],
+        "sources": [
+          "https://techcrunch.com/2019/02/21/doordash-series-f/"
+        ],
+        "notes": "TechCrunch (2019-02-21): $400M Series F led by Temasek and Dragoneer at a '$7.1 billion valuation' (pre/post not stated; treated as post-money). S-1: $408.7M sold Feb-May 2019."
+      },
+      {
+        "date": "2019-05",
+        "type": "Series G",
+        "amount": 600000000,
+        "post_money": 12600000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2019/05/23/doordash-now-valued-at-12-6b-shoots-for-the-moon"
+        ],
+        "notes": "TechCrunch (2019-05-23): $600M Series G at $12.6B valuation (pre/post not stated; treated as post-money); new investors Darsana and Sands Capital; Coatue, Dragoneer, DST, Sequoia, SoftBank Vision Fund, Temasek in. S-1: $703.0M sold May-Nov 2019."
+      },
+      {
+        "date": "2020-06",
+        "type": "Series H",
+        "amount": 400000000,
+        "post_money": 16000000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Durable Capital Partners",
+          "Fidelity"
+        ],
+        "sources": [
+          "https://techcrunch.com/2020/06/18/after-ipo-delays-doordash-confirms-400m-raise/"
+        ],
+        "notes": "TechCrunch (2020-06-18): DoorDash confirmed about $400M Series H led by Durable Capital Partners and Fidelity; Axios reported a $16B post-money valuation. S-1: $382.0M sold in June 2020 at $45.9062 per share."
+      },
+      {
+        "date": "2020-12",
+        "type": "IPO",
+        "amount": 3366000000,
+        "post_money": 32400965142,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1792789/000119312520313884/d752207d424b4.htm"
+        ],
+        "notes": "424B4: company sold 33,000,000 Class A shares at $102.00 (amount = gross, 33,000,000 x $102 = $3.366B; net proceeds about $3.27B). post_money = 317,656,521 shares outstanding after the offering (286,343,071 Class A + 31,313,450 Class B) x $102 = $32,400,965,142."
+      }
+    ],
+    "outcome": {
+      "type": "ipo",
+      "ipo_date": "2020-12-09",
+      "lockup_end": "2021-05-18",
+      "lockup_basis": "filing",
+      "value_basis": "lockup_close",
+      "price_used": 138.56,
+      "price_date": "2021-05-18",
+      "shares_outstanding": 325837854,
+      "value": 45148093050,
+      "estimated": false,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1792789/000119312520313884/d752207d424b4.htm",
+        "https://www.sec.gov/Archives/edgar/data/1792789/000162828021010151/dash-20210513.htm",
+        "https://www.sec.gov/Archives/edgar/data/1792789/000162828021010313/dash-20210331.htm",
+        "https://query1.finance.yahoo.com/v8/finance/chart/DASH?period1=1620777600&period2=1621641600&interval=1d&events=split"
+      ],
+      "notes": "424B4 lock-up: up to 180 days after the prospectus (dated Dec 8, 2020); two release dates. Early release (40% of each holder's shares, 20% for directors/management) was triggered and took effect at the open on March 9, 2021 (Q1 2021 10-Q). All remaining shares were released at the final date, which the 8-K of 2021-05-13 (Item 8.01) set as 'the opening of trading on May 18, 2021' (after the Q1 earnings release of May 13). Per the brief, the LAST release date is used: lockup_end = 2021-05-18 (160 days after the 2020-12-09 first trading day; the 180-day backstop would have been about June 6). Price: Yahoo close on 2021-05-18 = $138.56 (unadjusted; no splits). Shares: 294,582,450 Class A + 31,255,404 Class B = 325,837,854 as of April 30, 2021 (Q1 2021 10-Q cover); no Class C. value = 138.56 x 325,837,854 = $45,148,093,050. DoorDash IPO priced at $102 on 2020-12-09 (first trade at about $189.51 close)."
+    },
+    "real_investors": [
+      "Khosla Ventures",
+      "Charles River Ventures",
+      "SV Angel",
+      "Sequoia Capital",
+      "Kleiner Perkins",
+      "SoftBank Vision Fund",
+      "Coatue",
+      "DST Global",
+      "Temasek",
+      "Dragoneer",
+      "Durable Capital",
+      "Fidelity",
+      "GIC",
+      "Y Combinator"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2013-09",
+        "metric": "restaurants and coverage",
+        "value": "About 70 restaurants partnered; delivering in Palo Alto and Mountain View and nearby towns; $6 delivery fee; part of Y Combinator's Summer 2013 batch; co-founder said order volume and revenue growing faster week over week than competitors (no figures given)",
+        "quote": "logistics company",
+        "sources": [
+          "https://techcrunch.com/2013/09/30/door-dash-raises-2-4m/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "Strong performer (IPO, $45.1B at lock-up end). total_funding $2.485B from TechCrunch 2020-11-13 ('raised a combined $2.485 billion in capital across a seed round and eight rounds Series A-H', from the S-1). Sum of listed round amounts is $2.37B (press amounts differ from S-1 totals). Valuations for Series B-G are press 'valuation' figures where pre/post is not stated; treated as post-money and noted. Series B date: first press March 2015 (Fortune). Forge Global returned 403 for every company, so no Forge cross-check. Lock-up: staged early release in March 2021 is not used (last release rule). Check: the 8-K and 10-Q text quoted in the outcome notes."
+  },
+  {
+    "id": "c0074",
+    "real_name": "Robinhood Markets, Inc.",
+    "founded": 2013,
+    "hq": "Menlo Park, CA",
+    "sector": "Fintech / Brokerage",
+    "entry_round_index": 0,
+    "total_funding": 2122000000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2013/12/18/zero-commission-stock-trading-robinhood/",
+      "https://techcrunch.com/2014/09/23/robinhood-stock-app/",
+      "https://techcrunch.com/2015/05/07/free-stock-trades/",
+      "https://techcrunch.com/2017/04/26/robincorn/",
+      "https://fortune.com/2018/05/10/robinhood-stock-crypto-trading/",
+      "https://techcrunch.com/2019/07/22/robinhood-raises-323m/",
+      "https://techcrunch.com/2020/09/23/how-robinhood-and-chime-raised-2b-in-the-last-year/"
+    ],
+    "rounds": [
+      {
+        "date": "2013-12",
+        "type": "Seed",
+        "amount": 3000000,
+        "post_money": 15000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Index Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2013/12/18/zero-commission-stock-trading-robinhood/"
+        ],
+        "notes": "TechCrunch (2013-12-18): '$3 million seed round led by Index Ventures', with Andreessen Horowitz, Rothenberg Ventures, Tim Draper and Howard Lindzon. Valuation not disclosed. post_money = 3M / 0.20 = 15M (seed estimate rule). Forge Global returned 403. The company was in Palo Alto; the founders (Vlad Tenev and Baiju Bhatt) had earlier run trading-software firms."
+      },
+      {
+        "date": "2014-09",
+        "type": "Series A",
+        "amount": 13000000,
+        "post_money": 59090909,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Index Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/09/23/robinhood-stock-app/"
+        ],
+        "notes": "TechCrunch (2014-09-23): $13M Series A led by Index, with Ribbit Capital, Howard Lindzon, Slow Ventures and others; total funding $16M. Valuation not disclosed. post_money = max(13M/0.22 = 59.09M, 15M + 13M = 28M) = 59,090,909."
+      },
+      {
+        "date": "2015-05",
+        "type": "Series B",
+        "amount": 50000000,
+        "post_money": 277777778,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "NEA"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/05/07/free-stock-trades/"
+        ],
+        "notes": "TechCrunch (2015-05-07): $50M Series B led by NEA, with Index, Social Leverage, Ribbit and Vaizra Investments; total funding $66M. Valuation not stated. post_money = max(50M/0.18 = 277.78M, 59.09M + 50M = 109.09M) = 277,777,778."
+      },
+      {
+        "date": "2017-03",
+        "type": "Series C",
+        "amount": 110000000,
+        "post_money": 1300000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "DST Global"
+        ],
+        "sources": [
+          "https://techcrunch.com/2017/04/26/robincorn/",
+          "https://techcrunch.com/2017/03/31/now-whos-the-rich/"
+        ],
+        "notes": "TechCrunch (2017-03-31 report; 2017-04-26 confirmation): $110M Series C led by DST Global at a $1.3B valuation (pre/post not stated; treated as post-money); NEA, Index, Ribbit, Thrive, Greenoaks in. First press date March 2017."
+      },
+      {
+        "date": "2018-05",
+        "type": "Series D",
+        "amount": 363000000,
+        "post_money": 5600000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "DST Global"
+        ],
+        "sources": [
+          "https://fortune.com/2018/05/10/robinhood-stock-crypto-trading/"
+        ],
+        "notes": "Fortune (2018-05-10): $363M Series D led by DST Global at $5.6B (pre/post not stated; Axios, per search snippet, said post-money; Axios page returned 403 and was not opened). The 424B4 says the Series D was sold in April 2018 (35,774,761 shares)."
+      },
+      {
+        "date": "2019-07",
+        "type": "Series E",
+        "amount": 323000000,
+        "post_money": 7600000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "DST Global"
+        ],
+        "sources": [
+          "https://techcrunch.com/2019/07/22/robinhood-raises-323m/"
+        ],
+        "notes": "TechCrunch (2019-07-22): $323M Series E led by DST at a $7.6B valuation (pre/post not stated; treated as post-money)."
+      },
+      {
+        "date": "2020-05",
+        "type": "Series F",
+        "amount": 600000000,
+        "post_money": 8600000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2020/07/13/robinhood-raises-320m-more-bringing-its-latest-round-to-600m-at-an-8-6b-valuation/",
+          "https://techcrunch.com/2020/05/04/robinhood-raises-280m-pushing-its-valuation-to-8-3b/"
+        ],
+        "notes": "Series F in two closings: $280M announced 2020-05-04 (TechCrunch: valued at $8.3B; $8B pre-money per TechCrunch 2020-09-23) plus $320M more on 2020-07-13, bringing the round to $600M and the post-money valuation to $8.6B. Recorded as one round dated May 2020. Lead not named in the article text opened, so leads are left empty."
+      },
+      {
+        "date": "2020-08",
+        "type": "Series G",
+        "amount": 660000000,
+        "post_money": 11700000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "D1 Partners"
+        ],
+        "sources": [
+          "https://techcrunch.com/2020/08/17/robinhood-raises-200m-more-at-11-2b-valuation-as-its-revenue-scales/",
+          "https://techcrunch.com/2020/09/23/how-robinhood-and-chime-raised-2b-in-the-last-year/"
+        ],
+        "notes": "Series G: $200M announced 2020-08-17 led by D1 Partners at $11.2B, extended by $460M in September 2020, bringing the round to $660M at an $11.7B post-money valuation (TechCrunch 2020-09-23). S-1/424B4 shows $668.3M sold Aug-Sep 2020 at $15.50 per share. Recorded as one round dated Aug 2020."
+      },
+      {
+        "date": "2021-07",
+        "type": "IPO",
+        "amount": 1990250000,
+        "post_money": 32011352950,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1783879/000162828021015076/robinhood424.htm"
+        ],
+        "notes": "424B4: company sold 52,375,000 Class A shares at $38.00 (amount = 52,375,000 x $38 = $1,990,250,000); selling stockholders (founders and CFO) sold another 2,625,000; 5,500,000-share over-allotment option not included. post_money = 842,404,025 shares outstanding after the offering (710,596,801 Class A + 131,807,224 Class B) x $38 = $32,011,352,950. NOT MODELED: about $3.5B of convertible notes (Tranche I $2,532.0M, Tranche II $1,028.0M incl. interest as of March 31, 2021, issued Feb 2021) converted into shares at the IPO, which dilutes holders beyond what the IPO round shows; the notes have no valuation, so they are not listed as a round."
+      }
+    ],
+    "outcome": {
+      "type": "ipo",
+      "ipo_date": "2021-07-29",
+      "lockup_end": "2021-12-02",
+      "lockup_basis": "filing",
+      "value_basis": "lockup_close",
+      "price_used": 24.2,
+      "price_date": "2021-12-02",
+      "shares_outstanding": 859705907,
+      "value": 20804882949,
+      "estimated": false,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1783879/000162828021015076/robinhood424.htm",
+        "https://www.sec.gov/Archives/edgar/data/1783879/000178387921000054/hood-20210930.htm",
+        "https://query1.finance.yahoo.com/v8/finance/chart/HOOD?period1=1638144000&period2=1638921600&interval=1d&events=split"
+      ],
+      "notes": "424B4 lock-up: directors, officers and holders of about 85% of Class A (plus related awards) agreed not to sell 'during the period beginning on the date of this prospectus and ending on the 126th day after the date of this prospectus' (prospectus dated July 28, 2021) = through Dec 1, 2021, so first sale day Dec 2, 2021 (126 days after the 2021-07-29 first trading day; lock-up_end rule: day after the restricted period ends). Partial early releases (15% for general employees at the IPO, a further 15% on day 91, up to 5% of founders/CFO and 10-20% of preferred holders after the first earnings release if the price was at least 33%/50% above $38) are not used (last release rule). The remaining roughly 6% (half of Tranche I note shares) was restricted only until 28 days after the resale S-1. The prospectus excludes the roughly $150M of shares bought in the IPO by a prospective investor under a separate lock-up (IPO-purchased shares don't count). Price: Yahoo close on 2021-12-02 = $24.20 (first trading day on or after lockup_end; no splits). Shares: 729,550,661 Class A + 130,155,246 Class B = 859,705,907 as of October 27, 2021 (Q3 2021 10-Q cover, the nearest cover to Dec 2; the FY2021 10-K cover shows 740,034,469 + 127,955,246 as of Feb 18, 2022). value = 24.20 x 859,705,907 = $20,804,882,949."
+    },
+    "real_investors": [
+      "Index Ventures",
+      "Andreessen Horowitz",
+      "NEA",
+      "Ribbit Capital",
+      "DST Global",
+      "Thrive Capital",
+      "Sequoia Capital",
+      "Kleiner Perkins",
+      "D1 Partners",
+      "Social Leverage",
+      "Rothenberg Ventures"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2013-12",
+        "metric": "waitlist sign-ups",
+        "value": "Over 10,000 sign-ups in 24 hours after the sign-up page leaked to Reddit and reached the top of Hacker News",
+        "quote": "over 10,000 signups in 24 hours",
+        "sources": [
+          "https://techcrunch.com/2013/12/18/zero-commission-stock-trading-robinhood/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": "Waiting on Tianyun (decision 11, batch-04 sheet): ~$3.5B of 2021 convertible notes converted at the IPO but are not modeled as a round, which overstates fund ownership by ~12%. Proposed: add them as a 2021 round priced at the 424B4 conversion terms."
+    },
+    "research_notes": "Strong performer (IPO, about $20.8B at lock-up end, but far below the $32B IPO market cap; the early-seed investor still makes a huge multiple). total_funding $2.122B = sum of the eight priced preferred rounds (3+13+50+110+363+323+600+660, $M); the 2021 convertible notes (about $3.5B) are excluded from total_funding and from rounds. Series F/G are each combined from two closings. Press 'valuation' figures for Series C-G are treated as post-money (TechCrunch states post-money for F ($8.6B) and G ($11.7B)). Series F lead is unconfirmed; D1 Partners led the Series G opening. Forge Global returned 403. HQ: Palo Alto at entry; Menlo Park since 2018 (Wikipedia). Founded April 2013 (Wikipedia). Lock-up: complex staged release; used the final 126-day date."
   }
 ]
