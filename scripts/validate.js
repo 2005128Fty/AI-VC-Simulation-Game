@@ -13,7 +13,7 @@ const ROOT = path.join(__dirname, '..');
 
 const OUTCOME_TYPES = ['ipo', 'acquired', 'shutdown', 'private'];
 const STATUSES = ['unverified', 'verified', 'mismatch', 'unsupported'];
-const IPO_BASES = ['lockup_close', 'ipo_price', 'latest_close'];
+const IPO_BASES = ['lockup_close', 'nearest_close', 'ipo_price', 'latest_close'];
 const ACQ_BASES = ['sec_filing', 'reported', 'reported_range', 'funding_1x'];
 const POST_BASES = ['reported', 'pre_plus_amount', 'range_midpoint', 'valuation_cap', 'estimate_rule'];
 const ESTIMATED_POST_BASES = ['range_midpoint', 'valuation_cap', 'estimate_rule'];
@@ -144,7 +144,14 @@ function checkOutcome(rec, err, warn) {
       }
     }
     if (!IPO_BASES.includes(o.value_basis)) err(`outcome.value_basis must be one of ${IPO_BASES.join(', ')}`);
-    if ((o.value_basis === 'ipo_price' || o.value_basis === 'latest_close') && o.estimated !== true) {
+    // nearest_close: the exact close couldn't be found, so the nearest available close is used (Tianyun, 2026-10-26).
+    if (o.value_basis === 'nearest_close') {
+      if (!isYMD(o.price_date)) err('outcome.price_date (YYYY-MM-DD) is required for nearest_close');
+      else if (isYMD(o.lockup_end) && Math.abs(Date.parse(o.price_date) - Date.parse(o.lockup_end)) / 86400000 > 15) {
+        err(`outcome.price_date ${o.price_date} is more than 15 days from lockup_end ${o.lockup_end}`);
+      }
+    }
+    if (['ipo_price', 'latest_close', 'nearest_close'].includes(o.value_basis) && o.estimated !== true) {
       err(`outcome.value_basis "${o.value_basis}" needs estimated: true`);
     }
     if (o.value_basis === 'latest_close' && !isYMD(o.price_date)) err('outcome.price_date (YYYY-MM-DD) is required for latest_close');

@@ -532,12 +532,13 @@
       "type": "ipo",
       "ipo_date": "2017-06-29",
       "lockup_end": "2018-02-17",
-      "value_basis": "ipo_price",
-      "price_used": 10.0,
+      "value_basis": "nearest_close",
+      "price_used": 2.79,
       "shares_outstanding": 191388001,
-      "value": 1913880010,
+      "value": 533972523,
       "estimated": true,
       "sources": [
+        "https://robinhood.com/us/en/stocks/APRN/",
         "https://www.digrin.com/stocks/detail/APRN/price",
         "https://companiesmarketcap.com/blue-apron-holdings/stock-price-history/",
         "https://www.sec.gov/Archives/edgar/data/1701114/000155837018000955/aprn-20171231x10k.htm",
@@ -546,8 +547,9 @@
         "https://www.sec.gov/Archives/edgar/data/1701114/000104746917004316/a2232581z424b4.htm",
         "https://www.sec.gov/Archives/edgar/data/1701114/000155837018000612/ex-99d1.htm"
       ],
-      "notes": "Rules v1.7 (2026-10-26): Lock-up from the 424B4 (prospectus June 28, 2017): 20% of shares through 120 days, the rest 'continuing to and including' 180 days (Dec 25, 2017). The 180-day date fell within 14 days of fiscal year end, so the filing's blackout clause ends the restricted period 'on the day after the second full trading day following' the Q4 2017 earnings release (Feb 13, 2018, 8-K Ex. 99.1), i.e. Feb 16, 2018; first day the last shares may be sold = Feb 17, 2018 (first trading day Feb 20, after Presidents' Day). No allowed source found for the Feb 20, 2018 close (Yahoo has no data for the delisted ticker; companiesmarketcap has no daily table), so the IPO-price fallback ($10) is used. Previously: lockup_end 2017-12-29, price $4.03 on 2017-12-29, value 771,293,644. First trading day June 29, 2017. lockup_end = Friday Dec 29, 2017, a trading day. price_used is derived, because every free price source I could reach is split-adjusted: Digrin shows a December 2017 month-end price of $725.40 after a 1-for-15 reverse split (June 2019) and a 1-for-12 reverse split of Class A (June 2023), and 725.40 / 180 = $4.03. This matches CompaniesMarketCap's 2017 change of −59.70% from the $10 IPO price. No unadjusted daily quote for Dec 29, 2017 was found, so a verifier should confirm $4.03. shares_outstanding = Class A 39,693,154 + Class B 151,694,847 + Class C 0 as of Jan 31, 2018 (FY2017 10-K cover). The Sept 30, 2017 10-Q cover gives 190,140,065, which is ~0.7% lower. Real lock-up: 120 days for 20% of locked shares and 180 days for the rest. Blue Apron was later acquired by Wonder Group for $103M (closed Nov 2023), which the game ignores because the fund exits at lock-up.",
-      "lockup_basis": "filing"
+      "notes": "Price (Tianyun's lookup, 2026-10-26): Robinhood price chart shows $41.85 on Feb 28, 2018, adjusted for the 1-for-15 reverse split (2019), so the actual close was $2.79. Nearest available close to the Feb 17, 2018 lock-up end (first trading day Feb 20); flagged as an estimate (nearest_close). Rules v1.7 (2026-10-26): Lock-up from the 424B4 (prospectus June 28, 2017): 20% of shares through 120 days, the rest 'continuing to and including' 180 days (Dec 25, 2017). The 180-day date fell within 14 days of fiscal year end, so the filing's blackout clause ends the restricted period 'on the day after the second full trading day following' the Q4 2017 earnings release (Feb 13, 2018, 8-K Ex. 99.1), i.e. Feb 16, 2018; first day the last shares may be sold = Feb 17, 2018 (first trading day Feb 20, after Presidents' Day). No allowed source found for the Feb 20, 2018 close (Yahoo has no data for the delisted ticker; companiesmarketcap has no daily table), so the IPO-price fallback ($10) is used. Previously: lockup_end 2017-12-29, price $4.03 on 2017-12-29, value 771,293,644. First trading day June 29, 2017. lockup_end = Friday Dec 29, 2017, a trading day. price_used is derived, because every free price source I could reach is split-adjusted: Digrin shows a December 2017 month-end price of $725.40 after a 1-for-15 reverse split (June 2019) and a 1-for-12 reverse split of Class A (June 2023), and 725.40 / 180 = $4.03. This matches CompaniesMarketCap's 2017 change of −59.70% from the $10 IPO price. No unadjusted daily quote for Dec 29, 2017 was found, so a verifier should confirm $4.03. shares_outstanding = Class A 39,693,154 + Class B 151,694,847 + Class C 0 as of Jan 31, 2018 (FY2017 10-K cover). The Sept 30, 2017 10-Q cover gives 190,140,065, which is ~0.7% lower. Real lock-up: 120 days for 20% of locked shares and 180 days for the rest. Blue Apron was later acquired by Wonder Group for $103M (closed Nov 2023), which the game ignores because the fund exits at lock-up.",
+      "lockup_basis": "filing",
+      "price_date": "2018-02-28"
     },
     "real_investors": [
       "First Round Capital",
@@ -558,8 +560,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": "Outcome re-done 2026-10-26 under rules v1.7 (actual lock-up dates); waiting for a fresh verifier."
+      "status": "verified",
+      "notes": "Verified 2026-10-26 by Tianyun: lock-up date per the 424B4 (rules v1.7); price from her Robinhood chart lookup, flagged as the nearest available close."
     },
     "research_notes": "Blue Apron raised about $800K–$900K of seed money in 2012 from angels (Invite Media cofounders, Seamless founder Jason Finger, the Gould brothers, Yipit's James Moran) and Graph Investments. That isn't an institutional VC round, so the entry round is the Feb 2013 $3M Series A (First Round, Bessemer). Vator says the earlier $800K was included in the $3M round; TechCrunch calls the seed $900K. The entry year is therefore 2013, not 2012. total_funding: Global AgInvesting says 'raised a total of $193 million', which equals 3 + 5 + 50 + 135. Founded 2012 (Wikipedia: August 2012; Global AgInvesting: launched April 2012). Name at outcome: Blue Apron Holdings, Inc. (IPO entity). 2026-10-26: entry moved to the 2012 angel seed under rules v1.5, so Blue Apron is in the 2012 pool. The Series A amount ($3M) may include the converted seed, like Secret's."
   },
@@ -944,17 +946,19 @@
       "type": "ipo",
       "ipo_date": "2020-02-06",
       "lockup_end": "2020-08-04",
-      "value_basis": "ipo_price",
-      "price_used": 12.0,
+      "value_basis": "nearest_close",
+      "price_used": 9.23,
       "shares_outstanding": 40151546,
-      "value": 481818552,
+      "value": 370598770,
       "estimated": true,
       "sources": [
+        "https://robinhood.com/us/en/stocks/CSPR/",
         "https://www.sec.gov/Archives/edgar/data/1598674/000104746920000749/a2240682z424b4.htm",
         "https://www.sec.gov/Archives/edgar/data/1598674/000159867420000036/cspr-20200630.htm"
       ],
-      "notes": "Rules v1.7 (2026-10-26): Lock-up from the 424B4: 'during the period ending 180 days after the date of this prospectus' (Feb 5, 2020), so through Aug 3, 2020; first day shares may be sold = Aug 4, 2020. No allowed source found for the Aug 4, 2020 close, so the IPO-price fallback ($12) stays. Previously: lockup_end 2020-08-06, price $12.0 on None, value 481,818,552. NYSE: CSPR; priced Feb 5, first traded Feb 6, 2020. The real lock-up was 180 days from the Feb 5, 2020 prospectus (about Aug 3, 2020). Game lock-up end is 2020-08-06. I could not find the Aug 6, 2020 close from an allowed free source: CSPR was delisted after the Jan 2022 take-private, Yahoo/Nasdaq/stockanalysis no longer have it, and macrotrends/stooq are behind bot checks I did not bypass. Fallback rule used: IPO price $12.00 x 40,151,546 shares outstanding as of Aug 10, 2020 (Q2 2020 10-Q cover). For the verifier only, not used: marketcaphistory.com lists a market cap of $384.65M on 8/10/2020 (about $9.58/share), and Bloomberg/PYMNTS put the stock at $8.41 on Aug 18, 2020. The real lock-up value was likely 20-25% below the IPO-price figure.",
-      "lockup_basis": "filing"
+      "notes": "Price (Tianyun's lookup, 2026-10-26): Robinhood price chart shows $9.23 on Jul 31, 2020, 2 trading days before the Aug 4, 2020 lock-up end. Nearest available close; flagged as an estimate (nearest_close). Rules v1.7 (2026-10-26): Lock-up from the 424B4: 'during the period ending 180 days after the date of this prospectus' (Feb 5, 2020), so through Aug 3, 2020; first day shares may be sold = Aug 4, 2020. No allowed source found for the Aug 4, 2020 close, so the IPO-price fallback ($12) stays. Previously: lockup_end 2020-08-06, price $12.0 on None, value 481,818,552. NYSE: CSPR; priced Feb 5, first traded Feb 6, 2020. The real lock-up was 180 days from the Feb 5, 2020 prospectus (about Aug 3, 2020). Game lock-up end is 2020-08-06. I could not find the Aug 6, 2020 close from an allowed free source: CSPR was delisted after the Jan 2022 take-private, Yahoo/Nasdaq/stockanalysis no longer have it, and macrotrends/stooq are behind bot checks I did not bypass. Fallback rule used: IPO price $12.00 x 40,151,546 shares outstanding as of Aug 10, 2020 (Q2 2020 10-Q cover). For the verifier only, not used: marketcaphistory.com lists a market cap of $384.65M on 8/10/2020 (about $9.58/share), and Bloomberg/PYMNTS put the stock at $8.41 on Aug 18, 2020. The real lock-up value was likely 20-25% below the IPO-price figure.",
+      "lockup_basis": "filing",
+      "price_date": "2020-07-31"
     },
     "real_investors": [
       "Lerer Hippeau Ventures",
@@ -969,8 +973,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": "Outcome re-done 2026-10-26 under rules v1.7 (actual lock-up dates); waiting for a fresh verifier."
+      "status": "verified",
+      "notes": "Verified 2026-10-26 by Tianyun: lock-up date per the 424B4 (rules v1.7); price from her Robinhood chart lookup, flagged as the nearest available close."
     },
     "research_notes": "Incorporated 2013 per the Jan 2014 Form D; the product launched April 22, 2014. Round dates are announcement months; Form D first-sale dates are in each round's notes. total_funding: Global Venturing says '$340m in funding' including the April 2019 round (the round amounts also sum to about $340M). It leaves out the ~$13.0M Series D placement at IPO. Taken private by Durational Capital in Jan 2022 at $6.90/share (Fortune), which is after the game's lock-up date and does not affect the outcome."
   },
