@@ -73,7 +73,8 @@ Your assignment message gives you: the entry year, how many companies, how many 
     It's split-adjusted, so undo any splits.
   - `shares_outstanding` from the nearest 10-Q or 10-K cover page; value = price × shares.
   - Add the IPO as the last round (`type: "IPO"`, amount = primary proceeds, post_money = shares × IPO price).
-  - If the close can't be found: `value_basis: "ipo_price"`, estimated.
+  - If that exact close can't be found, use the nearest available close within 15 days: `value_basis: "nearest_close"`, estimated, with `price_date`. Archived quote pages on archive.org (for example MarketWatch) are good sources for delisted tickers. An exact-date close always beats a nearest-date one.
+  - Only if no nearby close can be found: `value_basis: "ipo_price"`, estimated.
   - If the lock-up hasn't ended by now: `"latest_close"` with `price_date`, estimated.
 - **Still private:** value = post-money of the **last priced round**. Tender offers and secondary sales don't count. `last_round_date` = that round's date. (The game applies the haircut itself.)
 - Outcome types are only `ipo`, `acquired`, `shutdown`, `private`.

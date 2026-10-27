@@ -139,3 +139,24 @@
 - **What went wrong:** The estimate rule overstated Shyp's seed valuation by about 1.7x. Forge also lists Shyp's Series A at $37.29M (our estimate is $45.45M) and Series B at $280.1M (our reported floor is "above $300M"). Batch 01's other estimated post-moneys may also be listed on Forge.
 - **How it was fixed:** Only Shyp's seed was changed, as asked. Forge is now checked before the estimate rule in all remaining batches. Re-checking batch 01's estimates against Forge is offered to Tianyun.
 - **Tianyun's time:** 
+
+## 2026-10-26/27 — Rules v1.7 lock-ups; batch 01 finished; batch 02 research (overnight run)
+- **What I did:**
+  - Rules v1.7 (actual lock-up dates from filings). Re-did the 4 IPO records; a fresh agent verified them.
+  - Blue Apron uses the actual $3.39 Feb 20, 2018 close; Casper uses Tianyun's $9.23 (nearest available).
+  - Batch 01: 19/19 verified and merged into `data/companies.json` (new `scripts/merge.js`).
+  - Wrote research brief v2 (`logs/research-brief.md`).
+  - Started `caffeinate` for 3 hours at Tianyun's request.
+  - Batch 02: 4 research agents (2012 ×2 lanes, 2015 ×2 lanes) → 14 records, validated with 0 errors.
+- **What went wrong:**
+  1. All 4 agents shared one web-search budget (about 200 per turn) and ran out, so batch 02 has 14 records instead of 20 and fewer failures than the quotas.
+  2. Forge Global returned HTTP 403 to automated fetches.
+  3. Batch 02 was expensive: 243K + 268K + 306K + 208K = about 1.02M agent tokens for 14 records (about 73K per record, vs. about 31K per record in the pilot), mostly spent on discovering lesser-known companies with usable sources.
+  4. Plan usage reached 94% of the 5-hour window.
+- **How it was fixed:**
+  1. Later batches will run at most 2 research agents at once and rely more on EDGAR full-text search and the YC mirror.
+  2. Forge stays in the brief, but agents shouldn't retry when blocked.
+  3. Cost noted for Tianyun's 100-vs-300 decision.
+  4. Paused at a clean point (batch 02 merged, validated, committed, not yet verified). Resume after the window resets (05:10 UTC).
+- **Decisions for Tianyun:** 4, listed in `data/raw/batch-02-review.md` (undisclosed asset sales as failures; Leaky; Skully's date; Circa's derived round).
+- **Tianyun's time:** 
