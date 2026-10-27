@@ -36,6 +36,39 @@
 - **Checkr:** the Series B is dated by an Oct 2015 report and valued at a $275M range midpoint. The listed rounds add up to slightly more than total funding.
 - **Forge Global** blocked automated access (HTTP 403) again.
 
+**Verification of parts A and B (2026-10-27):** 9 verified and merged; FlightCar is held for decision 1. Corrections:
+- **Oculus:** $1,873M, the gross consideration (was $1,853M, net of cash).
+- **Jet.com:** ~$2.5B ($3.3B total consideration − $0.8B compensation; was $2.4B net of cash).
+- **Checkr:** the Apr 2022 Series E-1 at a $5B reported valuation is its last round, so value $5.0B and **no haircut**; total funding $679M.
+- **FlightCar:** a missing Sept 2015 round of $20.7M (Form D), so total funding is ~$40.7M.
+
+## Parts C (2016) and D (2012): 7 records, validated with 0 errors
+
+| id | Company | Year | Entry round | Outcome | Failure |
+|---|---|---|---|---|---|
+| c0051 | Tally | 2016 | Seed $2M (May 2016; closed June 2015 but first reported May 2016) | shutdown 2024 | yes |
+| c0052 | Call9 | 2016 | Series A $10M (Jan) | shutdown 2019 | yes |
+| c0053 | Imzy | 2016 | Seed $3M (May) | shutdown 2017 | yes |
+| c0054 | 6 River Systems | 2016 | Seed $6M (Mar) | acquired 2019 by Shopify, $393.7M (Shopify SEC filing; the $450M headline isn't used) | no |
+| c0055 | Root | 2016 | Series A $3M (Oct) | IPO 2020-10-28; lock-up end 2021-03-08 (8-K); $12.35 close → ~$3.11B | no |
+| c0056 | Upstart | 2012 | Seed $1.75M (Aug) | IPO 2020-12-16; lock-up end 2021-06-14; $124.69 × 76.9M shares → $9.59B | no |
+| c0057 | Plastiq | 2012 | Seed $2.35M (Apr 2012, Form D date; no press report) | sold in 2023 Chapter 11 for $27.5M cash (Priority Technology 8-K) vs. >$140M raised | yes |
+
+**Weak spots for the verifier:**
+- **Root:**
+  - Its first round: $3M (TechCrunch, Oct 2016) vs. $5M (Crunchbase News, Mar 2016).
+  - Its lock-up end per the 8-K; check whether that's the last release.
+- **Call9:** the 2017 $24M round's only source returns 403.
+- **Upstart:** check the lock-up end against the 424B4 (early-release clauses?); the Series B month and amount are weak.
+- **Plastiq:** the 2014/2016/2018 round labels come only from Form Ds; check that the founding year and no earlier outside round exist.
+- **Tally:** confirm the first press report is May 2016.
+
+**Decision 6 for Tianyun (same question as Skully in the batch-02 sheet): when the money went in a year before the first press report, which year counts?**
+- **Coursera:** its 424B4 shows a Series A closing in Dec 2011 and June 2012 ($22.2M total); the $16M press report is April 2012. By the press date it's in the 2012 pool; by the money date it's out of range (2011). It's an IPO (lock-up end likely 2021-08-06), so it's a non-failure. Skipped.
+- **Tally** (included above): closed in June 2015, first reported May 2016, so it's in the 2016 pool by the press-date rule.
+
+**Also skipped:** Remitly (its Apr 2012 seed was "another round", so an earlier seed may exist) and Viddy (an $18M recapitalization makes total funding and the exit ambiguous).
+
 ## Candidates noted for later batches (skipped here)
 
 - **Coin** (Series A May 2014; Fitbit bought its assets for $7.0M per its SEC filing) → 2014 failure.

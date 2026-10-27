@@ -1427,5 +1427,338 @@
       "notes": ""
     },
     "research_notes": "WEAK SPOTS for the verifier: (1) entry round amount/date: $3M first reported Oct 2016 vs Crunchbase News's $5M Series A in Mar 2016; (2) 2017-2019 round valuations: C is an estimate; D and E are press 'valuation' figures not labeled pre/post; (3) lock-up end Mar 8, 2021 (8-K) and the Mar 8 close; (4) total_funding 523M is TechCrunch's 'total equity raised' after Series E (the Series E-1 $10M SAFE conversion is presumably included); no equity was sold between Sept 2019 and the IPO. Non-failure: market cap ~$3.1B at lock-up end, above funding."
+  },
+  {
+    "id": "c0056",
+    "real_name": "Upstart Holdings, Inc.",
+    "founded": 2012,
+    "hq": "San Mateo, CA",
+    "sector": "Fintech / Lending",
+    "entry_round_index": 0,
+    "total_funding": 166257000,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1647639/000119312520319050/d867925d424b4.htm"
+    ],
+    "rounds": [
+      {
+        "date": "2012-08",
+        "type": "Seed",
+        "amount": 1750000,
+        "post_money": 8750000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "equity",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/?p=624659",
+          "https://www.sec.gov/Archives/edgar/data/1647639/000119312520319050/d867925d424b4.htm"
+        ],
+        "notes": "TechCrunch, Aug 8, 2012: 'The company has raised a $1.75 million seed round of funding' from Kleiner Perkins Caufield & Byers, NEA, Google Ventures, First Round Capital, CrunchFund and Mark Cuban; no valuation, cap or lead stated. The 424B4 convertible preferred table shows 'Series Seed' liquidation preference $1,750K (2,009,641 shares), so it was priced equity. post_money = 1.75M / 0.20 (estimate rule; Forge Global page returned HTTP 403 and could not be checked). An earlier SEC Form D (filed 2012-08-09, first sale 2011-07-10) covers only a $260K DEBT offering to 13 investors, so it is not an equity round and is far below $500K."
+      },
+      {
+        "date": "2013-04",
+        "type": "Series A",
+        "amount": 5900000,
+        "post_money": 26818182,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "equity",
+        "leads": [
+          "First Round Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/?p=801983",
+          "https://globalventuring.com/upstart-grows-up-with-35m-series-c",
+          "https://www.sec.gov/Archives/edgar/data/1647639/000119312520319050/d867925d424b4.htm"
+        ],
+        "notes": "TechCrunch, Apr 22, 2013: $5.9M Series A led by previous investor First Round Capital with Founders Fund, Khosla Ventures, Collaborative Fund, Eric Schmidt, Marc Benioff and Scott Banister; no valuation. 424B4 table: Series A liquidation preference $5,900K. post_money by estimate rule (5.9M/0.22)."
+      },
+      {
+        "date": "2014-01",
+        "type": "Series B",
+        "amount": 14395000,
+        "post_money": 79972222,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "equity",
+        "date_estimated": true,
+        "leads": [
+          "Khosla Ventures"
+        ],
+        "sources": [
+          "https://news.crunchbase.com/venture/inside-upstarts-s-1-earnings-ownership",
+          "https://www.sec.gov/Archives/edgar/data/1647639/000119312520319050/d867925d424b4.htm"
+        ],
+        "notes": "Crunchbase News (Nov 2020): 'Khosla Ventures (8.4 percent), led the Series B in 2014'; no month or amount given. Only the year is sourced, so month is a placeholder (01) with date_estimated true. Amount from the 424B4 convertible preferred table: Series B liquidation preference $14,395K at Dec 31, 2018 (8,640,160 shares); it is $14,895K at Dec 31, 2019 (8,940,263 shares), so about $0.5M more Series B stock was issued by 2019; the $14.395M figure is used. A funding aggregator (Clay, not opened) lists $10.5M in Oct 2014; TechCrunch (Mar 2017) says total funding to date was about $85M, which implies the Series B was nearer $10M, so the amount is uncertain. post_money by estimate rule."
+      },
+      {
+        "date": "2015-07",
+        "type": "Series C",
+        "amount": 35000000,
+        "post_money": 233333333,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "equity",
+        "leads": [
+          "Third Point Ventures"
+        ],
+        "sources": [
+          "https://globalventuring.com/upstart-grows-up-with-35m-series-c",
+          "https://www.sec.gov/Archives/edgar/data/1647639/000119312520319050/d867925d424b4.htm"
+        ],
+        "notes": "Global Venturing: $35M Series C announced July 16, 2015, led by Third Point Ventures with Khosla, First Round and Collaborative Fund; no valuation disclosed. 424B4: Series C $35,000K (2018) / $34,000K (2019 table, after share repurchase). Forbes (Jul 16, 2015) returned HTTP 403 and was not read. post_money by estimate rule."
+      },
+      {
+        "date": "2017-03",
+        "type": "Series C extension",
+        "amount": 32500000,
+        "post_money": 265833333,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "equity",
+        "leads": [
+          "Rakuten"
+        ],
+        "sources": [
+          "https://techcrunch.com/2017/03/02/millennial-lender-upstart-just-raised-32-5-million-to-license-its-tech-to-other-companies/",
+          "https://news.crunchbase.com/venture/inside-upstarts-s-1-earnings-ownership",
+          "https://www.sec.gov/Archives/edgar/data/1647639/000119312520319050/d867925d424b4.htm"
+        ],
+        "notes": "TechCrunch, Mar 2, 2017: $32.5M co-led by Rakuten and an undisclosed US asset manager; Third Point, Khosla and First Round participated; total funding about $85M; no valuation or round name. Crunchbase News calls it a 'Series C extension'. The 424B4 shows 'Series C-1' preferred totalling $55,612K (15,394,772 shares) issued by Dec 2018, i.e. more than the $32.5M announced, so more C-1 stock was sold after March 2017. The press amount ($32.5M) is used. Letter C, so the 15% estimate-rule dilution applies."
+      },
+      {
+        "date": "2019-04",
+        "type": "Series D",
+        "amount": 50000000,
+        "post_money": 333333333,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "equity",
+        "leads": [
+          "Progressive Investment Company",
+          "Healthcare of Ontario Pension Plan",
+          "First National Bank of Omaha"
+        ],
+        "sources": [
+          "https://venturebeat.com/2019/04/08/upstart-raises-50-million-and-partners-with-banks-to-expand-its-ai-lending-business/",
+          "https://www.sec.gov/Archives/edgar/data/1647639/000119312520319050/d867925d424b4.htm"
+        ],
+        "notes": "VentureBeat, Apr 8, 2019: $50M Series D; total raised $160M; no valuation. 424B4: Series D stock sold from Dec 2018 to April 2019 for $54.1M total (6,010,911 shares at $9.000295); the announced $50M is used. post_money by estimate rule."
+      },
+      {
+        "date": "2020-12",
+        "type": "IPO",
+        "amount": 180000000,
+        "post_money": 1449217620,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Goldman Sachs & Co. LLC",
+          "BofA Securities",
+          "Citigroup"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1647639/000119312520319050/d867925d424b4.htm"
+        ],
+        "notes": "424B4: the company sold 9,000,000 shares at $20.00 (selling stockholders sold another 3,015,690); amount = 9,000,000 x $20 gross ($167.4M net of underwriting discount). post_money = 72,460,881 shares outstanding after the offering (424B4 'The Offering') x $20."
+      }
+    ],
+    "outcome": {
+      "type": "ipo",
+      "ipo_date": "2020-12-16",
+      "lockup_end": "2021-06-14",
+      "lockup_basis": "filing",
+      "value_basis": "lockup_close",
+      "price_used": 124.69,
+      "price_date": "2021-06-14",
+      "shares_outstanding": 76904178,
+      "value": 9589181955,
+      "estimated": false,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1647639/000119312520319050/d867925d424b4.htm",
+        "https://query1.finance.yahoo.com/v8/finance/chart/UPST?period1=1623196800&period2=1623888000&interval=1d&events=split",
+        "https://query1.finance.yahoo.com/v8/finance/chart/UPST?period1=1607904000&period2=1608422400&interval=1d&events=split",
+        "https://www.sec.gov/Archives/edgar/data/1647639/000164763921000022/upst-20210331.htm"
+      ],
+      "notes": "424B4 (prospectus dated Dec 15, 2020): holders of substantially all stock agreed 'during the period from the date of this prospectus continuing through the date 180 days after the date of this prospectus' (Jun 13, 2021); the filing says remaining shares are eligible 'beginning 181 days after the date of this prospectus', i.e. Monday Jun 14, 2021. No earnings-based early-release clause was found in the lock-up text; underwriters may release early at their discretion. First trading day Dec 16, 2020 (Yahoo firstTradeDate; close $29.47). Price: close on Jun 14, 2021 = $124.69 (Yahoo chart, no splits). Shares outstanding 76,904,178 as of May 7, 2021 (Q1 2021 10-Q cover), the nearest 10-Q before the lock-up end; a follow-on offering in April 2021 is already included. Upstart is still listed (UPST)."
+    },
+    "real_investors": [
+      "First Round Capital",
+      "Kleiner Perkins",
+      "New Enterprise Associates",
+      "Google Ventures",
+      "CrunchFund",
+      "Mark Cuban",
+      "Khosla Ventures",
+      "Founders Fund",
+      "Collaborative Fund",
+      "Third Point Ventures",
+      "Rakuten",
+      "Progressive Investment Company",
+      "Eric Schmidt",
+      "Marc Benioff"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "Failure? No (IPO market cap at lock-up end $9.59B vs $166M total funding). Seed is the first equity round with outside investors (press Aug 2012, $1.75M, fits a $250K or $500K check under the 50% limit). Entry post-money is an estimate (no valuation ever published for the early rounds); every pre-IPO round uses the estimate rule, so all pre-IPO post-moneys are flagged. total_funding = aggregate liquidation preference of all convertible preferred in the 424B4 table ($166,257K at Dec 31, 2019 and Sep 30, 2020); the pre-IPO round amounts used above sum to $139.5M, lower than $166.3M because press-announced amounts are used for the C extension ($32.5M vs $55.6M C-1 in the 424B4) and Series D ($50M vs $54.1M). Upstart's Forge Global page could not be opened (HTTP 403). Series B date (month) and amount are the weakest items: verify against another source if one can be found."
+  },
+  {
+    "id": "c0057",
+    "real_name": "Plastiq Inc.",
+    "founded": 2012,
+    "hq": "Boston, MA",
+    "sector": "Fintech / B2B Payments",
+    "entry_round_index": 0,
+    "total_funding": 140000000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2020/03/25/plastiq-raises-75m-to-help-small-businesses-use-credit-cards-more/"
+    ],
+    "rounds": [
+      {
+        "date": "2012-04",
+        "type": "Seed",
+        "amount": 2349996,
+        "post_money": 11749980,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "equity",
+        "leads": [
+          "Atlas Venture",
+          "Flybridge Capital Partners"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1549783/000154978312000001/primary_doc.xml",
+          "https://techcrunch.com/?p=766878"
+        ],
+        "notes": "SEC Form D (filed 2012-05-11): equity offering, date of first sale 2012-04-27, $2,349,996 sold to 16 investors (offering $2.35M). TechCrunch (Feb 28, 2013, Series A article): 'prior seed funding $2.3 million from Atlas and Flybridge in April'. I found no contemporaneous April 2012 press report, so the date is the Form D first-sale month (rules v1.5). No valuation public; post_money = amount / 0.20 (estimate rule; Forge not checked for this company)."
+      },
+      {
+        "date": "2013-02",
+        "type": "Series A",
+        "amount": 6000000,
+        "post_money": 27272727,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "equity",
+        "leads": [
+          "Atlas Venture",
+          "Flybridge Capital Partners"
+        ],
+        "sources": [
+          "https://techcrunch.com/?p=766878",
+          "https://www.sec.gov/Archives/edgar/data/1549783/000154978313000002/primary_doc.xml"
+        ],
+        "notes": "TechCrunch, Feb 28, 2013: $6M Series A led jointly by Atlas Venture and Flybridge, with NextView Ventures, Greenoaks Capital and angel Harvey Golub; headquartered in Boston; no valuation. Form D (first sale 2013-01-23) shows $5,869,997 sold at the time of filing. post_money by estimate rule (6M/0.22)."
+      },
+      {
+        "date": "2014-07",
+        "type": "Series B",
+        "amount": 9998818,
+        "post_money": 55548989,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "equity",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1549783/000154978314000001/primary_doc.xml"
+        ],
+        "notes": "SEC Form D (filed 2014-07-15): equity, date of first sale 2014-07-02, $9,998,818 sold to 18 investors. Funding aggregators (Owler, VC News Daily, Clay; seen in search results only, not opened) list a $10M Series B in July 2014 (Khosla Ventures, Atlas, Flybridge). No press article was opened for this round, so the Form D is the source for amount and date. No valuation; estimate rule."
+      },
+      {
+        "date": "2016-02",
+        "type": "Series B (extension)",
+        "amount": 2850002,
+        "post_money": 58398991,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "equity",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1549783/000154978316000001/primary_doc.xml"
+        ],
+        "notes": "SEC Form D (signed 2016-04-13; amendment 2016-04-20): equity, date of first sale 2016-02-08, $2,850,002 sold of an $11,051,067 offering, 6 investors. Round name is not stated in any opened source; labelled a Series B extension (letter B, 18% dilution under the estimate rule). Small round; the offering may have raised more after April 2016 (not found). A $2M August 2017 round appears in an aggregator (not opened) and is not included."
+      },
+      {
+        "date": "2018-05",
+        "type": "Series B (extension)",
+        "amount": 27000000,
+        "post_money": 150000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "equity",
+        "leads": [],
+        "sources": [
+          "https://www.electronicpaymentsinternational.com/?p=47219"
+        ],
+        "notes": "Electronic Payments International, May 17, 2018: $27m 'new financing round' from Atlas Venture, Khosla Ventures and Top Tier Capital Partners; round name and valuation not disclosed. An aggregator snippet (not opened) calls a May 2018 round Series B (one lists $16M); labelled Series B extension here. Finextra's 'Plastiq raises $27m' page returned HTTP 403. A separate $27M Series C followed in Nov 2018 (next row), so these are two different rounds with different investors."
+      },
+      {
+        "date": "2018-11",
+        "type": "Series C",
+        "amount": 27000000,
+        "post_money": 180000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "equity",
+        "leads": [
+          "Kleiner Perkins"
+        ],
+        "sources": [
+          "https://pulse2.com/plastiq-27-million-series-c/"
+        ],
+        "notes": "Pulse 2.0, Nov 21, 2018: $27M Series C led by Kleiner Perkins with DST Global; no valuation. Estimate rule 15%."
+      },
+      {
+        "date": "2020-03",
+        "type": "Series D",
+        "amount": 75000000,
+        "post_money": 500000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "equity",
+        "leads": [
+          "B Capital Group"
+        ],
+        "sources": [
+          "https://techcrunch.com/2020/03/25/plastiq-raises-75m-to-help-small-businesses-use-credit-cards-more/"
+        ],
+        "notes": "TechCrunch, Mar 25, 2020: $75M Series D led by B Capital Group with Kleiner Perkins, Khosla Ventures, Accomplice and Top Tier; valuation not disclosed (CEO declined); 'more than $140 million' in known venture capital to date. Estimate rule 15%."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2023,
+      "date": "2023-07-31",
+      "value": 27500000,
+      "value_basis": "sec_filing",
+      "estimated": false,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1653558/000165355823000087/prth-20230728.htm",
+        "https://www.sec.gov/Archives/edgar/data/1653558/000165355823000060/projectbellamy-plastiqasse.htm"
+      ],
+      "notes": "Priority Technology Holdings 8-K (filed 2023-08-01, Item 2.01): on July 31, 2023 its subsidiary completed the acquisition of substantially all assets of Plastiq Inc. and subsidiaries under a Section 363 sale after Plastiq filed Chapter 11 (Delaware) on May 24, 2023; consideration was '$27,500,000 in cash at the consummation of the Sale' plus an earnout payable to Blue Torch, a side-letter payment to Colonnade, and assumption of liabilities. Earnout/side-letter amounts are contingent and not included. Asset sale far below total funding, so a failure under the mix rule."
+    },
+    "real_investors": [
+      "Atlas Venture",
+      "Flybridge Capital Partners",
+      "NextView Ventures",
+      "Greenoaks Capital",
+      "Khosla Ventures",
+      "Top Tier Capital Partners",
+      "Kleiner Perkins",
+      "DST Global",
+      "B Capital Group",
+      "Accomplice",
+      "Harvey Golub"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "Failure: yes (asset sale $27.5M vs more than $140M raised). Weak spots for the verifier: (1) seed date/amount come from the SEC Form D (April 2012), no contemporaneous press found; TechCrunch Feb 2013 confirms an April seed of about $2.3M from Atlas and Flybridge. (2) Founding year 2012 is from a trade-press snippet (FinTech Futures, page blocked) and the 2012 Form D; not independently confirmed (some sources may say earlier). (3) The 2014, 2016 and May 2018 rounds rest on Form D / one trade article; names of those rounds are labels, not sourced. (4) total_funding is the TechCrunch 'more than $140 million' lower bound; rounds listed sum to about $150M, so validate.js will warn. (5) Plastiq was a SPAC target (Colonnade Acquisition Corp. II, reported $480M valuation) that failed; not a priced round, not used."
   }
 ]
