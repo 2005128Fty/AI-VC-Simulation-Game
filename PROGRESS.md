@@ -35,7 +35,7 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
   - [x] Research brief v2 (`logs/research-brief.md`) with all rules through v1.7, plus merge.js
   - [x] **Batch 02:** 14 researched; 13 verified and merged (1 correction: Hukkster). ROSS (c0033) waits on Tianyun (US HQ at entry). 6 slots short; they'll be filled in later batches.
   - [x] **Batch 03:** 17 researched (Sonnet research agents); 14 verified and merged. Held: FlightCar (decision 1), 6 River Systems (decision 8), Root (decision 9).
-  - [~] **Batch 04 (PAUSED 2026-10-27 ~06:40 UTC, end of the 3-hour caffeinate window):** part A has 2 records (Phhhoto, Doorman), both held for decision 7. Parts B–D not started.
+  - [~] **Batch 04 (paused around 06:50 UTC, the end of the 3-hour caffeinate window):** part A has 2 records (Phhhoto, Doorman), both held for decision 7. Part B (2016, a short run) started at 06:20; if `data/raw/batch-04.json` has no c0066–c0069, its output is in the scratchpad (b04-B.json) or was lost when the Mac slept. Parts C–D not started.
   - [ ] **Next session:** first get Tianyun's answers to decisions 1–9 (batch-02/03/04 review sheets); several held records may become mergeable. Then continue research.
     - Verified now: 46 (2012: 12, 2013: 9, 2014: 10, 2015: 8, 2016: 7); held: 8.
     - Still needed for about 20 per year: 2012 ~8, 2013 ~11, 2014 ~10, 2015 ~12 (mostly failures), 2016 ~13, about 54 in total.
