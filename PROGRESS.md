@@ -6,7 +6,7 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 ## Week 1 — Rules, repo, pilot batch
 - [x] Set up git repo and folder structure
 - [x] Create PROGRESS.md
-- [~] Draft `docs/rules.md` from CLAUDE.md section 2 (waiting on Tianyun's approval and answers to the open questions)
+- [~] Draft `docs/rules.md`: v0.2 has Tianyun's answers; waiting on her full review and 3 new open questions
 - [ ] **(Tianyun)** Approve `docs/rules.md` (no game code until this is done)
 - [ ] Define the data schema (company, IPO outcome, benchmark records) and write `scripts/validate.js`
 - [ ] Build `data/candidates.csv` (long list, 2012–2016 entry rounds, follows the mix rule)

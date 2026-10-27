@@ -6,3 +6,9 @@
 - **How it was fixed:** Set the author for this repo only (name "Tianyun", Northeastern email). Nothing was changed outside this repo.
 - **Notes:** I didn't create `logs/spotcheck.csv`. Tianyun owns it. I didn't write any game code because the rules aren't approved yet.
 - **Tianyun's time:** 
+
+## 2026-10-26 — Rules v0.2 and CLAUDE.md sync
+- **What I did:** Added Tianyun's answers to the 9 v0.1 questions to `docs/rules.md` (v0.2): $250K and $500K checks, the $80M scoring floor for TVPI, DPI, and net TVPI, a pace warning, follow-ons from 2013 to 2020, no recycling, random funds using the player's deal counts and check sizes, and the rule for IPOs whose lock-up hasn't ended. Updated CLAUDE.md sections 2 and 11 to match. Added worked examples for the $250K check and the $80M floor.
+- **What went wrong:** Writing the answers into the rules raised 3 new questions: how to define "on track" for the pace warning, whether the floor applies to IRR, and what a random fund does when a check fits no company. CLAUDE.md sections 3 (`value_basis` values) and 6 (IPO cash flow timing, random benchmark pseudocode) are now out of date.
+- **How it was fixed:** The 3 questions are marked [PROPOSED] in the rules for Tianyun to decide. I kept them out of CLAUDE.md. I didn't edit sections 3 and 6 because Tianyun asked only for sections 2 and 11. I'm asking her first.
+- **Tianyun's time:** 

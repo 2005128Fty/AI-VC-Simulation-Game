@@ -37,14 +37,18 @@ You are helping Tianyun build **Power Law**, a VC fund simulation game. This is 
 - Fund size: $100M.
 - The game shows gross returns, plus a simple net TVPI for the benchmark comparison.
 - New investments happen only from 2012 to 2016 (the investment period).
-- Follow-on decisions happen from 2017 to 2020.
+- Follow-on offers happen in any year from 2013 to 2020 when a portfolio company raises. 2017–2020 have only follow-ons.
+- No recycling: cash from exits can't be invested again.
 - All companies are valued as of 2026.
 
 **Each turn (one year)**
 - Show 10 random companies whose entry round happened that year. Each year has a pool of about 60 companies, so every game is different.
-- Check sizes are $1M, $2M, $3M, or $5M. A check can't be more than 50% of the round or more than the cash left.
+- Check sizes are $250K, $500K, $1M, $2M, $3M, or $5M. A check can't be more than 50% of the round or more than the cash left. Small rounds stay in the pools (removing them would break the mix rule).
 - Entry price is the real round's post-money valuation, so ownership = check ÷ post-money.
-- At the start of each year, show follow-on offers for any portfolio company raising a new round that year. The options are full pro rata, half pro rata, or skip.
+- At the start of each year, show follow-on offers for any portfolio company raising a new round that year. The options are full pro rata, half pro rata, or skip. A follow-on option needs enough cash for it.
+- A round in the same year as the entry round is offered at the start of the next year.
+- When a company exits, its follow-on offers stop (real VCs know when their companies exit). Outcomes are still only shown in 2026.
+- During the game, warn the player if they are on track to invest less than $80M.
 
 **Ownership math (one formula for every round)**
 ```
@@ -54,28 +58,29 @@ pro_rata_amount = old_ownership × round_amount   // investing this keeps owners
 Rounds after 2020, including the IPO raise, are applied automatically with amount_invested = 0.
 
 **Outcomes (revealed in 2026)**
-- **IPO:** The fund can't sell until the 6-month lock-up ends. Proceeds = final ownership × market cap on the lock-up end date (closing price × shares outstanding). Cash comes back in the year the lock-up ends. If that price can't be found, use the IPO price and flag it as an estimate.
+- **IPO:** The fund can't sell until the 6-month lock-up ends. Proceeds = final ownership × market cap on the lock-up end date (closing price × shares outstanding). Cash comes back in the year the lock-up ends. If that price can't be found, use the IPO price and flag it as an estimate. If the lock-up hasn't ended when the data is collected, use the latest closing price on that date, count it as unrealized value in 2026, and flag it as an estimate.
 - **Acquired:** proceeds = final ownership × acquisition price. Cash comes back in that year.
 - **Shut down:** proceeds = 0.
 - **Still private:** value = final ownership × last post-money × haircut (see section 3). This counts as unrealized value in 2026.
 - No liquidation preferences in v1. They are a stretch feature.
 
 **Scoring**
-- TVPI = (realized + unrealized) ÷ invested
-- DPI = realized ÷ invested
+- TVPI = (realized + unrealized) ÷ max(invested, $80M)
+- DPI = realized ÷ max(invested, $80M)
+  - The $80M floor stops a player from investing a little in one winner and leaving the rest unused.
 - IRR from yearly cash flows, 2012–2026
 - Power-law stats: the share of total value that came from the best deal, and the number of deals that returned the whole fund
 - **Historical benchmark:** compare the player's fund to real US VC funds of vintage 2012, and show which quartile the player lands in: top quartile, above median, below median, or bottom quartile.
   - The benchmark cutoffs come from public reports, such as Cambridge Associates, Carta, or free PitchBook summaries, with a source for each number. Never use numbers from memory.
   - Real fund benchmarks are net of fees and carry, so the quartile is based on a simple net TVPI:
   ```
-  paid_in  = invested + 20M                       // 2% fee × $100M × 10 years
+  paid_in  = max(invested, 80M) + 20M             // 2% fee × $100M × 10 years
   carry    = 0.2 × max(0, total_value − paid_in)
   net_TVPI = (total_value − carry) / paid_in
   ```
   - Example end screen: *"Your fund: 3.1x net TVPI → Top quartile vs. 2012 US VC funds (top-quartile cutoff: X.Xx)"*
-- **Random benchmark:** the player's percentile rank against 1,000 simulated random funds with the same budget. The historical benchmark answers "Would you be a good VC?" This one answers "Did you beat luck?"
-- **Hindsight fund:** the best possible result, shown for comparison.
+- **Random benchmark:** the player's percentile rank against 1,000 simulated random funds with the same budget. Each random fund sees the same deals and makes the same number of new investments per year with the same check sizes as the player. Only the companies are random. The historical benchmark answers "Would you be a good VC?" This one answers "Did you beat luck?"
+- **Hindsight fund:** the best possible result from the deals the player was shown, shown for comparison.
 
 ## 3. Data Plan
 
@@ -315,3 +320,9 @@ Do not change these without Tianyun's approval:
 - Undisclosed acquisition price: 1.0× total funding
 - No liquidation preferences in v1
 - Company count: target 300, minimum 100
+- Check sizes: $250K, $500K, $1M, $2M, $3M, $5M. Small rounds stay in the deal pools.
+- Scoring floor: TVPI, DPI, and net TVPI divide by max(invested, $80M)
+- No recycling of exit proceeds
+- IPO with lock-up not ended when the data is collected: latest closing price on that date, unrealized in 2026, flagged as an estimate
+- Random funds: same deals, same number of new investments per year, same check sizes as the player; only the companies are random
+- Hindsight fund: best possible result from the deals the player was shown
