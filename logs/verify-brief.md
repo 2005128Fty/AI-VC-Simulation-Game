@@ -16,7 +16,7 @@ For each of your records, check ONLY:
    - It's the first seed or Series A in which outside investors put money in. Angel rounds, notes, and SAFEs count; accelerator deals don't.
    - It's dated in the record's year, and it's ≥ $500K (or else it's the next round after a smaller first one).
    - Look for any EARLIER outside round the researcher missed (Form D filings on EDGAR are a quick check).
-3. **Outcome:** type, value, and date. Acquisitions should use the acquirer's SEC filing price when one exists. For IPOs, also check `lockup_end` against the 424B4 lock-up terms, `price_date` (first trading day on or after), `price_used`, and `shares_outstanding`.
+3. **Outcome:** type, value, and date. Acquisitions should use the acquirer's SEC filing price when one exists: the gross consideration for the company, excluding retention or employment-contingent awards, and **not** "net of cash acquired". For IPOs, also check `lockup_end` against the 424B4 lock-up terms, `price_date` (first trading day on or after), `price_used`, and `shares_outstanding`.
 4. **Total funding**, only where the mix-rule result depends on it (an exit value close to total funding).
 5. **Every weak spot** listed for your records in the review sheet.
 

@@ -57,7 +57,7 @@ Your assignment message gives you: the entry year, how many companies, how many 
 
 **Outcomes**
 - **Shutdown:** the year with a source; `value` 0.
-- **Acquired:** use the price from the **acquirer's SEC filing** if there is one (8-K, 10-Q, 10-K, 20-F, proxy): the consideration for the company, excluding retention or employee-vesting awards. `value_basis: "sec_filing"`. Otherwise:
+- **Acquired:** use the price from the **acquirer's SEC filing** if there is one (8-K, 10-Q, 10-K, 20-F, proxy): the consideration for the company, excluding retention or employee-vesting awards. Use the gross consideration, **not** a figure "net of cash acquired" (the target's own cash still belongs to its shareholders). `value_basis: "sec_filing"`. Otherwise:
   - the reported price → `"reported"`
   - a reported range → midpoint, `"reported_range"`, estimated
   - otherwise total funding → `"funding_1x"`, estimated
