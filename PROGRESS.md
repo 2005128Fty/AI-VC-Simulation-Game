@@ -24,6 +24,8 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 - [ ] Replace Everpix with a 2012 failure in a later batch (2012 has 0 failures out of 2 right now)
 - [ ] Batch 02 research brief: use rules v1.6 (angel and note rounds count, press dates, check Forge Global for post-money values before the estimate rule) and the SEC email rule; check whether Yik Yak's Atlanta Ventures money was ≥ $500K
 - [x] Tianyun's spot check: Shyp (seed post-money corrected from Forge Global; logged in logs/spotcheck.csv)
+- [x] Rules v1.7: actual lock-up dates (Tianyun's Lemonade spot check); 4 IPO records re-done and verified; Blue Apron uses the actual $3.39 Feb 20, 2018 close
+- [ ] Casper: look for the actual Aug 4, 2020 close (archive.org was offline on 2026-10-26); if found, it replaces the nearest-date $9.23
 - [ ] **(Tianyun)** Fully review the pilot batch of 20 (no more research until this is done)
 - [ ] **(Tianyun)** Research 5 companies by hand and time it (baseline; Claude doesn't help)
 

@@ -11,7 +11,7 @@
 | c0001 | Snap | 2013-02 Series A | $13.5M | $65.0M* | ipo (cash 2017) | $16.37B | $2.54B |  |
 | c0002 | Gusto | 2012-12 Seed | $6.1M | $30.5M* | private (last round 2022) | $9.50B | $746.0M |  |
 | c0003 | Homejoy | 2013-03 Seed | $1.7M | $8.5M* | shutdown 2015 | $0 | $40.0M | yes |
-| c0005 | Blue Apron | 2012-01† Seed (angels) | $900K | $4.5M* | ipo (cash 2018) | $534.0M* | $193.0M |  |
+| c0005 | Blue Apron | 2012-01† Seed (angels) | $900K | $4.5M* | ipo (cash 2018) | $648.8M | $193.0M |  |
 | c0006 | Yik Yak | 2014-04 Seed | $1.5M | $10.0M | acquired 2017 | $1.0M | $72.4M | yes |
 | c0007 | Secret | 2013-12 Seed (note) | $1.4M | $7.2M* | shutdown 2015 | $0 | $36.0M | yes |
 | c0008 | Quip | 2013-07 Series A | $15.0M | $68.2M* | acquired 2016 | $412.0M | $45.0M |  |
@@ -82,11 +82,11 @@ All 4 lock-up dates come from the 424B4 prospectuses, and a fresh agent verified
 | Company | Lock-up terms (filing) | Lock-up end | Price | Value | Cash year |
 |---|---|---|---|---|---|
 | Snap | 150 days after the Mar 1, 2017 prospectus; the trading-window clause didn't apply; the one-year lock-up on ~50M IPO-bought shares is excluded | 2017-07-30 | $13.67 (Jul 31) | $16.37B (was $17.35B) | 2017 |
-| Blue Apron | 20% at 120 days, the rest at 180 days; the 180-day date fell in the year-end blackout, so the end moved to after Q4 earnings (Feb 13, 2018) | 2018-02-17 | $2.79 (Feb 28; Tianyun's lookup, nearest available) | $534.0M* (was $771.3M) | **2018** (was 2017) |
+| Blue Apron | 20% at 120 days, the rest at 180 days; the 180-day date fell in the year-end blackout, so the end moved to after Q4 earnings (Feb 13, 2018) | 2018-02-17 | $3.39 (Feb 20, actual close; archived MarketWatch) | $648.8M (was $771.3M) | **2018** (was 2017) |
 | Casper | 180 days after the Feb 5, 2020 prospectus | 2020-08-04 | $9.23 (Jul 31; Tianyun's lookup, nearest available) | $370.6M* (was $481.8M) | 2020 |
 | Lemonade | 180 days after the Jul 1, 2020 prospectus; 33% released early on Nov 12, 2020 (confirmed in the Q3 10-Q); the rest on Dec 29 | 2020-12-29 | $118.34 (Dec 29) | $6.70B (was $6.42B) | **2020** (was 2021) |
 
-**Decision for Tianyun: Blue Apron's price.** The verifier found the actual close on Feb 20, 2018, the exact date the rule asks for: **$3.39**, from an [archived MarketWatch page](https://web.archive.org/web/20180221063819/https://www.marketwatch.com/investing/stock/aprn) (an unadjusted same-day quote). It would value Blue Apron at **$648.8M** and need no estimate flag. The record still uses your $2.79 (Feb 28, nearest available) → $534.0M. Say which one to keep.
+**Blue Apron's price (decided by Tianyun):** the actual Feb 20, 2018 close of **$3.39**, from an [archived MarketWatch page](https://web.archive.org/web/20180221063819/https://www.marketwatch.com/investing/stock/aprn), so it's not an estimate. An exact-date price beats a nearest-date one. **Casper:** still her $9.23 (Jul 31, nearest available), flagged as an estimate. Same rule: if the Aug 4, 2020 close turns up, it replaces $9.23. The Internet Archive was offline on 2026-10-26, so retry later.
 
 ## Tianyun's spot check (2026-10-26)
 
