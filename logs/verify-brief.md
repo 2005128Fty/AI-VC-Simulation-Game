@@ -18,6 +18,10 @@ For each of your records, check ONLY:
    - Look for any EARLIER outside round the researcher missed (Form D filings on EDGAR are a quick check).
 3. **Outcome:** type, value, and date. Acquisitions should use the acquirer's SEC filing price when one exists: the gross consideration for the company, excluding retention or employment-contingent awards, and **not** "net of cash acquired". For IPOs, also check `lockup_end` against the 424B4 lock-up terms, `price_date` (first trading day on or after), `price_used`, and `shares_outstanding`.
 4. **Total funding**, only where the mix-rule result depends on it (an exit value close to total funding).
+   - **Rules v1.8 checks:**
+     - Undisclosed acquisition prices must use 0.5× total funding (`funding_0_5x`), or the lower of a reported upper limit and 0.5× (`upper_bound`).
+     - If the entry round has a Form D whose first sale is more than 6 months before the first press report, the SEC date must be used. Check EDGAR for the entry round's Form D.
+   - **Pitch facts:** if the record has `pitch_facts`, spot-check one per record: it must be dated before the entry round and supported by its source.
 5. **Every weak spot** listed for your records in the review sheet.
 
 Don't check other rounds, investors, or sectors.

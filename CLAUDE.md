@@ -87,7 +87,7 @@ Rounds after 2020, including the IPO raise, are applied automatically with amoun
 
 **Universe:** US startups whose entry round happened from 2012 to 2016. The entry round is the first seed or Series A in which outside investors put money in, or the next round if that one is under $500K (section 2). Angel rounds, convertible notes, and SAFEs count. Accelerator deals, such as YC's standard investment, never count as the entry round.
 
-**Round dates:** use the date the round was first reported in the press. Use the SEC filing date (Form D first sale) only when there was no press report. If only the year is known, record month 01 with `date_estimated: true` and a note.
+**Round dates:** use the date the round was first reported in the press. Use the SEC filing date (Form D first sale) when there was no press report, or when the press date is more than 6 months after the SEC first-sale date. If only the year is known, record month 01 with `date_estimated: true` and a note.
 
 **Total funding** counts only money the company actually received. Announced amounts that were never delivered are left out. (Example: SoftBank announced $240M for Brandless, but only about $100M arrived.) The target is 100 companies, about 20 per entry year. 300 companies (about 60 per year) is a stretch goal only.
 
@@ -104,7 +104,8 @@ Rounds after 2020, including the IPO raise, are applied automatically with amoun
 - **Unknown post-money:** post-money = max(round amount ÷ standard dilution, previous round's post-money + round amount). Standard dilution: seed 20%, Series A 22%, Series B 18%, Series C and later 15%. The second term stops estimates from creating fake down rounds. Use only amount ÷ dilution if a source says it was a down round, and cite it.
 - **Post-money reported only as a range:** use the midpoint and flag it as an estimate (`post_money_basis: "range_midpoint"`).
 - **Convertible note or SAFE:** use the valuation cap as the post-money if it's reported (`post_money_basis: "valuation_cap"`); otherwise use the post-money rule above. Flag both as estimates.
-- **Acquisition price:** use the acquirer's SEC filing when there is one. If the price is undisclosed, use the reported range if there is one. Otherwise use 1.0× total capital raised.
+- **Acquisition price:** use the acquirer's SEC filing when there is one (the gross consideration, excluding retention, not net of cash acquired). If the price is undisclosed, use 0.5× total funding (`value_basis: "funding_0_5x"`; a failure), because big exits are usually announced. If sources suggest a good outcome, use the reported range. If sources give only an upper limit ("less than $10M"), use the lower of that limit and 0.5× total funding (`"upper_bound"`).
+- **Round amount not reported:** it may be worked out from reported totals when the totals and the other rounds are sourced (`"amount_estimated": true`).
 - **Missing round between entry and exit:** use the same post-money rule for that stage.
 - **Still-private companies:** use the last post-money valuation. If the last round was before 2022, apply a 50% haircut.
 - **Lock-up end date:** from the company's filings (last release if stepped). If it can't be found, use 180 days after the IPO (`lockup_basis: "default_180"`).
@@ -129,6 +130,8 @@ Rounds after 2020, including the IPO raise, are applied automatically with amoun
   "outcome": {"type": "acquired", "year": 2019, "value": 250000000,
               "estimated": false, "sources": ["https://…"]},
   "real_investors": ["…"],
+  "pitch_facts": [{"date": "2013-03", "metric": "monthly active users", "value": "250,000",
+                   "quote": "…", "sources": ["https://…"]}],   // facts dated before the entry round, for the pitch card
   "pitch_card": { … },
   "verification": {"status": "verified", "notes": ""}
 }
@@ -357,7 +360,7 @@ Track status in `PROGRESS.md`.
 | 8–9 | Playtests (at least 2 players), fixes, spreadsheet math check, deploy | Live link |
 | 10 | Tianyun prepares the presentation from the logs | Slides |
 
-**Stretch features:** 300 companies (about 60 per entry year), liquidation preferences, a shared leaderboard, a China mode.
+**Stretch features:** 300 companies (about 60 per entry year), liquidation preferences, a shared leaderboard, a China mode, and a short market briefing at the start of each year (2012–2016) about what investors were excited about at the time, written without hindsight.
 
 ## 9. Logging
 
@@ -383,7 +386,8 @@ Do not edit `logs/spotcheck.csv`. Tianyun fills it in.
 
 Do not change these without Tianyun's approval:
 - Still-private companies: last post-money valuation, with a 50% haircut if the last round was before 2022
-- Acquisition price: the acquirer's SEC filing when there is one; if undisclosed, 1.0× total funding
+- Acquisition price: the acquirer's SEC filing when there is one; if undisclosed, 0.5× total funding (or a lower reported upper limit; a reported range if sources suggest a good outcome)
+- Round dates: the first press report, or the SEC first-sale date if there was no press report or the press date is more than 6 months later
 - Entry round: the first institutional round, or the next round if no check size fits the first (round under $500K)
 - Estimated post-money: max(amount ÷ dilution, previous post-money + amount), unless a source says it was a down round
 - No liquidation preferences in v1

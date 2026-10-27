@@ -119,5 +119,175 @@
       "notes": "Waiting on Tianyun (decision 7, batch-04 sheet): the 2017 letter said Doorman was \"joining forces with a larger team\"; no acquirer or price found. Coded as a shutdown; related to decision 1 (undisclosed acqui-hires)."
     },
     "research_notes": "Failure (shutdown Oct 2017). total_funding 3,375,000 = $375K prior (TechCrunch June 2015) + $1.5M (June 2015) + $1.5M (Jan 2016); TechCrunch Jan 2016 says the new money doubled the seed, but it states no total, so this is a sum of reported amounts. Doorman was on Shark Tank (Season 6; Wikipedia says Robert Herjavec invested, deal terms not confirmed); that money is assumed to be inside the $375K and is not counted separately. HQ San Francisco per Wikipedia (citing doorman.co) and TechCrunch (first market SF). Verifier: check whether the 'joining forces' wording means an acquisition."
+  },
+  {
+    "id": "c0066",
+    "real_name": "Vreal",
+    "founded": 2015,
+    "hq": "Seattle, WA",
+    "sector": "Consumer / VR Streaming",
+    "entry_round_index": 0,
+    "total_funding": 15000000,
+    "total_funding_sources": [
+      "https://uploadvr.com/vreal-series-a-broadcast/",
+      "https://techcrunch.com/2019/08/07/virtual-reality-game-streaming-platform-vreal-shuts-down/"
+    ],
+    "rounds": [
+      {
+        "date": "2016-04",
+        "type": "Seed",
+        "amount": 3300000,
+        "post_money": 16500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.fortune.com/2016/04/27/vreal-launching-virtual-reality-game-livestreaming-platform"
+        ],
+        "notes": "Fortune (April 27, 2016): 'VREAL has raised $3.3 million' from Upfront Ventures, Vulcan Capital, Presence Capital, IT Farm, Dawn Patrol Ventures and Seattle and Bay Area angels. No lead and no valuation stated; post_money = 3.3M / 0.20 (estimate rule). Forge Global page returned HTTP 403, so it could not be checked. The article does not give a closing date; the press date (April 2016) is used."
+      },
+      {
+        "date": "2018-02",
+        "type": "Series A",
+        "amount": 11700000,
+        "post_money": 53181818,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Axioma Ventures"
+        ],
+        "sources": [
+          "https://uploadvr.com/vreal-series-a-broadcast/"
+        ],
+        "notes": "UploadVR (Feb 7, 2018): $11.7M Series A led by Axioma Ventures; brings total raised to $15M. No valuation stated; post_money = 11.7M / 0.22 (which exceeds previous post + amount = 15.0M, so the dilution term governs). Intel Capital also participated per TechCrunch."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2019,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/2019/08/07/virtual-reality-game-streaming-platform-vreal-shuts-down/"
+      ],
+      "notes": "TechCrunch, Aug 7, 2019: Vreal is shutting down operations and laying off staff after raising $15M. Quote from company: 'the VR market never developed as quickly as we all had hoped'."
+    },
+    "real_investors": [
+      "Upfront Ventures",
+      "Vulcan Capital",
+      "Presence Capital",
+      "IT Farm",
+      "Dawn Patrol Ventures",
+      "Axioma Ventures",
+      "Intel Capital"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "Entry round is the April 2016 $3.3M seed (first reported institutional money; no earlier round found). Founded 2015 per TechCrunch. Total funding $15M = $3.3M seed + $11.7M Series A (UploadVR: 'total funding raised to $15 million'). GeekWire (HTTP 403 on fetch) was seen only in search snippets and is not cited."
+  },
+  {
+    "id": "c0067",
+    "real_name": "Naya Health",
+    "founded": 2013,
+    "hq": "Redwood City, CA",
+    "sector": "Consumer Health / Hardware",
+    "entry_round_index": 0,
+    "total_funding": 4600000,
+    "total_funding_sources": [
+      "https://techcrunch.com/?p=1736590"
+    ],
+    "rounds": [
+      {
+        "date": "2016-04",
+        "type": "Seed",
+        "amount": 3900000,
+        "post_money": 19500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Tandem Capital",
+          "Bojiang Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/04/25/naya-health-raises-3-9-million-to-build-a-better-breast-pump/"
+        ],
+        "notes": "TechCrunch (April 25, 2016): 'has raised $3.9 million in seed funding', co-led by Tandem Capital and Bojiang Capital; Redwood City-based. No valuation stated; post_money = 3.9M / 0.20 (estimate rule). Forge Global page returned HTTP 403, so it could not be checked."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2019,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://news.crunchbase.com/?p=19868",
+        "https://techcrunch.com/?p=1736590"
+      ],
+      "notes": "Support site and social accounts went dark by Oct 2018 (TechCrunch, Oct 23, 2018). Crunchbase News: the startup 'shut down after struggling to raise funds'; it emailed users in January 2019 (a CNBC article dated Jan 3, 2019 reports the shutdown, but CNBC returned HTTP 403 and was not opened). Year 2019 per those reports."
+    },
+    "real_investors": [
+      "Tandem Capital",
+      "Bojiang Capital"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "Total funding sources conflict: TechCrunch (citing Crunchbase) '$4.6 million in angel and seed funding'; Fortune (citing Bloomberg) '$6.5 million'; CNBC (search snippet only) about $5M. Used $4.6M. Founded 2013 per TechCrunch Oct 2018. Entry is the April 2016 $3.9M seed; the ~$0.7M of earlier angel money implied by the $4.6M total has no found date or amount, and it is not an identified round. A verifier should confirm no earlier institutional round of at least $500K exists. Kickstarter (smart bottle) is crowdfunding, ignored."
+  },
+  {
+    "id": "c0068",
+    "real_name": "Atlas Informatics",
+    "founded": 2015,
+    "hq": "Seattle, WA",
+    "sector": "Enterprise / Productivity Software",
+    "entry_round_index": 0,
+    "total_funding": 20700000,
+    "total_funding_sources": [
+      "https://globalventuring.com/blog/2017/10/24/atlas-informatics-to-erase-itself/",
+      "https://techcrunch.com/2017/10/18/atlas-informatics-calls-it-quits-after-less-than-a-year/"
+    ],
+    "rounds": [
+      {
+        "date": "2016-11",
+        "type": "Series A",
+        "amount": 20700000,
+        "post_money": 94090909,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2016/11/02/atlas-recall-a-search-engine-for-your-entire-digital-life-gets-an-open-beta-and-20m-in-backing/",
+          "https://globalventuring.com/blog/2017/10/24/atlas-informatics-to-erase-itself/"
+        ],
+        "notes": "TechCrunch (Nov 2, 2016): Microsoft, Nathan Myhrvold and Aspect Ventures 'ponied up $20.7 million'. Global Venturing (Oct 24, 2017) calls it Atlas's 'only funding round' (Nov 2016, $20.7m). The press does not label the round or name a lead; typed 'Series A' (first institutional round of this size) and valued with the Series A dilution (20.7M / 0.22). No valuation stated. Forge Global was not checked (small private company; Forge pages returned HTTP 403 for the other two companies in this batch)."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2017,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/2017/10/18/atlas-informatics-calls-it-quits-after-less-than-a-year/",
+        "https://globalventuring.com/blog/2017/10/24/atlas-informatics-to-erase-itself/"
+      ],
+      "notes": "TechCrunch (Oct 18, 2017): 'the company has elected to make an orderly shutdown of the business', citing fundraising difficulty; no acquirer or asset sale mentioned. Index searches ceased Oct 25, 2017 and user data was deleted the following days (Global Venturing)."
+    },
+    "real_investors": [
+      "Microsoft",
+      "Nathan Myhrvold",
+      "Aspect Ventures"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "Founded 2015: taken from a search-result snippet (GeekWire says Atlas came out of stealth in Nov 2015 as the first spin-out of Ivy Softworks); that page was not opened, so a verifier should confirm. CB Insights (not opened) reportedly attributes the round to Maveron and calls it a Series A; TechCrunch and Global Venturing do not name Maveron. Earlier funding was the founder's own money (TechCrunch: CEO's 'open-ended funding' gave him carte blanche), no outside round found. Investor list is uncertain across sources; only the three named by TechCrunch and Global Venturing are listed."
   }
 ]

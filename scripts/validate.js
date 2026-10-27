@@ -14,7 +14,7 @@ const ROOT = path.join(__dirname, '..');
 const OUTCOME_TYPES = ['ipo', 'acquired', 'shutdown', 'private'];
 const STATUSES = ['unverified', 'verified', 'mismatch', 'unsupported'];
 const IPO_BASES = ['lockup_close', 'nearest_close', 'ipo_price', 'latest_close'];
-const ACQ_BASES = ['sec_filing', 'reported', 'reported_range', 'funding_1x'];
+const ACQ_BASES = ['sec_filing', 'reported', 'reported_range', 'upper_bound', 'funding_0_5x'];
 const POST_BASES = ['reported', 'pre_plus_amount', 'range_midpoint', 'valuation_cap', 'estimate_rule'];
 const ESTIMATED_POST_BASES = ['range_midpoint', 'valuation_cap', 'estimate_rule'];
 const INSTRUMENTS = ['equity', 'convertible_note', 'safe'];
@@ -115,6 +115,8 @@ function checkRound(r, i, prev, err, warn) {
   }
   if (r.date_estimated !== undefined && typeof r.date_estimated !== 'boolean') err(`${label}: date_estimated must be true or false`);
   if (r.date_estimated === true && !r.notes) err(`${label}: date_estimated needs a note explaining the date`);
+  if (r.amount_estimated !== undefined && typeof r.amount_estimated !== 'boolean') err(`${label}: amount_estimated must be true or false`);
+  if (r.amount_estimated === true && !r.notes) err(`${label}: amount_estimated needs a note showing how the amount was worked out`);
   if (!Array.isArray(r.leads)) err(`${label}: leads must be a list (may be empty)`);
   checkSources(r.sources, label, err);
 }
@@ -172,11 +174,16 @@ function checkOutcome(rec, err, warn) {
   } else if (o.type === 'acquired') {
     if (!isNum(o.year)) err('outcome.year must be a number');
     if (!ACQ_BASES.includes(o.value_basis)) err(`outcome.value_basis must be one of ${ACQ_BASES.join(', ')}`);
-    if (o.value_basis === 'funding_1x') {
-      if (o.estimated !== true) err('outcome.value_basis "funding_1x" needs estimated: true');
-      if (isNum(o.value) && isNum(rec.total_funding) && !close(o.value, rec.total_funding)) err('outcome.value should equal total_funding for funding_1x');
+    // Undisclosed price (rules v1.8): 0.5x total funding, or a lower reported upper limit.
+    if (o.value_basis === 'funding_0_5x' && isNum(o.value) && isNum(rec.total_funding) && !close(o.value, 0.5 * rec.total_funding)) {
+      err('outcome.value should be 0.5 × total_funding for funding_0_5x');
     }
-    if (o.value_basis === 'reported_range' && o.estimated !== true) err('outcome.value_basis "reported_range" needs estimated: true');
+    if (o.value_basis === 'upper_bound' && isNum(o.value) && isNum(rec.total_funding) && o.value > 0.5 * rec.total_funding * 1.01) {
+      err('outcome.value for upper_bound must not exceed 0.5 × total_funding');
+    }
+    if (['reported_range', 'funding_0_5x', 'upper_bound'].includes(o.value_basis) && o.estimated !== true) {
+      err(`outcome.value_basis "${o.value_basis}" needs estimated: true`);
+    }
     outcomeYear = o.year;
   } else if (o.type === 'shutdown') {
     if (!isNum(o.year)) err('outcome.year must be a number');
@@ -261,6 +268,20 @@ function checkRecord(rec, seenIds) {
     rounds.slice(0, ei).forEach((r, i) => {
       if (institutional(r) && fits(r)) err(`rounds[${i}] (${r.type} ${r.date}) fits a check, so it should be the entry round`);
     });
+  }
+
+  // Pitch facts must predate the entry round (no hindsight) and have a source.
+  if (rec.pitch_facts !== undefined) {
+    if (!Array.isArray(rec.pitch_facts)) err('pitch_facts must be a list');
+    else {
+      const entryDate = Number.isInteger(ei) && rounds[ei] ? rounds[ei].date : null;
+      rec.pitch_facts.forEach((f, i) => {
+        if (!isYM(f.date)) err(`pitch_facts[${i}]: date must be YYYY-MM`);
+        else if (isYM(entryDate) && f.date > entryDate) err(`pitch_facts[${i}]: dated ${f.date}, after the entry round (${entryDate})`);
+        if (!f.metric || f.value === undefined || f.value === null || f.value === '') err(`pitch_facts[${i}]: needs metric and value`);
+        checkSources(f.sources, `pitch_facts[${i}]`, err);
+      });
+    }
   }
 
   const outcomeYear = checkOutcome(rec, err, warn);

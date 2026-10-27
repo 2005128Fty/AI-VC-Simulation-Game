@@ -22,7 +22,7 @@ Your assignment message gives you: the entry year, how many companies, how many 
 - Candidate lists (CB Insights articles, Crunchbase lists) may be used to **find names only**, never as a source for a number.
 - **Save web searches:** TechCrunch's WordPress API works with a plain fetch and costs no WebSearch calls. For example, `https://techcrunch.com/wp-json/wp/v2/posts?search=shuts+down&after=2016-01-01T00:00:00&before=2017-01-01T00:00:00&per_page=50` finds shutdown stories, and `search=<company>` finds funding stories.
 - **Unclear outcomes:** if only a product shut down while the company continued, or the company "joined" another team with no acquirer or price named, don't include it. Report it as a decision for Tianyun.
-- Prefer **lesser-known companies**. Failures should be researched as carefully as successes.
+- **Mix of companies (Tianyun, 2026-10-27):** include the **strong performers** of 2012–2016 too (well-known IPOs, big acquisitions, top private companies), not only lesser-known or YC companies. The fun of the game is judging each company like a VC, from its business model and numbers. Each year must still meet the mix rule, so meet your failure quota. Failures should be researched as carefully as successes.
 - Don't pick anything on the exclusion list.
 
 **Quick fit check (at most about 4 fetches per candidate; if it fails, move on):**
@@ -42,7 +42,7 @@ Your assignment message gives you: the entry year, how many companies, how many 
 
 **Round dates**
 - Use the date the round was **first reported in the press**.
-- Use the SEC Form D "date of first sale" **only** if there was no press report.
+- Use the SEC Form D "date of first sale" if there was no press report, **or if the press date is more than 6 months after the Form D first sale** (rules v1.8). Check EDGAR for a Form D for the entry round.
 - If only the year is known, record month 01, set `"date_estimated": true`, and explain in `notes`.
 
 **Post-money**, in this order:
@@ -53,6 +53,13 @@ Your assignment message gives you: the entry year, how many companies, how many 
 5. **A note or SAFE with a reported valuation cap** → post = cap, `"valuation_cap"`, estimated true. Set `"instrument": "convertible_note"` or `"safe"`.
 6. **Nothing public** → the estimate rule, `"estimate_rule"`, estimated true: `post = max(amount ÷ dilution, previous round's post_money + amount)`. Dilution: seed 0.20, Series A 0.22, Series B 0.18, Series C and later 0.15. Use only `amount ÷ dilution` if a source says it was a down round; then set `"down_round": true` and cite it.
 
+**Round amounts**
+- If a round's amount was never reported, it may be worked out from reported totals, **if the totals and all the other rounds are sourced**. Set `"amount_estimated": true` and show the arithmetic in `notes`.
+
+**Pitch facts** (for the pitch cards)
+- When a source reports business numbers from **before the entry round's date** (users, revenue, growth, GMV, customers, downloads), save them in `"pitch_facts"`: `[{"date": "YYYY-MM", "metric": "...", "value": "...", "quote": "short quote", "sources": ["https://..."]}]`.
+- Spend **at most one or two extra searches per company** on this. The funding-round article itself is often the best source. Never include facts from after the entry round; validate.js checks the dates.
+
 **Total funding**
 - Only money the company **actually received**. Leave out announced money that never arrived.
 - IPO proceeds are not included. Cite a source.
@@ -62,7 +69,8 @@ Your assignment message gives you: the entry year, how many companies, how many 
 - **Acquired:** use the price from the **acquirer's SEC filing** if there is one (8-K, 10-Q, 10-K, 20-F, proxy): the consideration for the company, excluding retention or employee-vesting awards. Use the gross consideration, **not** a figure "net of cash acquired" (the target's own cash still belongs to its shareholders). `value_basis: "sec_filing"`. Otherwise:
   - the reported price → `"reported"`
   - a reported range → midpoint, `"reported_range"`, estimated
-  - otherwise total funding → `"funding_1x"`, estimated
+  - **undisclosed price** → **0.5× total funding**, `"funding_0_5x"`, estimated (rules v1.8: an undisclosed price usually means a small exit, so it counts as a failure). If sources suggest a good outcome, use the reported range instead.
+  - **only an upper limit is reported** ("less than $10M") → the lower of that limit and 0.5× total funding, `"upper_bound"`, estimated
 
   An acqui-hire or asset sale **below** total funding is a failure under the mix rule. That's fine and welcome.
 - **IPO:**
@@ -96,7 +104,17 @@ Your assignment message gives you: the entry year, how many companies, how many 
 
 ---
 
-## 4. Output
+## 4. Check your work with validate.js
+
+Node is installed at `~/.local/node`. Before you reply, run:
+
+```
+~/.local/node/bin/node "/Users/tiana/Desktop/AI VC GAME/scripts/validate.js" <your output file>
+```
+
+Fix every ERROR. Warnings about `pitch_card` are expected.
+
+## 5. Output
 
 - Write a JSON array of finished records (valid JSON, no comments) to your output path. Use your assigned ids in order, and leave `pitch_card: null` and `verification: {"status": "unverified", "notes": ""}`.
 - Put useful context in `research_notes` and the `notes` fields (quotes, conflicts, judgment calls).

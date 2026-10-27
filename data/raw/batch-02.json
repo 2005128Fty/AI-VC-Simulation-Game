@@ -278,13 +278,13 @@
       "type": "acquired",
       "year": 2016,
       "date": "2016-02",
-      "value": 4200000,
-      "value_basis": "funding_1x",
+      "value": 2100000,
+      "value_basis": "funding_0_5x",
       "estimated": true,
       "sources": [
         "https://techcrunch.com/2016/02/12/family-app-life360-acquires-couple-a-private-messaging-app-for-two"
       ],
-      "notes": "TechCrunch (Feb 12, 2016): Life360 acquired Couple ('formerly known as Pair'); 'Deal terms were not immediately available', described as 'a mix of cash and stock for both the team and assets'. Price undisclosed, so value = 1.0x total funding ($4.2M, per TechCrunch citing CrunchBase: 'raised $4.2 million from outside investors'). No SEC filing found (EDGAR full-text search for 'TenthBit' returned nothing; Life360 was not an SEC filer in 2016)."
+      "notes": "Rules v1.8 (2026-10-27): the price was never disclosed, so the value is 0.5x total funding (counts as a failure); was 1.0x. TechCrunch (Feb 12, 2016): Life360 acquired Couple ('formerly known as Pair'); 'Deal terms were not immediately available', described as 'a mix of cash and stock for both the team and assets'. Price undisclosed, so value = 1.0x total funding ($4.2M, per TechCrunch citing CrunchBase: 'raised $4.2 million from outside investors'). No SEC filing found (EDGAR full-text search for 'TenthBit' returned nothing; Life360 was not an SEC filer in 2016)."
     },
     "real_investors": [
       "SV Angel",
@@ -1215,4 +1215,46 @@
       {
         "date": "2017-02",
         "type": "Series A",
-        "amoun
+        "amount": 10000000,
+        "post_money": 45454545,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Upfront Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2017/02/21/skurt-has-raised-a-10m-series-a-to-grow-its-rental-car-delivery-service/",
+          "https://sg.finance.yahoo.com/news/bmw-backed-car-rental-startup-040037841.html"
+        ],
+        "notes": "TechCrunch (Feb 21, 2017): 'has raised $10 million in Series A funding', led by Upfront Ventures, with a strategic investment from BMW and participation from Cross Culture Ventures, Expansion VC, Greycroft and Magic Johnson. Business Insider via Yahoo (Feb 21, 2017) gives the same $10M. No valuation disclosed. post_money = max(10M / 0.22 = 45,454,545; 6.5M + 10M = 16.5M) = 45,454,545 (estimate)."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2018,
+      "date": "2018-02",
+      "value": 5650000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://techcrunch.com/2018/02/05/fair-com-closes-another-round-of-funding-acquires-rental-car-delivery-service-skurt"
+      ],
+      "notes": "Rules v1.8 (2026-10-27): the price was never disclosed, so the value is 0.5x total funding (counts as a failure); was 1.0x. TechCrunch (Feb 5, 2018): Fair acquired Skurt; 'Terms of both of the deals have not been disclosed.' 'Skurt's existing service will be shut down and its technology and team will be integrated into Fair.' Fair was private, so there is no acquirer SEC filing. No price or range reported, so value = 1.0x total funding ($11.3M) per the fallback rule (estimate). Under that rule this is NOT a failure (value = total funding), even though it looks like a soft landing."
+    },
+    "real_investors": [
+      "Upfront Ventures",
+      "BMW",
+      "Greycroft",
+      "Cross Culture Ventures",
+      "Expansion VC",
+      "Magic Johnson",
+      "Adam Goldstein"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
+    },
+    "research_notes": "Fills the one 'any outcome' slot. Not a Y Combinator company; no accelerator mentioned in any source. founded = 2015 per Business Insider ('Founded in 2015, Skurt...'). HQ Los Angeles per TechCrunch 2017 and socaltech 2015. total_funding $11.3M per TechCrunch 2018 ('had raised around $11.3 million'), which equals $1.3M seed + $10M Series A."
+  }
+]

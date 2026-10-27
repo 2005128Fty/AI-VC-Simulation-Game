@@ -167,14 +167,15 @@
       }
     ],
     "outcome": {
-      "type": "shutdown",
+      "type": "acquired",
       "year": 2016,
-      "value": 0,
-      "estimated": false,
+      "value": 20359304,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
       "sources": [
         "https://www.autorentalnews.com/news/flightcar-ceases-operations"
       ],
-      "notes": "Auto Rental News (July 15, 2016): FlightCar closed its airport locations and stopped taking reservations. Its technology platform was sold to Mercedes-Benz Research & Development North America; the price is not disclosed. Treated as a shutdown (value 0) with an undisclosed asset sale, not an acquisition at 1.0x funding. Flag for Tianyun if she prefers the asset-sale route."
+      "notes": "Rules v1.8 (2026-10-27): the price was never disclosed, so the value is 0.5x total funding (counts as a failure); was 1.0x. Mercedes-Benz R&D North America bought FlightCar's technology platform in 2016; 'The price for the acquisition is unknown at this time' (no price ever disclosed). Was coded as a shutdown pending Tianyun's decision 1. Earlier notes: Auto Rental News (July 15, 2016): FlightCar closed its airport locations and stopped taking reservations. Its technology platform was sold to Mercedes-Benz Research & Development North America; the price is not disclosed. Treated as a shutdown (value 0) with an undisclosed asset sale, not an acquisition at 1.0x funding. Flag for Tianyun if she prefers the asset-sale route."
     },
     "real_investors": [
       "General Catalyst",
@@ -190,8 +191,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": "Numbers verified 2026-10-27 (total funding corrected to ~$40.7M). Waiting on Tianyun's decision 1 (batch-02 sheet): Mercedes-Benz R&D bought only the technology platform, price never disclosed. Shutdown (failure) vs. acquired at 1.0x funding ($40.7M, not a failure)."
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent; outcome coded under rules v1.8 (undisclosed asset sale at 0.5x total funding)."
     },
     "research_notes": "YC W13. total_funding $20M = TechCrunch Sept 2014: this round 'follows $6.5 million previously raised' plus $13.5M. A search-result snippet (Auto Rental News, not found on the fetched page) said FlightCar 'raised roughly $40 million'; I found no source for money after Sept 2014, so a later raise cannot be ruled out. 'Founded 2012' comes from the same snippet. Weak spots for the verifier: total funding after 2014, Series B label, shutdown vs asset-sale classification, estimated post-moneys."
   },
@@ -1137,7 +1138,7 @@
     ],
     "rounds": [
       {
-        "date": "2016-05",
+        "date": "2015-08",
         "type": "Seed",
         "amount": 3000000,
         "post_money": 15000000,
@@ -1148,10 +1149,11 @@
           "O'Reilly AlphaTech Ventures"
         ],
         "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1650610/000165061015000003/primary_doc.xml",
           "https://globalventuring.com/imzy-closes-up-shop",
           "https://en.wikipedia.org/wiki/Imzy"
         ],
-        "notes": "Global Venturing (May 31, 2017) says: seed, May 2016, $3m from O'Reilly AlphaTech Ventures and CRV. Wikipedia: $3M from CRV and OATV at launch, citing a NYT piece dated 2016-06-09. Exact month uncertain (May or June 2016); the year, which drives the game, is 2016. No valuation reported; estimate rule (seed 20%): 3,000,000 / 0.20 = 15,000,000. Forge not checked (Forge pages return 403). Max check = $1.5M."
+        "notes": "Global Venturing (May 31, 2017) says: seed, May 2016, $3m from O'Reilly AlphaTech Ventures and CRV. Wikipedia: $3M from CRV and OATV at launch, citing a NYT piece dated 2016-06-09. Exact month uncertain (May or June 2016); the year, which drives the game, is 2016. No valuation reported; estimate rule (seed 20%): 3,000,000 / 0.20 = 15,000,000. Forge not checked (Forge pages return 403). Max check = $1.5M. Rules v1.8 date exception: Form D (Saurus, Inc.) shows $2,999,994 equity, first sale 2015-08-03; the press first reported the seed in May/June 2016 (more than 6 months later), so the SEC date is used (was 2016-05). Imzy moves to the 2015 pool."
       },
       {
         "date": "2016-10",
@@ -1189,7 +1191,7 @@
     "pitch_card": null,
     "verification": {
       "status": "verified",
-      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Form D (Saurus, Inc.) shows the seed went in 2015-08-03; first press report May 2016 (decision 6 may change the pool year)."
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Form D (Saurus, Inc.) shows the seed went in 2015-08-03; first press report May 2016 (decision 6 may change the pool year). Entry date moved to 2015-08 under rules v1.8 (SEC first sale > 6 months before press)."
     },
     "research_notes": "Total funding 11M = 3M + 8M (TechCrunch 2017 says $11 million). Founded 2015 per TechCrunch (founders moved to Salt Lake City in summer 2015 to start it); Wikipedia says 2016 (launch). HQ Salt Lake City per Wikipedia/TechCrunch."
   },

@@ -35,7 +35,19 @@ Confirmed along the way:
 
 **Short by 6** (2012: 2, 2015: 4) and short on 2015 failures. The cause: all 4 agents shared one web-search budget (about 200 searches per turn), which ran out partway through. Later batches will run fewer agents at once and use SEC EDGAR full-text search and the YC directory mirror more. These gaps will be filled in batches 03–05.
 
-## Decisions for Tianyun (these companies were skipped)
+## Decisions 1–4: answered by Tianyun on 2026-10-27 (rules v1.8)
+
+1. **Undisclosed acquisitions → 0.5× total funding** (a failure), or a reported range if sources suggest a good outcome, or the lower of a reported upper limit and 0.5×. **Applied:**
+   - Couple $4.2M → **$2.1M**
+   - Skurt $11.3M → **$5.65M**
+   - FlightCar (batch 03) → acquired at **$20.4M** (it was held as a shutdown), now verified and merged
+
+   Triplebyte and Exec will be researched under this rule.
+2. **Leaky:** a shutdown if the outside part of its round (not counting YC) is ≥ $500K; otherwise skip. To be checked in a later batch.
+3. **Skully:** the press date was more than 6 months after the SEC first sale, so use the SEC date (2013 pool). **Also applied to Imzy** (Form D first sale 2015-08-03, press May 2016), which moves it to the 2015 pool. Tally has no Form D, so it stays in 2016.
+4. **Circa:** a derived round amount is allowed if the totals and the other rounds are sourced; flagged as an estimate. To be researched in a later batch.
+
+## Original decisions (kept for the record)
 
 1. **Undisclosed asset sales and acqui-hires.** The 1.0× funding rule makes them break-even, never failures, even when the company ran out of money. Three agents raised this independently:
    - Triplebyte (sold to Karat in 2023)

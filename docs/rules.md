@@ -1,6 +1,6 @@
 # Power Law — Game Rules
 
-> **Status: v1.7 — APPROVED by Tianyun on 2026-10-26.**
+> **Status: v1.8 — APPROVED by Tianyun on 2026-10-27.**
 > Every rule here comes from CLAUDE.md or from Tianyun's answers (see section 9). Any change needs her approval and a new version number.
 > Tianyun owns this file. Claude may not change it after approval without asking.
 
@@ -128,7 +128,8 @@ These come from CLAUDE.md sections 3 and 11. Every estimated number is flagged i
 | Missing number | Rule |
 |---|---|
 | Lock-up end price (lock-up has ended) | Use the IPO price instead (`value_basis = ipo_price`) |
-| Acquisition price | Use the reported range if there is one. Otherwise use 1.0× total capital raised. |
+| Acquisition price (undisclosed) | Big exits are usually announced, so an undisclosed price usually means a small one. Use **0.5× total funding**, which counts as a failure. If sources suggest a good outcome, use the reported range instead. If sources give only an upper limit (for example "less than $10M"), use the **lower** of that limit and 0.5× total funding. (Rules v1.8; was 1.0× total funding.) |
+| Round amount (not reported) | It may be worked out from reported totals, if the totals and the other rounds are all sourced. Flag it as an estimate. |
 | Still-private value | Last post-money. Apply a 50% haircut if the last round was before 2022, and no haircut if it was in 2022 or later. |
 | Post-money of a round | `max(amount ÷ standard dilution, previous round's post-money + amount)`, with standard dilution of seed 20%, Series A 22%, Series B 18%, Series C and later 15%. The second term means an estimated round is never a down round (its pre-money can't be below the previous post-money) unless a source says it was a down round. Then only `amount ÷ standard dilution` is used, and the source is cited. |
 | A round between entry and exit | Apply the same rule for that stage |
@@ -137,7 +138,7 @@ These come from CLAUDE.md sections 3 and 11. Every estimated number is flagged i
 
 ### Round dates
 
-A round's date is the date it was first reported in the press. If the round was never reported, use the date in its SEC filing (the Form D's date of first sale). If only the year is known, record month 01, set `date_estimated`, and explain in the notes. The game uses only the year.
+A round's date is the date it was first reported in the press. If the round was never reported, use the date in its SEC filing (the Form D's date of first sale). **Exception (v1.8):** if the press date is more than 6 months after the SEC first-sale date, use the SEC date. *Example:* Skully's note first sold in May 2013 (Form D) but was first reported in Jan 2015, so it's dated May 2013 and goes in the 2013 pool. If only the year is known, record month 01, set `date_estimated`, and explain in the notes. The game uses only the year.
 
 
 ### Total funding
@@ -233,6 +234,15 @@ For each portfolio company, the reveal shows the real name, the outcome, the fun
 
 There are no open questions. Tianyun's answers are listed below.
 
+### Changed in v1.7 → v1.8 (batch-02 decisions)
+
+| # | Topic | Decision |
+|---|---|---|
+| 1 | Undisclosed acquisitions and asset sales | 0.5× total funding (a failure). Use the reported range if sources suggest a good outcome. With only an upper limit, use the lower of the limit and 0.5× funding. Applied to Couple and Skurt; also applies to Triplebyte, Exec, and FlightCar. |
+| 2 | Leaky | A shutdown ($0), but only if the outside-investor part of its round, not counting YC, is at least $500K. Otherwise skip it. |
+| 3 | Press date vs. SEC date | If the press date is more than 6 months after the SEC first-sale date, use the SEC date (Skully → 2013; Imzy → 2015). |
+| 4 | Derived round amounts | Allowed from reported totals when the totals and the other rounds are sourced; flagged as an estimate (Circa). |
+
 ### Changed in v1.6 → v1.7
 
 | # | Topic | Decision |
@@ -311,6 +321,7 @@ There are no open questions. Tianyun's answers are listed below.
 ---
 
 ## Changelog
+- v1.8 (2026-10-27): undisclosed acquisitions at 0.5× total funding (or a lower upper limit); the SEC date is used when the press date is more than 6 months later; derived round amounts allowed (flagged).
 - v1.7 (2026-10-26): lock-up end = the actual date from filings (last release if stepped; 180 days after the IPO if not found).
 - v1.6 (2026-10-26): Forge Global's public company pages allowed for post-money values.
 - v1.5 (2026-10-26): angel rounds, notes, and SAFEs count as entry rounds (cap or estimate rule for the post-money); press announcement dates for rounds.

@@ -23,6 +23,20 @@ Doblet (a $1.3M seed in May 2015) has no sourced shutdown year.
 - **Phhhoto:** the app shut down in 2017, but the company carried on as HYPNO (photobooths). Is that a shutdown (value 0), or should it be skipped?
 - **Doorman:** its 2017 farewell letter said it was "joining forces with a larger team". TechCrunch couldn't tell whether that was an acquisition, and no acquirer or price was ever named. Shutdown, or an undisclosed acqui-hire (decision 1 in the batch-02 sheet)?
 
+## Part B (2016, short run): 3 records, all failures, not yet verified
+
+| id | Company | Year | Entry round | Outcome |
+|---|---|---|---|---|
+| c0066 | Vreal (Seattle) | 2016 | Seed $3.3M (Apr) | shutdown 2019 |
+| c0067 | Naya Health (Redwood City) | 2016 | Seed $3.9M (Apr) | shutdown 2019 |
+| c0068 | Atlas Informatics (Seattle) | 2016 | "Series A" $20.7M (Nov; label not public) | shutdown 2017 |
+
+**Weak spots:**
+- **Naya Health:** total funding conflicts ($4.6M / $6.5M / ~$5M); check that no earlier angel round of ≥ $500K exists; the shutdown year rests on Crunchbase News plus a CNBC page that wouldn't open.
+- **Atlas Informatics:** no round label or lead in the press; its founding year comes from a snippet.
+
+**Candidate for later:** Penny (2016 seed $1.2M; bought by Credit Karma in 2018 at an undisclosed price → a failure at 0.5× funding under v1.8).
+
 ## Not included
 
 **Phantom Cyber:**

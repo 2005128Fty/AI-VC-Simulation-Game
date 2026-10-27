@@ -36,7 +36,9 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
   - [x] **Batch 02:** 14 researched; 13 verified and merged (1 correction: Hukkster). ROSS (c0033) waits on Tianyun (US HQ at entry). 6 slots short; they'll be filled in later batches.
   - [x] **Batch 03:** 17 researched (Sonnet research agents); 14 verified and merged. Held: FlightCar (decision 1), 6 River Systems (decision 8), Root (decision 9).
   - [~] **Batch 04 (paused around 06:50 UTC, the end of the 3-hour caffeinate window):** part A has 2 records (Phhhoto, Doorman), both held for decision 7. Part B (2016, a short run) started at 06:20; if `data/raw/batch-04.json` has no c0066–c0069, its output is in the scratchpad (b04-B.json) or was lost when the Mac slept. Parts C–D not started.
-  - [ ] **Next session:** first get Tianyun's answers to decisions 1–9 (batch-02/03/04 review sheets); several held records may become mergeable. Then continue research.
+  - [x] Rules v1.8 (decisions 1–4): undisclosed price at 0.5× funding, the SEC date when the press is more than 6 months later, derived amounts allowed. New direction: include strong performers; collect `pitch_facts`. Applied: Couple, Skurt, FlightCar (merged), Imzy (→ 2015). **47 verified.**
+  - [ ] Decisions still open: 5 (ROSS US HQ), 7 (Phhhoto, Doorman), 8 (6 River Systems' debt Form D), 9 (Root $3M vs. $5M). Decision 6 is mostly settled by the v1.8 date exception (Coursera can be re-checked under it).
+  - [ ] **Next:** continue research (at most 2 agents at once).
     - Verified now: 46 (2012: 12, 2013: 9, 2014: 10, 2015: 8, 2016: 7); held: 8.
     - Still needed for about 20 per year: 2012 ~8, 2013 ~11, 2014 ~10, 2015 ~12 (mostly failures), 2016 ~13, about 54 in total.
     - Use the TechCrunch API and EDGAR (see `logs/research-brief.md`), at most 2 agents at once.
@@ -85,3 +87,5 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 - [ ] 300 companies (about 60 per entry year); decide after 100, using the pilot's cost numbers in logs/worklog.md
 - [ ] Liquidation preferences
 - [ ] Shared leaderboard
+- [ ] China mode
+- [ ] Market briefing at the start of each year (2012–2016): what investors were excited about at the time, written without hindsight (Tianyun's idea, 2026-10-27; not for now)

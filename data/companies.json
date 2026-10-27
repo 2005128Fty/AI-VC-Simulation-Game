@@ -2395,13 +2395,13 @@
       "type": "acquired",
       "year": 2016,
       "date": "2016-02",
-      "value": 4200000,
-      "value_basis": "funding_1x",
+      "value": 2100000,
+      "value_basis": "funding_0_5x",
       "estimated": true,
       "sources": [
         "https://techcrunch.com/2016/02/12/family-app-life360-acquires-couple-a-private-messaging-app-for-two"
       ],
-      "notes": "TechCrunch (Feb 12, 2016): Life360 acquired Couple ('formerly known as Pair'); 'Deal terms were not immediately available', described as 'a mix of cash and stock for both the team and assets'. Price undisclosed, so value = 1.0x total funding ($4.2M, per TechCrunch citing CrunchBase: 'raised $4.2 million from outside investors'). No SEC filing found (EDGAR full-text search for 'TenthBit' returned nothing; Life360 was not an SEC filer in 2016)."
+      "notes": "Rules v1.8 (2026-10-27): the price was never disclosed, so the value is 0.5x total funding (counts as a failure); was 1.0x. TechCrunch (Feb 12, 2016): Life360 acquired Couple ('formerly known as Pair'); 'Deal terms were not immediately available', described as 'a mix of cash and stock for both the team and assets'. Price undisclosed, so value = 1.0x total funding ($4.2M, per TechCrunch citing CrunchBase: 'raised $4.2 million from outside investors'). No SEC filing found (EDGAR full-text search for 'TenthBit' returned nothing; Life360 was not an SEC filer in 2016)."
     },
     "real_investors": [
       "SV Angel",
@@ -3274,13 +3274,13 @@
       "type": "acquired",
       "year": 2018,
       "date": "2018-02",
-      "value": 11300000,
-      "value_basis": "funding_1x",
+      "value": 5650000,
+      "value_basis": "funding_0_5x",
       "estimated": true,
       "sources": [
         "https://techcrunch.com/2018/02/05/fair-com-closes-another-round-of-funding-acquires-rental-car-delivery-service-skurt"
       ],
-      "notes": "TechCrunch (Feb 5, 2018): Fair acquired Skurt; 'Terms of both of the deals have not been disclosed.' 'Skurt's existing service will be shut down and its technology and team will be integrated into Fair.' Fair was private, so there is no acquirer SEC filing. No price or range reported, so value = 1.0x total funding ($11.3M) per the fallback rule (estimate). Under that rule this is NOT a failure (value = total funding), even though it looks like a soft landing."
+      "notes": "Rules v1.8 (2026-10-27): the price was never disclosed, so the value is 0.5x total funding (counts as a failure); was 1.0x. TechCrunch (Feb 5, 2018): Fair acquired Skurt; 'Terms of both of the deals have not been disclosed.' 'Skurt's existing service will be shut down and its technology and team will be integrated into Fair.' Fair was private, so there is no acquirer SEC filing. No price or range reported, so value = 1.0x total funding ($11.3M) per the fallback rule (estimate). Under that rule this is NOT a failure (value = total funding), even though it looks like a soft landing."
     },
     "real_investors": [
       "Upfront Ventures",
@@ -3409,6 +3409,91 @@
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
     "research_notes": "YC W13. total_funding $118M is the figure reported at shutdown (TechCrunch headline 'after burning $118M', repeated by Global Venturing Sept 19, 2018); the listed rounds only add to about $69M because strategic investments (GE, Intel, Caterpillar, Mitsubishi) were undisclosed and other money may have been debt or later rounds. Total is a press figure, not a sum. Weak spots for the verifier: (1) seed date March 2013 is retrospective; (2) Series A amount $10.7M vs $12.2M; (3) all post-moneys are estimates. Wikipedia lists Airware as HQ San Francisco; the company started in Newport Beach, CA and moved to SF in 2013 (OCBJ headline seen in search results, not opened)."
+  },
+  {
+    "id": "c0042",
+    "real_name": "FlightCar",
+    "founded": 2012,
+    "hq": "San Francisco, CA",
+    "sector": "Consumer / Travel & Car Sharing",
+    "entry_round_index": 0,
+    "total_funding": 40718608,
+    "total_funding_sources": [
+      "https://techcrunch.com/2014/09/10/flightcar-13-5m-ggv-capital",
+      "https://www.sec.gov/Archives/edgar/data/1617214/000161721415000001/primary_doc.xml"
+    ],
+    "rounds": [
+      {
+        "date": "2013-04",
+        "type": "Series A",
+        "amount": 5500000,
+        "post_money": 25000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2013/04/15/flightcar-5-5m-funding"
+        ],
+        "notes": "TechCrunch (Apr 15, 2013): $5.5M Series A from General Catalyst, SoftBank Capital, First Round Capital, Andreessen Horowitz, Brian Chesky, Seacrest Global Group and angels; no lead named. Before this the company had only $590K of seed money from Y Combinator and SV Angel (YC standard deal, below $500K check threshold and accelerator-based, so not the entry round). No valuation reported: post_money = 5.5M / 0.22."
+      },
+      {
+        "date": "2014-09",
+        "type": "Series B",
+        "amount": 13500000,
+        "post_money": 75000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "GGV Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/09/10/flightcar-13-5m-ggv-capital"
+        ],
+        "notes": "TechCrunch (Sept 10, 2014): $13.5M led by GGV Capital with General Catalyst, SoftBank Capital, First Round, Comcast Ventures and Eduardo Saverin. VentureBeat and PhocusWire (seen in search results, not opened) call it a Series A; I labeled it Series B because the April 2013 round was already called Series A. If it were Series A the estimate rule would give 61.4M instead of 75M. No valuation reported: post_money = max(13.5M/0.18, 25.0M + 13.5M)."
+      },
+      {
+        "date": "2015-09",
+        "type": "Series C (label unknown)",
+        "amount": 20718608,
+        "post_money": 138124053,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1617214/000161721415000001/primary_doc.xml"
+        ],
+        "notes": "Form D (Sept 2015): $20,718,608 equity sold; no press report found, so the Form D date is used. The round label isn't public ('Series C' is assumed for the estimate rule). Added by the verifier 2026-10-27."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2016,
+      "value": 20359304,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://www.autorentalnews.com/news/flightcar-ceases-operations"
+      ],
+      "notes": "Rules v1.8 (2026-10-27): the price was never disclosed, so the value is 0.5x total funding (counts as a failure); was 1.0x. Mercedes-Benz R&D North America bought FlightCar's technology platform in 2016; 'The price for the acquisition is unknown at this time' (no price ever disclosed). Was coded as a shutdown pending Tianyun's decision 1. Earlier notes: Auto Rental News (July 15, 2016): FlightCar closed its airport locations and stopped taking reservations. Its technology platform was sold to Mercedes-Benz Research & Development North America; the price is not disclosed. Treated as a shutdown (value 0) with an undisclosed asset sale, not an acquisition at 1.0x funding. Flag for Tianyun if she prefers the asset-sale route."
+    },
+    "real_investors": [
+      "General Catalyst",
+      "SoftBank Capital",
+      "First Round Capital",
+      "Andreessen Horowitz",
+      "GGV Capital",
+      "Comcast Ventures",
+      "Eduardo Saverin",
+      "Y Combinator",
+      "SV Angel",
+      "Seacrest Global Group"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent; outcome coded under rules v1.8 (undisclosed asset sale at 0.5x total funding)."
+    },
+    "research_notes": "YC W13. total_funding $20M = TechCrunch Sept 2014: this round 'follows $6.5 million previously raised' plus $13.5M. A search-result snippet (Auto Rental News, not found on the fetched page) said FlightCar 'raised roughly $40 million'; I found no source for money after Sept 2014, so a later raise cannot be ruled out. 'Founded 2012' comes from the same snippet. Weak spots for the verifier: total funding after 2014, Series B label, shutdown vs asset-sale classification, estimated post-moneys."
   },
   {
     "id": "c0043",
@@ -4352,7 +4437,7 @@
     ],
     "rounds": [
       {
-        "date": "2016-05",
+        "date": "2015-08",
         "type": "Seed",
         "amount": 3000000,
         "post_money": 15000000,
@@ -4363,10 +4448,11 @@
           "O'Reilly AlphaTech Ventures"
         ],
         "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1650610/000165061015000003/primary_doc.xml",
           "https://globalventuring.com/imzy-closes-up-shop",
           "https://en.wikipedia.org/wiki/Imzy"
         ],
-        "notes": "Global Venturing (May 31, 2017) says: seed, May 2016, $3m from O'Reilly AlphaTech Ventures and CRV. Wikipedia: $3M from CRV and OATV at launch, citing a NYT piece dated 2016-06-09. Exact month uncertain (May or June 2016); the year, which drives the game, is 2016. No valuation reported; estimate rule (seed 20%): 3,000,000 / 0.20 = 15,000,000. Forge not checked (Forge pages return 403). Max check = $1.5M."
+        "notes": "Global Venturing (May 31, 2017) says: seed, May 2016, $3m from O'Reilly AlphaTech Ventures and CRV. Wikipedia: $3M from CRV and OATV at launch, citing a NYT piece dated 2016-06-09. Exact month uncertain (May or June 2016); the year, which drives the game, is 2016. No valuation reported; estimate rule (seed 20%): 3,000,000 / 0.20 = 15,000,000. Forge not checked (Forge pages return 403). Max check = $1.5M. Rules v1.8 date exception: Form D (Saurus, Inc.) shows $2,999,994 equity, first sale 2015-08-03; the press first reported the seed in May/June 2016 (more than 6 months later), so the SEC date is used (was 2016-05). Imzy moves to the 2015 pool."
       },
       {
         "date": "2016-10",
@@ -4404,7 +4490,7 @@
     "pitch_card": null,
     "verification": {
       "status": "verified",
-      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Form D (Saurus, Inc.) shows the seed went in 2015-08-03; first press report May 2016 (decision 6 may change the pool year)."
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Form D (Saurus, Inc.) shows the seed went in 2015-08-03; first press report May 2016 (decision 6 may change the pool year). Entry date moved to 2015-08 under rules v1.8 (SEC first sale > 6 months before press)."
     },
     "research_notes": "Total funding 11M = 3M + 8M (TechCrunch 2017 says $11 million). Founded 2015 per TechCrunch (founders moved to Salt Lake City in summer 2015 to start it); Wikipedia says 2016 (launch). HQ Salt Lake City per Wikipedia/TechCrunch."
   },
