@@ -923,5 +923,509 @@
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Corrected by the verifier: see outcome notes."
     },
     "research_notes": "Founded April 2014 (Walmart 10-K: Marc Lore CEO of Jet.com from April 2014; Wikipedia); Global Venturing says 2013. HQ Hoboken, NJ (Wikipedia; Recode via TheDomains). Entry is the July 2014 $55M first round (no accelerator). total_funding: Global Venturing says $570M after the Nov 2015 round; Wikipedia says '$820 million over four venture rounds' (a later 2016 raise is possible but no Form D after Nov 2015 found; not included as no source). Non-failure: acquired for far more than funding. Weak spots for the verifier: Series A post-money (estimate) and the acquisition price choice."
+  },
+  {
+    "id": "c0051",
+    "real_name": "Tally Technologies, Inc.",
+    "founded": 2015,
+    "hq": "San Francisco, CA",
+    "sector": "Fintech / Consumer Lending",
+    "entry_round_index": 0,
+    "total_funding": 172000000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2024/08/12/a16z-backed-fintech-tally-which-raised-172m-in-funding-is-shutting-down-after-running-out-of-cash",
+      "https://fortune.com/2019/06/18/fintech-funding-tally/"
+    ],
+    "rounds": [
+      {
+        "date": "2016-05",
+        "type": "Seed",
+        "amount": 2000000,
+        "post_money": 10000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Cowboy Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/05/19/tally-raises-15-million-for-app-to-make-credit-cards-less-expensive-easier-to-manage",
+          "https://en.wikipedia.org/wiki/Tally_Technologies"
+        ],
+        "notes": "TechCrunch (May 19, 2016) first reports the earlier $2M seed led by Cowboy Ventures (with AITV) but gives no date. Wikipedia says the seed closed in June 2015, citing a May 29, 2016 Mashable piece. Under the 'date first reported in the press' rule I dated it 2016-05, which puts the entry year in 2016. JUDGMENT CALL for Tianyun: the money actually arrived in 2015. No valuation reported; estimate rule (seed 20%): 2,000,000 / 0.20 = 10,000,000. Forge page returned HTTP 403 and could not be checked. Max check = $1M (50%)."
+      },
+      {
+        "date": "2016-05",
+        "type": "Series A",
+        "amount": 15000000,
+        "post_money": 68181818,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Shasta Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/05/19/tally-raises-15-million-for-app-to-make-credit-cards-less-expensive-easier-to-manage",
+          "https://www.finextra.com/pressarticle/64515/credit-card-management-app-tally-raises-15m"
+        ],
+        "notes": "Same-month Series A; offered to the player in 2017 (next-year rule). Valuation not reported. Estimate rule: max(15M/0.22 = 68.18M, 10M + 15M = 25M) = 68.18M."
+      },
+      {
+        "date": "2018-07",
+        "type": "Series B",
+        "amount": 25000000,
+        "post_money": 138888889,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Kleiner Perkins"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tally_Technologies",
+          "https://cheddar.com/media/credit-card-payoff-app-tally-raises-25-million",
+          "https://www.fintechfutures.com/fintech-innovation/tally-ho-debt-management-app-gets-25m-funding"
+        ],
+        "notes": "Cheddar calls it a $25M Series B led by Kleiner Perkins (Wikipedia lists July 2018; FintechFutures dated July 26, 2018). Cheddar and FintechFutures were seen in search results; Wikipedia was opened. No valuation reported. Estimate rule: max(25M/0.18 = 138.89M, 68.18M + 25M = 93.18M)."
+      },
+      {
+        "date": "2019-06",
+        "type": "Series C",
+        "amount": 50000000,
+        "post_money": 333333333,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Andreessen Horowitz"
+        ],
+        "sources": [
+          "https://fortune.com/2019/06/18/fintech-funding-tally/"
+        ],
+        "notes": "Fortune (June 18, 2019): $50M, led by a16z; CEO declined to share valuation; total raised $92M to date (2 + 15 + 25 + 50 = 92). Estimate rule: max(50M/0.15 = 333.33M, 138.89M + 50M = 188.89M)."
+      },
+      {
+        "date": "2022-10",
+        "type": "Series D",
+        "amount": 80000000,
+        "post_money": 855000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Sway Ventures"
+        ],
+        "sources": [
+          "https://siliconangle.com/2022/10/03/tally-raises-80m-855m-valuation-debt-payoff-app/",
+          "https://techcrunch.com/2024/08/12/a16z-backed-fintech-tally-which-raised-172m-in-funding-is-shutting-down-after-running-out-of-cash"
+        ],
+        "notes": "SiliconANGLE (Oct 3, 2022): $80M Series D led by Sway Ventures, $855M valuation, citing Bloomberg; the article does not say pre or post. TechCrunch 2024 repeats $855M last valuation (per PitchBook). Treated as post-money. Total raised: 92M + 80M = 172M matches TechCrunch 2024."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2024,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/2024/08/12/a16z-backed-fintech-tally-which-raised-172m-in-funding-is-shutting-down-after-running-out-of-cash",
+        "https://en.wikipedia.org/wiki/Tally_Technologies"
+      ],
+      "notes": "TechCrunch Aug 12, 2024: Tally shut down after running out of cash (CEO Jason Brown's LinkedIn post); Wikipedia: ceased operations and laid off staff in August 2024. Consumer app was wound down from April 2024."
+    },
+    "real_investors": [
+      "Cowboy Ventures",
+      "Accelerate IT Ventures",
+      "Sherpalo Ventures",
+      "Shasta Ventures",
+      "Silicon Valley Bank",
+      "Kleiner Perkins",
+      "Andreessen Horowitz",
+      "Sway Ventures",
+      "Menora Mivtachim"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "Pre-screened by earlier agents. Key judgment call: seed date (2015 actual vs 2016 first press report), see seed round notes. Sub-$500K check issue does not arise (seed $2M). total_funding 172M = TechCrunch 2024; consistent with itemized 2+15+25+50+80. Founded 2015 per FinTech Global/search snippet (not opened)."
+  },
+  {
+    "id": "c0052",
+    "real_name": "Call9, Inc.",
+    "founded": 2015,
+    "hq": "Brooklyn, NY",
+    "sector": "Healthcare / Telemedicine",
+    "entry_round_index": 0,
+    "total_funding": 34000000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2019/07/01/venture-backed-telemedicine-startup-call9-is-shutting-down/",
+      "https://skillednursingnews.com/2019/06/once-backed-with-34m-skilled-nursing-telehealth-provider-call9-to-shut-down/"
+    ],
+    "rounds": [
+      {
+        "date": "2016-01",
+        "type": "Series A",
+        "amount": 10000000,
+        "post_money": 45454545,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Index Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/01/14/call9-raises-10-million-series-a-led-by-index-ventures",
+          "https://strictlyvc.com/2016/01/16/all9-lands-10-million-series-a-led-by-index-ventures/"
+        ],
+        "notes": "TechCrunch Jan 14, 2016: $10M Series A led by Index Ventures (Ali Rowghani of the YC Continuity Fund, Joe Lonsdale, Anne Wojcicki also in). Valuation not disclosed. Estimate rule (Series A 22%): 10,000,000 / 0.22 = 45,454,545; no earlier priced round. Neither article mentions any outside seed money besides the YC accelerator deal (which never counts), so this is treated as the first institutional round. Forge page returned HTTP 403 and could not be checked."
+      },
+      {
+        "date": "2017-09",
+        "type": "Series B",
+        "amount": 24000000,
+        "post_money": 133333333,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Redmile Group"
+        ],
+        "sources": [
+          "https://www.mobihealthnews.com/news/call9-raises-24m-replace-seniors-er-visits-virtual-visits"
+        ],
+        "notes": "MobiHealthNews (Sept 14, 2017): $24M led by Redmile with Index, Refactor, YC, Western Technology Investments. Seen only in a search-result snippet; the page returns HTTP 403 when fetched, so VERIFIER please re-check. Consistency check: 10M + 24M = 34M, the total in TechCrunch and Skilled Nursing News (2019). Round label 'Series B' is my label (sources just say second round). Estimate rule: max(24M/0.18 = 133.33M, 45.45M + 24M = 69.45M) = 133.33M."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2019,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://skillednursingnews.com/2019/06/once-backed-with-34m-skilled-nursing-telehealth-provider-call9-to-shut-down/",
+        "https://techcrunch.com/2019/07/01/venture-backed-telemedicine-startup-call9-is-shutting-down/"
+      ],
+      "notes": "Skilled Nursing News (June 25, 2019): winding down operations, about 100 employees laid off. TechCrunch (July 1, 2019): shutting down after failing to raise more funding. Another report says one physician-run section continues; treated as shutdown."
+    },
+    "real_investors": [
+      "Index Ventures",
+      "Y Combinator",
+      "Y Combinator Continuity Fund",
+      "Joe Lonsdale",
+      "Anne Wojcicki",
+      "Redmile Group",
+      "Refactor Capital",
+      "Western Technology Investments",
+      "Sam Altman",
+      "Ashton Kutcher"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "YC S15 (TechCrunch). HQ: Palo Alto in 2016 per TechCrunch; Brooklyn, NY at shutdown per Skilled Nursing News; recorded as Brooklyn, NY. Founded 2015 per TechCrunch ('nine-month-old' in Jan 2016, came together spring 2015)."
+  },
+  {
+    "id": "c0053",
+    "real_name": "Imzy, Inc.",
+    "founded": 2015,
+    "hq": "Salt Lake City, UT",
+    "sector": "Consumer / Social Media",
+    "entry_round_index": 0,
+    "total_funding": 11000000,
+    "total_funding_sources": [
+      "https://techcrunch.com/?p=1495359",
+      "https://globalventuring.com/imzy-closes-up-shop"
+    ],
+    "rounds": [
+      {
+        "date": "2016-05",
+        "type": "Seed",
+        "amount": 3000000,
+        "post_money": 15000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "CRV",
+          "O'Reilly AlphaTech Ventures"
+        ],
+        "sources": [
+          "https://globalventuring.com/imzy-closes-up-shop",
+          "https://en.wikipedia.org/wiki/Imzy"
+        ],
+        "notes": "Global Venturing (May 31, 2017) says: seed, May 2016, $3m from O'Reilly AlphaTech Ventures and CRV. Wikipedia: $3M from CRV and OATV at launch, citing a NYT piece dated 2016-06-09. Exact month uncertain (May or June 2016); the year, which drives the game, is 2016. No valuation reported; estimate rule (seed 20%): 3,000,000 / 0.20 = 15,000,000. Forge not checked (Forge pages return 403). Max check = $1.5M."
+      },
+      {
+        "date": "2016-10",
+        "type": "Series A",
+        "amount": 8000000,
+        "post_money": 36363636,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Index Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/10/26/imzy-raises-8-million-series-a-round-opens-communities-platform-to-everyone",
+          "https://globalventuring.com/imzy-closes-up-shop"
+        ],
+        "notes": "TechCrunch Oct 26, 2016: $8M Series A led by Index Ventures. Valuation not reported. Estimate rule: max(8M/0.22 = 36.36M, 15M + 8M = 23M) = 36.36M. Offered to the player in 2017 (next-year rule)."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2017,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/?p=1495359",
+        "https://globalventuring.com/imzy-closes-up-shop"
+      ],
+      "notes": "TechCrunch (May 24, 2017): founder Dan McComas announced the shutdown in a blog post; final day June 23, 2017."
+    },
+    "real_investors": [
+      "CRV",
+      "O'Reilly AlphaTech Ventures",
+      "Index Ventures"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "Total funding 11M = 3M + 8M (TechCrunch 2017 says $11 million). Founded 2015 per TechCrunch (founders moved to Salt Lake City in summer 2015 to start it); Wikipedia says 2016 (launch). HQ Salt Lake City per Wikipedia/TechCrunch."
+  },
+  {
+    "id": "c0054",
+    "real_name": "6 River Systems, Inc.",
+    "founded": 2015,
+    "hq": "Waltham, MA",
+    "sector": "Robotics / Warehouse Automation",
+    "entry_round_index": 0,
+    "total_funding": 46000000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2018/04/04/6-river-systems-raises-25-million-for-warehouse-robots/",
+      "https://www.refrigeratedfrozenfood.com/articles/94604-river-systems-announces-25m-round-of-financing-for-collaborative-fulfillment-solution?v=preview"
+    ],
+    "rounds": [
+      {
+        "date": "2016-03",
+        "type": "Seed",
+        "amount": 6000000,
+        "post_money": 30000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Eclipse Ventures",
+          "iRobot"
+        ],
+        "sources": [
+          "https://www.dcvelocity.com/articles/27900-6-river-systems-lands-6-million-funding-to-develop-warehouse-fulfillment-robot",
+          "https://vcnewsdaily.com/6%20River%20Systems/venture-funding.php",
+          "https://techcrunch.com/2017/03/30/6-river-systems-unveils-warehouse-robots-that-show-workers-the-way/"
+        ],
+        "notes": "DC Velocity (March 29, 2016): $6M from iRobot and Eclipse Ventures, announced that Tuesday; VC News Daily lists it as Seed on 03/30/16; TechCrunch (2017) calls it a '$6 million seed round'. Valuation not disclosed; estimate rule (seed 20%): 6,000,000 / 0.20 = 30,000,000. Forge returned HTTP 403 and could not be checked. Max check = $3M."
+      },
+      {
+        "date": "2017-07",
+        "type": "Series A",
+        "amount": 15000000,
+        "post_money": 68181818,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Norwest Venture Partners"
+        ],
+        "sources": [
+          "https://www.dcvelocity.com/articles/29041-6-river-systems-raises-15-million-for-e-commerce-fulfillment-robots",
+          "https://vcnewsdaily.com/6%20River%20Systems/venture-funding.php"
+        ],
+        "notes": "DC Velocity (July 26, 2017): $15M led by Norwest with Eclipse; the round name is not stated in the sources I opened (CB Insights calls it Series A; TechCrunch 2018 implies A by naming the next round Series B). Valuation not disclosed. Estimate rule: max(15M/0.22 = 68.18M, 30M + 15M = 45M)."
+      },
+      {
+        "date": "2018-04",
+        "type": "Series B",
+        "amount": 25000000,
+        "post_money": 138888889,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Menlo Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2018/04/04/6-river-systems-raises-25-million-for-warehouse-robots/",
+          "https://www.refrigeratedfrozenfood.com/articles/94604-river-systems-announces-25m-round-of-financing-for-collaborative-fulfillment-solution?v=preview"
+        ],
+        "notes": "TechCrunch Apr 4, 2018 (and a trade report dated Apr 6, 2018): $25M Series B led by Menlo, with Norwest, Eclipse, iRobot. Valuation not disclosed. Estimate rule: max(25M/0.18 = 138.89M, 68.18M + 25M = 93.18M)."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2019,
+      "date": "2019-10-17",
+      "value": 393704000,
+      "value_basis": "sec_filing",
+      "estimated": false,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1594805/000159480521000014/exhibit12financialstatemen.htm",
+        "https://www.sec.gov/Archives/edgar/data/1594805/000159480519000045/exhibit991financialstateme.htm",
+        "https://www.sec.gov/Archives/edgar/data/1594805/000159480519000036/pressrelease-6riversystems.htm"
+      ],
+      "notes": "Acquirer Shopify (SEC filer). Shopify's final audited note (FY2020 financial statements, 6-K exhibit): acquired 100% of 6RS on Oct 17, 2019 for cash $261,194K plus Shopify Class A shares $132,510K = $393,704K; a further $64,074K of restricted shares/options is post-combination stock compensation and is excluded (retention-type, same treatment as Cruise/Quip). The Q3 2019 6-K gave the preliminary figures $261,604K cash + $127,403K shares = $389,007K (+$65,540K compensation). The $450M headline (press release, Sept 9, 2019) includes ~$69M of compensation awards and is not used. Paid ~60% cash / 40% stock; treated as cash."
+    },
+    "real_investors": [
+      "Eclipse Ventures",
+      "iRobot",
+      "Norwest Venture Partners",
+      "Menlo Ventures"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "Total funding: TechCrunch 2018 says $21M was raised 'over the past two years' before the $25M Series B, so 46M (CB Insights shows $46.66M; not used as a source). The Xconomy article for the 2017 round (cited as $21.6M total) could not be opened (certificate error). HQ: Waltham, MA per Shopify's filing; TechCrunch says Boston-based. Later (2023) Shopify sold 6RS to Ocado; the first exit (Shopify 2019) is used. Non-failure: price 393.7M >> 46M funding."
+  },
+  {
+    "id": "c0055",
+    "real_name": "Root, Inc.",
+    "founded": 2015,
+    "hq": "Columbus, OH",
+    "sector": "Fintech / Insurance",
+    "entry_round_index": 0,
+    "total_funding": 523000000,
+    "total_funding_sources": [
+      "https://techcrunch.com/?p=1879074"
+    ],
+    "rounds": [
+      {
+        "date": "2016-10",
+        "type": "Series A",
+        "amount": 3000000,
+        "post_money": 13636364,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Drive Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/10/25/root-insurance-launches-a-new-car-insurance-company",
+          "https://news.crunchbase.com/news/good-driver-root-insurance-raises-51-million-series-c-find"
+        ],
+        "notes": "TechCrunch Oct 25, 2016 (launch story) first reports the $3M initial funding from Drive Capital, secured 'last March' (Mar 2016), plus SVB debt; Drive 'later' put in another $4M (no date). Dated 2016-10 under the first-reported-in-press rule. CONFLICT: Crunchbase News (Mar 28, 2018) lists Series A = $5M, Mar 2016, led by Drive, and Series B = $21.5M (Jun 2017); its editor's note says Drive invested $7M in the round (= 3M + 4M). Used TechCrunch's first-reported $3M. If Tianyun prefers $5M (max check 2.5M vs 1.5M), the entry amount changes. Round label 'Series A' is from Crunchbase News. No valuation reported; estimate rule: 3,000,000 / 0.22 = 13,636,364. Forge 403."
+      },
+      {
+        "date": "2017-06",
+        "type": "Series B",
+        "amount": 21500000,
+        "post_money": 119444444,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Ribbit Capital"
+        ],
+        "sources": [
+          "https://news.crunchbase.com/news/good-driver-root-insurance-raises-51-million-series-c-find"
+        ],
+        "notes": "Crunchbase News: Series B $21.5M, June 2017, led by Ribbit Capital with Drive Capital and Silicon Valley Bank. No valuation reported. Estimate rule: max(21.5M/0.18 = 119.44M, 13.64M + 21.5M = 35.14M)."
+      },
+      {
+        "date": "2018-03",
+        "type": "Series C",
+        "amount": 51000000,
+        "post_money": 340000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Redpoint Ventures"
+        ],
+        "sources": [
+          "https://news.crunchbase.com/news/good-driver-root-insurance-raises-51-million-series-c-find",
+          "https://www.sec.gov/Archives/edgar/data/1788882/000162828020015115/rootfinal424b4.htm"
+        ],
+        "notes": "Crunchbase News (Mar 28, 2018): $51M Series C led by Redpoint, total raised $77.5M. The 424B4 shows Series C-1/C-2 sold in March 2018 at $1.44206 per share for ~$51.0M. No valuation reported; estimate rule: max(51M/0.15 = 340M, 119.44M + 51M = 170.44M)."
+      },
+      {
+        "date": "2018-08",
+        "type": "Series D",
+        "amount": 100000000,
+        "post_money": 1000000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Tiger Global Management"
+        ],
+        "sources": [
+          "https://techcrunch.com/2018/08/22/a-new-unicorn-is-born-root-insurance-raises-100-million-for-a-1-billion-valuation",
+          "https://www.sec.gov/Archives/edgar/data/1788882/000162828020015115/rootfinal424b4.htm"
+        ],
+        "notes": "TechCrunch Aug 22, 2018: $100M Series D led by Tiger Global, 'pushing the company's valuation to $1 billion' (pre or post not stated; treated as post-money). 424B4: Series D shares sold Nov 2018 at $5.17071 for ~$100.0M."
+      },
+      {
+        "date": "2019-08",
+        "type": "Series E",
+        "amount": 350000000,
+        "post_money": 3650000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "DST Global",
+          "Coatue Management"
+        ],
+        "sources": [
+          "https://fintech.global/2019/08/20/root-insurance-set-to-net-350m-and-a-3-65bn-valuation-through-its-next-funding-round/",
+          "https://techcrunch.com/?p=1879074"
+        ],
+        "notes": "First reported by WSJ in Aug 2019 (via FinTech Global, Aug 20, 2019): $350M at a $3.65B valuation; TechCrunch (Sept 9, 2019) confirms $350M led by DST Global and Coatue, $3.65B, $523M total equity raised. Pre or post not stated; treated as post-money. 424B4: Series E sold Sept 2019 at $16.4906 per share (~$350.0M) plus $10M SAFE converted into Series E-1 (not counted separately)."
+      },
+      {
+        "date": "2020-10",
+        "type": "IPO",
+        "amount": 1154731896,
+        "post_money": 6732464985,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1788882/000162828020015115/rootfinal424b4.htm"
+        ],
+        "notes": "424B4: company sold 24,249,330 Class A shares at $27.00 (= $654,731,910) plus 18,518,518 shares ($499,999,986) to Dragoneer and Silver Lake in concurrent private placements at the IPO price; selling stockholders sold another 2,581,515 shares. amount = both new-share sales gross (both dilute the fund). post_money = 249,350,555 shares outstanding after offering and placements (59,443,588 Class A + 189,906,967 Class B) x $27. Net proceeds ~$1,097.3M. Priced Oct 27, 2020; first trading day Oct 28, 2020."
+      }
+    ],
+    "outcome": {
+      "type": "ipo",
+      "ipo_date": "2020-10-28",
+      "lockup_end": "2021-03-08",
+      "lockup_basis": "filing",
+      "value_basis": "lockup_close",
+      "price_used": 12.35,
+      "price_date": "2021-03-08",
+      "shares_outstanding": 251695138,
+      "value": 3108434954,
+      "estimated": false,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1788882/000162828020015115/rootfinal424b4.htm",
+        "https://www.sec.gov/Archives/edgar/data/1788882/000178888221000008/root-20210225.htm",
+        "https://www.sec.gov/Archives/edgar/data/1788882/000178888221000011/root-20201231.htm",
+        "https://query1.finance.yahoo.com/v8/finance/chart/ROOT?period1=1614556800&period2=1615334400&interval=1d&events=split",
+        "https://query1.finance.yahoo.com/v8/finance/chart/ROOT?period1=1603843200&period2=1700000000&interval=1mo&events=split"
+      ],
+      "notes": "424B4: lock-up of 180 days from the Oct 27, 2020 prospectus (to Apr 25, 2021) for officers, directors and substantially all holders, but if the 180th day falls in a blackout and the company has reported earnings for the quarter of the offering, the lock-up ends at the opening of the trading window before the blackout, never earlier than 120 days. Root's 8-K filed Feb 25, 2021 (Item 8.01 'Notice of Lock-Up Release Date'): after the Feb 25, 2021 earnings release, the lock-up ends at the opening of the trading window on March 8, 2021 (131 days after the first trading day, single release). The separate 180-day lock-up on the Dragoneer/Silver Lake private-placement shares is excluded (shares bought in the IPO). Price: Yahoo chart (split-adjusted for the 1-for-18 reverse split of Aug 2022, confirmed by Yahoo's split event) close on 2021-03-08 = 222.3000 adjusted; 222.30 / 18 = $12.35 actual. First-day check: Oct 28, 2020 adjusted close 486.00 / 18 = $27.00. shares_outstanding = 59,660,254 Class A + 192,034,884 Class B as of Feb 25, 2021 (FY2020 10-K cover, nearest to the lock-up end)."
+    },
+    "real_investors": [
+      "Drive Capital",
+      "Ribbit Capital",
+      "Redpoint Ventures",
+      "Scale Venture Partners",
+      "Tiger Global Management",
+      "DST Global",
+      "Coatue Management",
+      "Silicon Valley Bank",
+      "Dragoneer Investment Group",
+      "Silver Lake"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS for the verifier: (1) entry round amount/date: $3M first reported Oct 2016 vs Crunchbase News's $5M Series A in Mar 2016; (2) 2017-2019 round valuations: C is an estimate; D and E are press 'valuation' figures not labeled pre/post; (3) lock-up end Mar 8, 2021 (8-K) and the Mar 8 close; (4) total_funding 523M is TechCrunch's 'total equity raised' after Series E (the Series E-1 $10M SAFE conversion is presumably included); no equity was sold between Sept 2019 and the IPO. Non-failure: market cap ~$3.1B at lock-up end, above funding."
   }
 ]
