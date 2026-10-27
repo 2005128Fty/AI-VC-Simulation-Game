@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // validate.js — checks company records against docs/schema.md and docs/rules.md.
 // Usage: node scripts/validate.js [file.json ...]
-// With no arguments it checks data/raw/*.json and data/companies.json (if present).
+// With no arguments it checks data/raw/*.json. Check the master file on its own:
+//   node scripts/validate.js data/companies.json
 // Exits with code 1 if any record has an error. Warnings don't fail the run.
 
 'use strict';
@@ -17,6 +18,7 @@ const ACQ_BASES = ['sec_filing', 'reported', 'reported_range', 'funding_1x'];
 const POST_BASES = ['reported', 'pre_plus_amount', 'range_midpoint', 'valuation_cap', 'estimate_rule'];
 const ESTIMATED_POST_BASES = ['range_midpoint', 'valuation_cap', 'estimate_rule'];
 const INSTRUMENTS = ['equity', 'convertible_note', 'safe'];
+const LOCKUP_BASES = ['filing', 'default_180'];
 const US_STATES = new Set(('AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM ' +
   'NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC').split(' '));
 // Paid databases are never accessed directly. News articles that cite them are fine (rules v1.2).
@@ -52,14 +54,9 @@ function standardDilution(type) {
   return 0.15;
 }
 
-// YYYY-MM-DD plus n months, clamped to the end of the month.
-function addMonths(ymd, n) {
-  const [y, m, d] = ymd.split('-').map(Number);
-  const total = y * 12 + (m - 1) + n;
-  const ny = Math.floor(total / 12), nm = total % 12;
-  const lastDay = new Date(Date.UTC(ny, nm + 1, 0)).getUTCDate();
-  const nd = Math.min(d, lastDay);
-  return `${ny}-${String(nm + 1).padStart(2, '0')}-${String(nd).padStart(2, '0')}`;
+// YYYY-MM-DD plus n days.
+function addDays(ymd, n) {
+  return new Date(Date.parse(ymd) + n * 86400000).toISOString().slice(0, 10);
 }
 
 // ---------- record checks ----------
@@ -136,8 +133,15 @@ function checkOutcome(rec, err, warn) {
   if (o.type === 'ipo') {
     if (!isYMD(o.ipo_date)) err('outcome.ipo_date must be YYYY-MM-DD');
     if (!isYMD(o.lockup_end)) err('outcome.lockup_end must be YYYY-MM-DD');
-    if (isYMD(o.ipo_date) && isYMD(o.lockup_end) && addMonths(o.ipo_date, 6) !== o.lockup_end) {
-      err(`outcome.lockup_end should be ipo_date + 6 months = ${addMonths(o.ipo_date, 6)}`);
+    // Lock-up end (rules v1.7): the actual date from filings, or 180 days after the IPO if not found.
+    if (!LOCKUP_BASES.includes(o.lockup_basis)) err(`outcome.lockup_basis must be one of ${LOCKUP_BASES.join(', ')}`);
+    else if (isYMD(o.ipo_date) && isYMD(o.lockup_end)) {
+      const days = (Date.parse(o.lockup_end) - Date.parse(o.ipo_date)) / 86400000;
+      if (o.lockup_basis === 'default_180' && days !== 180) err(`outcome.lockup_end should be ipo_date + 180 days = ${addDays(o.ipo_date, 180)}`);
+      if (o.lockup_basis === 'filing') {
+        if (days < 90 || days > 400) err(`outcome.lockup_end is ${days} days after ipo_date; check the filing`);
+        if (!o.notes) err('outcome.lockup_basis "filing" needs notes describing the lock-up terms');
+      }
     }
     if (!IPO_BASES.includes(o.value_basis)) err(`outcome.value_basis must be one of ${IPO_BASES.join(', ')}`);
     if ((o.value_basis === 'ipo_price' || o.value_basis === 'latest_close') && o.estimated !== true) {
@@ -273,8 +277,6 @@ function main() {
   if (files.length === 0) {
     const rawDir = path.join(ROOT, 'data', 'raw');
     if (fs.existsSync(rawDir)) files = fs.readdirSync(rawDir).filter((f) => f.endsWith('.json')).sort().map((f) => path.join(rawDir, f));
-    const master = path.join(ROOT, 'data', 'companies.json');
-    if (fs.existsSync(master)) files.push(master);
   }
   if (files.length === 0) { console.log('No data files found.'); return 0; }
 
@@ -329,4 +331,4 @@ function main() {
 }
 
 if (require.main === module) process.exit(main());
-module.exports = { checkRecord, standardDilution, addMonths, isFailure };
+module.exports = { checkRecord, standardDilution, addDays, isFailure };

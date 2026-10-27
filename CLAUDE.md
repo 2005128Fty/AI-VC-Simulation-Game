@@ -59,7 +59,7 @@ pro_rata_amount = old_ownership × round_amount   // investing this keeps owners
 Rounds after 2020, including the IPO raise, are applied automatically with amount_invested = 0.
 
 **Outcomes (revealed in 2026)**
-- **IPO:** The fund can't sell until the 6-month lock-up ends. Proceeds = final ownership × market cap at the close on the first trading day on or after the lock-up end date (closing price × shares outstanding). Cash comes back in the year the lock-up ends. If that price can't be found, use the IPO price and flag it as an estimate. If the lock-up hasn't ended when the data is collected, use the latest closing price on that date, count it as unrealized value in 2026, and flag it as an estimate.
+- **IPO:** The fund can't sell until the lock-up ends. The lock-up end date is the actual date from the company's filings (usually 180 days after the IPO): the first day the locked-up pre-IPO shares may be sold. If the lock-up is released in steps, use the date the last shares are released. If the date can't be found, use 180 days after the IPO. Lock-ups on shares bought in the IPO, and company trading-window rules, don't count. Proceeds = final ownership × market cap at the close on the first trading day on or after the lock-up end date (closing price × shares outstanding). Cash comes back in the year the lock-up ends. If that price can't be found, use the IPO price and flag it as an estimate. If the lock-up hasn't ended when the data is collected, use the latest closing price on that date, count it as unrealized value in 2026, and flag it as an estimate.
 - **Acquired:** proceeds = final ownership × acquisition price. Cash comes back in that year. If the acquirer filed the price with the SEC, use that filing's price, because press headlines often include retention bonuses.
 - **Shut down:** proceeds = 0.
 - **Still private:** value = final ownership × last post-money × haircut (see section 3). This counts as unrealized value in 2026.
@@ -107,6 +107,7 @@ Rounds after 2020, including the IPO raise, are applied automatically with amoun
 - **Acquisition price:** use the acquirer's SEC filing when there is one. If the price is undisclosed, use the reported range if there is one. Otherwise use 1.0× total capital raised.
 - **Missing round between entry and exit:** use the same post-money rule for that stage.
 - **Still-private companies:** use the last post-money valuation. If the last round was before 2022, apply a 50% haircut.
+- **Lock-up end date:** from the company's filings (last release if stepped). If it can't be found, use 180 days after the IPO (`lockup_basis: "default_180"`).
 - **Lock-up price:** the close on the first trading day on or after the lock-up end date. If it can't be found, use the IPO price.
 - **Lock-up not ended when the data is collected:** use the latest closing price on the collection date. This counts as unrealized value in 2026.
 

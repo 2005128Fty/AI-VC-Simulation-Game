@@ -141,20 +141,24 @@
     "outcome": {
       "type": "ipo",
       "ipo_date": "2017-03-02",
-      "lockup_end": "2017-09-02",
+      "lockup_end": "2017-07-30",
       "value_basis": "lockup_close",
-      "price_used": 14.49,
-      "price_date": "2017-09-05",
+      "price_used": 13.67,
+      "price_date": "2017-07-31",
       "shares_outstanding": 1197154521,
-      "value": 17346769009,
+      "value": 16365102302,
       "estimated": false,
       "sources": [
+        "https://query1.finance.yahoo.com/v8/finance/chart/SNAP?period1=1501200000&period2=1501804800&interval=1d&events=split",
         "https://query1.finance.yahoo.com/v8/finance/chart/SNAP?period1=1504224000&period2=1505001600&interval=1d&events=split",
         "https://query1.finance.yahoo.com/v8/finance/chart/SNAP?period1=1504051200&period2=1504483200&interval=1d",
         "https://finance.yahoo.com/quote/SNAP/history/",
-        "https://www.sec.gov/Archives/edgar/data/0001564408/000156459017017303/snap-10q_20170630.htm"
+        "https://www.sec.gov/Archives/edgar/data/0001564408/000156459017017303/snap-10q_20170630.htm",
+        "https://www.sec.gov/Archives/edgar/data/1564408/000119312517068848/d270216d424b4.htm",
+        "https://fortune.com/2017/07/31/snapchat-stocks-fall-investors-sell"
       ],
-      "notes": "First trading day March 2, 2017 (priced March 1 at $17). lockup_end = ipo_date + 6 months = Saturday Sept 2, 2017; Monday Sept 4 was Labor Day, so price_used is the close on Friday Sept 1, 2017 ($14.27, Yahoo Finance daily data; Snap has had no splits). shares_outstanding = Class A 811,114,684 + Class B 170,151,989 + Class C 215,887,848 as of July 31, 2017 (Q2 2017 10-Q cover). The real lock-up was staggered (main insider lock-ups expired around late August 2017); not used, per game rule. Rules v1.3: price is the close on the first trading day on or after lockup_end: 2017-09-05 close $14.49 (Yahoo Finance daily data, no splits). Previously $14.27 on 2017-09-01 (value 17,083,395,015)."
+      "notes": "Rules v1.7 (2026-10-26): Lock-up from the 424B4: holders agreed 'until 150 days after the date of this prospectus' (Mar 1, 2017), so through July 29, 2017; the trading-window clause didn't shorten it, because the shorter date would be under 120 days. The Q2 2017 10-Q (as of July 31, 2017) says all outstanding shares are eligible for sale except ~50M IPO-purchased shares under a separate one-year lock-up and affiliates' Rule 144 volume limits. The one-year lock-up covers shares bought in the IPO, not pre-IPO shares, so it's excluded. Employees' Aug 14, 2017 start (after earnings) was the trading window, not the lock-up. Price: close on Mon July 31, 2017 = $13.67 (Yahoo). Previously: lockup_end 2017-09-02, price $14.49 on 2017-09-05, value 17,346,769,009. First trading day March 2, 2017 (priced March 1 at $17). lockup_end = ipo_date + 6 months = Saturday Sept 2, 2017; Monday Sept 4 was Labor Day, so price_used is the close on Friday Sept 1, 2017 ($14.27, Yahoo Finance daily data; Snap has had no splits). shares_outstanding = Class A 811,114,684 + Class B 170,151,989 + Class C 215,887,848 as of July 31, 2017 (Q2 2017 10-Q cover). The real lock-up was staggered (main insider lock-ups expired around late August 2017); not used, per game rule. Rules v1.3: price is the close on the first trading day on or after lockup_end: 2017-09-05 close $14.49 (Yahoo Finance daily data, no splits). Previously $14.27 on 2017-09-01 (value 17,083,395,015).",
+      "lockup_basis": "filing"
     },
     "real_investors": [
       "Lightspeed Venture Partners",
@@ -174,8 +178,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "verified",
-      "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.date: confirmed; outcome.price_used: confirmed; outcome.price_date: confirmed; outcome.shares_outstanding: confirmed; outcome.value: confirmed; extra:seed_size_vs_500K: confirmed."
+      "status": "unverified",
+      "notes": "Outcome re-done 2026-10-26 under rules v1.7 (actual lock-up dates); waiting for a fresh verifier."
     },
     "research_notes": "HQ: Venice (a Los Angeles neighborhood) at IPO, later Santa Monica; recorded as Los Angeles, CA. total_funding = sum of Fortune's S-1-based table (485,000 + 14.7M + 80M + 54.5M + 51.7M + 433.9M + 1.9B); other reports give $2.4B–$2.65B. The round amounts listed for Series A–C come from press reports (matching their valuation source) and are below the S-1 totals, which included extensions. Later-round press labels and S-1 labels differ, so dates and amounts for D–F are approximate groupings. Post-money values are all press-reported, never confirmed by the company. Entry round is the Feb 2013 Series A under rules v1.3: the May 2012 seed ($485K) is too small for any check under the 50% limit, so Snap is in the 2013 pool."
   },
@@ -527,21 +531,23 @@
     "outcome": {
       "type": "ipo",
       "ipo_date": "2017-06-29",
-      "lockup_end": "2017-12-29",
-      "value_basis": "lockup_close",
-      "price_used": 4.03,
-      "price_date": "2017-12-29",
+      "lockup_end": "2018-02-17",
+      "value_basis": "ipo_price",
+      "price_used": 10.0,
       "shares_outstanding": 191388001,
-      "value": 771293644,
-      "estimated": false,
+      "value": 1913880010,
+      "estimated": true,
       "sources": [
         "https://www.digrin.com/stocks/detail/APRN/price",
         "https://companiesmarketcap.com/blue-apron-holdings/stock-price-history/",
         "https://www.sec.gov/Archives/edgar/data/1701114/000155837018000955/aprn-20171231x10k.htm",
         "https://www.sec.gov/Archives/edgar/data/1701114/000110465919035344/a19-11475_1ex99d1.htm",
-        "https://www.sec.gov/Archives/edgar/data/1701114/000170111423000101/aprn-20230630.htm"
+        "https://www.sec.gov/Archives/edgar/data/1701114/000170111423000101/aprn-20230630.htm",
+        "https://www.sec.gov/Archives/edgar/data/1701114/000104746917004316/a2232581z424b4.htm",
+        "https://www.sec.gov/Archives/edgar/data/1701114/000155837018000612/ex-99d1.htm"
       ],
-      "notes": "First trading day June 29, 2017. lockup_end = Friday Dec 29, 2017, a trading day. price_used is derived, because every free price source I could reach is split-adjusted: Digrin shows a December 2017 month-end price of $725.40 after a 1-for-15 reverse split (June 2019) and a 1-for-12 reverse split of Class A (June 2023), and 725.40 / 180 = $4.03. This matches CompaniesMarketCap's 2017 change of −59.70% from the $10 IPO price. No unadjusted daily quote for Dec 29, 2017 was found, so a verifier should confirm $4.03. shares_outstanding = Class A 39,693,154 + Class B 151,694,847 + Class C 0 as of Jan 31, 2018 (FY2017 10-K cover). The Sept 30, 2017 10-Q cover gives 190,140,065, which is ~0.7% lower. Real lock-up: 120 days for 20% of locked shares and 180 days for the rest. Blue Apron was later acquired by Wonder Group for $103M (closed Nov 2023), which the game ignores because the fund exits at lock-up."
+      "notes": "Rules v1.7 (2026-10-26): Lock-up from the 424B4 (prospectus June 28, 2017): 20% of shares through 120 days, the rest 'continuing to and including' 180 days (Dec 25, 2017). The 180-day date fell within 14 days of fiscal year end, so the filing's blackout clause ends the restricted period 'on the day after the second full trading day following' the Q4 2017 earnings release (Feb 13, 2018, 8-K Ex. 99.1), i.e. Feb 16, 2018; first day the last shares may be sold = Feb 17, 2018 (first trading day Feb 20, after Presidents' Day). No allowed source found for the Feb 20, 2018 close (Yahoo has no data for the delisted ticker; companiesmarketcap has no daily table), so the IPO-price fallback ($10) is used. Previously: lockup_end 2017-12-29, price $4.03 on 2017-12-29, value 771,293,644. First trading day June 29, 2017. lockup_end = Friday Dec 29, 2017, a trading day. price_used is derived, because every free price source I could reach is split-adjusted: Digrin shows a December 2017 month-end price of $725.40 after a 1-for-15 reverse split (June 2019) and a 1-for-12 reverse split of Class A (June 2023), and 725.40 / 180 = $4.03. This matches CompaniesMarketCap's 2017 change of −59.70% from the $10 IPO price. No unadjusted daily quote for Dec 29, 2017 was found, so a verifier should confirm $4.03. shares_outstanding = Class A 39,693,154 + Class B 151,694,847 + Class C 0 as of Jan 31, 2018 (FY2017 10-K cover). The Sept 30, 2017 10-Q cover gives 190,140,065, which is ~0.7% lower. Real lock-up: 120 days for 20% of locked shares and 180 days for the rest. Blue Apron was later acquired by Wonder Group for $103M (closed Nov 2023), which the game ignores because the fund exits at lock-up.",
+      "lockup_basis": "filing"
     },
     "real_investors": [
       "First Round Capital",
@@ -552,8 +558,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "verified",
-      "notes": "Verified 2026-10-26. Entry: the $900K 2012 seed is stated by TechCrunch (opened by the verifier); post-money is estimated and the month is a placeholder. Outcome confirmed: $4.03 close on 2017-12-29 per the 2018 proxy statement; shares 191,388,001 (10-K cover)."
+      "status": "unverified",
+      "notes": "Outcome re-done 2026-10-26 under rules v1.7 (actual lock-up dates); waiting for a fresh verifier."
     },
     "research_notes": "Blue Apron raised about $800K–$900K of seed money in 2012 from angels (Invite Media cofounders, Seamless founder Jason Finger, the Gould brothers, Yipit's James Moran) and Graph Investments. That isn't an institutional VC round, so the entry round is the Feb 2013 $3M Series A (First Round, Bessemer). Vator says the earlier $800K was included in the $3M round; TechCrunch calls the seed $900K. The entry year is therefore 2013, not 2012. total_funding: Global AgInvesting says 'raised a total of $193 million', which equals 3 + 5 + 50 + 135. Founded 2012 (Wikipedia: August 2012; Global AgInvesting: launched April 2012). Name at outcome: Blue Apron Holdings, Inc. (IPO entity). 2026-10-26: entry moved to the 2012 angel seed under rules v1.5, so Blue Apron is in the 2012 pool. The Series A amount ($3M) may include the converted seed, like Secret's."
   },
@@ -937,7 +943,7 @@
     "outcome": {
       "type": "ipo",
       "ipo_date": "2020-02-06",
-      "lockup_end": "2020-08-06",
+      "lockup_end": "2020-08-04",
       "value_basis": "ipo_price",
       "price_used": 12.0,
       "shares_outstanding": 40151546,
@@ -947,7 +953,8 @@
         "https://www.sec.gov/Archives/edgar/data/1598674/000104746920000749/a2240682z424b4.htm",
         "https://www.sec.gov/Archives/edgar/data/1598674/000159867420000036/cspr-20200630.htm"
       ],
-      "notes": "NYSE: CSPR; priced Feb 5, first traded Feb 6, 2020. The real lock-up was 180 days from the Feb 5, 2020 prospectus (about Aug 3, 2020). Game lock-up end is 2020-08-06. I could not find the Aug 6, 2020 close from an allowed free source: CSPR was delisted after the Jan 2022 take-private, Yahoo/Nasdaq/stockanalysis no longer have it, and macrotrends/stooq are behind bot checks I did not bypass. Fallback rule used: IPO price $12.00 x 40,151,546 shares outstanding as of Aug 10, 2020 (Q2 2020 10-Q cover). For the verifier only, not used: marketcaphistory.com lists a market cap of $384.65M on 8/10/2020 (about $9.58/share), and Bloomberg/PYMNTS put the stock at $8.41 on Aug 18, 2020. The real lock-up value was likely 20-25% below the IPO-price figure."
+      "notes": "Rules v1.7 (2026-10-26): Lock-up from the 424B4: 'during the period ending 180 days after the date of this prospectus' (Feb 5, 2020), so through Aug 3, 2020; first day shares may be sold = Aug 4, 2020. No allowed source found for the Aug 4, 2020 close, so the IPO-price fallback ($12) stays. Previously: lockup_end 2020-08-06, price $12.0 on None, value 481,818,552. NYSE: CSPR; priced Feb 5, first traded Feb 6, 2020. The real lock-up was 180 days from the Feb 5, 2020 prospectus (about Aug 3, 2020). Game lock-up end is 2020-08-06. I could not find the Aug 6, 2020 close from an allowed free source: CSPR was delisted after the Jan 2022 take-private, Yahoo/Nasdaq/stockanalysis no longer have it, and macrotrends/stooq are behind bot checks I did not bypass. Fallback rule used: IPO price $12.00 x 40,151,546 shares outstanding as of Aug 10, 2020 (Q2 2020 10-Q cover). For the verifier only, not used: marketcaphistory.com lists a market cap of $384.65M on 8/10/2020 (about $9.58/share), and Bloomberg/PYMNTS put the stock at $8.41 on Aug 18, 2020. The real lock-up value was likely 20-25% below the IPO-price figure.",
+      "lockup_basis": "filing"
     },
     "real_investors": [
       "Lerer Hippeau Ventures",
@@ -962,8 +969,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "verified",
-      "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.date: confirmed; outcome.price_used: confirmed; outcome.shares_outstanding: confirmed; outcome.value: confirmed; extra:lockup_close_search: unsupported."
+      "status": "unverified",
+      "notes": "Outcome re-done 2026-10-26 under rules v1.7 (actual lock-up dates); waiting for a fresh verifier."
     },
     "research_notes": "Incorporated 2013 per the Jan 2014 Form D; the product launched April 22, 2014. Round dates are announcement months; Form D first-sale dates are in each round's notes. total_funding: Global Venturing says '$340m in funding' including the April 2019 round (the round amounts also sum to about $340M). It leaves out the ~$13.0M Series D placement at IPO. Taken private by Durational Capital in Jan 2022 at $6.90/share (Fortune), which is after the game's lock-up date and does not affect the outcome."
   },
@@ -1345,20 +1352,22 @@
     "outcome": {
       "type": "ipo",
       "ipo_date": "2020-07-02",
-      "lockup_end": "2021-01-02",
+      "lockup_end": "2020-12-29",
       "value_basis": "lockup_close",
-      "price_used": 113.36,
+      "price_used": 118.34,
       "shares_outstanding": 56590529,
-      "price_date": "2021-01-04",
-      "value": 6415102367,
+      "price_date": "2020-12-29",
+      "value": 6696923202,
       "estimated": false,
       "sources": [
+        "https://query1.finance.yahoo.com/v8/finance/chart/LMND?period1=1609113600&period2=1609545600&interval=1d&events=split",
         "https://query1.finance.yahoo.com/v8/finance/chart/LMND?period1=1609459200&period2=1610236800&interval=1d&events=split",
         "https://finance.yahoo.com/quote/LMND/history/?period1=1608768000&period2=1609891200",
         "https://www.sec.gov/Archives/edgar/data/1691421/000169142120000008/lmda-20200930.htm",
         "https://www.sec.gov/Archives/edgar/data/1691421/000104746920003943/a2242013z424b4.htm"
       ],
-      "notes": "IPO priced July 1, 2020 at $29 (NYSE: LMND); first trading day July 2, 2020. Game lock-up end = 2021-01-02 (Saturday); Jan 1 is a market holiday, so the last trading day before is Thursday 2020-12-31, close $122.50 (Yahoo Finance; digrin.com monthly table also shows Dec 2020 = $122.50). Shares outstanding: 56,590,529 as of Nov 12, 2020 (Q3 2020 10-Q cover; nearest cover page before the date; the 10-K cover shows 61,281,841 as of Mar 8, 2021, after a Jan 2021 follow-on offering). Real lock-up: 180 days after the July 1, 2020 prospectus (~Dec 28, 2020). Rules v1.3: price is the close on the first trading day on or after lockup_end: 2021-01-04 close $113.36 (Yahoo Finance daily data, no splits). Previously $122.5 on 2020-12-31 (value 6,932,339,802)."
+      "notes": "Rules v1.7 (2026-10-26): Lock-up from the 424B4 (prospectus July 1, 2020): 'until at least 180 days after the date of this prospectus'; locked shares eligible for sale 'beginning 181 days after' = Dec 29, 2020. Released in steps: 33% early on Nov 12, 2020 and the rest on Dec 29, 2020 (per Tianyun's spot check); the last release counts. Price: close on Tue Dec 29, 2020 = $118.34 (Yahoo). Cash lands in 2020, not 2021. Previously: lockup_end 2021-01-02, price $113.36 on 2021-01-04, value 6,415,102,367. IPO priced July 1, 2020 at $29 (NYSE: LMND); first trading day July 2, 2020. Game lock-up end = 2021-01-02 (Saturday); Jan 1 is a market holiday, so the last trading day before is Thursday 2020-12-31, close $122.50 (Yahoo Finance; digrin.com monthly table also shows Dec 2020 = $122.50). Shares outstanding: 56,590,529 as of Nov 12, 2020 (Q3 2020 10-Q cover; nearest cover page before the date; the 10-K cover shows 61,281,841 as of Mar 8, 2021, after a Jan 2021 follow-on offering). Real lock-up: 180 days after the July 1, 2020 prospectus (~Dec 28, 2020). Rules v1.3: price is the close on the first trading day on or after lockup_end: 2021-01-04 close $113.36 (Yahoo Finance daily data, no splits). Previously $122.5 on 2020-12-31 (value 6,932,339,802).",
+      "lockup_basis": "filing"
     },
     "real_investors": [
       "Sequoia Capital",
@@ -1375,8 +1384,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "verified",
-      "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.price_date: confirmed; outcome.price_used: confirmed; outcome.shares_outstanding: confirmed; outcome.value: confirmed; outcome.date: confirmed."
+      "status": "unverified",
+      "notes": "Outcome re-done 2026-10-26 under rules v1.7 (actual lock-up dates); waiting for a fresh verifier."
     },
     "research_notes": "Entry = Dec 2015 seed led by Sequoia and Aleph (first institutional round; company founded April 2015). total_funding = 424B4 'aggregate liquidation preference of $480.8 million' for Series Seed-D (TechCrunch: total financing $480M). Seed/A/B post-money are estimates; preferred share prices from the 424B4 are in round notes for anyone who wants to cross-check."
   },

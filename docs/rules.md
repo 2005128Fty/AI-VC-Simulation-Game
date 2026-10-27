@@ -1,6 +1,6 @@
 # Power Law — Game Rules
 
-> **Status: v1.6 — APPROVED by Tianyun on 2026-10-26.**
+> **Status: v1.7 — APPROVED by Tianyun on 2026-10-26.**
 > Every rule here comes from CLAUDE.md or from Tianyun's answers (see section 9). Any change needs her approval and a new version number.
 > Tianyun owns this file. Claude may not change it after approval without asking.
 
@@ -102,13 +102,20 @@ pro_rata_amount = old_ownership × round_amount
 
 | Outcome | Fund proceeds | When the cash comes back |
 |---|---|---|
-| **IPO** | final ownership × market cap at the close on the **first trading day on or after** the lock-up end date (closing price × shares outstanding) | The year the 6-month lock-up ends, not the IPO year |
+| **IPO** | final ownership × market cap at the close on the **first trading day on or after** the lock-up end date (closing price × shares outstanding) | The year the lock-up ends, not the IPO year |
 | **IPO, lock-up not ended** when the data is collected | final ownership × market cap at the latest closing price on the date the data is collected | 2026, as **unrealized** value. Flagged as an estimate. |
 | **Acquired** | final ownership × acquisition price | The year of the acquisition |
 | **Shut down** | $0 | — |
 | **Still private** | final ownership × last post-money × haircut | 2026, as **unrealized** value |
 
-*Example:* IPO in November 2019 → lock-up ends May 2020 → the cash lands in 2020.
+**Lock-up end date** (rules v1.7): the actual date from the company's filings, usually 180 days after the IPO. It's the first day the locked-up shares may be sold, which is the day after the restricted period ends.
+- If the lock-up is released in steps, use the date **the last shares are released**.
+- If the date can't be found, use **180 days after the IPO** (the first trading day).
+- Only the lock-up on pre-IPO shares counts, because those are the shares the fund holds. Separate lock-ups on shares bought *in* the IPO don't count, and neither do a company's own trading-window rules for employees.
+
+*Examples:*
+- **Lemonade:** 180 days after the July 1, 2020 prospectus. 33% of the shares were released early (Nov 12, 2020), and the rest became sellable Dec 29, 2020. Lock-up end = Dec 29, 2020, so the cash lands in 2020.
+- **Blue Apron:** the 180-day date fell in its year-end blackout, so the filing's rule pushed the end to just after Q4 2017 earnings (Feb 2018). The cash lands in 2018.
 
 Acquisition prices are treated as cash, even if the real deal was paid in stock.
 
@@ -226,6 +233,12 @@ For each portfolio company, the reveal shows the real name, the outcome, the fun
 
 There are no open questions. Tianyun's answers are listed below.
 
+### Changed in v1.6 → v1.7
+
+| # | Topic | Decision |
+|---|---|---|
+| 1 | Lock-up end date | The actual date from the company's filings (usually 180 days after the IPO). If released in steps, use the date the last shares are released. If not found, use 180 days after the IPO. Replaces the "IPO date + 6 months" rule. From Tianyun's Lemonade spot check. |
+
 ### Changed in v1.5 → v1.6
 
 | # | Topic | Decision |
@@ -298,6 +311,7 @@ There are no open questions. Tianyun's answers are listed below.
 ---
 
 ## Changelog
+- v1.7 (2026-10-26): lock-up end = the actual date from filings (last release if stepped; 180 days after the IPO if not found).
 - v1.6 (2026-10-26): Forge Global's public company pages allowed for post-money values.
 - v1.5 (2026-10-26): angel rounds, notes, and SAFEs count as entry rounds (cap or estimate rule for the post-money); press announcement dates for rounds.
 - v1.4 (2026-10-26): accelerator deals don't count as the entry round; total funding counts only money received; Quip at $412M.
