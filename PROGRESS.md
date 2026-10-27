@@ -33,7 +33,7 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 - [ ] Write `scripts/merge.js` and `scripts/export.js`
 - [ ] Research batches 02–05 (20 per batch; target 100 total, about 20 per entry year 2012–2016)
   - [x] Research brief v2 (`logs/research-brief.md`) with all rules through v1.7, plus merge.js
-  - [~] **Batch 02 (PAUSED 2026-10-27 ~04:22 UTC at 94% plan usage):** 14 records researched and validated (0 errors) in `data/raw/batch-02.json`, not yet verified. **Next:** run 2 fresh verifiers (CLAUDE.md section 7), apply results, merge, commit. Then fill the 6 missing slots (2012: 2, 2015: 4, mostly failures) in later batches.
+  - [x] **Batch 02:** 14 researched; 13 verified and merged (1 correction: Hukkster). ROSS (c0033) waits on Tianyun (US HQ at entry). 6 slots short; they'll be filled in later batches.
   - [ ] Batch 03: 2013, 2014, 2016 + 2012 (run at most 2 research agents at once; the web-search budget is shared)
   - [ ] Batch 04: 2013, 2014, 2015, 2016
   - [ ] Batch 05: fill remaining gaps per year

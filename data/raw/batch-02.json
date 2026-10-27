@@ -53,8 +53,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
     "research_notes": "YC S11 long-distance carpooling marketplace. Only one outside round (Feb 2012 seed). Weak spots: (1) shutdown month: YC says early 2013, GigaOM announced the closure Dec 2013; year is 2013 either way. (2) Founders returned ~50% of the seed, but rules value a shutdown at 0. (3) Founded 2011 per YC directory."
   },
@@ -173,8 +173,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
     "research_notes": "YC S12 mobile gameplay recording SDK, later a live-streaming app. Founded year 2012 from the 2014 Form D (year of incorporation 2012) and Wikipedia ('began as a YC-backed startup in the summer of 2012'). HQ San Francisco from the Form D. Total funding conflicts: Global Venturing 2017 'approximately $35m'; Global Venturing 2016 '$33.7m'; SiliconANGLE 2016 '$37.27 million'; the listed rounds sum to $34.6M. Used $35M (failure either way). Weak spots: Series C $100M valuation wording; 2017 shutdown coded as shutdown although Lyft took the team."
   },
@@ -243,8 +243,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
     "research_notes": "YC W11 payments platform for marketplaces (began as PoundPay). Founded 2010 from the 2011 Pound Payments Form D (year of incorporation 2010). HQ San Francisco per VentureBeat 2013 (the 2011 Form D listed Palo Alto). Weak spots: (1) whether the Nov 2012 $1.4M was raised earlier in 2011 and only reported in 2012 (rule: first press report date, so 2012-11); (2) the 2013 $2M is a seed extension, labeled Seed."
   },
@@ -302,8 +302,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
     "research_notes": "YC W12 private messaging app for couples (company TenthBit Inc.). Founded 2012 per YC directory and TechCrunch ('First launched in 2012'). HQ: TechCrunch 2016 says 'based in Mountain View'; YC directory says San Francisco; used Mountain View. Not a failure under the mix rule (funding_1x value equals total funding). Weak spot: the YC directory page for 'Couple' lists founder bios that mention a different 'Pair (YC W12)' acquired by Dropbox, which conflicts with TechCrunch; TechCrunch 2012 and 2016 consistently describe Pair/Couple as the same company acquired by Life360, so TechCrunch was followed."
   },
@@ -428,8 +428,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
     "research_notes": "Discovery lane: non-YC, Los Angeles. HQ address from Unilever's 20-F subsidiary list (13335 Maxella Ave, Marina del Rey, CA); press usually says 'LA-based' or Venice. Total funding: TechCrunch (June 2015) $148M = sum of the five equity rounds ($147.8M); PYMNTS/WSJ says $149M equity plus an untapped $60M credit line; Fortune (2016) says 'over $160 million' (may include later money or debt; not used). Forge Global and archive.org were not reachable (HTTP 403 / 429), so no Forge post-money check was possible for the four estimated rounds. Non-failure: $1B exit vs $148M funding."
   },
@@ -630,8 +630,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
     "research_notes": "Founded October 2012 in New York as Urban Compass, Inc. (Form D: incorporated 2012). Non-YC. Entry = the $8M seed convertible note (2012). Total funding: TechCrunch (July 2019) '$1.5 billion'; the press round amounts above sum to $1.513B; the S-1/424B4 preferred table gives $1,528.9M aggregate liquidation value at Dec 31, 2019 (it includes the converted seed note and cannot be matched round-by-round to press amounts: e.g., Series A $54.8M at $1.00 issued 2013, Series B $37.7M, Series C $55.0M, Series D $107.9M). Press amounts used for rounds. Pre/post not stated for most reported valuations; treated as post-money. Non-failure: ~$5.49B at lock-up vs $1.5B funding. Compass later bought Anywhere Real Estate (not relevant; value is at lock-up end)."
   },
@@ -717,8 +717,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
     "research_notes": "Founded 2006 by Sophia Amoruso as an eBay vintage store in San Francisco; moved to LA (Wikipedia: based in Los Angeles since 2010). Bootstrapped until the March 2012 Index round, so entry = 2012 Series A. Total funding: TechCrunch (Jan 2017, citing CrunchBase) 'around $65 million'; Glossy's three rounds ($9M + $40M + $16M) sum to $65M. Form D amounts sold are lower ($25M in 2012, $12.69M in 2015); press totals used. Non-YC, Los Angeles. Failure: $20M exit vs $65M funding."
   },
@@ -728,7 +728,7 @@
     "founded": 2011,
     "hq": "New York, NY",
     "sector": "Consumer / Shopping Tools",
-    "entry_round_index": 0,
+    "entry_round_index": 1,
     "total_funding": 4500000,
     "total_funding_sources": [
       "https://techcrunch.com/2014/08/02/hukkster-the-winklevoss-backed-online-shopping-tool-has-shut-down/",
@@ -736,19 +736,35 @@
     ],
     "rounds": [
       {
+        "date": "2012-01",
+        "date_estimated": true,
+        "type": "Seed",
+        "amount": 250000,
+        "post_money": 1250000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://dealbook.nytimes.com/2012/11/13/winklevoss-twins-lead-investment-in-start-up-shopping-site/",
+          "https://en.wikipedia.org/wiki/Hukkster"
+        ],
+        "notes": "NYT DealBook (Nov 13, 2012): the Winklevoss round came \"on top of $250,000 in seed capital\" from angels (incl. Griffith and Fiore). Date not stated (before Nov 2012); month and year are placeholders. Under $500K, so the next round is the entry round (rules v1.3). Context only."
+      },
+      {
         "date": "2012-11",
         "type": "Seed",
-        "amount": 1000000,
-        "post_money": 5000000,
+        "amount": 750000,
+        "post_money": 3750000,
         "post_money_estimated": true,
         "post_money_basis": "estimate_rule",
         "leads": [
           "Winklevoss Capital"
         ],
         "sources": [
+          "https://dealbook.nytimes.com/2012/11/13/winklevoss-twins-lead-investment-in-start-up-shopping-site/",
           "https://en.wikipedia.org/wiki/Hukkster"
         ],
-        "notes": "Wikipedia: 'In November 2012, Hukkster closed $1M in seed financing led by Winklevoss Capital' (citing NYT DealBook, Nov 13, 2012, which could not be fetched). A CNBC piece (seen in search results only) says the twins invested $750,000, consistent with them leading a $1M round. Instrument not stated; the next Form D (2013) is for Series Seed Preferred, so this money may have been a note that converted. No valuation public: post_money = 1M / 0.20 (estimate)."
+        "notes": "Wikipedia: 'In November 2012, Hukkster closed $1M in seed financing led by Winklevoss Capital' (citing NYT DealBook, Nov 13, 2012, which could not be fetched). A CNBC piece (seen in search results only) says the twins invested $750,000, consistent with them leading a $1M round. Instrument not stated; the next Form D (2013) is for Series Seed Preferred, so this money may have been a note that converted. No valuation public: post_money = 1M / 0.20 (estimate). Verification 2026-10-27: NYT DealBook says the Winklevosses \"led a $750,000 investment\"; Wikipedia's $1M adds the earlier $250K angel seed. Entry amount corrected to $750K; post-money $3.75M (estimate rule)."
       },
       {
         "date": "2013-05",
@@ -801,8 +817,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent; entry corrected from $1M to the $750K Winklevoss-led round (the $250K angel seed is under $500K)."
     },
     "research_notes": "Founded December 2011 in New York by Katie Finnegan and Erica Bell (Wikipedia; Form D says incorporated 2012). Non-YC, New York. Total funding: TechCrunch and BuzzFeed both say $4.5M, which matches $1M + $2M + $1.5M. Weak spots: (1) entry amount $1M (Wikipedia/DealBook) vs CNBC $750K for the twins' share; (2) the 2013 Form D shows $2.5M sold vs $2M in press. Failure: shutdown."
   },
@@ -869,8 +885,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
     "research_notes": "YC W15 (YC directory lists it Inactive, Seattle, with '** NO LONGER IN BUSINESS **'). Founded 2010 per Wikipedia; the 2013 Form D gives year of incorporation 2009 (Washington) under the name Libertary Co. Entry = the April 2015 Khosla-led seed, because the earlier 2012-13 angel note offering totals only $450,252 (under $500K, so no check fits). total_funding = $450,252 + $1,242,500 from the two Form Ds (equity and notes actually sold). GeekWire pages were read through archive.org copies (geekwire.com returned 403). Failure under the mix rule (shutdown)."
   },
@@ -946,8 +962,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
     "research_notes": "YC W15. Founded 2013 and HQ New York City per Wikipedia (YC directory also New York, NY; a 2017 Fortune line seen only in a search snippet said Mountain View, so HQ is a minor weak spot). Entry round check: TechCrunch (2015-01-23) says Bluesmart had 'raised more than $2 million' but 'the majority of that money comes from an Indiegogo campaign' (pre-orders = revenue, not equity). Earlier money was small convertible notes: SEC Form Ds for 'Blue Smart LLC' (New York; executive officer Tomas Pierucci) show $155,000 (first sale 2014-03-03) and $170,000 (first sale 2014-09-08) of debt sold (https://www.sec.gov/Archives/edgar/data/1609632/000160963214000001/primary_doc.xml, https://www.sec.gov/Archives/edgar/data/1609632/000160963214000002/primary_doc.xml). These look like the 'small friends and family round' and are each under $500K, so the entry round is Oct 2015. The link between Blue Smart LLC and Bluesmart rests on the co-founder's name only, so these notes are left out of rounds and total_funding. total_funding = $11.5M + $12M = $23.5M (sum of the two reported rounds; no single source gives a total; excludes ~$2.2M Indiegogo pre-orders and the possible ~$325K notes). Failure under the mix rule (shutdown)."
   },
@@ -1023,7 +1039,7 @@
     "pitch_card": null,
     "verification": {
       "status": "unverified",
-      "notes": ""
+      "notes": "Numbers confirmed 2026-10-27 ($4.3M 2015 seed; shutdown 2021). Waiting on Tianyun: the company started in Toronto; sources call it US-based only from 2017, so the US-HQ rule at entry is unclear."
     },
     "research_notes": "YC S15. Founded in 2015 at the University of Toronto (TechCrunch 2017). HQ: Global Venturing calls it 'US-based'; U of T News (2017-10-12) says 'now based in Silicon Valley' with an 'AI R&D headquarters in Toronto'; the YC directory lists San Francisco, CA. HQ is a weak spot because the company started in Toronto; it is treated as US (SF) per these sources. total_funding: Artificial Lawyer (2017-10-11) gives '$13m, including the Seed and Series A rounds'; U of T gives US$8.7M plus a US$4.3M seed. No later priced rounds were found. Failure under the mix rule (shutdown)."
   },
@@ -1088,8 +1104,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
     "research_notes": "YC W15 (YC directory: Outbound, San Francisco, 'Acquired'). Delaware corporation, year of incorporation 2013 per its Form Ds; officers listed are Dhruvkaran Mehta, Joshua Weissburg and Christina Yeung. Entry = the March 2015 equity round, because the Oct 2014 note offering was only $400K (no check fits). total_funding = $400,000 + $10,000 + $550,000 = $960,000 from the three Form D offerings. This is a floor: later money raised without a Form D, if any, isn't captured, and no other investors are named in any source opened. The SEC price ($16.6M) is far above funding, so this is NOT a failure. This is the assignment's 'any outcome' slot."
   },
@@ -1163,8 +1179,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
     "research_notes": "Not a Y Combinator company. Lemnos Labs is a hardware-focused seed investor/incubator; it appears only as a participant in the priced $5.1M seed, and no separate accelerator deal was reported, so the seed is the entry round. founded = 2014 from the Form D 'year of incorporation' (2014). HQ Mountain View per TechCrunch (2016) and the Form D. total_funding $17.1M per Crunchbase News (2017), which equals the $5.1M seed + $12M Series A reported by TechCrunch. Failure under the mix rule (shut down)."
   },
@@ -1236,8 +1252,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
     "research_notes": "Fills the one 'any outcome' slot. Not a Y Combinator company; no accelerator mentioned in any source. founded = 2015 per Business Insider ('Founded in 2015, Skurt...'). HQ Los Angeles per TechCrunch 2017 and socaltech 2015. total_funding $11.3M per TechCrunch 2018 ('had raised around $11.3 million'), which equals $1.3M seed + $10M Series A."
   }

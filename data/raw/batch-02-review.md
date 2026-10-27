@@ -1,6 +1,17 @@
 # Batch 02: review sheet for Tianyun
 
-**File:** `data/raw/batch-02.json` · **14 records (target 20)** · all `unverified` (verification runs after the usage window resets) · rules v1.7
+**File:** `data/raw/batch-02.json` · **14 records (target 20)** · **13 verified and merged**, 1 waiting on Tianyun (ROSS) · rules v1.7
+
+**Verification (2026-10-27, 2 fresh agents):** 13 verified. One correction:
+- **Hukkster:** NYT DealBook says the Winklevosses "led a $750,000 investment" on top of an earlier $250K angel seed. The $250K is under $500K, so the entry round is now the **$750K** round (post-money $3.75M, estimate rule), not $1M.
+
+Confirmed along the way:
+- Compass's lock-up end (2021-09-28, from the 424B4)
+- Nasty Gal's $20M sale (Wikipedia's $40M has no support)
+- Dollar Shave Club's $1B (Unilever's 20-F gives no separate price)
+- Couple's and Skurt's prices really are undisclosed
+
+**Decision 5 for Tianyun: ROSS Intelligence (c0033).** It started in Toronto, and sources call it US-based only from 2017. No source says where its HQ was when the 2015 seed closed; the founders moved to Silicon Valley for YC S15. Does it meet the US-HQ rule? All its numbers are confirmed. It's not merged until you decide.
 **validate.js:** 0 errors. Mix rule ok in both years covered.
 
 | id | Company | Year | Entry round | Outcome | Failure |
