@@ -1,6 +1,6 @@
 # Power Law — Game Rules
 
-> **Status: v1.0 — APPROVED by Tianyun on 2026-10-26.**
+> **Status: v1.1 — APPROVED by Tianyun on 2026-10-26.**
 > Every rule here comes from CLAUDE.md or from Tianyun's answers (see section 9). Any change needs her approval and a new version number.
 > Tianyun owns this file. Claude may not change it after approval without asking.
 
@@ -83,9 +83,11 @@ pro_rata_amount = old_ownership × round_amount
 | Half pro rata | $0.8M | 16% + 0.8/40 = **18%** |
 | Skip | $0 | 20% × (1 − 8/40) = **16%** |
 
-**A later round in the same year as entry** (for example, seed in February and Series A in November of the same year): the follow-on offer appears at the start of the next year's turn, using the same formula.
+**A later round in the same year as entry** (for example, seed in February and Series A in November of the same year): the follow-on offer appears at the start of the next year's turn, using the same formula. Any money the player puts in counts as a cash flow in **the year the player pays** (the offer year), not the year of the real round.
 
-**After 2020:** every later round, including the money raised in the IPO, is applied automatically with `amount_invested = 0`. The fund's ownership gets diluted and the fund invests no more money.
+**IPO raises are never offered as follow-ons.** The money raised in an IPO is always applied automatically with `amount_invested = 0`, even if the IPO happens before 2021.
+
+**After 2020:** every later round is applied automatically with `amount_invested = 0`. The fund's ownership gets diluted and the fund invests no more money.
 
 **Rounds before the player's entry round** don't affect the fund. The player buys in at the entry round's price.
 
@@ -143,7 +145,7 @@ scored_capital = max(invested, $80M)
 
 *Example:* invested $50M, total value $120M → scored_capital = $80M → TVPI = 120 / 80 = **1.50x** (not 2.40x).
 
-**IRR cash flows:** investments are negative in the year they're made. Exit proceeds are positive in the year the cash comes back. Unrealized value counts as a positive cash flow in 2026. All cash flows in a year are treated as happening at the same time. IRR is gross, so fees and carry are not included. The $80M floor doesn't apply to IRR, because IRR is based on actual cash flows and unused cash has no cash flow.
+**IRR cash flows:** investments are negative in the year the player pays (for a round offered the next year, that's the offer year). Exit proceeds are positive in the year the cash comes back. Unrealized value counts as a positive cash flow in 2026. All cash flows in a year are treated as happening at the same time. IRR is gross, so fees and carry are not included. The $80M floor doesn't apply to IRR, because IRR is based on actual cash flows and unused cash has no cash flow.
 
 *IRR example:* invest $100M in 2012 and get $200M back in 2017 → IRR = 2^(1/5) − 1 ≈ **14.9%**.
 
@@ -203,6 +205,13 @@ For each portfolio company, the reveal shows the real name, the outcome, the fun
 
 There are no open questions. Tianyun's answers are listed below.
 
+### Answered in v1.0 → v1.1
+
+| # | Question | Decision |
+|---|---|---|
+| 1 | Cash flow year for a round offered the next year | The year the player pays (the offer year) |
+| 2 | IPO raises before 2021 | Always applied automatically with $0, never offered as follow-ons |
+
 ### Answered in v0.2 → v0.3
 
 | # | Question | Decision |
@@ -228,6 +237,7 @@ There are no open questions. Tianyun's answers are listed below.
 ---
 
 ## Changelog
+- v1.1 (2026-10-26): Tianyun answered the 2 questions from the engine pseudocode. Same-year rounds are paid in the offer year, and IPO raises are never offered.
 - v1.0 (2026-10-26): Tianyun approved v0.3 with no changes.
 - v0.3 (2026-10-26): added Tianyun's answers to the 3 v0.2 questions (investment tracker and $40M warning before 2016, no floor for IRR, random-fund edge cases). No open questions. Waiting for approval.
 - v0.2 (2026-10-26): added Tianyun's answers to the 9 v0.1 questions. Added 3 new [PROPOSED] details. Waiting for approval.

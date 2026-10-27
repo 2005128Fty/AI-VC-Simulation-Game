@@ -24,3 +24,24 @@
 - **What went wrong:** Writing the pseudocode found 2 cases the approved rules don't cover. (1) A round offered the next year: does its cash flow go in the real round year or the year the player pays? This changes IRR. (2) An IPO before 2021 puts the IPO raise inside the follow-on window: is it offered as a follow-on or applied with $0?
 - **How it was fixed:** Not fixed yet. Both are marked OPEN QUESTION in CLAUDE.md section 6 and asked of Tianyun. Answering them will need rules v1.1, so I didn't decide them myself.
 - **Tianyun's time:** 
+
+## 2026-10-26 — Rules v1.1; schema, validate.js, and pilot batch of 20
+- **What I did:**
+  - Added Tianyun's 2 answers to `docs/rules.md` (v1.1) and to CLAUDE.md section 6.
+  - Wrote `docs/schema.md` and `scripts/validate.js`. It checks the schema, sources (no paid databases, Crunchbase only as a secondary source), the estimate formula, IPO lock-up dates and value math, outcome rules, US HQ, the 2012–2016 entry year, and pitch-card names. It also prints counts by year and the mix rule.
+  - Installed Node.js v24.22.1 LTS in `~/.local/node`, with Tianyun's OK; the checksum was verified against nodejs.org.
+  - Ran 4 research agents in parallel (5 companies each) and merged their results into `data/raw/batch-01.json` (20 records, all unverified).
+  - Wrote `data/raw/batch-01-review.md` for Tianyun.
+- **What went wrong:**
+  1. Node wasn't installed, so validate.js couldn't run at first.
+  2. **Privacy:** all 4 research agents put Tianyun's email in the User-Agent header of requests to sec.gov. That was about 18 requests in total: about 15 from one agent and 1 from each of the others. SEC EDGAR asks for a contact address in that header, and the agents took her address from the environment. My brief didn't forbid it.
+  3. Six of my candidate entry years were wrong guesses (Homejoy, Blue Apron, Yik Yak, Shyp, Lily Robotics, and Bowery Farming, which was dropped). The research caught all of them.
+  4. validate.js couldn't estimate the post-money for Hyperloop's "Pre-Series C" round, because the label had no dilution rule.
+  5. The mix rule fails in 2012 and 2015 (1 failure out of 3 in each).
+- **How it was fixed:**
+  1. Installed Node locally, with no admin rights needed.
+  2. Told all agents to stop as soon as I saw it, and they switched to a placeholder address. Future research briefs will forbid personal data in any header, URL, or form.
+  3. Records use the researched years, and candidates.csv now shows them.
+  4. validate.js now reads the series letter inside labels like "Pre-Series C" and "Series B-1". Tianyun is asked to review this choice.
+  5. The mix rule is waiting on Tianyun's decision. I didn't research beyond 20.
+- **Tianyun's time:** 

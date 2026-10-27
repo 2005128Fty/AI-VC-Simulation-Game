@@ -9,11 +9,12 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 - [x] Draft `docs/rules.md` (v0.1 → v0.3)
 - [x] **(Tianyun)** Approve `docs/rules.md`: v1.0 approved 2026-10-26
 - [x] Update CLAUDE.md sections 3 and 6 to match rules v1.0
-- [~] 2 open questions from the engine pseudocode (marked OPEN QUESTION in CLAUDE.md section 6): cash flow year for a round offered the next year; IPO raises before 2021. Answers will need rules v1.1.
-- [ ] Define the data schema (company, IPO outcome, benchmark records) and write `scripts/validate.js`
-- [ ] Build `data/candidates.csv` (long list, 2012–2016 entry rounds, follows the mix rule)
-- [ ] Pilot batch: research 20 companies → `data/raw/batch-01.json`
-- [ ] Run `validate.js` on the pilot batch and fix errors
+- [x] Rules v1.1: Tianyun answered the 2 pseudocode questions; CLAUDE.md section 6 updated
+- [x] Define the data schema (`docs/schema.md`) and write `scripts/validate.js`
+- [~] Build `data/candidates.csv` (pilot 20 plus backups so far; long list still to do)
+- [x] Pilot batch: research 20 companies → `data/raw/batch-01.json`
+- [x] Run `validate.js` on the pilot batch and fix errors (0 errors)
+- [~] Tianyun's decisions on the pilot (see `data/raw/batch-01-review.md`): mix rule in 2012 and 2015, Snap's seed, sources that credit PitchBook, acquisition prices, a label for range midpoints, fake down rounds from the estimate rule, weekend lock-ups
 - [ ] Separate verification session for the pilot batch
 - [ ] **(Tianyun)** Fully review the pilot batch of 20 (no more research until this is done)
 - [ ] **(Tianyun)** Research 5 companies by hand and time it (baseline; Claude doesn't help)

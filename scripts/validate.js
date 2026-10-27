@@ -1,0 +1,287 @@
+#!/usr/bin/env node
+// validate.js — checks company records against docs/schema.md and docs/rules.md.
+// Usage: node scripts/validate.js [file.json ...]
+// With no arguments it checks data/raw/*.json and data/companies.json (if present).
+// Exits with code 1 if any record has an error. Warnings don't fail the run.
+
+'use strict';
+const fs = require('fs');
+const path = require('path');
+
+const ROOT = path.join(__dirname, '..');
+
+const OUTCOME_TYPES = ['ipo', 'acquired', 'shutdown', 'private'];
+const STATUSES = ['unverified', 'verified', 'mismatch', 'unsupported'];
+const IPO_BASES = ['lockup_close', 'ipo_price', 'latest_close'];
+const ACQ_BASES = ['reported', 'reported_range', 'funding_1x'];
+const US_STATES = new Set(('AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM ' +
+  'NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC').split(' '));
+const BANNED_DOMAINS = ['pitchbook.com', 'cbinsights.com'];
+const SECONDARY_ONLY_DOMAINS = ['crunchbase.com'];
+const MIN_CHECK = 250000;
+const ENTRY_YEARS = [2012, 2016];
+const PITCH_FIELDS = ['problem', 'product', 'business_model', 'traction', 'team', 'terms', 'risk'];
+
+// ---------- helpers ----------
+
+const isNum = (x) => typeof x === 'number' && Number.isFinite(x);
+const isYM = (s) => typeof s === 'string' && /^\d{4}-(0[1-9]|1[0-2])$/.test(s);
+const isYMD = (s) => typeof s === 'string' && /^\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.test(s);
+const yearOf = (s) => Number(String(s).slice(0, 4));
+const close = (a, b, tol = 0.01) => Math.abs(a - b) <= tol * Math.max(Math.abs(a), Math.abs(b), 1);
+
+function domainOf(url) {
+  try { return new URL(url).hostname.replace(/^www\./, ''); } catch { return null; }
+}
+
+// Standard dilution for the post-money estimate (CLAUDE.md section 3).
+// Labels like "Series B-1" or "Pre-Series C" use the series letter they name.
+function standardDilution(type) {
+  if (/^seed/i.test(type)) return 0.20;
+  const m = /\bseries ([a-z])\b/i.exec(type);
+  if (!m) return null;
+  const letter = m[1].toUpperCase();
+  if (letter === 'A') return 0.22;
+  if (letter === 'B') return 0.18;
+  return 0.15;
+}
+
+// YYYY-MM-DD plus n months, clamped to the end of the month.
+function addMonths(ymd, n) {
+  const [y, m, d] = ymd.split('-').map(Number);
+  const total = y * 12 + (m - 1) + n;
+  const ny = Math.floor(total / 12), nm = total % 12;
+  const lastDay = new Date(Date.UTC(ny, nm + 1, 0)).getUTCDate();
+  const nd = Math.min(d, lastDay);
+  return `${ny}-${String(nm + 1).padStart(2, '0')}-${String(nd).padStart(2, '0')}`;
+}
+
+// ---------- record checks ----------
+
+function checkSources(sources, label, err) {
+  if (!Array.isArray(sources) || sources.length === 0) {
+    err(`${label}: needs at least one source URL`);
+    return;
+  }
+  const domains = [];
+  for (const s of sources) {
+    if (typeof s !== 'string' || !/^https?:\/\/\S+$/.test(s)) { err(`${label}: bad source URL ${JSON.stringify(s)}`); continue; }
+    const d = domainOf(s);
+    domains.push(d);
+    if (BANNED_DOMAINS.some((b) => d === b || d.endsWith('.' + b))) err(`${label}: paid database source not allowed (${d})`);
+  }
+  if (domains.length && domains.every((d) => SECONDARY_ONLY_DOMAINS.some((b) => d === b || d.endsWith('.' + b)))) {
+    err(`${label}: Crunchbase can only be a secondary source`);
+  }
+}
+
+function checkRound(r, i, err, warn) {
+  const label = `rounds[${i}]`;
+  if (!isYM(r.date)) err(`${label}: date must be YYYY-MM (got ${JSON.stringify(r.date)})`);
+  if (typeof r.type !== 'string' || !r.type) err(`${label}: missing type`);
+  else if (!/^(Seed|Series [A-Z]\d?|IPO)$/.test(r.type) && !r.notes) warn(`${label}: unusual round type "${r.type}" with no notes`);
+  if (!isNum(r.amount) || r.amount <= 0) err(`${label}: amount must be a positive number`);
+  if (!isNum(r.post_money)) err(`${label}: post_money must be a number (use the estimate rule if unknown)`);
+  else if (isNum(r.amount) && r.post_money <= r.amount) err(`${label}: post_money (${r.post_money}) must be greater than amount (${r.amount})`);
+  if (typeof r.post_money_estimated !== 'boolean') err(`${label}: post_money_estimated must be true or false`);
+  if (r.post_money_estimated === true && isNum(r.amount) && isNum(r.post_money)) {
+    const dil = standardDilution(r.type || '');
+    if (dil === null) err(`${label}: no standard dilution for type "${r.type}", so post_money can't be estimated`);
+    else if (!close(r.post_money, r.amount / dil)) err(`${label}: estimated post_money should be amount / ${dil} = ${Math.round(r.amount / dil)}`);
+  }
+  if (!Array.isArray(r.leads)) err(`${label}: leads must be a list (may be empty)`);
+  checkSources(r.sources, label, err);
+}
+
+function checkOutcome(rec, err, warn) {
+  const o = rec.outcome;
+  if (!o || typeof o !== 'object') { err('outcome: missing'); return null; }
+  if (!OUTCOME_TYPES.includes(o.type)) { err(`outcome.type must be one of ${OUTCOME_TYPES.join(', ')}`); return null; }
+  if (typeof o.estimated !== 'boolean') err('outcome.estimated must be true or false');
+  if (!isNum(o.value)) err('outcome.value must be a number (use a fallback rule if unknown)');
+  checkSources(o.sources, 'outcome', err);
+  const rounds = Array.isArray(rec.rounds) ? rec.rounds : [];
+  const last = rounds[rounds.length - 1];
+  let outcomeYear = null;
+
+  if (o.type === 'ipo') {
+    if (!isYMD(o.ipo_date)) err('outcome.ipo_date must be YYYY-MM-DD');
+    if (!isYMD(o.lockup_end)) err('outcome.lockup_end must be YYYY-MM-DD');
+    if (isYMD(o.ipo_date) && isYMD(o.lockup_end) && addMonths(o.ipo_date, 6) !== o.lockup_end) {
+      err(`outcome.lockup_end should be ipo_date + 6 months = ${addMonths(o.ipo_date, 6)}`);
+    }
+    if (!IPO_BASES.includes(o.value_basis)) err(`outcome.value_basis must be one of ${IPO_BASES.join(', ')}`);
+    if ((o.value_basis === 'ipo_price' || o.value_basis === 'latest_close') && o.estimated !== true) {
+      err(`outcome.value_basis "${o.value_basis}" needs estimated: true`);
+    }
+    if (o.value_basis === 'latest_close' && !isYMD(o.price_date)) err('outcome.price_date (YYYY-MM-DD) is required for latest_close');
+    if (isNum(o.price_used) && isNum(o.shares_outstanding) && isNum(o.value) && !close(o.value, o.price_used * o.shares_outstanding)) {
+      err(`outcome.value should be price_used × shares_outstanding = ${Math.round(o.price_used * o.shares_outstanding)}`);
+    }
+    if (!isNum(o.price_used) || !isNum(o.shares_outstanding)) warn('outcome: price_used and shares_outstanding should both be recorded');
+    if (!last || last.type !== 'IPO') warn('rounds: the IPO raise should be the last round (type "IPO")');
+    outcomeYear = isYMD(o.ipo_date) ? yearOf(o.ipo_date) : null;
+  } else if (o.type === 'acquired') {
+    if (!isNum(o.year)) err('outcome.year must be a number');
+    if (!ACQ_BASES.includes(o.value_basis)) err(`outcome.value_basis must be one of ${ACQ_BASES.join(', ')}`);
+    if (o.value_basis === 'funding_1x') {
+      if (o.estimated !== true) err('outcome.value_basis "funding_1x" needs estimated: true');
+      if (isNum(o.value) && isNum(rec.total_funding) && !close(o.value, rec.total_funding)) err('outcome.value should equal total_funding for funding_1x');
+    }
+    if (o.value_basis === 'reported_range' && o.estimated !== true) err('outcome.value_basis "reported_range" needs estimated: true');
+    outcomeYear = o.year;
+  } else if (o.type === 'shutdown') {
+    if (!isNum(o.year)) err('outcome.year must be a number');
+    if (o.value !== 0) err('outcome.value must be 0 for a shutdown');
+    outcomeYear = o.year;
+  } else if (o.type === 'private') {
+    if (!isYM(o.last_round_date)) err('outcome.last_round_date must be YYYY-MM');
+    if (last) {
+      if (isNum(o.value) && isNum(last.post_money) && o.value !== last.post_money) err(`outcome.value should equal the last round's post_money (${last.post_money})`);
+      if (o.last_round_date !== last.date) err(`outcome.last_round_date should equal the last round's date (${last.date})`);
+    }
+  }
+
+  // No rounds after an acquisition or shutdown.
+  if ((o.type === 'acquired' || o.type === 'shutdown') && isNum(outcomeYear)) {
+    rounds.forEach((r, i) => { if (isYM(r.date) && yearOf(r.date) > outcomeYear) err(`rounds[${i}] (${r.date}) is after the outcome year ${outcomeYear}`); });
+  }
+  return outcomeYear;
+}
+
+function checkPitchCard(rec, entryYear, err, warn) {
+  const c = rec.pitch_card;
+  if (c === null || c === undefined) { warn('pitch_card not written yet'); return; }
+  for (const f of ['codename', 'year', 'stage', 'region', 'sector', ...PITCH_FIELDS]) {
+    if (c[f] === undefined || c[f] === null || c[f] === '') err(`pitch_card.${f} is missing`);
+  }
+  if (isNum(entryYear) && c.year !== entryYear) err(`pitch_card.year should be the entry year ${entryYear}`);
+  const text = PITCH_FIELDS.map((f) => c[f] || '').join(' ');
+  const words = text.split(/\s+/).filter(Boolean).length;
+  if (words < 80 || words > 120) warn(`pitch_card has ${words} words (target 80–120)`);
+  // Name check: the full name and each distinctive word of it.
+  const all = Object.values(c).filter((v) => typeof v === 'string').join(' ').toLowerCase();
+  const name = String(rec.real_name || '').toLowerCase();
+  const stop = new Set(['inc', 'inc.', 'the', 'co', 'co.', 'corp', 'labs', 'app', 'company', 'technologies', 'media', 'health']);
+  const parts = name.replace(/[()]/g, ' ').split(/\s+/).filter((w) => w.length >= 4 && !stop.has(w));
+  for (const p of [name, ...parts]) {
+    if (p && new RegExp(`\\b${p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`).test(all)) err(`pitch_card mentions the real name ("${p}")`);
+  }
+}
+
+function checkRecord(rec, seenIds) {
+  const errors = [], warnings = [];
+  const err = (m) => errors.push(m), warn = (m) => warnings.push(m);
+
+  if (typeof rec.id !== 'string' || !/^c\d{4}$/.test(rec.id)) err(`id must look like c0001 (got ${JSON.stringify(rec.id)})`);
+  else if (seenIds.has(rec.id)) err(`duplicate id ${rec.id} (also in ${seenIds.get(rec.id)})`);
+  if (typeof rec.real_name !== 'string' || !rec.real_name) err('real_name is missing');
+  if (!isNum(rec.founded)) err('founded must be a year');
+  const hq = /^[^,]+, ([A-Z]{2})$/.exec(rec.hq || '');
+  if (!hq || !US_STATES.has(hq[1])) err(`hq must be "City, ST" in the US (got ${JSON.stringify(rec.hq)})`);
+  if (typeof rec.sector !== 'string' || !rec.sector) err('sector is missing');
+  if (rec.total_funding === null) warn('total_funding is null, so the mix rule can\'t be checked for this company');
+  else if (!isNum(rec.total_funding) || rec.total_funding <= 0) err('total_funding must be a positive number or null');
+  else checkSources(rec.total_funding_sources, 'total_funding', err);
+  if (!Array.isArray(rec.real_investors) || rec.real_investors.length === 0) warn('real_investors is empty');
+  if (!rec.verification || !STATUSES.includes(rec.verification.status)) err(`verification.status must be one of ${STATUSES.join(', ')}`);
+
+  const rounds = Array.isArray(rec.rounds) ? rec.rounds : [];
+  if (!Array.isArray(rec.rounds) || rounds.length === 0) err('rounds must be a non-empty list');
+  rounds.forEach((r, i) => checkRound(r, i, err, warn));
+  for (let i = 1; i < rounds.length; i++) {
+    if (isYM(rounds[i].date) && isYM(rounds[i - 1].date) && rounds[i].date < rounds[i - 1].date) err(`rounds[${i}] is dated before rounds[${i - 1}]`);
+  }
+  const preIpo = rounds.filter((r) => r.type !== 'IPO' && isNum(r.amount)).reduce((s, r) => s + r.amount, 0);
+  if (isNum(rec.total_funding) && preIpo > rec.total_funding * 1.01) warn(`listed rounds add up to ${preIpo}, more than total_funding ${rec.total_funding}`);
+
+  // Entry round
+  let entryYear = null;
+  const ei = rec.entry_round_index;
+  if (!Number.isInteger(ei) || ei < 0 || ei >= rounds.length) err('entry_round_index must point to a round');
+  else {
+    const e = rounds[ei];
+    entryYear = isYM(e.date) ? yearOf(e.date) : null;
+    if (entryYear !== null && (entryYear < ENTRY_YEARS[0] || entryYear > ENTRY_YEARS[1])) err(`entry round year ${entryYear} is outside 2012–2016`);
+    if (!/^(Seed|Series A)$/.test(e.type || '')) err(`entry round must be Seed or Series A (got "${e.type}")`);
+    if (isNum(e.amount) && e.amount * 0.5 < MIN_CHECK) warn(`entry round is only ${e.amount}; no check size fits under the 50% limit`);
+  }
+
+  const outcomeYear = checkOutcome(rec, err, warn);
+  if (isNum(outcomeYear) && isNum(entryYear) && outcomeYear < entryYear) err(`outcome year ${outcomeYear} is before the entry year ${entryYear}`);
+
+  checkPitchCard(rec, entryYear, err, warn);
+  return { errors, warnings, entryYear };
+}
+
+// ---------- reporting ----------
+
+function isFailure(rec) {
+  const o = rec.outcome || {};
+  if (o.type === 'shutdown') return true;
+  if ((o.type === 'ipo' || o.type === 'acquired') && isNum(o.value) && isNum(rec.total_funding)) return o.value < rec.total_funding;
+  return false;
+}
+
+function main() {
+  let files = process.argv.slice(2);
+  if (files.length === 0) {
+    const rawDir = path.join(ROOT, 'data', 'raw');
+    if (fs.existsSync(rawDir)) files = fs.readdirSync(rawDir).filter((f) => f.endsWith('.json')).sort().map((f) => path.join(rawDir, f));
+    const master = path.join(ROOT, 'data', 'companies.json');
+    if (fs.existsSync(master)) files.push(master);
+  }
+  if (files.length === 0) { console.log('No data files found.'); return 0; }
+
+  const seenIds = new Map();
+  const all = [];
+  let errorCount = 0, warnCount = 0;
+
+  for (const file of files) {
+    let data;
+    try { data = JSON.parse(fs.readFileSync(file, 'utf8')); }
+    catch (e) { console.log(`✗ ${file}: not valid JSON (${e.message})`); errorCount++; continue; }
+    if (!Array.isArray(data)) { console.log(`✗ ${file}: must be a JSON array of records`); errorCount++; continue; }
+    console.log(`\n== ${path.relative(ROOT, file)} (${data.length} records)`);
+    for (const rec of data) {
+      const { errors, warnings, entryYear } = checkRecord(rec, seenIds);
+      if (typeof rec.id === 'string' && !seenIds.has(rec.id)) seenIds.set(rec.id, path.basename(file));
+      all.push({ rec, entryYear });
+      errorCount += errors.length; warnCount += warnings.length;
+      const mark = errors.length ? '✗' : '✓';
+      console.log(`${mark} ${rec.id} ${rec.real_name || ''}`);
+      errors.forEach((m) => console.log(`    ERROR  ${m}`));
+      warnings.forEach((m) => console.log(`    warn   ${m}`));
+    }
+  }
+
+  // Counts by entry year and outcome, plus the mix rule.
+  console.log('\n== Counts by entry year');
+  const years = {};
+  for (const { rec, entryYear } of all) {
+    const y = entryYear ?? 'unknown';
+    years[y] = years[y] || { total: 0, ipo: 0, acquired: 0, shutdown: 0, private: 0, failures: 0, estimates: 0 };
+    const row = years[y];
+    row.total++;
+    const t = rec.outcome && rec.outcome.type;
+    if (t in row) row[t]++;
+    if (isFailure(rec)) row.failures++;
+    const est = (rec.rounds || []).some((r) => r.post_money_estimated) || (rec.outcome && rec.outcome.estimated);
+    if (est) row.estimates++;
+  }
+  console.log('year     total  ipo  acq  shut  priv  failures  mix rule  has estimates');
+  let mixOk = true;
+  for (const y of Object.keys(years).sort()) {
+    const r = years[y];
+    const ok = r.failures * 2 >= r.total;
+    if (!ok) mixOk = false;
+    console.log(`${String(y).padEnd(8)} ${String(r.total).padStart(5)} ${String(r.ipo).padStart(4)} ${String(r.acquired).padStart(4)} ${String(r.shutdown).padStart(5)} ${String(r.private).padStart(5)} ${String(r.failures).padStart(9)}  ${(ok ? 'ok' : 'FAILS').padEnd(8)}  ${String(r.estimates).padStart(5)}`);
+  }
+  console.log('(failure = shut down, or exited for less than total funding; mix rule = at least half failures per year)');
+
+  console.log(`\n${all.length} records, ${errorCount} errors, ${warnCount} warnings. Mix rule: ${mixOk ? 'ok' : 'NOT met in every year'}.`);
+  return errorCount > 0 ? 1 : 0;
+}
+
+if (require.main === module) process.exit(main());
+module.exports = { checkRecord, standardDilution, addMonths, isFailure };

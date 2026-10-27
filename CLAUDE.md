@@ -212,7 +212,8 @@ offerYear(h, round):
 
 startTurn(state):
   offers = for each holding h, each round r after h's entry round
-           with offerYear(h, r) == state.year and state.year ≤ 2020:
+           with offerYear(h, r) == state.year and state.year ≤ 2020
+           and r.type != "IPO":            // IPO raises are never offered
              pro_rata = h.own × r.amount
              options  = [full: pro_rata, half: 0.5 × pro_rata, skip: 0],
                         keeping only those ≤ state.cash
@@ -232,13 +233,11 @@ applyRound(state, h, round, amountIn):
   require amountIn ≤ state.cash
   h.own = h.own × (1 − round.amount / round.post_money) + amountIn / round.post_money
   h.invested += amountIn; cash −= amountIn; invested += amountIn
-  cashflows[CF_YEAR] −= amountIn
-  // CF_YEAR: OPEN QUESTION for Tianyun. For a round offered the next year,
-  // is it the real round year or the year the player pays (offerYear)?
-  // Every other round has round.year == offerYear, so the answer is the same.
+  cashflows[state.year] −= amountIn    // the year the player pays (offerYear)
 
 endTurn(state):
   any offer the player skipped → applyRound(state, h, r, 0)
+  any IPO raise dated this year  → applyRound(state, h, r, 0)
   year += 1
   if year > 2020: fastForward(state)
 
@@ -246,8 +245,6 @@ fastForward(state):
   // no recycling: exit proceeds never add to state.cash
   for each holding h:
     apply all rounds after 2020 (including the IPO raise) with amountIn = 0
-    // OPEN QUESTION for Tianyun: an IPO before 2021 puts the IPO raise in the
-    // 2013–2020 offer window. Is it offered as a follow-on, or applied with 0?
     ipo, value_basis lockup_close or ipo_price
              → realized at year(outcome.lockup_end): h.own × outcome.value
     ipo, value_basis latest_close
@@ -286,7 +283,8 @@ hindsight(state):
 **Tests:**
 - Pro rata keeps ownership the same
 - Skipping a round dilutes correctly
-- A round in the same year as entry is offered the next year
+- A round in the same year as entry is offered the next year, and its cash flow lands in the year the player pays
+- An IPO raise before 2021 is never offered and dilutes the fund with $0
 - Only allowed check sizes are accepted, including $250K and $500K, and the 50% limit holds
 - IRR on a known cash flow example
 - IRR ignores the $80M floor
