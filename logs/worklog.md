@@ -64,3 +64,23 @@
   - Plan usage: the 5-hour window was 30% used after this whole session (rules work plus the pilot), so the pilot's share can't be isolated.
   - Projection at the same rate: 80 more companies ≈ 2.5M agent tokens, about 4 agent-hours, about 70 minutes wall-clock with 4 parallel agents. 280 more (for 300) ≈ 8.8M tokens and about 14 agent-hours. Verification adds to both.
 - **Tianyun's time:** 
+
+## 2026-10-26 — Rules v1.3: batch 01 decisions applied
+- **What I did:**
+  - Rules v1.3 and CLAUDE.md sections 2, 3, and 11 now cover: next-round entry when no check fits; the acquirer's SEC filing price; range midpoints flagged as estimates; estimated post-money = max(amount ÷ dilution, previous post-money + amount) unless a source says down round; lock-up price on the first trading day on or after the lock-up end.
+  - Schema and validate.js now check `post_money_basis`, the new estimate formula, the entry fallback, and the lock-up `price_date`.
+  - Updated all 20 records:
+    - Snap now enters at the 2013 Series A.
+    - Lemonade's Series A estimate is $78.6M (was $61.8M), and Hyperloop's Dec 2017 round is $750M (was $333M).
+    - New lock-up prices from Yahoo Finance daily data: Snap $14.49 on 2017-09-05 → $17.35B; Lemonade $113.36 on 2021-01-04 → $6.42B.
+    - Acquisition basis `sec_filing` for Cruise (GM 10-Q, $581M, checked), Cheddar (Altice 8-K, $200M, checked and source added), Yik Yak (Square proxy), Anchor (Spotify 20-F), and Quip (pending).
+  - Rewrote the review sheet.
+- **What went wrong:**
+  1. Quip has two Salesforce SEC figures: $582M in the 8-K (includes shares that vest with employment) and $412.0M in the 10-K (consideration transferred).
+  2. `sed -i` emptied data/candidates.csv. It had already happened once before the pilot commit, so git stored an empty file. Logged in errors.md.
+  3. Yahoo's price API returned nothing on the first request (probably rate-limited), then worked when spaced out.
+- **How it was fixed:**
+  1. Kept $582M and asked Tianyun.
+  2. Rebuilt candidates.csv from output earlier in the session. Edits in this folder now use the Edit/Write tools (iCloud syncs it), with a 0-byte file check before every commit.
+  3. Waited about 5 seconds between price requests.
+- **Tianyun's time:** 

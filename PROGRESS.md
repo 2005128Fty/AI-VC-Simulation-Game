@@ -15,7 +15,9 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 - [x] Pilot batch: research 20 companies → `data/raw/batch-01.json`
 - [x] Run `validate.js` on the pilot batch and fix errors (0 errors)
 - [x] Rules v1.2: news citing PitchBook or Crunchbase are normal sources; target changed to 100 companies
-- [~] Tianyun's decisions on the pilot (see `data/raw/batch-01-review.md`): mix rule in 2012 and 2015, Snap's seed, acquisition prices, a label for range midpoints, fake down rounds from the estimate rule, weekend lock-ups
+- [x] Rules v1.3: Tianyun's batch 01 decisions applied to the data (Snap entry, SEC acquisition prices, post_money_basis, no estimated down rounds, first trading day on or after lock-up)
+- [~] Quip price: $582M (Salesforce 8-K) or $412M (10-K, no retention part)? Waiting on Tianyun
+- [ ] Balance 2015 (and keep 2012 balanced) with failures in later batches
 - [ ] Separate verification session for the pilot batch
 - [ ] **(Tianyun)** Fully review the pilot batch of 20 (no more research until this is done)
 - [ ] **(Tianyun)** Research 5 companies by hand and time it (baseline; Claude doesn't help)

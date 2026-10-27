@@ -13,7 +13,9 @@ const ROOT = path.join(__dirname, '..');
 const OUTCOME_TYPES = ['ipo', 'acquired', 'shutdown', 'private'];
 const STATUSES = ['unverified', 'verified', 'mismatch', 'unsupported'];
 const IPO_BASES = ['lockup_close', 'ipo_price', 'latest_close'];
-const ACQ_BASES = ['reported', 'reported_range', 'funding_1x'];
+const ACQ_BASES = ['sec_filing', 'reported', 'reported_range', 'funding_1x'];
+const POST_BASES = ['reported', 'pre_plus_amount', 'range_midpoint', 'estimate_rule'];
+const ESTIMATED_POST_BASES = ['range_midpoint', 'estimate_rule'];
 const US_STATES = new Set(('AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM ' +
   'NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC').split(' '));
 // Paid databases are never accessed directly. News articles that cite them are fine (rules v1.2).
@@ -79,7 +81,17 @@ function checkSources(sources, label, err) {
   }
 }
 
-function checkRound(r, i, err, warn) {
+// Estimate rule (rules v1.3): max(amount / dilution, previous post-money + amount),
+// unless a source says the round was a down round.
+function estimatedPostMoney(r, prev) {
+  const dil = standardDilution(r.type || '');
+  if (dil === null) return null;
+  const byDilution = r.amount / dil;
+  if (r.down_round === true || !prev || !isNum(prev.post_money)) return byDilution;
+  return Math.max(byDilution, prev.post_money + r.amount);
+}
+
+function checkRound(r, i, prev, err, warn) {
   const label = `rounds[${i}]`;
   if (!isYM(r.date)) err(`${label}: date must be YYYY-MM (got ${JSON.stringify(r.date)})`);
   if (typeof r.type !== 'string' || !r.type) err(`${label}: missing type`);
@@ -88,11 +100,16 @@ function checkRound(r, i, err, warn) {
   if (!isNum(r.post_money)) err(`${label}: post_money must be a number (use the estimate rule if unknown)`);
   else if (isNum(r.amount) && r.post_money <= r.amount) err(`${label}: post_money (${r.post_money}) must be greater than amount (${r.amount})`);
   if (typeof r.post_money_estimated !== 'boolean') err(`${label}: post_money_estimated must be true or false`);
-  if (r.post_money_estimated === true && isNum(r.amount) && isNum(r.post_money)) {
-    const dil = standardDilution(r.type || '');
-    if (dil === null) err(`${label}: no standard dilution for type "${r.type}", so post_money can't be estimated`);
-    else if (!close(r.post_money, r.amount / dil)) err(`${label}: estimated post_money should be amount / ${dil} = ${Math.round(r.amount / dil)}`);
+  if (!POST_BASES.includes(r.post_money_basis)) err(`${label}: post_money_basis must be one of ${POST_BASES.join(', ')}`);
+  else if (r.post_money_estimated !== ESTIMATED_POST_BASES.includes(r.post_money_basis)) {
+    err(`${label}: post_money_estimated must be ${ESTIMATED_POST_BASES.includes(r.post_money_basis)} for basis "${r.post_money_basis}"`);
   }
+  if (r.post_money_basis === 'estimate_rule' && isNum(r.amount) && isNum(r.post_money)) {
+    const expected = estimatedPostMoney(r, prev);
+    if (expected === null) err(`${label}: no standard dilution for type "${r.type}", so post_money can't be estimated`);
+    else if (!close(r.post_money, expected)) err(`${label}: estimated post_money should be ${Math.round(expected)} (max of amount ÷ dilution and previous post-money + amount)`);
+  }
+  if (r.down_round === true && !r.notes) err(`${label}: down_round needs a note citing the source`);
   if (!Array.isArray(r.leads)) err(`${label}: leads must be a list (may be empty)`);
   checkSources(r.sources, label, err);
 }
@@ -119,6 +136,14 @@ function checkOutcome(rec, err, warn) {
       err(`outcome.value_basis "${o.value_basis}" needs estimated: true`);
     }
     if (o.value_basis === 'latest_close' && !isYMD(o.price_date)) err('outcome.price_date (YYYY-MM-DD) is required for latest_close');
+    if (o.value_basis === 'lockup_close') {
+      // First trading day on or after the lock-up end (rules v1.3).
+      if (!isYMD(o.price_date)) err('outcome.price_date (YYYY-MM-DD) is required for lockup_close');
+      else if (isYMD(o.lockup_end)) {
+        const days = (Date.parse(o.price_date) - Date.parse(o.lockup_end)) / 86400000;
+        if (days < 0 || days > 7) err(`outcome.price_date ${o.price_date} should be the first trading day on or after lockup_end ${o.lockup_end}`);
+      }
+    }
     if (isNum(o.price_used) && isNum(o.shares_outstanding) && isNum(o.value) && !close(o.value, o.price_used * o.shares_outstanding)) {
       err(`outcome.value should be price_used × shares_outstanding = ${Math.round(o.price_used * o.shares_outstanding)}`);
     }
@@ -192,7 +217,7 @@ function checkRecord(rec, seenIds) {
 
   const rounds = Array.isArray(rec.rounds) ? rec.rounds : [];
   if (!Array.isArray(rec.rounds) || rounds.length === 0) err('rounds must be a non-empty list');
-  rounds.forEach((r, i) => checkRound(r, i, err, warn));
+  rounds.forEach((r, i) => checkRound(r, i, rounds[i - 1], err, warn));
   for (let i = 1; i < rounds.length; i++) {
     if (isYM(rounds[i].date) && isYM(rounds[i - 1].date) && rounds[i].date < rounds[i - 1].date) err(`rounds[${i}] is dated before rounds[${i - 1}]`);
   }
@@ -207,8 +232,16 @@ function checkRecord(rec, seenIds) {
     const e = rounds[ei];
     entryYear = isYM(e.date) ? yearOf(e.date) : null;
     if (entryYear !== null && (entryYear < ENTRY_YEARS[0] || entryYear > ENTRY_YEARS[1])) err(`entry round year ${entryYear} is outside 2012–2016`);
-    if (!/^(Seed|Series A)$/.test(e.type || '')) err(`entry round must be Seed or Series A (got "${e.type}")`);
-    if (isNum(e.amount) && e.amount * 0.5 < MIN_CHECK) warn(`entry round is only ${e.amount}; no check size fits under the 50% limit`);
+    // Entry = first institutional round, or the next round if no check fits the first (rules v1.3).
+    const fits = (r) => isNum(r.amount) && r.amount * 0.5 >= MIN_CHECK;
+    const institutional = (r) => /^(Seed|Series A)$/.test(r.type || '');
+    if (!fits(e)) err(`entry round is only ${e.amount}; no check size fits under the 50% limit, so use the next round`);
+    const prevRound = rounds[ei - 1];
+    const isFallback = prevRound && institutional(prevRound) && !fits(prevRound);
+    if (!institutional(e) && !isFallback) err(`entry round must be Seed or Series A, or the round after one too small for any check (got "${e.type}")`);
+    rounds.slice(0, ei).forEach((r, i) => {
+      if (institutional(r) && fits(r)) err(`rounds[${i}] (${r.type} ${r.date}) fits a check, so it should be the entry round`);
+    });
   }
 
   const outcomeYear = checkOutcome(rec, err, warn);

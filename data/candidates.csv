@@ -1,0 +1,31 @@
+id,name,entry_year,outcome,batch,status,notes
+c0001,Snap Inc. (Snapchat),2013,ipo,01,researched,entry moved to the 2013 Series A (seed $485K fits no check; rules v1.3)
+c0002,Gusto (ZenPayroll),2012,private,01,researched,
+c0003,Homejoy,2013,shutdown,01,researched,
+c0004,Everpix,2012,shutdown,01,researched,
+c0005,Blue Apron,2013,ipo,01,researched,
+c0006,Yik Yak,2014,acquired,01,researched,asset sale far below funding
+c0007,Secret (Secret Inc.),2013,shutdown,01,researched,
+c0008,Quip,2013,acquired,01,researched,
+c0009,Casper Sleep,2014,ipo,01,researched,
+c0010,Cruise Automation,2014,acquired,01,researched,
+c0011,Shyp,2013,shutdown,01,researched,
+c0012,uBiome,2014,shutdown,01,researched,
+c0013,Lemonade,2015,ipo,01,researched,
+c0014,Away (JRSK),2015,private,01,researched,
+c0015,Hyperloop One (Virgin Hyperloop),2015,shutdown,01,researched,
+c0016,Lily Robotics,2014,shutdown,01,researched,
+c0017,Cheddar,2016,acquired,01,researched,
+c0018,Zume Pizza,2016,shutdown,01,researched,
+,Bowery Farming,2017,shutdown,,dropped,first institutional round closed Feb 2017 (outside 2012-2016)
+c0019,Anchor (podcasts),2016,acquired,01,researched,swapped in for Bowery Farming
+c0020,Brandless,2016,shutdown,01,researched,
+,Dollar Shave Club,2012,acquired,,backup,expected year and outcome are unverified guesses
+,Circa (news app),2012,shutdown,,backup,
+,Washio,2013,shutdown,,backup,
+,Sprig,2013,shutdown,,backup,
+,Checkr,2014,private,,backup,
+,Beepi,2014,shutdown,,backup,
+,Chariot,2015,acquired,,backup,
+,Maple (NYC food delivery),2015,shutdown,,backup,
+,Bluesmart,2016,shutdown,,backup,

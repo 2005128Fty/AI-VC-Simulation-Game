@@ -5,7 +5,7 @@
     "founded": 2011,
     "hq": "Los Angeles, CA",
     "sector": "Consumer / Social Media",
-    "entry_round_index": 0,
+    "entry_round_index": 1,
     "total_funding": 2535285000,
     "total_funding_sources": [
       "https://fortune.com/2017/03/02/snap-ipo-venture-capital-shares/amp"
@@ -17,6 +17,7 @@
         "amount": 485000,
         "post_money": 4735000,
         "post_money_estimated": false,
+        "post_money_basis": "pre_plus_amount",
         "leads": [
           "Lightspeed Venture Partners"
         ],
@@ -32,14 +33,15 @@
         "type": "Series A",
         "amount": 13500000,
         "post_money": 65000000,
-        "post_money_estimated": false,
+        "post_money_estimated": true,
+        "post_money_basis": "range_midpoint",
         "leads": [
           "Benchmark"
         ],
         "sources": [
           "https://techcrunch.com/2013/02/08/snapchat-raises-13-5m-series-a-led-by-benchmark-now-sees-60m-snaps-sent-per-day"
         ],
-        "notes": "TechCrunch: 'Snapchat is now valued between $60 and $70 million' (citing NYT). post_money is the midpoint of that reported range, not the dilution rule. Fortune's S-1 table gives total Series A investment of $14.7M."
+        "notes": "TechCrunch: 'Snapchat is now valued between $60 and $70 million' (citing NYT). post_money is the midpoint of that reported range, not the dilution rule. Fortune's S-1 table gives total Series A investment of $14.7M. Range midpoint flagged as an estimate (rules v1.3)."
       },
       {
         "date": "2013-06",
@@ -47,6 +49,7 @@
         "amount": 60000000,
         "post_money": 860000000,
         "post_money_estimated": false,
+        "post_money_basis": "pre_plus_amount",
         "leads": [
           "Institutional Venture Partners"
         ],
@@ -61,6 +64,7 @@
         "amount": 50000000,
         "post_money": 2000000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Coatue Management"
         ],
@@ -76,6 +80,7 @@
         "amount": 51700000,
         "post_money": 10000000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Kleiner Perkins"
         ],
@@ -91,6 +96,7 @@
         "amount": 433900000,
         "post_money": 15000000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Alibaba",
           "Kleiner Perkins"
@@ -107,6 +113,7 @@
         "amount": 1810000000,
         "post_money": 20000000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Fidelity Investments"
         ],
@@ -122,6 +129,7 @@
         "amount": 2465000000,
         "post_money": 19672624944,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [],
         "sources": [
           "https://www.sec.gov/Archives/edgar/data/0001564408/000119312517068848/d270216d424b4.htm",
@@ -135,17 +143,18 @@
       "ipo_date": "2017-03-02",
       "lockup_end": "2017-09-02",
       "value_basis": "lockup_close",
-      "price_used": 14.27,
-      "price_date": "2017-09-01",
+      "price_used": 14.49,
+      "price_date": "2017-09-05",
       "shares_outstanding": 1197154521,
-      "value": 17083395015,
+      "value": 17346769009,
       "estimated": false,
       "sources": [
+        "https://query1.finance.yahoo.com/v8/finance/chart/SNAP?period1=1504224000&period2=1505001600&interval=1d&events=split",
         "https://query1.finance.yahoo.com/v8/finance/chart/SNAP?period1=1504051200&period2=1504483200&interval=1d",
         "https://finance.yahoo.com/quote/SNAP/history/",
         "https://www.sec.gov/Archives/edgar/data/0001564408/000156459017017303/snap-10q_20170630.htm"
       ],
-      "notes": "First trading day March 2, 2017 (priced March 1 at $17). lockup_end = ipo_date + 6 months = Saturday Sept 2, 2017; Monday Sept 4 was Labor Day, so price_used is the close on Friday Sept 1, 2017 ($14.27, Yahoo Finance daily data; Snap has had no splits). shares_outstanding = Class A 811,114,684 + Class B 170,151,989 + Class C 215,887,848 as of July 31, 2017 (Q2 2017 10-Q cover). The real lock-up was staggered (main insider lock-ups expired around late August 2017); not used, per game rule."
+      "notes": "First trading day March 2, 2017 (priced March 1 at $17). lockup_end = ipo_date + 6 months = Saturday Sept 2, 2017; Monday Sept 4 was Labor Day, so price_used is the close on Friday Sept 1, 2017 ($14.27, Yahoo Finance daily data; Snap has had no splits). shares_outstanding = Class A 811,114,684 + Class B 170,151,989 + Class C 215,887,848 as of July 31, 2017 (Q2 2017 10-Q cover). The real lock-up was staggered (main insider lock-ups expired around late August 2017); not used, per game rule. Rules v1.3: price is the close on the first trading day on or after lockup_end: 2017-09-05 close $14.49 (Yahoo Finance daily data, no splits). Previously $14.27 on 2017-09-01 (value 17,083,395,015)."
     },
     "real_investors": [
       "Lightspeed Venture Partners",
@@ -168,7 +177,7 @@
       "status": "unverified",
       "notes": ""
     },
-    "research_notes": "HQ: Venice (a Los Angeles neighborhood) at IPO, later Santa Monica; recorded as Los Angeles, CA. total_funding = sum of Fortune's S-1-based table (485,000 + 14.7M + 80M + 54.5M + 51.7M + 433.9M + 1.9B); other reports give $2.4B–$2.65B. The round amounts listed for Series A–C come from press reports (matching their valuation source) and are below the S-1 totals, which included extensions. Later-round press labels and S-1 labels differ, so dates and amounts for D–F are approximate groupings. Post-money values are all press-reported, never confirmed by the company."
+    "research_notes": "HQ: Venice (a Los Angeles neighborhood) at IPO, later Santa Monica; recorded as Los Angeles, CA. total_funding = sum of Fortune's S-1-based table (485,000 + 14.7M + 80M + 54.5M + 51.7M + 433.9M + 1.9B); other reports give $2.4B–$2.65B. The round amounts listed for Series A–C come from press reports (matching their valuation source) and are below the S-1 totals, which included extensions. Later-round press labels and S-1 labels differ, so dates and amounts for D–F are approximate groupings. Post-money values are all press-reported, never confirmed by the company. Entry round is the Feb 2013 Series A under rules v1.3: the May 2012 seed ($485K) is too small for any check under the 50% limit, so Snap is in the 2013 pool."
   },
   {
     "id": "c0002",
@@ -188,6 +197,7 @@
         "amount": 6100000,
         "post_money": 30500000,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [],
         "sources": [
           "https://techcrunch.com/2012/12/11/zenpayroll-launches-cloud-based-payroll-service-with-6-1m-in-seed-funding-from-the-ceos-at-yammer-box-yelp-and-dropbox",
@@ -201,6 +211,7 @@
         "amount": 20000000,
         "post_money": 100000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "General Catalyst",
           "Kleiner Perkins"
@@ -218,6 +229,7 @@
         "amount": 60000000,
         "post_money": 560000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Google Capital"
         ],
@@ -233,6 +245,7 @@
         "amount": 50000000,
         "post_money": 1000000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [],
         "sources": [
           "https://globalventuring.com/gusto-stays-on-google-capital-payroll-to-raise-50m/",
@@ -246,6 +259,7 @@
         "amount": 140000000,
         "post_money": 2000000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "T. Rowe Price",
           "MSD Capital",
@@ -264,6 +278,7 @@
         "amount": 200000000,
         "post_money": 3800000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Fidelity",
           "Generation Investment Management"
@@ -281,6 +296,7 @@
         "amount": 175000000,
         "post_money": 9500000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "T. Rowe Price"
         ],
@@ -296,6 +312,7 @@
         "amount": 55000000,
         "post_money": 9500000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [],
         "sources": [
           "https://techcrunch.com/2022/05/12/gusto-raises-an-extension-round-following-faire-as-unicorns-react-to-a-changing-market"
@@ -354,6 +371,7 @@
         "amount": 1700000,
         "post_money": 8500000,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [],
         "sources": [
           "https://techcrunch.com/2013/03/05/homejoy-seed-funding"
@@ -366,6 +384,7 @@
         "amount": 38000000,
         "post_money": 172727273,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "Google Ventures",
           "Redpoint Ventures"
@@ -422,6 +441,7 @@
         "amount": 1000000,
         "post_money": 5000000,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "Index Ventures"
         ],
@@ -474,6 +494,7 @@
         "amount": 3000000,
         "post_money": 13636364,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [],
         "sources": [
           "https://techcrunch.com/2013/02/19/blue-apron-series-a/",
@@ -487,6 +508,7 @@
         "amount": 5000000,
         "post_money": 27777778,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "Bessemer Venture Partners"
         ],
@@ -501,6 +523,7 @@
         "amount": 50000000,
         "post_money": 500000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Stripes Group"
         ],
@@ -516,6 +539,7 @@
         "amount": 135000000,
         "post_money": 2000000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Fidelity Management and Research"
         ],
@@ -531,6 +555,7 @@
         "amount": 300000000,
         "post_money": 1895838930,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [],
         "sources": [
           "https://www.sec.gov/Archives/edgar/data/1701114/000104746917004316/a2232581z424b4.htm"
@@ -591,6 +616,7 @@
         "amount": 1500000,
         "post_money": 10000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Vaizra Investments"
         ],
@@ -606,6 +632,7 @@
         "amount": 10000000,
         "post_money": 45454545,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "DCM"
         ],
@@ -621,7 +648,8 @@
         "type": "Series B",
         "amount": 60913363,
         "post_money": 350000000,
-        "post_money_estimated": false,
+        "post_money_estimated": true,
+        "post_money_basis": "range_midpoint",
         "leads": [
           "Sequoia Capital"
         ],
@@ -630,7 +658,7 @@
           "https://techcrunch.com/2014/12/02/yik-yaks-new-funding-round-confirmed-as-sequoia-leads-61m-investment",
           "https://globalventuring.com/blog/2014/11/27/yik-yak-posts-62m-series-b/?format=md"
         ],
-        "notes": "Form D (filed 2014-12-02, first sale 2014-11-14): $60,913,363 sold of $62,000,000 offered. Post-money is the MIDPOINT of a reported range: WSJ (via Global Venturing) said the round 'values Yik Yak at between $300m and $400m'; TechCrunch could not confirm it. Not the dilution estimate rule, so post_money_estimated is false, but the verifier should treat 350M as a range midpoint."
+        "notes": "Form D (filed 2014-12-02, first sale 2014-11-14): $60,913,363 sold of $62,000,000 offered. Post-money is the MIDPOINT of a reported range: WSJ (via Global Venturing) said the round 'values Yik Yak at between $300m and $400m'; TechCrunch could not confirm it. Not the dilution estimate rule, so post_money_estimated is false, but the verifier should treat 350M as a range midpoint. Range midpoint flagged as an estimate (rules v1.3)."
       }
     ],
     "outcome": {
@@ -638,7 +666,7 @@
       "year": 2017,
       "date": "2017-04",
       "value": 1000000,
-      "value_basis": "reported",
+      "value_basis": "sec_filing",
       "estimated": false,
       "sources": [
         "https://www.sec.gov/Archives/edgar/data/1512673/000119312517148700/d372541ddef14a.htm",
@@ -680,6 +708,7 @@
         "amount": 1430000,
         "post_money": 7150000,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [],
         "sources": [
           "https://techcrunch.com/2014/03/09/shh-secret-raises-10m-at-a-50m-valuation/",
@@ -694,6 +723,7 @@
         "amount": 10000000,
         "post_money": 50000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Google Ventures"
         ],
@@ -709,6 +739,7 @@
         "amount": 25000000,
         "post_money": 100000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Index Ventures"
         ],
@@ -767,6 +798,7 @@
         "amount": 15000000,
         "post_money": 68181818,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "Benchmark"
         ],
@@ -783,6 +815,7 @@
         "amount": 30000000,
         "post_money": 166666667,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "Greylock Partners"
         ],
@@ -799,14 +832,14 @@
       "year": 2016,
       "date": "2016-08",
       "value": 582000000,
-      "value_basis": "reported",
+      "value_basis": "sec_filing",
       "estimated": false,
       "sources": [
         "https://www.sec.gov/Archives/edgar/data/1108524/000110852416000072/quartz.htm",
         "https://www.sec.gov/Archives/edgar/data/1108524/000110852417000006/crm-2017131x10k.htm",
         "https://techcrunch.com/2016/08/01/salesforce-buys-word-processing-app-quip-for-750m/embed/"
       ],
-      "notes": "Salesforce 8-K (Aug 1, 2016): shares for all outstanding Quip stock 'with an aggregate value of approximately $582 million not including consideration attributable to Salesforce Ventures' existing investment'. The deal closed in August 2016. Other figures: (a) Salesforce FY2017 10-K lists acquisition-date fair value consideration of $412.0M ($412,020K), which leaves out shares subject to post-closing vesting; (b) TechCrunch cited sources putting the total at $750M in cash and stock. The 8-K's $582M is used as the headline price paid to shareholders."
+      "notes": "Salesforce 8-K (Aug 1, 2016): shares for all outstanding Quip stock 'with an aggregate value of approximately $582 million not including consideration attributable to Salesforce Ventures' existing investment'. The deal closed in August 2016. Other figures: (a) Salesforce FY2017 10-K lists acquisition-date fair value consideration of $412.0M ($412,020K), which leaves out shares subject to post-closing vesting; (b) TechCrunch cited sources putting the total at $750M in cash and stock. The 8-K's $582M is used as the headline price paid to shareholders. SEC check 2026-10-26: Salesforce 8-K (Aug 2016) says shares 'with an aggregate value of approximately $582 million', and that a portion of the shares vest only with continued employment. Salesforce FY2017 10-K gives 'acquisition date fair value consideration transferred ... approximately $412.0 million'. $582M kept pending Tianyun's choice between the two filings."
     },
     "real_investors": [
       "Benchmark",
@@ -841,6 +874,7 @@
         "amount": 1849998,
         "post_money": 9249990,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "Lerer Ventures"
         ],
@@ -857,6 +891,7 @@
         "amount": 13100000,
         "post_money": 59545455,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "New Enterprise Associates"
         ],
@@ -872,6 +907,7 @@
         "amount": 55000000,
         "post_money": 555000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "IVP"
         ],
@@ -887,6 +923,7 @@
         "amount": 170000000,
         "post_money": 920000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Target"
         ],
@@ -903,6 +940,7 @@
         "amount": 100000000,
         "post_money": 1100000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Target",
           "New Enterprise Associates",
@@ -922,6 +960,7 @@
         "amount": 100200000,
         "post_money": 476074944,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Morgan Stanley",
           "Goldman Sachs"
@@ -985,6 +1024,7 @@
         "amount": 4300000,
         "post_money": 21500000,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [],
         "sources": [
           "https://news.crunchbase.com/startups/y-combinators-10-biggest-exits/",
@@ -998,6 +1038,7 @@
         "amount": 12500000,
         "post_money": 56818182,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "Spark Capital",
           "Sam Altman"
@@ -1014,13 +1055,13 @@
       "year": 2016,
       "date": "2016-05",
       "value": 581000000,
-      "value_basis": "reported",
+      "value_basis": "sec_filing",
       "estimated": false,
       "sources": [
         "https://www.sec.gov/Archives/edgar/data/1467858/000146785816000341/gm2016q2.htm",
         "https://www.sec.gov/Archives/edgar/data/1467858/000146785817000028/gm201610k.htm"
       ],
-      "notes": "GM 10-Q Q2 2016: 'On May 12, 2016 we acquired all of the outstanding capital stock of Cruise ... The deal consideration at closing was $581 million, of which $291 million was paid in cash and approximately $290 million was paid through the issuance of new common stock.' The deal was announced Mar 11, 2016. Widely reported as 'more than $1 billion' (Fortune, citing sources), which includes retention and milestone awards that GM accounts for separately."
+      "notes": "GM 10-Q Q2 2016: 'On May 12, 2016 we acquired all of the outstanding capital stock of Cruise ... The deal consideration at closing was $581 million, of which $291 million was paid in cash and approximately $290 million was paid through the issuance of new common stock.' The deal was announced Mar 11, 2016. Widely reported as 'more than $1 billion' (Fortune, citing sources), which includes retention and milestone awards that GM accounts for separately. SEC check 2026-10-26: GM Q2 2016 10-Q Note 2: 'The deal consideration at closing was $581 million'; separately 3,419,028 restricted shares ($107M) vest with continued employment (retention, excluded)."
     },
     "real_investors": [
       "Y Combinator",
@@ -1056,6 +1097,7 @@
         "amount": 2100000,
         "post_money": 10500000,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "Homebrew",
           "Sherpa Ventures"
@@ -1072,6 +1114,7 @@
         "amount": 10000000,
         "post_money": 45454545,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "SherpaVentures"
         ],
@@ -1087,6 +1130,7 @@
         "amount": 50000000,
         "post_money": 300000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Kleiner Perkins"
         ],
@@ -1140,6 +1184,7 @@
         "amount": 4500000,
         "post_money": 20454545,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "Andreessen Horowitz"
         ],
@@ -1154,6 +1199,7 @@
         "amount": 15500000,
         "post_money": 86111111,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "8VC"
         ],
@@ -1168,6 +1214,7 @@
         "amount": 83000000,
         "post_money": 600000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "OS Fund"
         ],
@@ -1224,6 +1271,7 @@
         "amount": 13000000,
         "post_money": 65000000,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "Sequoia Capital",
           "Aleph"
@@ -1238,8 +1286,9 @@
         "date": "2016-08",
         "type": "Series A",
         "amount": 13600000,
-        "post_money": 61818182,
+        "post_money": 78600000,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "XL Innovate"
         ],
@@ -1247,7 +1296,7 @@
           "https://www.prnewswire.com/news-releases/lemonade-announces-additional-funding-by-xl-innovate-591015041.html",
           "https://www.sec.gov/Archives/edgar/data/1691421/000104746920003943/a2242013z424b4.htm"
         ],
-        "notes": "PR Newswire (Aug 23, 2016) announces XL Innovate's 'significant investment' (no amount). Amount from 424B4 preferred stock table: Series A Preferred, 3,328,774 shares, liquidation preference $13.6M (Wikipedia says $13M). No valuation published; post-money estimated at 22% (the estimate is slightly below the seed estimate, an artifact of the dilution rule)."
+        "notes": "PR Newswire (Aug 23, 2016) announces XL Innovate's 'significant investment' (no amount). Amount from 424B4 preferred stock table: Series A Preferred, 3,328,774 shares, liquidation preference $13.6M (Wikipedia says $13M). No valuation published; post-money estimated at 22% (the estimate is slightly below the seed estimate, an artifact of the dilution rule). Rules v1.3 estimate: max(amount / 0.22, previous post-money + amount) = 78,600,000 (was 61,818,182 under the old rule)."
       },
       {
         "date": "2016-12",
@@ -1255,6 +1304,7 @@
         "amount": 34100000,
         "post_money": 189444444,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "General Catalyst"
         ],
@@ -1270,6 +1320,7 @@
         "amount": 120000000,
         "post_money": 620000000,
         "post_money_estimated": false,
+        "post_money_basis": "pre_plus_amount",
         "leads": [
           "SoftBank Group"
         ],
@@ -1285,6 +1336,7 @@
         "amount": 300000000,
         "post_money": 2000000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "SoftBank Group"
         ],
@@ -1300,6 +1352,7 @@
         "amount": 366850000,
         "post_money": 1639841134,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [],
         "sources": [
           "https://www.sec.gov/Archives/edgar/data/1691421/000104746920003943/a2242013z424b4.htm",
@@ -1313,17 +1366,18 @@
       "ipo_date": "2020-07-02",
       "lockup_end": "2021-01-02",
       "value_basis": "lockup_close",
-      "price_used": 122.5,
+      "price_used": 113.36,
       "shares_outstanding": 56590529,
-      "price_date": "2020-12-31",
-      "value": 6932339802,
+      "price_date": "2021-01-04",
+      "value": 6415102367,
       "estimated": false,
       "sources": [
+        "https://query1.finance.yahoo.com/v8/finance/chart/LMND?period1=1609459200&period2=1610236800&interval=1d&events=split",
         "https://finance.yahoo.com/quote/LMND/history/?period1=1608768000&period2=1609891200",
         "https://www.sec.gov/Archives/edgar/data/1691421/000169142120000008/lmda-20200930.htm",
         "https://www.sec.gov/Archives/edgar/data/1691421/000104746920003943/a2242013z424b4.htm"
       ],
-      "notes": "IPO priced July 1, 2020 at $29 (NYSE: LMND); first trading day July 2, 2020. Game lock-up end = 2021-01-02 (Saturday); Jan 1 is a market holiday, so the last trading day before is Thursday 2020-12-31, close $122.50 (Yahoo Finance; digrin.com monthly table also shows Dec 2020 = $122.50). Shares outstanding: 56,590,529 as of Nov 12, 2020 (Q3 2020 10-Q cover; nearest cover page before the date; the 10-K cover shows 61,281,841 as of Mar 8, 2021, after a Jan 2021 follow-on offering). Real lock-up: 180 days after the July 1, 2020 prospectus (~Dec 28, 2020)."
+      "notes": "IPO priced July 1, 2020 at $29 (NYSE: LMND); first trading day July 2, 2020. Game lock-up end = 2021-01-02 (Saturday); Jan 1 is a market holiday, so the last trading day before is Thursday 2020-12-31, close $122.50 (Yahoo Finance; digrin.com monthly table also shows Dec 2020 = $122.50). Shares outstanding: 56,590,529 as of Nov 12, 2020 (Q3 2020 10-Q cover; nearest cover page before the date; the 10-K cover shows 61,281,841 as of Mar 8, 2021, after a Jan 2021 follow-on offering). Real lock-up: 180 days after the July 1, 2020 prospectus (~Dec 28, 2020). Rules v1.3: price is the close on the first trading day on or after lockup_end: 2021-01-04 close $113.36 (Yahoo Finance daily data, no splits). Previously $122.5 on 2020-12-31 (value 6,932,339,802)."
     },
     "real_investors": [
       "Sequoia Capital",
@@ -1363,6 +1417,7 @@
         "amount": 2500000,
         "post_money": 7200000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Forerunner Ventures",
           "Accel Partners"
@@ -1379,6 +1434,7 @@
         "amount": 8500000,
         "post_money": 40000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Global Founders Capital"
         ],
@@ -1394,6 +1450,7 @@
         "amount": 20000000,
         "post_money": 120000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Global Founders Capital"
         ],
@@ -1409,6 +1466,7 @@
         "amount": 50000000,
         "post_money": 400000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Global Founders Capital",
           "Forerunner Ventures",
@@ -1426,6 +1484,7 @@
         "amount": 100000000,
         "post_money": 1400000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Wellington Management"
         ],
@@ -1481,6 +1540,7 @@
         "amount": 8500000,
         "post_money": 42500000,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "Sherpa Ventures",
           "Formation 8"
@@ -1497,6 +1557,7 @@
         "amount": 80000000,
         "post_money": 444444444,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [],
         "sources": [
           "https://globalventuring.com/hyperloop-one-reaches-85m-series-b-1",
@@ -1510,6 +1571,7 @@
         "amount": 85000000,
         "post_money": 700000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [],
         "sources": [
           "https://www.smartcitiesdive.com/news/hyperloop-ones-85m-investment-raises-valuation-to-700m/505747/",
@@ -1521,8 +1583,9 @@
         "date": "2017-12",
         "type": "Pre-Series C",
         "amount": 50000000,
-        "post_money": 333333333,
+        "post_money": 750000000,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "DP World",
           "Caspian Venture Capital"
@@ -1531,7 +1594,7 @@
           "https://globalventuring.com/blog/2017/12/20/virgin-hyperloop-one-vacuums-up-50m/",
           "https://gulfnews.com/business/energy/virgin-hyperloop-one-closes-50-million-of-financing-1.2143493"
         ],
-        "notes": "Global Venturing (Dec 20, 2017): DP World and Caspian Venture Capital 'co-led a $50m funding round' 'ahead of a planned series C round'; total raised $295M. Instrument not stated (may not be a priced round). Label 'Pre-Series C' is mine. No valuation; post-money estimated at 15% (well below the $700M Sep 2017 valuation, an artifact of the rule). Virgin Group invested in Oct 2017 (amount undisclosed)."
+        "notes": "Global Venturing (Dec 20, 2017): DP World and Caspian Venture Capital 'co-led a $50m funding round' 'ahead of a planned series C round'; total raised $295M. Instrument not stated (may not be a priced round). Label 'Pre-Series C' is mine. No valuation; post-money estimated at 15% (well below the $700M Sep 2017 valuation, an artifact of the rule). Virgin Group invested in Oct 2017 (amount undisclosed). Rules v1.3 estimate: max(amount / 0.15, previous post-money + amount) = 750,000,000 (was 333,333,333 under the old rule)."
       },
       {
         "date": "2019-05",
@@ -1539,6 +1602,7 @@
         "amount": 172000000,
         "post_money": 1146666667,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "DP World"
         ],
@@ -1598,6 +1662,7 @@
         "amount": 1000000,
         "post_money": 5000000,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "SV Angel",
           "Shana Fisher"
@@ -1614,6 +1679,7 @@
         "amount": 14000000,
         "post_money": 63636364,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "Spark Capital"
         ],
@@ -1670,6 +1736,7 @@
         "amount": 2999995,
         "post_money": 13636341,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "Lightspeed Venture Partners"
         ],
@@ -1686,6 +1753,7 @@
         "amount": 10000000,
         "post_money": 55555556,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "Lightspeed Venture Partners"
         ],
@@ -1701,6 +1769,7 @@
         "amount": 19000000,
         "post_money": 85000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Raine Ventures"
         ],
@@ -1716,6 +1785,7 @@
         "amount": 22000000,
         "post_money": 160000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Raine Ventures"
         ],
@@ -1732,14 +1802,15 @@
       "year": 2019,
       "date": "2019-06",
       "value": 200000000,
-      "value_basis": "reported",
+      "value_basis": "sec_filing",
       "estimated": false,
       "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1702780/000162828019007671/alticeusa8kcheddaracq6-19.htm",
         "https://foxbusiness.com/media/altice-usa-buys-streaming-video-network-cheddar-for-200m",
         "https://www.thewrap.com/altice-usa-acquires-digital-news-outlet-cheddar-for-200-million/",
         "https://en.wikipedia.org/wiki/Cheddar_(TV_channel)"
       ],
-      "notes": "Altice USA announced the $200M all-cash acquisition on 2019-04-30; Wikipedia says it closed June 6, 2019."
+      "notes": "Altice USA announced the $200M all-cash acquisition on 2019-04-30; Wikipedia says it closed June 6, 2019. Altice USA 8-K (June 6, 2019): completed the acquisition of Cheddar 'for $200 million subject to certain closing adjustments'."
     },
     "real_investors": [
       "Lightspeed Venture Partners",
@@ -1779,6 +1850,7 @@
         "amount": 22690000,
         "post_money": 50000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [],
         "sources": [
           "https://www.sec.gov/Archives/edgar/data/1690914/000169091416000001/primary_doc.xml",
@@ -1793,6 +1865,7 @@
         "amount": 48000000,
         "post_money": 266666667,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [],
         "sources": [
           "https://techcrunch.com/2017/10/09/zume-scores-48-million-in-funding-to-expand-its-robotic-pizza-empire/",
@@ -1807,6 +1880,7 @@
         "amount": 375000000,
         "post_money": 2250000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "SoftBank Vision Fund"
         ],
@@ -1863,6 +1937,7 @@
         "amount": 1600000,
         "post_money": 8000000,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "SV Angel",
           "Eniac Ventures"
@@ -1879,6 +1954,7 @@
         "amount": 2800000,
         "post_money": 14000000,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "Accel"
         ],
@@ -1894,6 +1970,7 @@
         "amount": 10000000,
         "post_money": 45454545,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "GV"
         ],
@@ -1909,13 +1986,13 @@
       "year": 2019,
       "date": "2019-02",
       "value": 154000000,
-      "value_basis": "reported",
+      "value_basis": "sec_filing",
       "estimated": false,
       "sources": [
         "https://www.musicbusinessworldwide.com/spotify-has-acquired-three-podcast-companies-this-year-total-cost-404m",
         "https://www.sec.gov/Archives/edgar/data/1639920/000156459020004357/ck0001639920-20f_20191231.htm"
       ],
-      "notes": "Spotify 2019 Form 20-F: acquired Anchor FM Inc. on 2019-02-14 for total purchase consideration of EUR 136M (EUR 125M cash + EUR 11M replaced share awards). Music Business Worldwide (2019-08-05) gives this as 'EUR 136m ($154m)' (cash portion EUR 125M = $142M). Other press estimates differ: Recode ~$140M implied, a later Recode figure ~$110M (via Digital Music News), Global Venturing update ~$110M. The SEC-filed number is used."
+      "notes": "Spotify 2019 Form 20-F: acquired Anchor FM Inc. on 2019-02-14 for total purchase consideration of EUR 136M (EUR 125M cash + EUR 11M replaced share awards). Music Business Worldwide (2019-08-05) gives this as 'EUR 136m ($154m)' (cash portion EUR 125M = $142M). Other press estimates differ: Recode ~$140M implied, a later Recode figure ~$110M (via Digital Music News), Global Venturing update ~$110M. The SEC-filed number is used. Basis sec_filing: EUR 136M from Spotify's 20-F, converted to $154M by Music Business Worldwide."
     },
     "real_investors": [
       "GV",
@@ -1955,6 +2032,7 @@
         "amount": 1500000,
         "post_money": 7500000,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [],
         "sources": [
           "https://www.sec.gov/Archives/edgar/data/1668747/000166874716000001/primary_doc.xml",
@@ -1968,6 +2046,7 @@
         "amount": 12499995,
         "post_money": 56818159,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "Redpoint Ventures"
         ],
@@ -1984,6 +2063,7 @@
         "amount": 35000000,
         "post_money": 194444444,
         "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "New Enterprise Associates"
         ],
@@ -2000,6 +2080,7 @@
         "amount": 240000000,
         "post_money": 500000000,
         "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "SoftBank Vision Fund"
         ],

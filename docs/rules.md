@@ -1,6 +1,6 @@
 # Power Law — Game Rules
 
-> **Status: v1.2 — APPROVED by Tianyun on 2026-10-26.**
+> **Status: v1.3 — APPROVED by Tianyun on 2026-10-26.**
 > Every rule here comes from CLAUDE.md or from Tianyun's answers (see section 9). Any change needs her approval and a new version number.
 > Tianyun owns this file. Claude may not change it after approval without asking.
 
@@ -46,6 +46,7 @@ The random picks use a seeded random number generator. The same seed always give
 - **Check sizes:** $250K, $500K, $1M, $2M, $3M, or $5M.
 - **Limits:** a check can't be more than **50% of the round amount**, and it can't be more than the **cash left**. Check sizes above these limits are greyed out.
 - **Small rounds stay in the pools.** Many failed seed companies raised small rounds, so removing them would break the mix rule. The $250K and $500K checks make these rounds investable.
+- **Entry round:** the company's first institutional round (seed or Series A). **If no check size fits that round** (the 50% limit allows less than $250K, so the round is under $500K), the entry round is the company's next round instead. The company then goes in the pool for that round's year. *Example:* Snap's May 2012 seed was $485K, so its entry round is the February 2013 Series A, and Snap is in the 2013 pool.
 - **Price:** the real round's post-money valuation. The player's check is treated as part of the real round, so the post-money doesn't change.
 
 ```
@@ -101,7 +102,7 @@ pro_rata_amount = old_ownership × round_amount
 
 | Outcome | Fund proceeds | When the cash comes back |
 |---|---|---|
-| **IPO** | final ownership × market cap on the lock-up end date (closing price × shares outstanding) | The year the 6-month lock-up ends, not the IPO year |
+| **IPO** | final ownership × market cap at the close on the **first trading day on or after** the lock-up end date (closing price × shares outstanding) | The year the 6-month lock-up ends, not the IPO year |
 | **IPO, lock-up not ended** when the data is collected | final ownership × market cap at the latest closing price on the date the data is collected | 2026, as **unrealized** value. Flagged as an estimate. |
 | **Acquired** | final ownership × acquisition price | The year of the acquisition |
 | **Shut down** | $0 | — |
@@ -110,6 +111,8 @@ pro_rata_amount = old_ownership × round_amount
 *Example:* IPO in November 2019 → lock-up ends May 2020 → the cash lands in 2020.
 
 Acquisition prices are treated as cash, even if the real deal was paid in stock.
+
+**Acquisition price source:** if the acquirer filed the price with the SEC, use the price from that filing. Headline numbers in the press often include retention bonuses for the team, which don't go to investors. *Example:* GM's 10-Q gives $581M for Cruise. The "over $1B" reported in the press includes retention stock.
 
 ### Valuation rules when a number isn't public
 
@@ -120,8 +123,9 @@ These come from CLAUDE.md sections 3 and 11. Every estimated number is flagged i
 | Lock-up end price (lock-up has ended) | Use the IPO price instead (`value_basis = ipo_price`) |
 | Acquisition price | Use the reported range if there is one. Otherwise use 1.0× total capital raised. |
 | Still-private value | Last post-money. Apply a 50% haircut if the last round was before 2022, and no haircut if it was in 2022 or later. |
-| Post-money of a round | round amount ÷ standard dilution (seed 20%, Series A 22%, Series B 18%, Series C and later 15%) |
-| A round between entry and exit | Apply standard dilution for that stage |
+| Post-money of a round | `max(amount ÷ standard dilution, previous round's post-money + amount)`, with standard dilution of seed 20%, Series A 22%, Series B 18%, Series C and later 15%. The second term means an estimated round is never a down round (its pre-money can't be below the previous post-money) unless a source says it was a down round. Then only `amount ÷ standard dilution` is used, and the source is cited. |
+| A round between entry and exit | Apply the same rule for that stage |
+| Post-money reported only as a range | Use the midpoint, and flag it as an estimate |
 
 ### Data sources
 
@@ -211,6 +215,17 @@ For each portfolio company, the reveal shows the real name, the outcome, the fun
 
 There are no open questions. Tianyun's answers are listed below.
 
+### Changed in v1.2 → v1.3 (from the batch 01 review)
+
+| # | Topic | Decision |
+|---|---|---|
+| 1 | Mix rule in 2012 and 2015 | Balance these years in later batches |
+| 2 | First round too small for any check | Use the next round as the entry round (Snap: the 2013 Series A) |
+| 3 | Acquisition price | Use the acquirer's SEC filing when there is one |
+| 4 | Range midpoints | Flagged as estimates, with a new `post_money_basis` field |
+| 5 | Estimated post-money | `max(amount ÷ dilution, previous post-money + amount)`, unless a source says it was a down round |
+| 6 | Lock-up price date | First trading day on or after the lock-up end date |
+
 ### Changed in v1.1 → v1.2
 
 | # | Topic | Decision |
@@ -250,6 +265,7 @@ There are no open questions. Tianyun's answers are listed below.
 ---
 
 ## Changelog
+- v1.3 (2026-10-26): batch 01 decisions (next-round entry when no check fits, acquirer's SEC price, range midpoints flagged as estimates, no estimated down rounds, first trading day on or after the lock-up end).
 - v1.2 (2026-10-26): news articles that cite PitchBook or Crunchbase count as normal sources. The target is now 100 companies (about 20 per pool); 300 is a stretch goal.
 - v1.1 (2026-10-26): Tianyun answered the 2 questions from the engine pseudocode. Same-year rounds are paid in the offer year, and IPO raises are never offered.
 - v1.0 (2026-10-26): Tianyun approved v0.3 with no changes.

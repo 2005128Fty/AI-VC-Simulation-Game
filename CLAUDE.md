@@ -44,6 +44,7 @@ You are helping Tianyun build **Power Law**, a VC fund simulation game. This is 
 **Each turn (one year)**
 - Show 10 random companies whose entry round happened that year. Each year has a pool of about 20 companies (about 60 if the 300-company stretch goal is reached), so every game is different.
 - Check sizes are $250K, $500K, $1M, $2M, $3M, or $5M. A check can't be more than 50% of the round or more than the cash left. Small rounds stay in the pools (removing them would break the mix rule).
+- The entry round is the company's first institutional round. If no check size fits it (the round is under $500K), use the next round as the entry round, and the company goes in that round's year pool.
 - Entry price is the real round's post-money valuation, so ownership = check ÷ post-money.
 - At the start of each year, show follow-on offers for any portfolio company raising a new round that year. The options are full pro rata, half pro rata, or skip. A follow-on option needs enough cash for it.
 - A round in the same year as the entry round is offered at the start of the next year.
@@ -58,8 +59,8 @@ pro_rata_amount = old_ownership × round_amount   // investing this keeps owners
 Rounds after 2020, including the IPO raise, are applied automatically with amount_invested = 0.
 
 **Outcomes (revealed in 2026)**
-- **IPO:** The fund can't sell until the 6-month lock-up ends. Proceeds = final ownership × market cap on the lock-up end date (closing price × shares outstanding). Cash comes back in the year the lock-up ends. If that price can't be found, use the IPO price and flag it as an estimate. If the lock-up hasn't ended when the data is collected, use the latest closing price on that date, count it as unrealized value in 2026, and flag it as an estimate.
-- **Acquired:** proceeds = final ownership × acquisition price. Cash comes back in that year.
+- **IPO:** The fund can't sell until the 6-month lock-up ends. Proceeds = final ownership × market cap at the close on the first trading day on or after the lock-up end date (closing price × shares outstanding). Cash comes back in the year the lock-up ends. If that price can't be found, use the IPO price and flag it as an estimate. If the lock-up hasn't ended when the data is collected, use the latest closing price on that date, count it as unrealized value in 2026, and flag it as an estimate.
+- **Acquired:** proceeds = final ownership × acquisition price. Cash comes back in that year. If the acquirer filed the price with the SEC, use that filing's price, because press headlines often include retention bonuses.
 - **Shut down:** proceeds = 0.
 - **Still private:** value = final ownership × last post-money × haircut (see section 3). This counts as unrealized value in 2026.
 - No liquidation preferences in v1. They are a stretch feature.
@@ -84,7 +85,7 @@ Rounds after 2020, including the IPO raise, are applied automatically with amoun
 
 ## 3. Data Plan
 
-**Universe:** US startups whose first institutional round (seed or Series A) happened from 2012 to 2016. The target is 100 companies, about 20 per entry year. 300 companies (about 60 per year) is a stretch goal only.
+**Universe:** US startups whose entry round happened from 2012 to 2016. The entry round is the first institutional round (seed or Series A), or the next round if the first is under $500K (section 2). The target is 100 companies, about 20 per entry year. 300 companies (about 60 per year) is a stretch goal only.
 
 **Mix rule:** Each year's pool should look like a real early-stage cohort. At least half the companies must have shut down or exited for less than their total funding. Research failures as carefully as successes. Otherwise the game is too easy and the data has survivorship bias. The only outcome types are IPO, acquired, shut down, and still private.
 
@@ -96,11 +97,12 @@ Rounds after 2020, including the IPO raise, are applied automatically with amoun
 **Where to find the numbers:** Wikipedia, company press releases, tech news, SEC S-1 filings (these list pre-IPO round history), SEC Form D filings, acquisition announcements, and historical stock prices for lock-up end dates (or the latest closing price, if the lock-up hasn't ended). News articles that cite PitchBook or Crunchbase count as normal public sources: use their numbers directly, with no secondhand flag. Never access paid databases (PitchBook, Crunchbase Pro) directly. Free Crunchbase pages can only be a secondary source.
 
 **Estimation rules (use only when the real number isn't public; always flag as estimates):**
-- **Unknown post-money:** post-money = round amount ÷ standard dilution. Seed 20%, Series A 22%, Series B 18%, Series C and later 15%.
-- **Undisclosed acquisition price:** use the reported range if there is one. Otherwise use 1.0× total capital raised.
-- **Missing round between entry and exit:** apply standard dilution for that stage.
+- **Unknown post-money:** post-money = max(round amount ÷ standard dilution, previous round's post-money + round amount). Standard dilution: seed 20%, Series A 22%, Series B 18%, Series C and later 15%. The second term stops estimates from creating fake down rounds. Use only amount ÷ dilution if a source says it was a down round, and cite it.
+- **Post-money reported only as a range:** use the midpoint and flag it as an estimate (`post_money_basis: "range_midpoint"`).
+- **Acquisition price:** use the acquirer's SEC filing when there is one. If the price is undisclosed, use the reported range if there is one. Otherwise use 1.0× total capital raised.
+- **Missing round between entry and exit:** use the same post-money rule for that stage.
 - **Still-private companies:** use the last post-money valuation. If the last round was before 2022, apply a 50% haircut.
-- **Lock-up price not found:** use the IPO price.
+- **Lock-up price:** the close on the first trading day on or after the lock-up end date. If it can't be found, use the IPO price.
 - **Lock-up not ended when the data is collected:** use the latest closing price on the collection date. This counts as unrealized value in 2026.
 
 **Company record (JSON):**
@@ -115,6 +117,7 @@ Rounds after 2020, including the IPO raise, are applied automatically with amoun
   "rounds": [
     {"date": "2013-05", "type": "Series A", "amount": 8000000,
      "post_money": 40000000, "post_money_estimated": false,
+     "post_money_basis": "reported",
      "leads": ["…"], "sources": ["https://…"]}
   ],
   "outcome": {"type": "acquired", "year": 2019, "value": 250000000,
@@ -132,7 +135,7 @@ Rounds after 2020, including the IPO raise, are applied automatically with amoun
             "estimated": false, "sources": ["https://…"]}
 ```
 `value_basis` is one of:
-- `lockup_close`: market cap at the close on the lock-up end date. Realized in the lock-up end year.
+- `lockup_close`: market cap at the close on the first trading day on or after the lock-up end date (record that day as `price_date`). Realized in the lock-up end year.
 - `ipo_price`: the fallback when the lock-up close can't be found. Realized in the lock-up end year. `estimated: true`.
 - `latest_close`: the lock-up hasn't ended when the data is collected. Market cap at the latest close on the collection date. Unrealized in 2026. `estimated: true`, and add `"price_date": "YYYY-MM-DD"` (the collection date).
 
@@ -369,7 +372,9 @@ Do not edit `logs/spotcheck.csv`. Tianyun fills it in.
 
 Do not change these without Tianyun's approval:
 - Still-private companies: last post-money valuation, with a 50% haircut if the last round was before 2022
-- Undisclosed acquisition price: 1.0× total funding
+- Acquisition price: the acquirer's SEC filing when there is one; if undisclosed, 1.0× total funding
+- Entry round: the first institutional round, or the next round if no check size fits the first (round under $500K)
+- Estimated post-money: max(amount ÷ dilution, previous post-money + amount), unless a source says it was a down round
 - No liquidation preferences in v1
 - Company count: target 100 (about 20 per entry year, 2012–2016), with the mix rule in every year. 300 is a stretch goal only.
 - News articles that cite PitchBook or Crunchbase are normal public sources (no secondhand flag). PitchBook and Crunchbase Pro are never accessed directly.

@@ -34,7 +34,7 @@ A batch file is a JSON array of company records.
 | `founded` | Year as a number |
 | `hq` | US only: `"City, ST"` with a 2-letter state code **(checked)** |
 | `sector` | `"Group / Subgroup"`, for example `"Fintech / Insurance"` |
-| `entry_round_index` | Index in `rounds` of the round the player can invest in. It's the company's first institutional round (seed or Series A), dated 2012–2016. **(checked)** |
+| `entry_round_index` | Index in `rounds` of the round the player can invest in, dated 2012–2016. It's the company's first institutional round (seed or Series A). If that round is under $500K, so no check fits, the entry round is the next round (rules v1.3). The entry round must fit at least a $250K check. **(checked)** |
 | `total_funding` | All equity raised before the exit (or to date for private companies), excluding IPO proceeds. Used for the mix rule and the 1.0× acquisition fallback. `null` only if no source gives it, with a note. **(checked)** |
 | `rounds` | Every priced round from the entry round onward, oldest first. Rounds before the entry round may be included for context, but they don't affect the game. **(checked)** |
 | `real_investors` | Notable investors across all rounds, for the reveal screen |
@@ -57,7 +57,10 @@ A batch file is a JSON array of company records.
 | `type` | `Seed`, `Series A`, `Series B`, … , `IPO`, or another label with a note **(checked)** |
 | `amount` | US dollars, as a number. Must be > 0. **(checked)** |
 | `post_money` | US dollars. Must be greater than `amount`. Never `null`: if no source gives it, use the estimate rule below. **(checked)** |
-| `post_money_estimated` | `true` if the estimate rule was used. Then `post_money = amount ÷ dilution`, with seed 20%, Series A 22%, Series B 18%, Series C and later 15%. **(checked)** |
+| `post_money_basis` | Where the post-money comes from **(checked)**: `reported` (a source states it), `pre_plus_amount` (a source states the pre-money; post = pre + amount), `range_midpoint` (a source gives only a range; use the midpoint), or `estimate_rule` (no source; see below). |
+| `post_money_estimated` | `true` exactly when the basis is `range_midpoint` or `estimate_rule` **(checked)** |
+| `down_round` | Optional. `true` only if a source says the round was a down round; cite it in `notes`. |
+| Estimate rule | `post_money = max(amount ÷ dilution, previous round's post_money + amount)`, with seed 20%, Series A 22%, Series B 18%, Series C and later 15%. If `down_round` is true, use only `amount ÷ dilution`. Labels like "Series B-1" or "Pre-Series C" use the series letter they name. **(checked)** |
 | `leads` | Lead investors (may be empty) |
 | `sources` | At least one URL that supports the amount and, unless estimated, the post-money. News articles that cite PitchBook or Crunchbase are normal sources (rules v1.2). pitchbook.com itself is never used, and free Crunchbase profile pages can't be the only source. **(checked)** |
 
@@ -71,8 +74,8 @@ All outcomes have `type`, `value`, `estimated`, `sources`, and optional `notes`.
 
 | `type` | Extra fields | `value` means | Rules **(checked)** |
 |---|---|---|---|
-| `ipo` | `ipo_date` (`YYYY-MM-DD`), `lockup_end` (`YYYY-MM-DD`), `value_basis`, `price_used`, `shares_outstanding`, optional `price_date` | Company market cap used for proceeds | `lockup_end` = `ipo_date` + 6 months (the rules use a 6-month lock-up, even if the real lock-up was staggered; note the real one). `value_basis` is `lockup_close`, `ipo_price`, or `latest_close`. `ipo_price` and `latest_close` need `estimated: true`. `latest_close` needs `price_date`. `value` ≈ `price_used × shares_outstanding` (within 1%). |
-| `acquired` | `year`, optional `date`, optional `value_basis` | Acquisition price | `value_basis` is `reported`, `reported_range`, or `funding_1x`. `funding_1x` needs `estimated: true` and `value` = `total_funding`. |
+| `ipo` | `ipo_date` (`YYYY-MM-DD`), `lockup_end` (`YYYY-MM-DD`), `value_basis`, `price_used`, `shares_outstanding`, `price_date` | Company market cap used for proceeds | `lockup_end` = `ipo_date` + 6 months (the rules use a 6-month lock-up, even if the real lock-up was staggered; note the real one). `value_basis` is `lockup_close`, `ipo_price`, or `latest_close`. For `lockup_close`, `price_date` is the first trading day on or after `lockup_end` (checked: within 7 days). `ipo_price` and `latest_close` need `estimated: true`. `latest_close` needs `price_date`. `value` ≈ `price_used × shares_outstanding` (within 1%). |
+| `acquired` | `year`, optional `date`, `value_basis` | Acquisition price | `value_basis` is `sec_filing` (the acquirer's SEC filing; use it whenever one exists), `reported`, `reported_range`, or `funding_1x`. `funding_1x` needs `estimated: true` and `value` = `total_funding`. |
 | `shutdown` | `year` | 0 | `value` must be 0 |
 | `private` | `last_round_date` (`YYYY-MM`) | Last post-money, **before** the haircut | `value` = `post_money` of the last round, and `last_round_date` = that round's date. The engine applies the 50% haircut if the last round was before 2022. |
 
