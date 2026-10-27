@@ -1,0 +1,123 @@
+[
+  {
+    "id": "c0061",
+    "real_name": "Phhhoto",
+    "founded": 2014,
+    "hq": "New York, NY",
+    "sector": "Consumer / Social Media",
+    "entry_round_index": 0,
+    "total_funding": 1730000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2017/06/20/phhhoto-shuts-down/"
+    ],
+    "rounds": [
+      {
+        "date": "2015-11",
+        "type": "Seed",
+        "amount": 1500000,
+        "post_money": 7500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Eniac Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/11/19/phhhoto-with-1-5m-in-new-seed-launches-group-gif-sharing"
+        ],
+        "notes": "TechCrunch (Nov 19, 2015): 'the close of a $1.5 million seed round' led by Eniac Ventures with WME and Maveron; 'brings total funding to $1.75 million'. No valuation stated. post_money = 1.5M / 0.20 = 7.5M (seed estimate rule; the earlier round has no post-money, so the second term does not apply). Forge Global page returned 403, so it could not be checked. Earlier money (about $225K angel seed led by Diplo per TechCrunch, March 2015; Form D Aug 2014 shows $200K sold, debt, offering $500K) was under $500K, so this Nov 2015 round is the entry round. $1.5M allows a $500K check under the 50% limit."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2017,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/2017/06/20/phhhoto-shuts-down/"
+      ],
+      "notes": "TechCrunch (June 20, 2017): 'Phhhoto is shutting down its app due to server costs becoming unsustainable'; 'It had raised $1.73 million in total'. The company said it would pivot to its parent company HYPNO's original business, physical photobooths for events. Judgment call: treated as a shutdown of the venture because the Phhhoto app and business ended; the investors' stake was in Phhhoto Inc. Phhhoto later sued Facebook (antitrust, 2021), which could in theory produce proceeds, but nothing was ever paid out."
+    },
+    "real_investors": [
+      "Eniac Ventures",
+      "WME",
+      "Maveron",
+      "Diplo"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": "Waiting on Tianyun (decision 7, batch-04 sheet): only the Phhhoto app shut down (2017); the parent company continued as HYPNO (photobooths). Shutdown, or something else?"
+    },
+    "research_notes": "Failure (shutdown 2017, total raised $1.73M). Total funding: TechCrunch Nov 2015 says $1.75M, TechCrunch June 2017 says $1.73M; used the later figure. Sources conflict: Startupintros reports a $2M seed and $2.2M total (not used). Shutdown classification (app shut, parent HYPNO continues photobooths) is a judgment call worth a look. Founded 2014 per search summaries and the Aug 2014 Form D (CIK 1617790)."
+  },
+  {
+    "id": "c0062",
+    "real_name": "Doorman",
+    "founded": 2013,
+    "hq": "San Francisco, CA",
+    "sector": "Consumer / Logistics",
+    "entry_round_index": 0,
+    "total_funding": 3375000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2015/06/02/doorman-raises-1-5-million-to-eliminate-missed-package-deliveries/",
+      "https://techcrunch.com/2016/01/29/doorman-returns/"
+    ],
+    "rounds": [
+      {
+        "date": "2015-06",
+        "type": "Seed",
+        "amount": 1500000,
+        "post_money": 7500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Motus Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/06/02/doorman-raises-1-5-million-to-eliminate-missed-package-deliveries/"
+        ],
+        "notes": "TechCrunch (June 2, 2015): '$1.5 million in seed funding', 'led by Doorman's advisors, Motus Ventures', with WTI, MicroVentures and VGO Ventures; Doorman 'had previously raised $375,000 from smaller VCs and angel investors' (under $500K, so this is the entry round). No valuation stated. post_money = 1.5M / 0.20 = 7.5M (estimate rule). Forge Global page returned 403."
+      },
+      {
+        "date": "2016-01",
+        "type": "Seed",
+        "amount": 1500000,
+        "post_money": 9000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Matrix Partners"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/01/29/doorman-returns/"
+        ],
+        "notes": "TechCrunch (Jan 29, 2016): Doorman 'has raised an additional $1.5 million in funding from Matrix Partners, Structure Capital, VGO Ventures and others', doubling the size of the June seed. Matrix is listed first but the article does not say who led, so the lead is not confirmed. Wikipedia dates this round Sept 2015 citing the same article, but the article gives no date; press date Jan 2016 used. Labeled Seed (extension). post_money = max(1.5M/0.20 = 7.5M, 7.5M + 1.5M = 9M) = 9M (estimate rule)."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2017,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/2017/09/25/package-delivery-startup-doorman-is-shutting-down/",
+        "https://en.wikipedia.org/wiki/Doorman_(company)"
+      ],
+      "notes": "TechCrunch (Sept 25, 2017): Doorman 'will be no more after October 6th, 2017'; the customer letter said it was 'joining forces with a larger team', and TechCrunch wrote it was not sure whether that meant an acquisition. No acquirer or price was ever found. Wikipedia: ceased operations Oct 6, 2017 citing financial difficulties. Treated as a shutdown with $0 proceeds."
+    },
+    "real_investors": [
+      "Motus Ventures",
+      "WTI",
+      "MicroVentures",
+      "VGO Ventures",
+      "Matrix Partners",
+      "Structure Capital"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": "Waiting on Tianyun (decision 7, batch-04 sheet): the 2017 letter said Doorman was \"joining forces with a larger team\"; no acquirer or price found. Coded as a shutdown; related to decision 1 (undisclosed acqui-hires)."
+    },
+    "research_notes": "Failure (shutdown Oct 2017). total_funding 3,375,000 = $375K prior (TechCrunch June 2015) + $1.5M (June 2015) + $1.5M (Jan 2016); TechCrunch Jan 2016 says the new money doubled the seed, but it states no total, so this is a sum of reported amounts. Doorman was on Shark Tank (Season 6; Wikipedia says Robert Herjavec invested, deal terms not confirmed); that money is assumed to be inside the $375K and is not counted separately. HQ San Francisco per Wikipedia (citing doorman.co) and TechCrunch (first market SF). Verifier: check whether the 'joining forces' wording means an acquisition."
+  }
+]

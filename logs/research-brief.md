@@ -20,6 +20,8 @@ Your assignment message gives you: the entry year, how many companies, how many 
   - Shutdown news ("shuts down", "winds down", "acqui-hired").
 - **Success sources:** IPO lists, unicorn lists, and acquisition news.
 - Candidate lists (CB Insights articles, Crunchbase lists) may be used to **find names only**, never as a source for a number.
+- **Save web searches:** TechCrunch's WordPress API works with a plain fetch and costs no WebSearch calls. For example, `https://techcrunch.com/wp-json/wp/v2/posts?search=shuts+down&after=2016-01-01T00:00:00&before=2017-01-01T00:00:00&per_page=50` finds shutdown stories, and `search=<company>` finds funding stories.
+- **Unclear outcomes:** if only a product shut down while the company continued, or the company "joined" another team with no acquirer or price named, don't include it. Report it as a decision for Tianyun.
 - Prefer **lesser-known companies**. Failures should be researched as carefully as successes.
 - Don't pick anything on the exclusion list.
 
