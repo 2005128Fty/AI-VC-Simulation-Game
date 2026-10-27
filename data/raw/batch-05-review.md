@@ -55,6 +55,22 @@ Confirmed: Phantom Cyber $303.8M (Splunk; founder retention excluded) and Auth0 
 - **Cerebras:** IPO'd 2026-05-14, lock-up not yet ended. Include later as a `latest_close` outcome? Its early rounds are ambiguous.
 - **Sixa:** went silent in 2020 amid fraud allegations. Does that count as a shutdown?
 
+## Part C (2012, mixed): 5 records, validated with 0 errors
+
+| id | Company | Entry round | Outcome | Failure | Status |
+|---|---|---|---|---|---|
+| c0090 | Exec | 2012-05 seed $3.30M | acquired 2014 by Handybook; "less than $10M" → min($10M, 0.5× funding) = $1.65M (`upper_bound`) | yes | to verify |
+| c0091 | Leaky | 2012-12 seed $675K | shutdown 2013 (absorbed into Navion; YC lists it as "Acquired") | yes | to verify |
+| c0092 | Circa | 2012-04 seed $750K | acquired 2015 by Sinclair, $800K (reported); the 2014-03 round of $4.05M is derived ($5.7M − $1.65M) | yes | to verify |
+| c0093 | Coursera | 2012-04 Series A $22.167M (424B4 total; press said $16M) | IPO 2021-03-31; lock-up end 2021-08-06; $40.05 → $5.517B | no | **held: decision 9** |
+| c0094 | PlanGrid | 2012-05 seed $1.1M | acquired 2018 by Autodesk, $772.4M cash (10-K) | no | to verify |
+
+**Notes:**
+- **Leaky (decision 2 applied):** outside money ≈ $675K − $150K Start Fund note − ~$20K YC = **~$505K**. Using TechCrunch's $670K headline it's exactly $500K. Either way it's ≥ $500K, so it's included as a shutdown. YC's directory says "Acquired 2013" (absorbed into broker Navion; no price).
+- **Coursera:** held with Root, because it's the same question as decision 9 (the first press amount vs. the SEC total for a round raised in several closings). No Form D before 2015, so the April 2012 press date stands.
+- **PlanGrid:** the 10-K gives $772.4M cash + $5.2M of assumed equity awards = $777.6M. Quip's and Anchor's values included assumed awards, so the verifier checks which is consistent. About $10M of its $69M total funding has no sourced round.
+- **Skipped:** Instacart (its 2012 seed was never reported; Form Ds start in 2013, so it's likely a 2013 entry), Flatiron Health (Jan 2013), and Duolingo (2011).
+
 **Reassigned or skipped:**
 - **CoreOS:** its first outside round was a 2013-10 seed, so it's a **2013** entry. Red Hat bought it for $250M; check Red Hat's SEC filing.
 - **Coin:** undated seed, probably 2013 (YC W13).

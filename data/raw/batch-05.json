@@ -933,5 +933,578 @@
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
     "research_notes": "Strong performer (unicorn: seed at an estimated $6.5M post to $1.725B at Series D). Productboard was founded in Prague in 2014 and is HQ'd in San Francisco (TechCrunch 2019-02-04: 'San Francisco and Prague-based'); the seed was reported with Index Ventures and Credo Ventures. Weak spots: seed, Series A, A-1 and Series C post-moneys are estimates; Series B ($350M) and Series D ($1.725B) are 'valuation' figures taken as post-money. Sum of listed rounds is $261.3M versus the $262M total funding reported by tech.eu (the gap is likely the small earlier funding noted in the seed round)."
+  },
+  {
+    "id": "c0090",
+    "real_name": "Exec",
+    "founded": 2012,
+    "hq": "San Francisco, CA",
+    "sector": "Consumer / On-Demand Services",
+    "entry_round_index": 0,
+    "total_funding": 3304865,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1550864/000155086412000002/primary_doc.xml",
+      "https://techcrunch.com/2012/05/25/exec-the-yc-backed-mobile-app-for-instantly-doing-your-errands-raises-3-3m/"
+    ],
+    "rounds": [
+      {
+        "date": "2012-05",
+        "type": "Seed",
+        "amount": 3304865,
+        "post_money": 16524325,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Sam Altman"
+        ],
+        "sources": [
+          "https://techcrunch.com/2012/05/25/exec-the-yc-backed-mobile-app-for-instantly-doing-your-errands-raises-3-3m/",
+          "https://techcrunch.com/2012/05/31/exec-the-mobile-app-for-errands-adds-messaging-oh-and-sam-altman-led-their-round/",
+          "https://www.sec.gov/Archives/edgar/data/1550864/000155086412000002/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (May 25, 2012): Exec 'has raised $3.3 million, according to an SEC filing'; about 25 individuals in the round. TechCrunch (May 31, 2012): a 'YC family-style' round led by Sam Altman, no large venture firms (investors named: Patrick Collison, Tikhon Bernstam, Paul Buchheit, Ram Shriram, Matt Ocko, Josh Schachter and others). Form D (Exec, Inc., filed 2012-05-25): first sale 2012-05-18, $3,304,865 sold of $3,795,888 offered; press date and Form D are within 6 months of each other, so the press date (2012-05) stands. Exec's YC Winter 2012 standard deal is not counted. No valuation found anywhere (Forge page not checked: forgeglobal.com blocks automated fetches with a bot check), so post-money = estimate rule: max(3,304,865 / 0.20, none before) = 16,524,325."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2014,
+      "date": "2014-01",
+      "value": 1652433,
+      "value_basis": "upper_bound",
+      "estimated": true,
+      "sources": [
+        "https://techcrunch.com/2014/01/15/handybook-sweeps-up-exec-for-under-10m-to-expand-west-coast-footprint/"
+      ],
+      "notes": "Handybook acquired Exec on 2014-01-15 'in an equity deal valued at less than $10 million, according to the companies' (TechCrunch). Only an upper limit is reported, so value = lower of $10,000,000 and 0.5 x total funding (0.5 x 3,304,865 = 1,652,433) per rules v1.8. Handybook (Handy) was private, so no SEC filing. Exec had folded its errand service in Sept 2013 and was reported to be struggling before the sale (TechCrunch)."
+    },
+    "real_investors": [
+      "Sam Altman",
+      "Patrick Collison",
+      "Tikhon Bernstam",
+      "Paul Buchheit",
+      "Ram Shriram",
+      "Matt Ocko",
+      "Josh Schachter",
+      "Y Combinator"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2012-05",
+        "metric": "Execs (contract workers) active in San Francisco",
+        "value": "about 100",
+        "quote": "there are about 100 'Execs' running errands in San Francisco",
+        "sources": [
+          "https://techcrunch.com/2012/05/31/exec-the-mobile-app-for-errands-adds-messaging-oh-and-sam-altman-led-their-round/"
+        ]
+      },
+      {
+        "date": "2012-05",
+        "metric": "Jobs completed",
+        "value": "a couple thousand",
+        "quote": "after doing a couple thousand jobs",
+        "sources": [
+          "https://techcrunch.com/2012/05/31/exec-the-mobile-app-for-errands-adds-messaging-oh-and-sam-altman-led-their-round/"
+        ]
+      },
+      {
+        "date": "2012-05",
+        "metric": "Price",
+        "value": "flat $25 per hour",
+        "quote": "It also has a flat rate of $25 an hour",
+        "sources": [
+          "https://techcrunch.com/2012/05/25/exec-the-yc-backed-mobile-app-for-instantly-doing-your-errands-raises-3-3m/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "Entry = the May 2012 seed ($3.3M, outside angels). Failure under the mix rule (0.5x funding = $1.65M < $3.3M). Acquisition price rule: 'less than $10M' -> upper_bound -> min($10M, 0.5 x funding). Wikipedia dates founding to 2012 (launched Feb 29, 2012); the Form D lists an earlier year of incorporation."
+  },
+  {
+    "id": "c0091",
+    "real_name": "Leaky",
+    "founded": 2011,
+    "hq": "San Francisco, CA",
+    "sector": "Fintech / Insurance",
+    "entry_round_index": 0,
+    "total_funding": 675000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2012/12/05/leaky-national-launch-seed-funding/"
+    ],
+    "rounds": [
+      {
+        "date": "2012-12",
+        "type": "Seed",
+        "amount": 675000,
+        "post_money": 3375000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2012/12/05/leaky-national-launch-seed-funding/"
+        ],
+        "notes": "TechCrunch (Dec 5, 2012): 'the company is also announcing that it has raised $675,000 in seed funding from YC, 500 Startups, Start Fund, Box Group, and several angel investors' (the headline says $670K; the body says $675,000, used here). No valuation or per-investor split found; post-money = estimate rule 675,000 / 0.20 = 3,375,000. No Form D found in EDGAR full-text search (2011-2013). OUTSIDE-INVESTOR ARITHMETIC (Tianyun's v1.8 test, YC money excluded): 675,000 total - 150,000 (Start Fund $100K + SV Angel $50K convertible note given to every YC Summer 2011 company; TechCrunch 2011-08-01 'Start Fund And SV Angel Invest $9 Million In New Y Combinator Startups') - about 20,000 (YC's original standard deal 'about $20,000 for 6%'; YC blog 'A New Standard Deal') = about 505,000, which is at least 500,000. The margin is only about $5K and the per-investor split is not public, so this is a judgment call. If TechCrunch's headline figure of $670K were used the result would be about $500K (exactly at the line)."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2013,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://www.dig-in.com/opinion/lessons-in-disruption-expedia-for-car-insurance-shuts-down",
+        "https://www.ycombinator.com/companies/leaky"
+      ],
+      "notes": "Digital Insurance (Oct 2, 2013) says Leaky 'just folded up its tent' and cites PandoDaily that it 'has been absorbed into Navion, a California insurance broker' (no price, not clear the service continues). YC's directory lists it as Inactive, 'Acquired 2013'. Coded as a shutdown at $0 per Tianyun's rules v1.8 decision #2 (the team joined a broker; no price named). Tianyun's brief puts the fold in Sept 2013; year 2013 is what the sources support."
+    },
+    "real_investors": [
+      "Y Combinator",
+      "500 Startups",
+      "Start Fund (Yuri Milner)",
+      "SV Angel",
+      "Box Group"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2012-12",
+        "metric": "Insurers supported",
+        "value": "grew from 7 to more than 100",
+        "quote": "The site has also grown from supporting seven insurers to more than 100",
+        "sources": [
+          "https://techcrunch.com/2012/12/05/leaky-national-launch-seed-funding/"
+        ]
+      },
+      {
+        "date": "2012-12",
+        "metric": "Coverage",
+        "value": "California only until the nationwide launch",
+        "quote": "Leaky was only available in California, so this is a big expansion",
+        "sources": [
+          "https://techcrunch.com/2012/12/05/leaky-national-launch-seed-funding/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "Included only because the outside-investor part of the seed (about $505K) is at or just above the $500K line; the verifier should treat the inclusion test as a judgment call. YC S11 batch; first launch (Aug 2011) drew cease-and-desist letters from insurers; relaunched March 2012 using state regulatory filings."
+  },
+  {
+    "id": "c0092",
+    "real_name": "Circa",
+    "founded": 2012,
+    "hq": "San Francisco, CA",
+    "sector": "Media / News",
+    "entry_round_index": 0,
+    "total_funding": 5700000,
+    "total_funding_sources": [
+      "https://web.archive.org/web/2015/https://www.niemanlab.org/2014/12/the-newsonomics-of-circas-uncertain-future-and-new-competition-from-aj/"
+    ],
+    "rounds": [
+      {
+        "date": "2012-04",
+        "type": "Seed",
+        "amount": 750000,
+        "post_money": 3750000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2012/04/27/all-star-cast-invests-750k-in-ben-huh-and-matt-galligans-mobile-news-startup-circa/"
+        ],
+        "notes": "TechCrunch (Apr 27, 2012): Circa 'has just raised 750K in seed funding from eonCapital, Quotidian Ventures, Techstars' David Cohen and David Tisch, Tumblr's David Karp, Eric Norlin's SK Ventures' and angels; no lead named. No valuation reported; post-money = estimate rule 750,000 / 0.20 = 3,750,000. The 50% limit allows a $375K check, so a $250K check fits."
+      },
+      {
+        "date": "2013-01",
+        "type": "Seed",
+        "amount": 750000,
+        "post_money": 4500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2013/01/19/circa-raises-750k-from-group-including-lerer-ventures-to-revolutionize-mobile-news-delivery/"
+        ],
+        "notes": "TechCrunch (Jan 19, 2013): Circa 'has raised another $750K on top of the $900K raised previously' (new investors Lerer Ventures, Advancit Capital, Menlo Talent Fund, Alex Bard, Eamon Leonard). Described as an up-round, but no valuation reported: post-money = estimate rule max(750,000 / 0.20, 3,750,000 + 750,000) = 4,500,000. The $900K 'raised previously' is $150K more than the $750K April 2012 seed; that extra $150K has no reported date or source, so it is not a separate round."
+      },
+      {
+        "date": "2014-03",
+        "type": "Seed",
+        "amount": 4050000,
+        "amount_estimated": true,
+        "post_money": 20250000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://web.archive.org/web/2015/https://www.niemanlab.org/2014/12/the-newsonomics-of-circas-uncertain-future-and-new-competition-from-aj/",
+          "https://tech.co/news/matt-galligan-circa-news-shuts-down-2015-06",
+          "https://techcrunch.com/2013/01/19/circa-raises-750k-from-group-including-lerer-ventures-to-revolutionize-mobile-news-delivery/"
+        ],
+        "notes": "Amount worked out from reported totals (rules v1.8): Nieman Lab (Dec 2014) says Circa was seeking an $8M Series A 'following $5.7 million in largely angel startup funding'; TechCrunch (Jan 2013) gives $900K + $750K = $1.65M raised by then; so the next round = 5,700,000 - 1,650,000 = 4,050,000. Tech.co (June 2015): Circa's 'latest round' was 'back in March of 2014' (no press report of the round itself was found; the March 2014 date comes from this article). Not a Series A (the $8M Series A never closed per Fortune, 2015-04-30), so it is labeled Seed. Other outlets give 'around $6M' (Mashable, Business Insider) and Failory $4.7M; the Nieman figure is the only one that is a clear cumulative total. Post-money = estimate rule max(4,050,000 / 0.20, 4,500,000 + 4,050,000) = 20,250,000. Lerer Hippeau and Quotidian are named as investors by Fortune; no lead found."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2015,
+      "date": "2015-08",
+      "value": 800000,
+      "value_basis": "reported",
+      "estimated": false,
+      "sources": [
+        "https://www.fortune.com/2015/12/08/circa-relaunch",
+        "https://thedesk.net/2015/12/circa-sinclair-relaunch-buzzfeed-mobile-news-website-circanews/"
+      ],
+      "notes": "Fortune (Dec 8, 2015): Sinclair Digital Ventures 'acquired the technology and other assets of Circa, apart from all the people, earlier this year for $800,000 after the company ran out of money'; The Desk: Sinclair said it 'acquired Circa's technology in August for a mere $800,000'. Sinclair's FY2015 10-K mentions the Circa relaunch but does not state a price, so there is no SEC price; reported price used. Asset sale below total funding, so a failure."
+    },
+    "real_investors": [
+      "Quotidian Ventures",
+      "Lerer Hippeau",
+      "eonCapital",
+      "SK Ventures",
+      "Advancit Capital",
+      "Menlo Talent Fund",
+      "David Cohen",
+      "David Tisch",
+      "David Karp",
+      "Ben Huh"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2012-04",
+        "metric": "Team size",
+        "value": "five people",
+        "quote": "The five person company plans on using the funding to hire more engineers",
+        "sources": [
+          "https://techcrunch.com/2012/04/27/all-star-cast-invests-750k-in-ben-huh-and-matt-galligans-mobile-news-startup-circa/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "Pre-launch at the entry date (iOS app launched Oct 16, 2012), so few traction facts exist. The Circa Inc. Form Ds in EDGAR (New York) belong to a different company. Circa went offline June 2015 after failing to raise a Series A; Sinclair bought the IP and relaunched it in 2016."
+  },
+  {
+    "id": "c0093",
+    "real_name": "Coursera",
+    "founded": 2011,
+    "hq": "Mountain View, CA",
+    "sector": "Education / Online Learning",
+    "entry_round_index": 0,
+    "total_funding": 464036000,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1651562/000119312521102478/d65490d424b4.htm"
+    ],
+    "rounds": [
+      {
+        "date": "2012-04",
+        "type": "Series A",
+        "amount": 22167000,
+        "post_money": 100759091,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Kleiner Perkins",
+          "NEA"
+        ],
+        "sources": [
+          "https://techcrunch.com/2012/04/18/coursera-raises-16m/",
+          "https://www.sec.gov/Archives/edgar/data/1651562/000119312521102478/d65490d424b4.htm"
+        ],
+        "notes": "First press report: TechCrunch, Apr 18, 2012: Coursera raised $16M from Kleiner Perkins and NEA. The 424B4 (note on redeemable convertible preferred stock) shows Series A issued in 'December 2011 and June 2012': 23,023,168 shares at $0.9628 = about $22.17M (liquidation amount $22,167K). Both closings were at the same price, so the whole Series A is treated as one round of $22,167,000 dated at the first press report (April 2012); the press amount of $16M is part of it. EDGAR full-text search finds no Form D for Coursera before Sept 2015 (the CIK was only created in 2015), so no SEC first-sale date applies and the April 2012 press date stands (rules v1.8). No valuation was ever reported (Forge Global page blocks automated fetches with a bot check): post-money = estimate rule 22,167,000 / 0.22 = 100,759,091."
+      },
+      {
+        "date": "2013-07",
+        "type": "Series B",
+        "amount": 43000000,
+        "post_money": 238888889,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "GSV Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2013/07/10/coursera-gets-43m-from-the-world-bank-yuri-milner-more-to-go-big-on-global-and-mobile-growth/",
+          "https://www.sec.gov/Archives/edgar/data/1651562/000119312521102478/d65490d424b4.htm"
+        ],
+        "notes": "TechCrunch (Jul 10, 2013): $43M from the World Bank (IFC), Yuri Milner and others (GSV Capital, Learn Capital, Laureate also per press). The 424B4 shows Series B issued June, July and October 2013 at $4.9029 per share, $63.0M in total ($43M + $20M, see next round). No valuation reported: post-money = estimate rule max(43,000,000 / 0.18, 100,759,091 + 43,000,000) = 238,888,889."
+      },
+      {
+        "date": "2013-11",
+        "type": "Series B",
+        "amount": 20000000,
+        "post_money": 258888889,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2013/11/23/coursera-adds-another-20m-to-its-already-massive-series-b/",
+          "https://www.sec.gov/Archives/edgar/data/1651562/000119312521102478/d65490d424b4.htm"
+        ],
+        "notes": "TechCrunch (Nov 23, 2013): Coursera adds another $20M to its Series B (university partners and existing investors). Series B total 43M + 20M = 63M matches the 424B4 ($63,000K). Same price per share as the first close. Post-money = estimate rule max(20,000,000 / 0.18, 238,888,889 + 20,000,000) = 258,888,889."
+      },
+      {
+        "date": "2015-08",
+        "type": "Series C",
+        "amount": 61586000,
+        "post_money": 500000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "NEA"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/08/25/coursera-raises-49-5m-series-c-funding-led-by-nea-expects-second-closing-will-bring-total-to-60m/",
+          "https://techcrunch.com/2017/06/07/online-learning-startup-coursera-raises-64m-at-an-800m-valuation/",
+          "https://www.sec.gov/Archives/edgar/data/1651562/000119312521102478/d65490d424b4.htm"
+        ],
+        "notes": "TechCrunch (Aug 25, 2015): first close of $49.5M led by NEA, second close expected in the fall to bring the total to $60M. The 424B4 shows Series C issued Aug and Sept 2015, $61,586K in total, used as the round amount. Valuation: TechCrunch (Jun 7, 2017) says the previous round 'valued it around $500 million' (source-reported 'around' figure used as post-money)."
+      },
+      {
+        "date": "2017-06",
+        "type": "Series D",
+        "amount": 81753000,
+        "post_money": 800000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2017/06/07/online-learning-startup-coursera-raises-64m-at-an-800m-valuation/",
+          "https://www.sec.gov/Archives/edgar/data/1651562/000119312521102478/d65490d424b4.htm"
+        ],
+        "notes": "TechCrunch (Jun 7, 2017): $64M Series D from existing investors plus The Lampert Foundation; the company did not disclose valuation but TechCrunch confirmed with sources it is 'around $800 million'. The 424B4 shows Series D issued Apr, Jun, Sep and Oct 2017 at $7.50 per share, $81,753K in total, used as the round amount (the press figure of $64M is the June announcement only)."
+      },
+      {
+        "date": "2019-04",
+        "type": "Series E",
+        "amount": 105530000,
+        "post_money": 1000000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "SEEK Group"
+        ],
+        "sources": [
+          "https://techcrunch.com/2019/04/25/online-learning-startup-coursera-picks-up-103m-now-valued-at-1b",
+          "https://www.sec.gov/Archives/edgar/data/1651562/000119312521102478/d65490d424b4.htm"
+        ],
+        "notes": "TechCrunch (Apr 25, 2019): $103M Series E led by SEEK Group with Future Fund and NEA; valuation 'well over' $1 billion (headline: 'now valued at $1B+'). Only a floor is reported, so $1,000,000,000 is used; the true figure is probably higher (the 424B4 price of $12.00 per share against $17.00 in Series F at a reported $2.5B suggests roughly $1.7B, and aggregator sites give $1.6-1.7B, but none is a reported figure). The estimate rule would give 905.5M, which is below the reported floor. The 424B4 shows Series E issued April and July 2019, $105,530K in total, used as the round amount."
+      },
+      {
+        "date": "2020-07",
+        "type": "Series F",
+        "amount": 130000000,
+        "post_money": 2500000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "NEA"
+        ],
+        "sources": [
+          "https://globalventuring.com/coursera-enrols-in-130m-series-f-round",
+          "https://www.sec.gov/Archives/edgar/data/1651562/000119312521102478/d65490d424b4.htm"
+        ],
+        "notes": "Global Venturing (Jul 20, 2020): $130M Series F, NEA led, 'boosted the ... provider's valuation to $2.5bn'. 424B4: Series F issued July 2020 at $17.00 per share, $130,000K."
+      },
+      {
+        "date": "2021-03",
+        "type": "IPO",
+        "amount": 561801108,
+        "post_money": 4376821878,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1651562/000119312521102478/d65490d424b4.htm",
+          "https://www.sec.gov/Archives/edgar/data/1651562/000095017021001438/cour-20210630.htm"
+        ],
+        "notes": "IPO priced at $33.00 per share (424B4 dated March 30, 2021; first trading day March 31, 2021). Primary shares: 14,664,776 in the offering plus 2,359,500 from the underwriters' option, exercised in full on April 19, 2021 (10-Q): 17,024,276 x $33 = $561,801,108 gross primary proceeds (1,065,224 shares were sold by selling stockholders and are excluded). Post-money = 132,630,966 shares (424B4, with the option exercised) x $33 = $4,376,821,878."
+      }
+    ],
+    "outcome": {
+      "type": "ipo",
+      "ipo_date": "2021-03-31",
+      "lockup_end": "2021-08-06",
+      "lockup_basis": "filing",
+      "value_basis": "lockup_close",
+      "price_used": 40.05,
+      "shares_outstanding": 137743251,
+      "price_date": "2021-08-06",
+      "value": 5516617203,
+      "estimated": false,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1651562/000119312521102478/d65490d424b4.htm",
+        "https://www.sec.gov/Archives/edgar/data/1651562/000119312521234966/d365391d8k.htm",
+        "https://www.sec.gov/Archives/edgar/data/1651562/000095017021001438/cour-20210630.htm",
+        "https://query1.finance.yahoo.com/v8/finance/chart/COUR?period1=1628035200&period2=1628726400&interval=1d"
+      ],
+      "notes": "424B4 'Shares Eligible for Future Sale' lock-up table: shares are released in steps; the LAST release ('all remaining shares held by our equityholders') is at the earlier of the 181st day after the March 30, 2021 prospectus (Sept 27, 2021) and the opening of trading on the third trading day after the public release of earnings for the second quarter after the latest financial statements in the prospectus (FY2020), i.e. Q2 2021. Coursera reported Q2 2021 results in an 8-K dated Aug 3, 2021, so the third trading day after is Fri Aug 6, 2021 (Aug 4, 5, 6) = lockup_end (128 days after the IPO, earlier than the 181st day). Close on 2021-08-06 per Yahoo chart API: $40.05 (40.0499992). Shares outstanding: 137,743,251 as of July 31, 2021 (10-Q for the quarter ended June 30, 2021, risk-factor text). Value = 40.05 x 137,743,251 = 5,516,617,203. Primary IPO proceeds are not counted in total funding."
+    },
+    "real_investors": [
+      "Kleiner Perkins",
+      "NEA",
+      "GSV Capital",
+      "Learn Capital",
+      "International Finance Corporation (IFC)",
+      "Laureate Education",
+      "Yuri Milner",
+      "SEEK Group",
+      "Future Fund",
+      "The Lampert Foundation",
+      "Times Internet"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2012-04",
+        "metric": "Enrollments in the founders' own Stanford online classes",
+        "value": "350K enrollments across 172 countries",
+        "quote": "have gone on to tally 350K enrollments across 172 countries",
+        "sources": [
+          "https://techcrunch.com/2012/04/18/coursera-raises-16m/"
+        ]
+      },
+      {
+        "date": "2012-04",
+        "metric": "Courses in beta / planned",
+        "value": "seven beta courses; 30 more planned",
+        "quote": "seven courses from Stanford, UC Berkeley and University of Michigan have acted as beta testers",
+        "sources": [
+          "https://techcrunch.com/2012/04/18/coursera-raises-16m/"
+        ]
+      },
+      {
+        "date": "2012-04",
+        "metric": "University partners announced",
+        "value": "four (Princeton, Stanford, Michigan, UPenn)",
+        "quote": "Princeton University, Stanford University, the University of Michigan, and UPenn will be using its platform",
+        "sources": [
+          "https://techcrunch.com/2012/04/18/coursera-raises-16m/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": "Waiting on Tianyun (decision 9, batch-03 sheet; same question as Root): the Series A uses the 424B4 total ($22.167M, two closings) rather than the $16M first press report. Which amount is the entry round?"
+    },
+    "research_notes": "Strong performer. Entry judgment calls for the verifier: (1) the entry round amount is the 424B4 Series A total ($22.167M, closings Dec 2011 + June 2012, one price) rather than the $16M in the first press report; the same applies to later rounds (424B4 totals vs. smaller press amounts for Series C, D, E). (2) No Form D exists for Coursera before 2015, so the April 2012 press date stands. (3) Series E post-money uses the reported floor of $1B. Coursera was incorporated Oct 7, 2011 (424B4). Total funding = sum of preferred stock liquidation amounts in the 424B4 (22,167 + 63,000 + 61,586 + 81,753 + 105,530 + 130,000 = 464,036 thousand)."
+  },
+  {
+    "id": "c0094",
+    "real_name": "PlanGrid",
+    "founded": 2011,
+    "hq": "San Francisco, CA",
+    "sector": "Enterprise Software / Construction Tech",
+    "entry_round_index": 0,
+    "total_funding": 69000000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2018/11/20/autodesk-agrees-to-buy-plangrid-for-875-million/"
+    ],
+    "rounds": [
+      {
+        "date": "2012-05",
+        "type": "Seed",
+        "amount": 1100000,
+        "post_money": 5500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2012/05/29/plangrid-ipad-construction-seed-funding-bo/"
+        ],
+        "notes": "TechCrunch (May 29, 2012): PlanGrid 'has raised $1.1 million' from Suleman Ali, Sam Altman, Paul Buchheit, Matt Cutts, Ray Levitt, Navitas Capital, Box (its first investment), 500 Startups and Y Combinator; no lead named. The round includes YC and 500 Startups money but is mostly outside investors. No valuation reported: post-money = estimate rule 1,100,000 / 0.20 = 5,500,000. The 50% limit allows $550K, so a $250K or $500K check fits."
+      },
+      {
+        "date": "2015-05",
+        "type": "Series A",
+        "amount": 18000000,
+        "post_money": 81818182,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Sequoia Capital"
+        ],
+        "sources": [
+          "https://fortune.com/2015/05/13/sequoia-plangrid-funding-blueprints",
+          "https://www.constructiondive.com/news/construction-tech-startup-plangrid-snags-18m-in-funding/397982/"
+        ],
+        "notes": "Fortune (May 13, 2015, exclusive): $18M led by Sequoia Capital (Doug Leone joins the board; also Ron Conway, David Sacks). Construction Dive (May 14, 2015) confirms. Some aggregators date this round July 2014; the press reports are May 2015. No valuation reported: post-money = estimate rule max(18,000,000 / 0.22, 5,500,000 + 18,000,000) = 81,818,182."
+      },
+      {
+        "date": "2015-11",
+        "type": "Series B",
+        "amount": 40000000,
+        "post_money": 222222222,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Tenaya Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/11/18/plangrid-lands-40-million-investment-to-expand-product/"
+        ],
+        "notes": "TechCrunch (Nov 18, 2015): $40M led by Tenaya Capital with Sequoia, Founders Fund, YC Continuity and Northgate; 'brings the total to over $58 million'. (Clay's dossier lists this round as $50M; the TechCrunch figure is used.) No valuation reported: post-money = estimate rule max(40,000,000 / 0.18, 81,818,182 + 40,000,000) = 222,222,222."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2018,
+      "date": "2018-12",
+      "value": 772400000,
+      "value_basis": "sec_filing",
+      "estimated": false,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/769397/000076939719000016/adsk-0131201910xk.htm",
+        "https://techcrunch.com/2018/11/20/autodesk-agrees-to-buy-plangrid-for-875-million/"
+      ],
+      "notes": "Autodesk FY2019 10-K (acquisition note): on Dec 19, 2018 Autodesk acquired PlanGrid; 'acquisition-date fair value of the consideration transferred totaled $777.6 million, which consisted of $772.4 million of cash and $5.2 million attributed to the fair value of assumed PlanGrid equity awards for pre-combination services'. Used the $772.4M cash (the $5.2M is employee equity awards). The press headline of $875M was announced as 'net of cash' and includes items not in the 10-K consideration (TechCrunch headline: $875M). Verifier: please confirm which 10-K figure fits the rule (772.4 vs 777.6)."
+    },
+    "real_investors": [
+      "Sequoia Capital",
+      "Tenaya Capital",
+      "Founders Fund",
+      "Y Combinator",
+      "Box",
+      "500 Startups",
+      "Navitas Capital",
+      "Sam Altman",
+      "Paul Buchheit",
+      "Ron Conway",
+      "David Sacks"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2012-05",
+        "metric": "Construction projects using the app",
+        "value": "over 2,900 worldwide",
+        "quote": "it is now being used by over 2,900 construction projects worldwide",
+        "sources": [
+          "https://techcrunch.com/2012/05/29/plangrid-ipad-construction-seed-funding-bo/"
+        ]
+      },
+      {
+        "date": "2012-05",
+        "metric": "App age",
+        "value": "first app launched in March 2012",
+        "quote": "since launching its first app in March",
+        "sources": [
+          "https://techcrunch.com/2012/05/29/plangrid-ipad-construction-seed-funding-bo/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "Strong performer (YC W12). The known rounds sum to $59.1M but TechCrunch (Nov 2018) says PlanGrid raised $69M in total; the roughly $10M gap has no sourced round (Clay lists the Series B as $50M and a Sept 2017 secondary sale), so no extra round is included and total_funding uses the $69M. Autodesk's 10-K price is below the $875M press figure."
   }
 ]
