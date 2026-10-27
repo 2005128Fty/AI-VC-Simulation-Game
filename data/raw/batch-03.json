@@ -1281,8 +1281,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "mismatch",
-      "notes": "Waiting on Tianyun (decision 8, batch-03 sheet): a Form D shows a $655K debt offering to 10 investors, first sale 2015-09-14, never reported in the press. Read literally (notes count; Form D date if no press report), it is the entry round, which moves 6RS to the 2015 pool. The Shopify price ($393.7M gross, excluding $64.1M retention) is confirmed."
+      "status": "verified",
+      "notes": "Verified 2026-10-27. Decision 8 (rules v1.9: debt is ignored): the 2015-09 Form D ($655K, 10 investors) is marked debt only, with no option/convertible flag, so it isn't an entry round; the 2016 seed stands."
     },
     "research_notes": "Total funding: TechCrunch 2018 says $21M was raised 'over the past two years' before the $25M Series B, so 46M (CB Insights shows $46.66M; not used as a source). The Xconomy article for the 2017 round (cited as $21.6M total) could not be opened (certificate error). HQ: Waltham, MA per Shopify's filing; TechCrunch says Boston-based. Later (2023) Shopify sold 6RS to Ocado; the first exit (Shopify 2019) is used. Non-failure: price 393.7M >> 46M funding."
   },
@@ -1301,18 +1301,19 @@
       {
         "date": "2016-10",
         "type": "Series A",
-        "amount": 3000000,
-        "post_money": 13636364,
+        "amount": 5000000,
+        "post_money": 22727273,
         "post_money_estimated": true,
         "post_money_basis": "estimate_rule",
         "leads": [
           "Drive Capital"
         ],
         "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1788882/000162828020015115/rootfinal424b4.htm",
           "https://techcrunch.com/2016/10/25/root-insurance-launches-a-new-car-insurance-company",
           "https://news.crunchbase.com/news/good-driver-root-insurance-raises-51-million-series-c-find"
         ],
-        "notes": "TechCrunch Oct 25, 2016 (launch story) first reports the $3M initial funding from Drive Capital, secured 'last March' (Mar 2016), plus SVB debt; Drive 'later' put in another $4M (no date). Dated 2016-10 under the first-reported-in-press rule. CONFLICT: Crunchbase News (Mar 28, 2018) lists Series A = $5M, Mar 2016, led by Drive, and Series B = $21.5M (Jun 2017); its editor's note says Drive invested $7M in the round (= 3M + 4M). Used TechCrunch's first-reported $3M. If Tianyun prefers $5M (max check 2.5M vs 1.5M), the entry amount changes. Round label 'Series A' is from Crunchbase News. No valuation reported; estimate rule: 3,000,000 / 0.22 = 13,636,364. Forge 403."
+        "notes": "TechCrunch Oct 25, 2016 (launch story) first reports the $3M initial funding from Drive Capital, secured 'last March' (Mar 2016), plus SVB debt; Drive 'later' put in another $4M (no date). Dated 2016-10 under the first-reported-in-press rule. CONFLICT: Crunchbase News (Mar 28, 2018) lists Series A = $5M, Mar 2016, led by Drive, and Series B = $21.5M (Jun 2017); its editor's note says Drive invested $7M in the round (= 3M + 4M). Used TechCrunch's first-reported $3M. If Tianyun prefers $5M (max check 2.5M vs 1.5M), the entry amount changes. Round label 'Series A' is from Crunchbase News. No valuation reported; estimate rule: 3,000,000 / 0.22 = 13,636,364. Forge 403. Rules v1.9 (decision 9): a round raised in several closings uses the final SEC/prospectus total; the 424B4 shows the whole Series A was $5.0M in three tranches (was 3,000,000, the first press figure). Date = first announcement. Post-money recomputed with the estimate rule: $5.0M / 0.22 = 22,727,273 (was 13,636,364)."
       },
       {
         "date": "2017-06",
@@ -1427,7 +1428,7 @@
     "pitch_card": null,
     "verification": {
       "status": "unverified",
-      "notes": "Waiting on Tianyun (decision 9, batch-03 sheet): Series A first reported as $3M (TechCrunch, Oct 2016), but the 424B4 shows the whole Series A was $5.0M in three tranches. Which amount is the entry round? The lock-up (2021-03-08, single release), $12.35 close, and 251,695,138 shares are confirmed."
+      "notes": "Re-verify under rules v1.9: $5.0M amount, first-announcement date, recomputed post-money."
     },
     "research_notes": "WEAK SPOTS for the verifier: (1) entry round amount/date: $3M first reported Oct 2016 vs Crunchbase News's $5M Series A in Mar 2016; (2) 2017-2019 round valuations: C is an estimate; D and E are press 'valuation' figures not labeled pre/post; (3) lock-up end Mar 8, 2021 (8-K) and the Mar 8 close; (4) total_funding 523M is TechCrunch's 'total equity raised' after Series E (the Series E-1 $10M SAFE conversion is presumably included); no equity was sold between Sept 2019 and the IPO. Non-failure: market cap ~$3.1B at lock-up end, above funding."
   },

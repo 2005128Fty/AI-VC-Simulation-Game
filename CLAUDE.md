@@ -85,9 +85,11 @@ Rounds after 2020, including the IPO raise, are applied automatically with amoun
 
 ## 3. Data Plan
 
-**Universe:** US startups whose entry round happened from 2012 to 2016. The entry round is the first seed or Series A in which outside investors put money in, or the next round if that one is under $500K (section 2). Angel rounds, convertible notes, and SAFEs count. Accelerator deals, such as YC's standard investment, never count as the entry round.
+**Universe:** US startups whose entry round happened from 2012 to 2016. The entry round is the first seed or Series A in which outside investors put money in, or the next round if that one is under $500K (section 2). Angel rounds, convertible notes, and SAFEs count. Accelerator deals, such as YC's standard investment, never count as the entry round. Debt (venture loans, credit lines) never counts: not for the entry round, the round list, or total funding. A company counts as US if its HQ was in the US on the entry round's date; if sources disagree, it counts as US if it filed a Form D for that round.
 
-**Round dates:** use the date the round was first reported in the press. Use the SEC filing date (Form D first sale) when there was no press report, or when the press date is more than 6 months after the SEC first-sale date. If only the year is known, record month 01 with `date_estimated: true` and a note.
+**Rounds raised in several closings:** the amount is the final total from the SEC filings or IPO prospectus, and the date is the first announcement (subject to the round-date rule). Pre-IPO convertible notes that convert at the IPO count as an equity round at their conversion price, applied automatically like other post-2020 rounds.
+
+**Round dates:** use the date the round was first reported in the press. Use the SEC filing date (Form D first sale) when there was no press report, or when the press date is more than 6 months after the SEC first-sale date. If only the year is known, record month 01 with `date_estimated: true` and a note. If there's no Form D and no contemporary press report, use the earliest date a source supports.
 
 **Total funding** counts only money the company actually received. Announced amounts that were never delivered are left out. (Example: SoftBank announced $240M for Brandless, but only about $100M arrived.) The target is 100 companies, about 20 per entry year. 300 companies (about 60 per year) is a stretch goal only.
 
@@ -101,9 +103,11 @@ Rounds after 2020, including the IPO raise, are applied automatically with amoun
 **Where to find the numbers:** Wikipedia, company press releases, tech news, SEC S-1 filings (these list pre-IPO round history), SEC Form D filings, acquisition announcements, and historical stock prices for lock-up end dates (or the latest closing price, if the lock-up hasn't ended). News articles that cite PitchBook or Crunchbase count as normal public sources: use their numbers directly, with no secondhand flag. Never access paid databases (PitchBook, Crunchbase Pro) directly. Free Crunchbase pages can only be a secondary source. Forge Global's public company pages (for example `forgeglobal.com/shyp_stock/`) are an allowed source for post-money values: check them before using the estimate rule.
 
 **Estimation rules (use only when the real number isn't public; always flag as estimates):**
-- **Unknown post-money:** post-money = max(round amount ÷ standard dilution, previous round's post-money + round amount). Standard dilution: seed 20%, Series A 22%, Series B 18%, Series C and later 15%. The second term stops estimates from creating fake down rounds. Use only amount ÷ dilution if a source says it was a down round, and cite it.
+- **Unknown post-money:** post-money = max(round amount ÷ standard dilution, previous round's post-money + round amount). Standard dilution: seed 20%, Series A 22%, Series B 18%, Series C and later 15%. The second term stops estimates from creating fake down rounds. Use only amount ÷ dilution if a source says it was a down round, and cite it. **Cap:** an estimated post-money can't be higher than the next reported round's pre-money, unless that next round was a reported down round.
+- **Debt and equity mixed with no reported split:** treat the whole round as equity and flag it (`total_funding_estimated: true`).
 - **Post-money reported only as a range:** use the midpoint and flag it as an estimate (`post_money_basis: "range_midpoint"`).
 - **Convertible note or SAFE:** use the valuation cap as the post-money if it's reported (`post_money_basis: "valuation_cap"`); otherwise use the post-money rule above. Flag both as estimates.
+- **Product shut down and the team joined another company, with no reported price:** a shutdown ($0). The 0.5× rule below applies only when sources say the company itself was acquired. If an outcome can't be sourced at all, skip the company.
 - **Acquisition price:** use the acquirer's SEC filing when there is one (the gross consideration, excluding retention, not net of cash acquired). If the price is undisclosed, use 0.5× total funding (`value_basis: "funding_0_5x"`; a failure), because big exits are usually announced. If sources suggest a good outcome, use the reported range. If sources give only an upper limit ("less than $10M"), use the lower of that limit and 0.5× total funding (`"upper_bound"`).
 - **Round amount not reported:** it may be worked out from reported totals when the totals and the other rounds are sourced (`"amount_estimated": true`).
 - **Missing round between entry and exit:** use the same post-money rule for that stage.
@@ -389,7 +393,7 @@ Do not change these without Tianyun's approval:
 - Acquisition price: the acquirer's SEC filing when there is one; if undisclosed, 0.5× total funding (or a lower reported upper limit; a reported range if sources suggest a good outcome)
 - Round dates: the first press report, or the SEC first-sale date if there was no press report or the press date is more than 6 months later
 - Entry round: the first institutional round, or the next round if no check size fits the first (round under $500K)
-- Estimated post-money: max(amount ÷ dilution, previous post-money + amount), unless a source says it was a down round
+- Estimated post-money: max(amount ÷ dilution, previous post-money + amount), unless a source says it was a down round; capped at the next reported round's pre-money unless that round was a reported down round
 - No liquidation preferences in v1
 - Company count: target 100 (about 20 per entry year, 2012–2016), with the mix rule in every year. 300 is a stretch goal only.
 - News articles that cite PitchBook or Crunchbase are normal public sources (no secondhand flag). PitchBook and Crunchbase Pro are never accessed directly.

@@ -81,15 +81,24 @@ function checkSources(sources, label, err) {
 
 // Estimate rule (rules v1.3): max(amount / dilution, previous post-money + amount),
 // unless a source says the round was a down round.
-function estimatedPostMoney(r, prev) {
+// Cap (rules v1.9): no higher than the next reported round's pre-money,
+// unless that next round was a reported down round.
+const REPORTED_BASES = ['reported', 'pre_plus_amount'];
+function estimatedPostMoney(rounds, i) {
+  const r = rounds[i], prev = rounds[i - 1];
   const dil = standardDilution(r.type || '');
   if (dil === null) return null;
-  const byDilution = r.amount / dil;
-  if (r.down_round === true || !prev || !isNum(prev.post_money)) return byDilution;
-  return Math.max(byDilution, prev.post_money + r.amount);
+  let est = r.amount / dil;
+  if (r.down_round !== true && prev && isNum(prev.post_money)) est = Math.max(est, prev.post_money + r.amount);
+  const next = rounds.slice(i + 1).find((x) => REPORTED_BASES.includes(x.post_money_basis) || x.type === 'IPO');
+  if (next && next.down_round !== true && isNum(next.post_money) && isNum(next.amount)) {
+    est = Math.min(est, next.post_money - next.amount);
+  }
+  return est;
 }
 
-function checkRound(r, i, prev, err, warn) {
+function checkRound(r, i, rounds, err, warn) {
+  const prev = rounds[i - 1];
   const label = `rounds[${i}]`;
   if (!isYM(r.date)) err(`${label}: date must be YYYY-MM (got ${JSON.stringify(r.date)})`);
   if (typeof r.type !== 'string' || !r.type) err(`${label}: missing type`);
@@ -103,9 +112,9 @@ function checkRound(r, i, prev, err, warn) {
     err(`${label}: post_money_estimated must be ${ESTIMATED_POST_BASES.includes(r.post_money_basis)} for basis "${r.post_money_basis}"`);
   }
   if (r.post_money_basis === 'estimate_rule' && isNum(r.amount) && isNum(r.post_money)) {
-    const expected = estimatedPostMoney(r, prev);
+    const expected = estimatedPostMoney(rounds, i);
     if (expected === null) err(`${label}: no standard dilution for type "${r.type}", so post_money can't be estimated`);
-    else if (!close(r.post_money, expected)) err(`${label}: estimated post_money should be ${Math.round(expected)} (max of amount ÷ dilution and previous post-money + amount)`);
+    else if (!close(r.post_money, expected)) err(`${label}: estimated post_money should be ${Math.round(expected)} (max of amount ÷ dilution and previous post-money + amount, capped at the next reported pre-money)`);
   }
   if (r.down_round === true && !r.notes) err(`${label}: down_round needs a note citing the source`);
   // Notes and SAFEs have no priced post-money: valuation cap or estimate rule (rules v1.5).
@@ -243,7 +252,9 @@ function checkRecord(rec, seenIds) {
 
   const rounds = Array.isArray(rec.rounds) ? rec.rounds : [];
   if (!Array.isArray(rec.rounds) || rounds.length === 0) err('rounds must be a non-empty list');
-  rounds.forEach((r, i) => checkRound(r, i, rounds[i - 1], err, warn));
+  rounds.forEach((r, i) => checkRound(r, i, rounds, err, warn));
+  if (rec.total_funding_estimated !== undefined && typeof rec.total_funding_estimated !== 'boolean') err('total_funding_estimated must be true or false');
+  if (rec.total_funding_estimated === true && !rec.research_notes) err('total_funding_estimated needs research_notes explaining it');
   for (let i = 1; i < rounds.length; i++) {
     if (isYM(rounds[i].date) && isYM(rounds[i - 1].date) && rounds[i].date < rounds[i - 1].date) err(`rounds[${i}] is dated before rounds[${i - 1}]`);
   }

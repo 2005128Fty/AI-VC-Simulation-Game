@@ -1160,7 +1160,7 @@
         "type": "Seed",
         "instrument": "convertible_note",
         "amount": 1500000,
-        "post_money": 7500000,
+        "post_money": 7000000,
         "post_money_estimated": true,
         "post_money_basis": "estimate_rule",
         "leads": [],
@@ -1168,7 +1168,7 @@
           "https://web.archive.org/web/2016/http://www.crowdfundinsider.com/2014/01/30423-ubiome-crowdfunded-350000-indiegogo-now-raising-capital-angellist/",
           "https://techcrunch.com/2014/08/18/ubiome-raises-4-5m-from-angel-investors-andreessen-horowitz-to-crowdsource-microbiome-research/"
         ],
-        "notes": "Crowdfund Insider (Jan 21, 2014): uBiome was 'looking to raise $1.5 million in convertible debt' on AngelList, with outside investors (Georges Harik, Dave McClure). TechCrunch (Aug 18, 2014): '$1.5 million from angel investors'. Entry round under rules v1.5 (convertible notes count). Date = the first press report (Jan 2014). No cap reported: post-money = $1.5M / 0.20 (estimate rule)."
+        "notes": "Crowdfund Insider (Jan 21, 2014): uBiome was 'looking to raise $1.5 million in convertible debt' on AngelList, with outside investors (Georges Harik, Dave McClure). TechCrunch (Aug 18, 2014): '$1.5 million from angel investors'. Entry round under rules v1.5 (convertible notes count). Date = the first press report (Jan 2014). No cap reported: post-money = $1.5M / 0.20 (estimate rule). Rules v1.9 cap (2026-10-27): an estimated post-money can't exceed the next reported round's pre-money ($10M - $3M Series A), so 7,000,000 (was 7,500,000)."
       },
       {
         "date": "2014-08",
@@ -4495,6 +4495,97 @@
     "research_notes": "Total funding 11M = 3M + 8M (TechCrunch 2017 says $11 million). Founded 2015 per TechCrunch (founders moved to Salt Lake City in summer 2015 to start it); Wikipedia says 2016 (launch). HQ Salt Lake City per Wikipedia/TechCrunch."
   },
   {
+    "id": "c0054",
+    "real_name": "6 River Systems, Inc.",
+    "founded": 2015,
+    "hq": "Waltham, MA",
+    "sector": "Robotics / Warehouse Automation",
+    "entry_round_index": 0,
+    "total_funding": 46000000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2018/04/04/6-river-systems-raises-25-million-for-warehouse-robots/",
+      "https://www.refrigeratedfrozenfood.com/articles/94604-river-systems-announces-25m-round-of-financing-for-collaborative-fulfillment-solution?v=preview"
+    ],
+    "rounds": [
+      {
+        "date": "2016-03",
+        "type": "Seed",
+        "amount": 6000000,
+        "post_money": 30000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Eclipse Ventures",
+          "iRobot"
+        ],
+        "sources": [
+          "https://www.dcvelocity.com/articles/27900-6-river-systems-lands-6-million-funding-to-develop-warehouse-fulfillment-robot",
+          "https://vcnewsdaily.com/6%20River%20Systems/venture-funding.php",
+          "https://techcrunch.com/2017/03/30/6-river-systems-unveils-warehouse-robots-that-show-workers-the-way/"
+        ],
+        "notes": "DC Velocity (March 29, 2016): $6M from iRobot and Eclipse Ventures, announced that Tuesday; VC News Daily lists it as Seed on 03/30/16; TechCrunch (2017) calls it a '$6 million seed round'. Valuation not disclosed; estimate rule (seed 20%): 6,000,000 / 0.20 = 30,000,000. Forge returned HTTP 403 and could not be checked. Max check = $3M."
+      },
+      {
+        "date": "2017-07",
+        "type": "Series A",
+        "amount": 15000000,
+        "post_money": 68181818,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Norwest Venture Partners"
+        ],
+        "sources": [
+          "https://www.dcvelocity.com/articles/29041-6-river-systems-raises-15-million-for-e-commerce-fulfillment-robots",
+          "https://vcnewsdaily.com/6%20River%20Systems/venture-funding.php"
+        ],
+        "notes": "DC Velocity (July 26, 2017): $15M led by Norwest with Eclipse; the round name is not stated in the sources I opened (CB Insights calls it Series A; TechCrunch 2018 implies A by naming the next round Series B). Valuation not disclosed. Estimate rule: max(15M/0.22 = 68.18M, 30M + 15M = 45M)."
+      },
+      {
+        "date": "2018-04",
+        "type": "Series B",
+        "amount": 25000000,
+        "post_money": 138888889,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Menlo Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2018/04/04/6-river-systems-raises-25-million-for-warehouse-robots/",
+          "https://www.refrigeratedfrozenfood.com/articles/94604-river-systems-announces-25m-round-of-financing-for-collaborative-fulfillment-solution?v=preview"
+        ],
+        "notes": "TechCrunch Apr 4, 2018 (and a trade report dated Apr 6, 2018): $25M Series B led by Menlo, with Norwest, Eclipse, iRobot. Valuation not disclosed. Estimate rule: max(25M/0.18 = 138.89M, 68.18M + 25M = 93.18M)."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2019,
+      "date": "2019-10-17",
+      "value": 393704000,
+      "value_basis": "sec_filing",
+      "estimated": false,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1594805/000159480521000014/exhibit12financialstatemen.htm",
+        "https://www.sec.gov/Archives/edgar/data/1594805/000159480519000045/exhibit991financialstateme.htm",
+        "https://www.sec.gov/Archives/edgar/data/1594805/000159480519000036/pressrelease-6riversystems.htm"
+      ],
+      "notes": "Acquirer Shopify (SEC filer). Shopify's final audited note (FY2020 financial statements, 6-K exhibit): acquired 100% of 6RS on Oct 17, 2019 for cash $261,194K plus Shopify Class A shares $132,510K = $393,704K; a further $64,074K of restricted shares/options is post-combination stock compensation and is excluded (retention-type, same treatment as Cruise/Quip). The Q3 2019 6-K gave the preliminary figures $261,604K cash + $127,403K shares = $389,007K (+$65,540K compensation). The $450M headline (press release, Sept 9, 2019) includes ~$69M of compensation awards and is not used. Paid ~60% cash / 40% stock; treated as cash."
+    },
+    "real_investors": [
+      "Eclipse Ventures",
+      "iRobot",
+      "Norwest Venture Partners",
+      "Menlo Ventures"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27. Decision 8 (rules v1.9: debt is ignored): the 2015-09 Form D ($655K, 10 investors) is marked debt only, with no option/convertible flag, so it isn't an entry round; the 2016 seed stands."
+    },
+    "research_notes": "Total funding: TechCrunch 2018 says $21M was raised 'over the past two years' before the $25M Series B, so 46M (CB Insights shows $46.66M; not used as a source). The Xconomy article for the 2017 round (cited as $21.6M total) could not be opened (certificate error). HQ: Waltham, MA per Shopify's filing; TechCrunch says Boston-based. Later (2023) Shopify sold 6RS to Ocado; the first exit (Shopify 2019) is used. Non-failure: price 393.7M >> 46M funding."
+  },
+  {
     "id": "c0056",
     "real_name": "Upstart Holdings, Inc.",
     "founded": 2012,
@@ -4827,6 +4918,74 @@
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Entry date corrected to the first press report (May 2012)."
     },
     "research_notes": "Failure: yes (asset sale $27.5M vs more than $140M raised). Weak spots for the verifier: (1) seed date/amount come from the SEC Form D (April 2012), no contemporaneous press found; TechCrunch Feb 2013 confirms an April seed of about $2.3M from Atlas and Flybridge. (2) Founding year 2012 is from a trade-press snippet (FinTech Futures, page blocked) and the 2012 Form D; not independently confirmed (some sources may say earlier). (3) The 2014, 2016 and May 2018 rounds rest on Form D / one trade article; names of those rounds are labels, not sourced. (4) total_funding is the TechCrunch 'more than $140 million' lower bound; rounds listed sum to about $150M, so validate.js will warn. (5) Plastiq was a SPAC target (Colonnade Acquisition Corp. II, reported $480M valuation) that failed; not a priced round, not used."
+  },
+  {
+    "id": "c0066",
+    "real_name": "Vreal",
+    "founded": 2015,
+    "hq": "Seattle, WA",
+    "sector": "Consumer / VR Streaming",
+    "entry_round_index": 0,
+    "total_funding": 15000000,
+    "total_funding_sources": [
+      "https://uploadvr.com/vreal-series-a-broadcast/",
+      "https://techcrunch.com/2019/08/07/virtual-reality-game-streaming-platform-vreal-shuts-down/"
+    ],
+    "rounds": [
+      {
+        "date": "2016-04",
+        "type": "Seed",
+        "amount": 3300000,
+        "post_money": 16500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.fortune.com/2016/04/27/vreal-launching-virtual-reality-game-livestreaming-platform"
+        ],
+        "notes": "Fortune (April 27, 2016): 'VREAL has raised $3.3 million' from Upfront Ventures, Vulcan Capital, Presence Capital, IT Farm, Dawn Patrol Ventures and Seattle and Bay Area angels. No lead and no valuation stated; post_money = 3.3M / 0.20 (estimate rule). Forge Global page returned HTTP 403, so it could not be checked. The article does not give a closing date; the press date (April 2016) is used."
+      },
+      {
+        "date": "2018-02",
+        "type": "Series A",
+        "amount": 11700000,
+        "post_money": 53181818,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Axioma Ventures"
+        ],
+        "sources": [
+          "https://uploadvr.com/vreal-series-a-broadcast/"
+        ],
+        "notes": "UploadVR (Feb 7, 2018): $11.7M Series A led by Axioma Ventures; brings total raised to $15M. No valuation stated; post_money = 11.7M / 0.22 (which exceeds previous post + amount = 15.0M, so the dilution term governs). Intel Capital also participated per TechCrunch."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2019,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/2019/08/07/virtual-reality-game-streaming-platform-vreal-shuts-down/"
+      ],
+      "notes": "TechCrunch, Aug 7, 2019: Vreal is shutting down operations and laying off staff after raising $15M. Quote from company: 'the VR market never developed as quickly as we all had hoped'."
+    },
+    "real_investors": [
+      "Upfront Ventures",
+      "Vulcan Capital",
+      "Presence Capital",
+      "IT Farm",
+      "Dawn Patrol Ventures",
+      "Axioma Ventures",
+      "Intel Capital"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27. Decision 12 (usual entry rule): the 2015-07 Form D convertible offering had only $150K sold (D/A, 2015-10-07), under $500K, so it isn't the entry round; the April 2016 round stands."
+    },
+    "research_notes": "Entry round is the April 2016 $3.3M seed (first reported institutional money; no earlier round found). Founded 2015 per TechCrunch. Total funding $15M = $3.3M seed + $11.7M Series A (UploadVR: 'total funding raised to $15 million'). GeekWire (HTTP 403 on fetch) was seen only in search snippets and is not cited."
   },
   {
     "id": "c0067",
@@ -6262,6 +6421,96 @@
     "research_notes": "Failure. Entry = $4M seed (Form D first sale 2014-08-28). total_funding = $4M seed + $22M Series A = $26M (TechCrunch 2017: 'raised over $25 million'; AgFunder: $29M across seed and Series A, which likely includes venture debt - at least $10M debt per Quartz via AgFunder - not used). Pre-launch company at entry (launched in Manhattan April 2015), so no pre-entry business metrics. Founded 2014 per Form D year of incorporation."
   },
   {
+    "id": "c0083",
+    "real_name": "Zesty",
+    "founded": 2013,
+    "hq": "San Francisco, CA",
+    "sector": "Consumer / Food & Catering",
+    "entry_round_index": 0,
+    "total_funding": 20700000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2015/07/14/healthy-food-delivery-startup-zesty-served-17-million-in-funding-to-distribute-beyond-the-bay/",
+      "https://techcrunch.com/2018/04/19/square-acquires-corporate-catering-startup-zesty/"
+    ],
+    "rounds": [
+      {
+        "date": "2014-04",
+        "type": "Seed",
+        "amount": 3700000,
+        "post_money_basis": "estimate_rule",
+        "date_estimated": true,
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2015/07/14/healthy-food-delivery-startup-zesty-served-17-million-in-funding-to-distribute-beyond-the-bay/"
+        ],
+        "notes": "TechCrunch (2015-07-14): 'Zesty raised a healthy $3.7 million in seed money from Y Combinator, SV Angel and others in the spring of 2014.' This is the only source I opened; it gives only the season, so month 04 is a placeholder (date_estimated). No EDGAR Form D found for Zesty/Hasty (full-text search). A Dealroom listing (seen in a search result, not opened) puts the seed in July 2014 and adds Forerunner Ventures; TechCrunch 2015 calls Forerunner a 'previous investor'. Possible risk: the first press report of this round may be the 2015-07 retrospective (see research_notes). No valuation reported. post_money = 3.7M / 0.20 = 18.5M (seed estimate rule). Company was called Hasty until Nov 2013 (TechCrunch 2013-11-04); no earlier priced round found.",
+        "post_money": 18500000,
+        "post_money_estimated": true
+      },
+      {
+        "date": "2015-07",
+        "type": "Series A",
+        "amount": 17000000,
+        "instrument": "equity",
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Index Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/07/14/healthy-food-delivery-startup-zesty-served-17-million-in-funding-to-distribute-beyond-the-bay/"
+        ],
+        "notes": "TechCrunch (2015-07-14): $17M Series A led by Index Ventures with Founders Fund and previous investor Forerunner Ventures; total venture capital $20.7M. Valuation not stated. post_money = max(17M / 0.22 = 77.3M, 18.5M + 17M) = 77.3M.",
+        "post_money": 77272727,
+        "post_money_estimated": true
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2018,
+      "date": "2018-04",
+      "value": 10350000,
+      "estimated": true,
+      "value_basis": "funding_0_5x",
+      "sources": [
+        "https://techcrunch.com/2018/04/19/square-acquires-corporate-catering-startup-zesty/"
+      ],
+      "notes": "TechCrunch (2018-04-19): Square 'has acquired elements of corporate catering startup Zesty' (assets, to strengthen Caviar for Teams); 'Neither company disclosed financial terms'; Zesty had raised $20.7M. EDGAR full-text search found no Square filing giving a price. Undisclosed price: 0.5 x $20.7M = $10.35M (rules v1.8). An asset sale below total funding is a failure under the mix rule."
+    },
+    "real_investors": [
+      "Y Combinator",
+      "SV Angel",
+      "Forerunner Ventures",
+      "Index Ventures",
+      "Founders Fund"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2013-11",
+        "metric": "restaurant partners",
+        "value": "About 35 curated San Francisco restaurants on the app at launch",
+        "quote": "about 35 today",
+        "sources": [
+          "https://techcrunch.com/2013/11/04/zesty/"
+        ]
+      },
+      {
+        "date": "2014-03",
+        "metric": "corporate catering",
+        "value": "Trialing an office catering program since January 2014; several well-known SF startups had signed up",
+        "quote": "has been trialing the program since January",
+        "sources": [
+          "https://techcrunch.com/2014/03/18/zesty-catering/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27. Decision 14 (earliest date a source supports): a 2015 retrospective dates the seed to spring 2014, so it stays 2014-04 with date_estimated."
+    },
+    "research_notes": "Failure (asset sale to Square 2018, undisclosed, 0.5x funding $10.35M < $20.7M). Risk for the verifier: the seed date is only 'spring of 2014' in a 2015 retrospective; if the first press report of the seed is judged to be 2015-07 the entry year would be 2015 (Series A is then the entry). Entry as written: $3.7M seed, 2014. Founded 2013 (launched as Hasty mid-2013; TechCrunch 2013-11-04 and 2018-04-19)."
+  },
+  {
     "id": "c0084",
     "real_name": "Vessel",
     "founded": 2014,
@@ -6424,7 +6673,7 @@
         "date": "2017-06",
         "type": "Series B",
         "amount": 50000000,
-        "post_money": 277777778,
+        "post_money": 185000000,
         "post_money_estimated": true,
         "post_money_basis": "estimate_rule",
         "leads": [
@@ -6433,7 +6682,7 @@
         "sources": [
           "https://techcrunch.com/2017/06/27/drive-ai-raises-50m-for-retrofit-kits-to-bring-self-driving-to-existing-fleets/"
         ],
-        "notes": "TechCrunch (2017-06-27): '$50 million Series B funding round, led by NEA and with participation from GGV and previous investors'. No valuation reported. post_money = max(50,000,000 / 0.18 = 277,777,778, 54,545,455 + 50,000,000 = 104,545,455) = 277,777,778 (estimate rule). CONFLICT TO FLAG: TechCrunch (2019-06-25) says Drive.ai 'was last valued at $200 million in 2017'; I assigned that to the later Sept 2017 round (it is the last round), which makes the Sept round a lower post-money than this estimate. If a verifier finds the $200M belongs to this June round, change this post_money to 200,000,000 (basis 'reported')."
+        "notes": "TechCrunch (2017-06-27): '$50 million Series B funding round, led by NEA and with participation from GGV and previous investors'. No valuation reported. post_money = max(50,000,000 / 0.18 = 277,777,778, 54,545,455 + 50,000,000 = 104,545,455) = 277,777,778 (estimate rule). CONFLICT TO FLAG: TechCrunch (2019-06-25) says Drive.ai 'was last valued at $200 million in 2017'; I assigned that to the later Sept 2017 round (it is the last round), which makes the Sept round a lower post-money than this estimate. If a verifier finds the $200M belongs to this June round, change this post_money to 200,000,000 (basis 'reported'). Rules v1.9 cap (2026-10-27): an estimated post-money can't exceed the next reported round's pre-money, so 185,000,000 (was 277,777,778)."
       },
       {
         "date": "2017-09",

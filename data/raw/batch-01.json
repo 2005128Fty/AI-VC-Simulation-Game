@@ -1160,7 +1160,7 @@
         "type": "Seed",
         "instrument": "convertible_note",
         "amount": 1500000,
-        "post_money": 7500000,
+        "post_money": 7000000,
         "post_money_estimated": true,
         "post_money_basis": "estimate_rule",
         "leads": [],
@@ -1168,7 +1168,7 @@
           "https://web.archive.org/web/2016/http://www.crowdfundinsider.com/2014/01/30423-ubiome-crowdfunded-350000-indiegogo-now-raising-capital-angellist/",
           "https://techcrunch.com/2014/08/18/ubiome-raises-4-5m-from-angel-investors-andreessen-horowitz-to-crowdsource-microbiome-research/"
         ],
-        "notes": "Crowdfund Insider (Jan 21, 2014): uBiome was 'looking to raise $1.5 million in convertible debt' on AngelList, with outside investors (Georges Harik, Dave McClure). TechCrunch (Aug 18, 2014): '$1.5 million from angel investors'. Entry round under rules v1.5 (convertible notes count). Date = the first press report (Jan 2014). No cap reported: post-money = $1.5M / 0.20 (estimate rule)."
+        "notes": "Crowdfund Insider (Jan 21, 2014): uBiome was 'looking to raise $1.5 million in convertible debt' on AngelList, with outside investors (Georges Harik, Dave McClure). TechCrunch (Aug 18, 2014): '$1.5 million from angel investors'. Entry round under rules v1.5 (convertible notes count). Date = the first press report (Jan 2014). No cap reported: post-money = $1.5M / 0.20 (estimate rule). Rules v1.9 cap (2026-10-27): an estimated post-money can't exceed the next reported round's pre-money ($10M - $3M Series A), so 7,000,000 (was 7,500,000)."
       },
       {
         "date": "2014-08",

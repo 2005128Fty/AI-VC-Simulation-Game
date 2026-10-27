@@ -424,8 +424,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "mismatch",
-      "notes": "Waiting on Tianyun (decision 14, batch-05 sheet): no seed Form D, and no press report before 2015-07-14 (only a 2015 retrospective says \"spring 2014\"). Keep as 2014 with an estimated month, or apply the strict first-press-report rule (2015-07) and move it to the 2015 pool? Amount and outcome (Square asset sale, undisclosed → 0.5×) confirmed."
+      "status": "verified",
+      "notes": "Verified 2026-10-27. Decision 14 (earliest date a source supports): a 2015 retrospective dates the seed to spring 2014, so it stays 2014-04 with date_estimated."
     },
     "research_notes": "Failure (asset sale to Square 2018, undisclosed, 0.5x funding $10.35M < $20.7M). Risk for the verifier: the seed date is only 'spring of 2014' in a 2015 retrospective; if the first press report of the seed is judged to be 2015-07 the entry year would be 2015 (Series A is then the entry). Entry as written: $3.7M seed, 2014. Founded 2013 (launched as Hasty mid-2013; TechCrunch 2013-11-04 and 2018-04-19)."
   },
@@ -592,7 +592,7 @@
         "date": "2017-06",
         "type": "Series B",
         "amount": 50000000,
-        "post_money": 277777778,
+        "post_money": 185000000,
         "post_money_estimated": true,
         "post_money_basis": "estimate_rule",
         "leads": [
@@ -601,7 +601,7 @@
         "sources": [
           "https://techcrunch.com/2017/06/27/drive-ai-raises-50m-for-retrofit-kits-to-bring-self-driving-to-existing-fleets/"
         ],
-        "notes": "TechCrunch (2017-06-27): '$50 million Series B funding round, led by NEA and with participation from GGV and previous investors'. No valuation reported. post_money = max(50,000,000 / 0.18 = 277,777,778, 54,545,455 + 50,000,000 = 104,545,455) = 277,777,778 (estimate rule). CONFLICT TO FLAG: TechCrunch (2019-06-25) says Drive.ai 'was last valued at $200 million in 2017'; I assigned that to the later Sept 2017 round (it is the last round), which makes the Sept round a lower post-money than this estimate. If a verifier finds the $200M belongs to this June round, change this post_money to 200,000,000 (basis 'reported')."
+        "notes": "TechCrunch (2017-06-27): '$50 million Series B funding round, led by NEA and with participation from GGV and previous investors'. No valuation reported. post_money = max(50,000,000 / 0.18 = 277,777,778, 54,545,455 + 50,000,000 = 104,545,455) = 277,777,778 (estimate rule). CONFLICT TO FLAG: TechCrunch (2019-06-25) says Drive.ai 'was last valued at $200 million in 2017'; I assigned that to the later Sept 2017 round (it is the last round), which makes the Sept round a lower post-money than this estimate. If a verifier finds the $200M belongs to this June round, change this post_money to 200,000,000 (basis 'reported'). Rules v1.9 cap (2026-10-27): an estimated post-money can't exceed the next reported round's pre-money, so 185,000,000 (was 277,777,778)."
       },
       {
         "date": "2017-09",
@@ -1394,7 +1394,7 @@
     "pitch_card": null,
     "verification": {
       "status": "unverified",
-      "notes": "Waiting on Tianyun (decision 9, batch-03 sheet; same question as Root): the Series A uses the 424B4 total ($22.167M, two closings) rather than the $16M first press report. Which amount is the entry round?"
+      "notes": "Decision 9 (rules v1.9): amount = 424B4 total ($22.167M), date = first announcement (Apr 2012). Needs verification."
     },
     "research_notes": "Strong performer. Entry judgment calls for the verifier: (1) the entry round amount is the 424B4 Series A total ($22.167M, closings Dec 2011 + June 2012, one price) rather than the $16M in the first press report; the same applies to later rounds (424B4 totals vs. smaller press amounts for Series C, D, E). (2) No Form D exists for Coursera before 2015, so the April 2012 press date stands. (3) Series E post-money uses the reported floor of $1B. Coursera was incorporated Oct 7, 2011 (424B4). Total funding = sum of preferred stock liquidation amounts in the 424B4 (22,167 + 63,000 + 61,586 + 81,753 + 105,530 + 130,000 = 464,036 thousand)."
   },

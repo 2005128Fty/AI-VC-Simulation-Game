@@ -1,6 +1,6 @@
 # Power Law — Game Rules
 
-> **Status: v1.8 — APPROVED by Tianyun on 2026-10-27.**
+> **Status: v1.9 — APPROVED by Tianyun on 2026-10-27.**
 > Every rule here comes from CLAUDE.md or from Tianyun's answers (see section 9). Any change needs her approval and a new version number.
 > Tianyun owns this file. Claude may not change it after approval without asking.
 
@@ -131,19 +131,36 @@ These come from CLAUDE.md sections 3 and 11. Every estimated number is flagged i
 | Acquisition price (undisclosed) | Big exits are usually announced, so an undisclosed price usually means a small one. Use **0.5× total funding**, which counts as a failure. If sources suggest a good outcome, use the reported range instead. If sources give only an upper limit (for example "less than $10M"), use the **lower** of that limit and 0.5× total funding. (Rules v1.8; was 1.0× total funding.) |
 | Round amount (not reported) | It may be worked out from reported totals, if the totals and the other rounds are all sourced. Flag it as an estimate. |
 | Still-private value | Last post-money. Apply a 50% haircut if the last round was before 2022, and no haircut if it was in 2022 or later. |
-| Post-money of a round | `max(amount ÷ standard dilution, previous round's post-money + amount)`, with standard dilution of seed 20%, Series A 22%, Series B 18%, Series C and later 15%. The second term means an estimated round is never a down round (its pre-money can't be below the previous post-money) unless a source says it was a down round. Then only `amount ÷ standard dilution` is used, and the source is cited. |
+| Post-money of a round | `max(amount ÷ standard dilution, previous round's post-money + amount)`, with standard dilution of seed 20%, Series A 22%, Series B 18%, Series C and later 15%. The second term means an estimated round is never a down round (its pre-money can't be below the previous post-money) unless a source says it was a down round. Then only `amount ÷ standard dilution` is used, and the source is cited. **Cap (v1.9):** an estimated post-money can't be higher than the **next reported round's pre-money** (its reported post-money minus its amount), unless that next round was a reported down round. So the estimate = `min(max(...), next reported pre-money)`. *Example:* Drive.ai's June 2017 Series B is capped at $185M because the Sept 2017 round was reported at $200M post ($15M raised). |
 | A round between entry and exit | Apply the same rule for that stage |
 | Post-money reported only as a range | Use the midpoint, and flag it as an estimate |
 | Post-money of a convertible note or SAFE | Use the valuation cap if a source reports it. Otherwise use the estimate rule above. Flag both as estimates. |
+| Pre-IPO convertible notes | Notes that convert into shares at the IPO count as an **equity round at their conversion price**, applied automatically with $0 like other post-2020 rounds (so the dilution is modeled). *Example:* Robinhood's 2021 notes. |
+
+### Which rounds count (v1.9)
+
+- **Only equity rounds, convertible notes, and SAFEs count.** Debt (venture loans, credit lines) is ignored for the entry round, the round list, and total funding.
+- If a round mixed debt and equity and the split isn't reported, treat the whole round as equity and flag it as an estimate (`total_funding_estimated: true`). *Example:* Pebble's 2015–16 raise.
+- **A round raised in several closings:** the amount is the **final total from the SEC filings or IPO prospectus**; the date is the **first announcement** (subject to the round-date rule below). *Examples:* Root's Series A = $5.0M (424B4), dated by its first announcement; Coursera's Series A = $22.2M, dated April 2012.
+
+### US companies (v1.9)
+
+A company counts as US if its HQ was in the US **on the entry round's date**. If sources disagree, count it as US if it filed a Form D for that round.
+
+### Unclear outcomes (v1.9)
+
+- If the product shut down and the team joined another company with **no reported price**, code it as a **shutdown ($0)**. *Examples:* Phhhoto, Doorman.
+- Use the 0.5× undisclosed-price rule only when sources say **the company itself was acquired**.
+- If a company's outcome can't be sourced at all, skip it. *Example:* Sixa.
 
 ### Round dates
 
-A round's date is the date it was first reported in the press. If the round was never reported, use the date in its SEC filing (the Form D's date of first sale). **Exception (v1.8):** if the press date is more than 6 months after the SEC first-sale date, use the SEC date. *Example:* Skully's note first sold in May 2013 (Form D) but was first reported in Jan 2015, so it's dated May 2013 and goes in the 2013 pool. If only the year is known, record month 01, set `date_estimated`, and explain in the notes. The game uses only the year.
+A round's date is the date it was first reported in the press. If the round was never reported, use the date in its SEC filing (the Form D's date of first sale). **Exception (v1.8):** if the press date is more than 6 months after the SEC first-sale date, use the SEC date. *Example:* Skully's note first sold in May 2013 (Form D) but was first reported in Jan 2015, so it's dated May 2013 and goes in the 2013 pool. If only the year is known, record month 01, set `date_estimated`, and explain in the notes. The game uses only the year. **(v1.9)** If there's no Form D and no contemporary press report, use the **earliest date a source supports** (for example a later article saying "spring 2014"), with `date_estimated` if the month is approximate.
 
 
 ### Total funding
 
-Total funding counts only money the company actually received. Announced amounts that never arrived are left out. *Example:* SoftBank announced $240M for Brandless, but only about $100M arrived. Total funding is used for the mix rule and for the 1.0× acquisition fallback.
+Total funding counts only money the company actually received. Announced amounts that never arrived are left out. *Example:* SoftBank announced $240M for Brandless, but only about $100M arrived. Total funding is used for the mix rule and for the 0.5× acquisition fallback. Debt doesn't count (v1.9).
 
 ### Data sources
 
@@ -234,6 +251,22 @@ For each portfolio company, the reveal shows the real name, the outcome, the fun
 
 There are no open questions. Tianyun's answers are listed below.
 
+### Changed in v1.8 → v1.9 (decisions 5–14)
+
+| # | Topic | Decision |
+|---|---|---|
+| 5 | US HQ | US if the HQ was in the US on the entry round's date; if sources disagree, US if it filed a Form D for that round (ROSS) |
+| 7 | Product shut down, team joined another company, no price | Shutdown ($0). 0.5× only when sources say the company itself was acquired (Phhhoto, Doorman) |
+| 8, 10 | Debt | Ignored. Only equity, notes, and SAFEs count. An unreported debt/equity split → treat it all as equity, flagged (Pebble) |
+| 9 | Rounds with several closings | Amount = the final SEC/prospectus total; date = the first announcement (Root, Coursera) |
+| 11 | Pre-IPO convertible notes | An equity round at the conversion price, applied automatically (Robinhood) |
+| 12 | Vreal's earlier offering | The usual entry rule: it's the entry round only if ≥ $500K from outside investors in 2012–2016 |
+| 13 | Estimate cap | An estimated post-money ≤ the next reported round's pre-money, unless that round was a reported down round |
+| 14 | No Form D, no contemporary press | The earliest date a source supports (Zesty: spring 2014) |
+| — | Cerebras | Include under the existing rule (latest close, unrealized, flagged) |
+| — | Sixa | Skip (outcome can't be sourced) |
+| — | Research model | The default model from now on (Sonnet's correction rate was too high) |
+
 ### Changed in v1.7 → v1.8 (batch-02 decisions)
 
 | # | Topic | Decision |
@@ -321,6 +354,7 @@ There are no open questions. Tianyun's answers are listed below.
 ---
 
 ## Changelog
+- v1.9 (2026-10-27): US HQ at entry; product-shutdown coding; debt ignored; multi-closing round amounts; pre-IPO notes as a round; estimate cap at the next reported pre-money; earliest supported date.
 - v1.8 (2026-10-27): undisclosed acquisitions at 0.5× total funding (or a lower upper limit); the SEC date is used when the press date is more than 6 months later; derived round amounts allowed (flagged).
 - v1.7 (2026-10-26): lock-up end = the actual date from filings (last release if stepped; 180 days after the IPO if not found).
 - v1.6 (2026-10-26): Forge Global's public company pages allowed for post-money values.

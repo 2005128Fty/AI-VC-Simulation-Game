@@ -46,7 +46,7 @@
     "pitch_card": null,
     "verification": {
       "status": "unverified",
-      "notes": "Waiting on Tianyun (decision 7, batch-04 sheet): only the Phhhoto app shut down (2017); the parent company continued as HYPNO (photobooths). Shutdown, or something else?"
+      "notes": "Decision 7 (rules v1.9): product shut down, team moved on, no reported price → shutdown ($0). Needs verification."
     },
     "research_notes": "Failure (shutdown 2017, total raised $1.73M). Total funding: TechCrunch Nov 2015 says $1.75M, TechCrunch June 2017 says $1.73M; used the later figure. Sources conflict: Startupintros reports a $2M seed and $2.2M total (not used). Shutdown classification (app shut, parent HYPNO continues photobooths) is a judgment call worth a look. Founded 2014 per search summaries and the Aug 2014 Form D (CIK 1617790)."
   },
@@ -116,7 +116,7 @@
     "pitch_card": null,
     "verification": {
       "status": "unverified",
-      "notes": "Waiting on Tianyun (decision 7, batch-04 sheet): the 2017 letter said Doorman was \"joining forces with a larger team\"; no acquirer or price found. Coded as a shutdown; related to decision 1 (undisclosed acqui-hires)."
+      "notes": "Decision 7 (rules v1.9): product shut down, team moved on, no reported price → shutdown ($0). Needs verification."
     },
     "research_notes": "Failure (shutdown Oct 2017). total_funding 3,375,000 = $375K prior (TechCrunch June 2015) + $1.5M (June 2015) + $1.5M (Jan 2016); TechCrunch Jan 2016 says the new money doubled the seed, but it states no total, so this is a sum of reported amounts. Doorman was on Shark Tank (Season 6; Wikipedia says Robert Herjavec invested, deal terms not confirmed); that money is assumed to be inside the $375K and is not counted separately. HQ San Francisco per Wikipedia (citing doorman.co) and TechCrunch (first market SF). Verifier: check whether the 'joining forces' wording means an acquisition."
   },
@@ -183,8 +183,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "mismatch",
-      "notes": "Waiting on Tianyun (decision 12, batch-04 sheet): Form D and D/A for VREAL INC (CIK 1649106) show a $3M debt/convertible offering, first sale 2015-07-10, only $150K sold by 2015-10-07. If it began the $3.3M round reported Apr 2016, the SEC-date rule moves Vreal to 2015; if it was a separate small note, 2016 stands. Amount, 2019 shutdown and $0 value confirmed."
+      "status": "verified",
+      "notes": "Verified 2026-10-27. Decision 12 (usual entry rule): the 2015-07 Form D convertible offering had only $150K sold (D/A, 2015-10-07), under $500K, so it isn't the entry round; the April 2016 round stands."
     },
     "research_notes": "Entry round is the April 2016 $3.3M seed (first reported institutional money; no earlier round found). Founded 2015 per TechCrunch. Total funding $15M = $3.3M seed + $11.7M Series A (UploadVR: 'total funding raised to $15 million'). GeekWire (HTTP 403 on fetch) was seen only in search snippets and is not cited."
   },
@@ -434,9 +434,10 @@
     "pitch_card": null,
     "verification": {
       "status": "unverified",
-      "notes": "Waiting on Tianyun (decision 10, batch-04 sheet): total funding includes a ~$26M 2015-16 raise that mixed debt and equity in an unreported split. All counted → $41.4M (failure); equity only → $15.4M (the $23.4M sale is a 1.5x success)."
+      "notes": "Verify under rules v1.9 (total funding flagged; check whether the 2015-16 raise should be listed as a round)."
     },
-    "research_notes": "Failure under the mix rule (asset sale $23.4M < total funding $41.375M). total_funding is a judgment call: $375K angel + $15M Series A + about $26M raised 'over the last eight months' (Jul 2015-Mar 2016) as a mix of debt and venture financing, split unknown (Migicovsky told Tech Insider $26M, TechCrunch wrote $28M; used the lower $26M). If only equity counts, total_funding could be as low as $15.375M and the $23.4M exit would be 1.5x funding (not a failure) - DECISION FOR TIANYUN. The 2015-16 raise is NOT included in rounds: no date, split, lead or valuation was ever reported, and it was largely debt (the Q1 2015 $5M loan/$5M credit line from a bank, TechCrunch 2015-05-20, is also excluded). Therefore the game will not offer or apply any follow-on for it. Kickstarters ($10.27M 2012, $20.34M 2015, $12.8M 2016 per Wikipedia) are pre-orders, excluded. No Form D found on EDGAR for Pebble (efts search returned none). Founded year: 2012 used (Kickstarter launch April 2012; Wikipedia gives no incorporation year, and the predecessor Allerta dates to 2009). HQ Palo Alto at entry; moved to Redwood City in March 2016."
+    "research_notes": "Failure under the mix rule (asset sale $23.4M < total funding $41.375M). total_funding is a judgment call: $375K angel + $15M Series A + about $26M raised 'over the last eight months' (Jul 2015-Mar 2016) as a mix of debt and venture financing, split unknown (Migicovsky told Tech Insider $26M, TechCrunch wrote $28M; used the lower $26M). If only equity counts, total_funding could be as low as $15.375M and the $23.4M exit would be 1.5x funding (not a failure) - DECISION FOR TIANYUN. The 2015-16 raise is NOT included in rounds: no date, split, lead or valuation was ever reported, and it was largely debt (the Q1 2015 $5M loan/$5M credit line from a bank, TechCrunch 2015-05-20, is also excluded). Therefore the game will not offer or apply any follow-on for it. Kickstarters ($10.27M 2012, $20.34M 2015, $12.8M 2016 per Wikipedia) are pre-orders, excluded. No Form D found on EDGAR for Pebble (efts search returned none). Founded year: 2012 used (Kickstarter launch April 2012; Wikipedia gives no incorporation year, and the predecessor Allerta dates to 2009). HQ Palo Alto at entry; moved to Redwood City in March 2016. Rules v1.9 (decision 10): the ~$26M 2015-16 raise mixed debt and venture money with no reported split, so it's treated as equity and total funding ($41.375M) is flagged as an estimate.",
+    "total_funding_estimated": true
   },
   {
     "id": "c0072",
@@ -947,7 +948,7 @@
     "pitch_card": null,
     "verification": {
       "status": "unverified",
-      "notes": "Waiting on Tianyun (decision 11, batch-04 sheet): ~$3.5B of 2021 convertible notes converted at the IPO but are not modeled as a round, which overstates fund ownership by ~12%. Proposed: add them as a 2021 round priced at the 424B4 conversion terms."
+      "notes": "Decision 11 (rules v1.9): add the 2021 pre-IPO convertible notes as an equity round at their conversion price. Needs verification."
     },
     "research_notes": "Strong performer (IPO, about $20.8B at lock-up end, but far below the $32B IPO market cap; the early-seed investor still makes a huge multiple). total_funding $2.122B = sum of the eight priced preferred rounds (3+13+50+110+363+323+600+660, $M); the 2021 convertible notes (about $3.5B) are excluded from total_funding and from rounds. Series F/G are each combined from two closings. Press 'valuation' figures for Series C-G are treated as post-money (TechCrunch states post-money for F ($8.6B) and G ($11.7B)). Series F lead is unconfirmed; D1 Partners led the Series G opening. Forge Global returned 403. HQ: Palo Alto at entry; Menlo Park since 2018 (Wikipedia). Founded April 2013 (Wikipedia). Lock-up: complex staged release; used the final 126-day date."
   },
