@@ -6,7 +6,7 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 ## Week 1 — Rules, repo, pilot batch
 - [x] Set up git repo and folder structure
 - [x] Create PROGRESS.md
-- [~] Draft `docs/rules.md`: v0.2 has Tianyun's answers; waiting on her full review and 3 new open questions
+- [~] Draft `docs/rules.md`: v0.3 has all of Tianyun's answers and no open questions; waiting on her full review
 - [ ] **(Tianyun)** Approve `docs/rules.md` (no game code until this is done)
 - [ ] After approval: update CLAUDE.md section 3 (add a `value_basis` for IPOs whose lock-up hasn't ended) and section 6 (IPO cash flow timing, $80M floor in metrics, random funds copy the player's check sizes)
 - [ ] Define the data schema (company, IPO outcome, benchmark records) and write `scripts/validate.js`

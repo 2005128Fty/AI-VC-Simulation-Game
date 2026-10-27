@@ -1,8 +1,7 @@
 # Power Law — Game Rules
 
-> **Status: DRAFT v0.2 — waiting for Tianyun's approval.**
-> v0.2 adds Tianyun's answers to the 9 open questions from v0.1.
-> A few new details came up while writing those answers. They're marked **[PROPOSED]** and listed under "Open questions" at the end. Nothing marked [PROPOSED] is final until Tianyun approves it.
+> **Status: DRAFT v0.3 — waiting for Tianyun's approval.**
+> v0.3 adds Tianyun's answers to the 3 v0.2 questions. There are no open questions left. Every rule here comes from CLAUDE.md or from Tianyun's answers (see section 9).
 > Tianyun owns this file. Claude may not change it after approval without asking.
 
 ---
@@ -31,8 +30,10 @@ Each turn has two steps, in this order:
 
 From 2017 to 2020 there are no new deals. A year with no follow-on offers is skipped automatically.
 
-**Pace warning:** during the game, the player is warned if they are on track to invest less than $80M (see section 6 for why this matters).
-**[PROPOSED]** How "on track" works: at the start of each turn from 2013 to 2016, the game warns the player if the amount invested so far is below a straight line to $80M by the end of 2016, which is $16M for each year played. For example, at the start of 2014 the line is $32M. At the start of 2017, if less than $80M has been invested, the game warns that follow-ons are the only way left to invest more. The warning never blocks a choice.
+**Investment tracker and pace warning** (see section 6 for why $80M matters):
+- The screen always shows **"Invested so far: $X of $80M."** `X` includes first checks and follow-ons.
+- At the start of the 2016 turn, which is the last year for new deals, the game warns the player if they have invested less than **$40M**.
+- There is no yearly target, because players should keep money for follow-ons. The warning never blocks a choice.
 
 After 2020, the game jumps to 2026 and reveals every company's real outcome.
 
@@ -142,7 +143,7 @@ scored_capital = max(invested, $80M)
 
 *Example:* invested $50M, total value $120M → scored_capital = $80M → TVPI = 120 / 80 = **1.50x** (not 2.40x).
 
-**IRR cash flows:** investments are negative in the year they're made. Exit proceeds are positive in the year the cash comes back. Unrealized value counts as a positive cash flow in 2026. All cash flows in a year are treated as happening at the same time. IRR is gross, so fees and carry are not included. **[PROPOSED]** The $80M floor doesn't apply to IRR, because IRR is based on actual cash flows and unused cash has no cash flow.
+**IRR cash flows:** investments are negative in the year they're made. Exit proceeds are positive in the year the cash comes back. Unrealized value counts as a positive cash flow in 2026. All cash flows in a year are treated as happening at the same time. IRR is gross, so fees and carry are not included. The $80M floor doesn't apply to IRR, because IRR is based on actual cash flows and unused cash has no cash flow.
 
 *IRR example:* invest $100M in 2012 and get $200M back in 2017 → IRR = 2^(1/5) − 1 ≈ **14.9%**.
 
@@ -184,7 +185,7 @@ The game plays 1,000 random funds with the same $100M budget and the same seed, 
 How a random fund plays:
 - Each year it makes the **same number of new investments** as the player, using the **same check sizes** the player used that year. Only the companies are random, picked from the same 10 deals. This means the comparison only tests which companies the player picked.
 - For each follow-on offer it picks full, half, or skip at random. The same cash limit applies.
-- **[PROPOSED]** A random fund never picks the same company twice in a year. Each check goes to a random company that can take that check under the 50% limit. If no company left can take it, that check is skipped.
+- A random fund never picks the same company twice in a year. Each check goes to a random company that can take that check under the 50% limit. If no company left can take it, that check is skipped.
 
 ### 7c. Hindsight fund
 
@@ -198,13 +199,17 @@ For each portfolio company, the reveal shows the real name, the outcome, the fun
 
 ---
 
-## 9. Open questions for Tianyun
+## 9. Decisions log
 
-These came up while writing your v0.1 answers into the rules. Please approve or change each one.
+There are no open questions. Tianyun's answers are listed below.
 
-1. **Pace warning** (section 2). Approve the straight line of $16M for each year played, or choose another rule.
-2. **IRR and the $80M floor** (section 6). Approve "no floor for IRR," or choose another rule.
-3. **Random-fund edge cases** (section 7b). Approve "never the same company twice, and skip a check that no company left can take."
+### Answered in v0.2 → v0.3
+
+| # | Question | Decision |
+|---|---|---|
+| 1 | Pace warning | No yearly target, so players can keep money for follow-ons. Always show "Invested so far: $X of $80M." Warn at the start of the 2016 turn if less than $40M has been invested. The warning never blocks a choice. |
+| 2 | IRR and the $80M floor | IRR doesn't use the floor |
+| 3 | Random-fund edge cases | Never the same company twice in a year. Skip a check that no company left can take. |
 
 ### Answered in v0.1 → v0.2
 
@@ -214,7 +219,7 @@ These came up while writing your v0.1 answers into the rules. Please approve or 
 | 2 | Second round in the entry year | Offer it at the start of the next year |
 | 3 | Exits before 2026 stop follow-on offers | Accepted. Real VCs know when their companies exit. |
 | 4 | Tiny rounds | Keep them. Add $250K and $500K check sizes. |
-| 5 | Scoring on invested capital | Divide by max(invested, $80M). Net TVPI uses the same floor. Warn the player if they're on pace for less than $80M. |
+| 5 | Scoring on invested capital | Divide by max(invested, $80M). Net TVPI uses the same floor. Warn the player about low investment (the exact rule was set in v0.3). |
 | 6 | Recycling | No |
 | 7 | Random-fund strategy | Same number of deals per year and same check sizes; only the companies are random |
 | 8 | Hindsight fund | Best possible result from the deals the player was shown |
@@ -223,5 +228,6 @@ These came up while writing your v0.1 answers into the rules. Please approve or 
 ---
 
 ## Changelog
+- v0.3 (2026-10-26): added Tianyun's answers to the 3 v0.2 questions (investment tracker and $40M warning before 2016, no floor for IRR, random-fund edge cases). No open questions. Waiting for approval.
 - v0.2 (2026-10-26): added Tianyun's answers to the 9 v0.1 questions. Added 3 new [PROPOSED] details. Waiting for approval.
 - v0.1 (2026-10-26): first draft from CLAUDE.md section 2.

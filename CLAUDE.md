@@ -48,7 +48,7 @@ You are helping Tianyun build **Power Law**, a VC fund simulation game. This is 
 - At the start of each year, show follow-on offers for any portfolio company raising a new round that year. The options are full pro rata, half pro rata, or skip. A follow-on option needs enough cash for it.
 - A round in the same year as the entry round is offered at the start of the next year.
 - When a company exits, its follow-on offers stop (real VCs know when their companies exit). Outcomes are still only shown in 2026.
-- During the game, warn the player if they are on track to invest less than $80M.
+- Always show "Invested so far: $X of $80M" (first checks plus follow-ons). At the start of the 2016 turn, which is the last year for new deals, warn the player if they have invested less than $40M. There is no yearly target, so players can keep money for follow-ons. The warning never blocks a choice.
 
 **Ownership math (one formula for every round)**
 ```
@@ -68,7 +68,7 @@ Rounds after 2020, including the IPO raise, are applied automatically with amoun
 - TVPI = (realized + unrealized) ÷ max(invested, $80M)
 - DPI = realized ÷ max(invested, $80M)
   - The $80M floor stops a player from investing a little in one winner and leaving the rest unused.
-- IRR from yearly cash flows, 2012–2026
+- IRR from yearly cash flows, 2012–2026. IRR doesn't use the $80M floor, because unused cash has no cash flow.
 - Power-law stats: the share of total value that came from the best deal, and the number of deals that returned the whole fund
 - **Historical benchmark:** compare the player's fund to real US VC funds of vintage 2012, and show which quartile the player lands in: top quartile, above median, below median, or bottom quartile.
   - The benchmark cutoffs come from public reports, such as Cambridge Associates, Carta, or free PitchBook summaries, with a source for each number. Never use numbers from memory.
@@ -79,7 +79,7 @@ Rounds after 2020, including the IPO raise, are applied automatically with amoun
   net_TVPI = (total_value − carry) / paid_in
   ```
   - Example end screen: *"Your fund: 3.1x net TVPI → Top quartile vs. 2012 US VC funds (top-quartile cutoff: X.Xx)"*
-- **Random benchmark:** the player's percentile rank against 1,000 simulated random funds with the same budget. Each random fund sees the same deals and makes the same number of new investments per year with the same check sizes as the player. Only the companies are random. The historical benchmark answers "Would you be a good VC?" This one answers "Did you beat luck?"
+- **Random benchmark:** the player's percentile rank against 1,000 simulated random funds with the same budget. Each random fund sees the same deals and makes the same number of new investments per year with the same check sizes as the player. Only the companies are random. A random fund never picks the same company twice in a year, and it skips a check that no company left can take under the 50% limit. The historical benchmark answers "Would you be a good VC?" This one answers "Did you beat luck?"
 - **Hindsight fund:** the best possible result from the deals the player was shown, shown for comparison.
 
 ## 3. Data Plan
@@ -321,8 +321,9 @@ Do not change these without Tianyun's approval:
 - No liquidation preferences in v1
 - Company count: target 300, minimum 100
 - Check sizes: $250K, $500K, $1M, $2M, $3M, $5M. Small rounds stay in the deal pools.
-- Scoring floor: TVPI, DPI, and net TVPI divide by max(invested, $80M)
+- Scoring floor: TVPI, DPI, and net TVPI divide by max(invested, $80M). IRR doesn't use the floor.
+- Investment tracker: always show "Invested so far: $X of $80M". Warn at the start of the 2016 turn if less than $40M has been invested. The warning never blocks a choice.
 - No recycling of exit proceeds
 - IPO with lock-up not ended when the data is collected: latest closing price on that date, unrealized in 2026, flagged as an estimate
-- Random funds: same deals, same number of new investments per year, same check sizes as the player; only the companies are random
+- Random funds: same deals, same number of new investments per year, same check sizes as the player; only the companies are random. Never the same company twice in a year. A check that no company left can take is skipped.
 - Hindsight fund: best possible result from the deals the player was shown
