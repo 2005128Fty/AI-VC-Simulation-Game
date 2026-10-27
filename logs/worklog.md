@@ -130,3 +130,12 @@
   - A 2012 failure will replace Everpix in a later batch.
 - **Usage:** 2 quick web searches and 1 page fetch (Secret's and Blue Apron's seed dates). No subagents.
 - **Tianyun's time:** 
+
+## 2026-10-26 — Tianyun's Shyp spot check; Forge Global source (rules v1.6)
+- **What I did:**
+  - Confirmed Forge Global's public Shyp page (Series Seed 09/27/2013, $2.11MM at $0.20, $6.04MM post-money) and set Shyp's seed post-money to $6.04M (was $10.5M by the estimate rule).
+  - Added Forge Global's public company pages as an allowed post-money source in rules.md (v1.6) and CLAUDE.md section 3.
+  - At Tianyun's request, created `logs/spotcheck.csv` with her result. CLAUDE.md says Claude doesn't edit that file, but she asked for it explicitly.
+- **What went wrong:** The estimate rule overstated Shyp's seed valuation by about 1.7x. Forge also lists Shyp's Series A at $37.29M (our estimate is $45.45M) and Series B at $280.1M (our reported floor is "above $300M"). Batch 01's other estimated post-moneys may also be listed on Forge.
+- **How it was fixed:** Only Shyp's seed was changed, as asked. Forge is now checked before the estimate rule in all remaining batches. Re-checking batch 01's estimates against Forge is offered to Tianyun.
+- **Tianyun's time:** 

@@ -1,6 +1,6 @@
 # Power Law — Game Rules
 
-> **Status: v1.5 — APPROVED by Tianyun on 2026-10-26.**
+> **Status: v1.6 — APPROVED by Tianyun on 2026-10-26.**
 > Every rule here comes from CLAUDE.md or from Tianyun's answers (see section 9). Any change needs her approval and a new version number.
 > Tianyun owns this file. Claude may not change it after approval without asking.
 
@@ -142,6 +142,7 @@ Total funding counts only money the company actually received. Announced amounts
 - Allowed sources are listed in CLAUDE.md section 3: Wikipedia, press releases, tech and business news, SEC filings, acquisition announcements, and historical stock prices.
 - **News articles that cite PitchBook or Crunchbase count as normal public sources.** Their numbers are used directly and aren't flagged as secondhand.
 - PitchBook and Crunchbase Pro are never accessed directly. Free Crunchbase pages can only be a secondary source.
+- **Forge Global's public company pages** (for example `forgeglobal.com/shyp_stock/`) are an allowed source for **post-money values**. Their round tables give the date, amount, price per share, and post-money. Use a Forge post-money instead of the estimate rule whenever one is listed. Forge says its post-money figures are based on company Certificates of Incorporation.
 
 ---
 
@@ -225,6 +226,12 @@ For each portfolio company, the reveal shows the real name, the outcome, the fun
 
 There are no open questions. Tianyun's answers are listed below.
 
+### Changed in v1.5 → v1.6
+
+| # | Topic | Decision |
+|---|---|---|
+| 1 | Forge Global public company pages | Allowed source for post-money values; use them in the remaining batches. Applied to Shyp's seed: $6.04M (was a $10.5M estimate), from Tianyun's spot check. |
+
 ### Changed in v1.4 → v1.5
 
 | # | Topic | Decision |
@@ -291,6 +298,7 @@ There are no open questions. Tianyun's answers are listed below.
 ---
 
 ## Changelog
+- v1.6 (2026-10-26): Forge Global's public company pages allowed for post-money values.
 - v1.5 (2026-10-26): angel rounds, notes, and SAFEs count as entry rounds (cap or estimate rule for the post-money); press announcement dates for rounds.
 - v1.4 (2026-10-26): accelerator deals don't count as the entry round; total funding counts only money received; Quip at $412M.
 - v1.3 (2026-10-26): batch 01 decisions (next-round entry when no check fits, acquirer's SEC price, range midpoints flagged as estimates, no estimated down rounds, first trading day on or after the lock-up end).

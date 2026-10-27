@@ -1,0 +1,2 @@
+date,record_id,company,checked_by,round_checked,amount,round_date,outcome,total_funding,post_money,notes
+2026-10-26,c0011,Shyp,Tianyun (entered by Claude at her request),Seed (Sept 2013),correct,correct,correct,correct,off by about 1.7x,"$2.1M seed confirmed; the $250K she found was one part of the same round. The record used a $10.5M post-money estimate (estimate rule); Forge Global's public page lists $6.04M ($0.20/share), now used. Forge Global added as an allowed post-money source (rules v1.6)."

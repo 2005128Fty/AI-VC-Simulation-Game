@@ -1059,18 +1059,19 @@
         "date": "2013-09",
         "type": "Seed",
         "amount": 2100000,
-        "post_money": 10500000,
-        "post_money_estimated": true,
-        "post_money_basis": "estimate_rule",
+        "post_money": 6040000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Homebrew",
           "Sherpa Ventures"
         ],
         "sources": [
           "https://techcrunch.com/2013/09/27/shyp-raises-2-1m-to-pick-up-and-ship-your-stuff/",
-          "https://en.wikipedia.org/wiki/Shyp"
+          "https://en.wikipedia.org/wiki/Shyp",
+          "https://forgeglobal.com/shyp_stock/"
         ],
-        "notes": "TechCrunch: 'closing their seed round at $2.1M in total' ($1.35M from traditional sources led by Homebrew and Sherpa Ventures, $500K raised privately by Tim Ferriss, $250K via AngelList). No valuation published; post-money estimated at 20% seed dilution."
+        "notes": "TechCrunch: 'closing their seed round at $2.1M in total' ($1.35M from traditional sources led by Homebrew and Sherpa Ventures, $500K raised privately by Tim Ferriss, $250K via AngelList). No valuation published; post-money estimated at 20% seed dilution. Post-money $6.04M from Forge Global (Series Seed, 09/27/2013, $2.11MM at $0.20/share), an allowed source for post-money values from 2026-10-26; replaces the $10.5M estimate-rule value. Forge says its post-money figures are based on company Certificates of Incorporation. Found by Tianyun in her spot check."
       },
       {
         "date": "2014-07",

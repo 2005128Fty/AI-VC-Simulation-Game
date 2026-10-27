@@ -17,7 +17,7 @@
 | c0008 | Quip | 2013-07 Series A | $15.0M | $68.2M* | acquired 2016 | $412.0M | $45.0M |  |
 | c0009 | Casper | 2014-02 Seed | $1.8M | $9.2M* | ipo (cash 2020) | $481.8M* | $340.0M |  |
 | c0010 | Cruise | 2014-03† Seed | $4.3M | $21.5M* | acquired 2016 | $581.0M | $18.8M |  |
-| c0011 | Shyp | 2013-09 Seed | $2.1M | $10.5M* | shutdown 2018 | $0 | $62.1M | yes |
+| c0011 | Shyp | 2013-09 Seed | $2.1M | $6.04M | shutdown 2018 | $0 | $62.1M | yes |
 | c0012 | uBiome | 2014-01 Seed (note) | $1.5M | $7.5M* | shutdown 2019 | $0 | $105.0M | yes |
 | c0013 | Lemonade | 2015-12 Seed | $13.0M | $65.0M* | ipo (cash 2021) | $6.42B | $480.8M |  |
 | c0014 | Away | 2015-08 Seed | $2.5M | $7.2M | private (last round 2019) | $1.40B | $181.0M |  |
@@ -74,6 +74,10 @@ Only entry-round dates were re-checked. Later rounds keep their researched dates
 | Casper: lock-up price | **Not found.** The flagged IPO-price fallback ($481.8M) stays. |
 | YC companies | Gusto, Homejoy, and Cruise: the YC deals were already left out. No change. |
 | Brandless total funding | **Fixed:** $290M → $168M (Series C actually received: $117M). |
+
+## Tianyun's spot check (2026-10-26)
+
+**Shyp:** the amount, date, outcome, and total funding were correct. The seed post-money estimate ($10.5M) was about 1.7x too high. Forge Global's public page lists **$6.04M** ($0.20 a share), which is now used. Forge Global is now an allowed source for post-money values (rules v1.6). Logged in `logs/spotcheck.csv`.
 
 ## Something to know for the next batches
 
