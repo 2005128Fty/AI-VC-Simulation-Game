@@ -85,7 +85,9 @@ Rounds after 2020, including the IPO raise, are applied automatically with amoun
 
 ## 3. Data Plan
 
-**Universe:** US startups whose entry round happened from 2012 to 2016. The entry round is the first seed or Series A open to outside investors, or the next round if that one is under $500K (section 2). Accelerator deals, such as YC's standard investment, never count as the entry round.
+**Universe:** US startups whose entry round happened from 2012 to 2016. The entry round is the first seed or Series A in which outside investors put money in, or the next round if that one is under $500K (section 2). Angel rounds, convertible notes, and SAFEs count. Accelerator deals, such as YC's standard investment, never count as the entry round.
+
+**Round dates:** use the date the round was first reported in the press. Use the SEC filing date (Form D first sale) only when there was no press report. If only the year is known, record month 01 with `date_estimated: true` and a note.
 
 **Total funding** counts only money the company actually received. Announced amounts that were never delivered are left out. (Example: SoftBank announced $240M for Brandless, but only about $100M arrived.) The target is 100 companies, about 20 per entry year. 300 companies (about 60 per year) is a stretch goal only.
 
@@ -101,6 +103,7 @@ Rounds after 2020, including the IPO raise, are applied automatically with amoun
 **Estimation rules (use only when the real number isn't public; always flag as estimates):**
 - **Unknown post-money:** post-money = max(round amount ÷ standard dilution, previous round's post-money + round amount). Standard dilution: seed 20%, Series A 22%, Series B 18%, Series C and later 15%. The second term stops estimates from creating fake down rounds. Use only amount ÷ dilution if a source says it was a down round, and cite it.
 - **Post-money reported only as a range:** use the midpoint and flag it as an estimate (`post_money_basis: "range_midpoint"`).
+- **Convertible note or SAFE:** use the valuation cap as the post-money if it's reported (`post_money_basis: "valuation_cap"`); otherwise use the post-money rule above. Flag both as estimates.
 - **Acquisition price:** use the acquirer's SEC filing when there is one. If the price is undisclosed, use the reported range if there is one. Otherwise use 1.0× total capital raised.
 - **Missing round between entry and exit:** use the same post-money rule for that stage.
 - **Still-private companies:** use the last post-money valuation. If the last round was before 2022, apply a 50% haircut.

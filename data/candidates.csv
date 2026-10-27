@@ -2,8 +2,8 @@ id,name,entry_year,outcome,batch,status,notes
 c0001,Snap Inc. (Snapchat),2013,ipo,01,researched,entry moved to the 2013 Series A (seed $485K fits no check; rules v1.3)
 c0002,Gusto (ZenPayroll),2012,private,01,researched,
 c0003,Homejoy,2013,shutdown,01,researched,
-c0004,Everpix,2012,shutdown,01,researched,
-c0005,Blue Apron,2013,ipo,01,researched,
+c0004,Everpix,2011,shutdown,01,dropped,first outside money in 2011 (500 Startups and angels); id retired; record kept in logs/dropped
+c0005,Blue Apron,2012,ipo,01,researched,entry moved to the 2012 angel seed (rules v1.5)
 c0006,Yik Yak,2014,acquired,01,researched,asset sale far below funding
 c0007,Secret (Secret Inc.),2013,shutdown,01,researched,
 c0008,Quip,2013,acquired,01,researched,
@@ -21,7 +21,7 @@ c0018,Zume Pizza,2016,shutdown,01,researched,
 c0019,Anchor (podcasts),2016,acquired,01,researched,swapped in for Bowery Farming
 c0020,Brandless,2016,shutdown,01,researched,
 ,Dollar Shave Club,2012,acquired,,backup,expected year and outcome are unverified guesses
-,Circa (news app),2012,shutdown,,backup,
+,Circa (news app),2012,shutdown,,backup,candidate to replace Everpix (2012 failure needed)
 ,Washio,2013,shutdown,,backup,
 ,Sprig,2013,shutdown,,backup,
 ,Checkr,2014,private,,backup,

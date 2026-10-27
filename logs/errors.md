@@ -4,7 +4,9 @@ Error types: invented number · bad source · wrong date · wrong outcome · hin
 
 | Date | Type | Record / file | What was wrong | How it was found | Fix |
 |---|---|---|---|---|---|
-| 2026-10-26 | wrong date | c0012 uBiome | The entry round was recorded as an Aug 2014 $4.5M Series A. It was really a Jan 2014 ~$1.5M AngelList note seed plus a June 2014 $3M a16z Series A. | Verification (accelerator-rule check) | Pending Tianyun's decision A |
-| 2026-10-26 | wrong date | c0004 Everpix | About $800K of 2011 money (500 Startups and angels) came before the July 2012 entry round, so the company may be outside 2012–2016. | Verification | Pending Tianyun's decision A |
-| 2026-10-26 | wrong date | c0015 Hyperloop One | The seed was dated by its press announcement (2015-02); the Form D first sale was 2014-12-23. | Verification | Pending Tianyun's decision B (date convention) |
+| 2026-10-26 | wrong date | c0012 uBiome | The entry round was recorded as an Aug 2014 $4.5M Series A. It was really a Jan 2014 ~$1.5M AngelList note seed plus a June 2014 $3M a16z Series A. | Verification (accelerator-rule check) | Fixed under rules v1.5: entry is the Jan 2014 note seed; the a16z $3M Series A is a separate round |
+| 2026-10-26 | wrong date | c0004 Everpix | About $800K of 2011 money (500 Startups and angels) came before the July 2012 entry round, so the company is outside 2012–2016. | Verification | Dropped under rules v1.5; record kept in logs/dropped/ |
+| 2026-10-26 | wrong date | c0005 Blue Apron | The research skipped the 2012 $900K angel seed (the research brief said angel checks don't count). | Verification | Fixed under rules v1.5: entry is the 2012 seed, so Blue Apron moves to the 2012 pool |
+| 2026-10-26 | wrong date | c0015 Hyperloop One | The seed was dated by its press announcement (2015-02); the Form D first sale was 2014-12-23. | Verification | No change: rules v1.5 uses press dates |
+| 2026-10-26 | wrong date | c0002, c0007, c0017, c0018 | Entry rounds were dated by the Form D first sale or another date, not the first press report (Gusto 2012-04 → 2012-12, Secret 2013-11 → 2013-12, Cheddar 2016-02 → 2016-01, Zume 2016-11 → 2016-12). | Applying rules v1.5 | Re-dated; no pool year changed |
 | 2026-10-26 | code bug (tooling) | data/candidates.csv | `sed -i` emptied the file, and commit d6ff0be stored it as 0 bytes. It happened again during the v1.3 update. | A grep for the Snap row returned nothing | Rebuilt the file from earlier output in the session. Edits now use the Edit/Write tools, and empty files are checked before each commit. |

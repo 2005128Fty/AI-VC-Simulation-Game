@@ -34,7 +34,7 @@ A batch file is a JSON array of company records.
 | `founded` | Year as a number |
 | `hq` | US only: `"City, ST"` with a 2-letter state code **(checked)** |
 | `sector` | `"Group / Subgroup"`, for example `"Fintech / Insurance"` |
-| `entry_round_index` | Index in `rounds` of the round the player can invest in, dated 2012–2016. It's the company's first seed or Series A open to outside investors; accelerator deals like YC's standard investment never count (rules v1.4). If that round is under $500K, so no check fits, the entry round is the next round (rules v1.3). The entry round must fit at least a $250K check. **(checked)** |
+| `entry_round_index` | Index in `rounds` of the round the player can invest in, dated 2012–2016. It's the company's first seed or Series A in which outside investors put money in. Angel rounds, convertible notes, and SAFEs count (rules v1.5); accelerator deals like YC's standard investment never count (rules v1.4). If that round is under $500K, so no check fits, the entry round is the next round (rules v1.3). The entry round must fit at least a $250K check. **(checked)** |
 | `total_funding` | All equity actually received before the exit (or to date for private companies), excluding IPO proceeds. Announced money that never arrived is left out (rules v1.4). Used for the mix rule and the 1.0× acquisition fallback. `null` only if no source gives it, with a note. **(checked)** |
 | `rounds` | Every priced round from the entry round onward, oldest first. Rounds before the entry round may be included for context, but they don't affect the game. **(checked)** |
 | `real_investors` | Notable investors across all rounds, for the reveal screen |
@@ -53,12 +53,14 @@ A batch file is a JSON array of company records.
 
 | Field | Rule |
 |---|---|
-| `date` | `YYYY-MM`. Rounds are in date order. **(checked)** |
+| `date` | `YYYY-MM`: the date the round was first reported in the press, or the Form D first-sale date if it was never reported (rules v1.5). Rounds are in date order. **(checked)** |
 | `type` | `Seed`, `Series A`, `Series B`, … , `IPO`, or another label with a note **(checked)** |
 | `amount` | US dollars, as a number. Must be > 0. **(checked)** |
 | `post_money` | US dollars. Must be greater than `amount`. Never `null`: if no source gives it, use the estimate rule below. **(checked)** |
-| `post_money_basis` | Where the post-money comes from **(checked)**: `reported` (a source states it), `pre_plus_amount` (a source states the pre-money; post = pre + amount), `range_midpoint` (a source gives only a range; use the midpoint), or `estimate_rule` (no source; see below). |
-| `post_money_estimated` | `true` exactly when the basis is `range_midpoint` or `estimate_rule` **(checked)** |
+| `post_money_basis` | Where the post-money comes from **(checked)**: `reported` (a source states it), `pre_plus_amount` (a source states the pre-money; post = pre + amount), `range_midpoint` (a source gives only a range; use the midpoint), `valuation_cap` (a note or SAFE with a reported cap), or `estimate_rule` (no source; see below). |
+| `post_money_estimated` | `true` exactly when the basis is `range_midpoint`, `valuation_cap`, or `estimate_rule` **(checked)** |
+| `instrument` | Optional: `equity`, `convertible_note`, or `safe`. A note or SAFE must use `valuation_cap` or `estimate_rule` (rules v1.5). **(checked)** |
+| `date_estimated` | Optional. `true` when only the year is sourced and the month is a placeholder (01 if unknown). Explain in `notes`. **(checked)** |
 | `down_round` | Optional. `true` only if a source says the round was a down round; cite it in `notes`. |
 | Estimate rule | `post_money = max(amount ÷ dilution, previous round's post_money + amount)`, with seed 20%, Series A 22%, Series B 18%, Series C and later 15%. If `down_round` is true, use only `amount ÷ dilution`. Labels like "Series B-1" or "Pre-Series C" use the series letter they name. **(checked)** |
 | `leads` | Lead investors (may be empty) |

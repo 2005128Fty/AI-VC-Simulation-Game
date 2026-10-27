@@ -1,0 +1,55 @@
+[
+  {
+    "id": "c0004",
+    "real_name": "Everpix",
+    "founded": 2011,
+    "hq": "San Francisco, CA",
+    "sector": "Consumer / Photo Storage",
+    "entry_round_index": 0,
+    "total_funding": 2300000,
+    "total_funding_sources": [
+      "https://venturebeat.com/business/goodbye-everpix-photo-storage-startup-shuts-down-as-bills-pile-up"
+    ],
+    "rounds": [
+      {
+        "date": "2012-07",
+        "type": "Seed",
+        "amount": 1000000,
+        "post_money": 5000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Index Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2012/07/19/cloud-photos-service-everpix-raises-1-million-from-index-ventures-500-startups-others-prepares-its-public-debut",
+          "https://techcrunch.com/2013/11/05/everpix-shutting-down/amp/"
+        ],
+        "notes": "TechCrunch (July 19, 2012): $1M seed led by Index Ventures, with 500 Startups, Kii Capital, David Williams (2020 Ventures) and angels. This article returned 403 on fetch; the details come from its search-result snippet and the TechCrunch shutdown article, which links to it. Valuation not disclosed, so post_money = 1M / 0.20 (estimate)."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2013,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/2013/11/05/everpix-shutting-down/amp/",
+        "https://venturebeat.com/business/goodbye-everpix-photo-storage-startup-shuts-down-as-bills-pile-up"
+      ],
+      "notes": "Shutdown announced November 5, 2013; operations ended completely on December 15, 2013. The company said it couldn't raise enough funding to scale."
+    },
+    "real_investors": [
+      "Index Ventures",
+      "500 Startups",
+      "Kii Capital",
+      "2020 Ventures"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "mismatch",
+      "notes": "Dropped 2026-10-26 under rules v1.5: about $800K of outside money (500 Startups and angels) came in 2011, so the entry round is before 2012. Kept here for reference only."
+    },
+    "research_notes": "Entry-round caveat: TechCrunch's shutdown article says total funding was $1.8M, so about $800K came in before the July 2012 Index-led round. I couldn't find who provided that earlier money or when; it may have included an institutional seed fund (e.g. 500 Startups). The July 2012 Index-led round is treated as the first institutional round, and a verifier should check this. total_funding: VentureBeat says $2.3M (TechCrunch says $1.8M), so about $500K was likely raised after July 2012, but I found no details and listed no later round. Launched in 2011 (SF Disrupt), so founded is 2011; a SeedTable page gives August 2011, which I didn't use. Founders are French, but the company was based in San Francisco."
+  }
+]

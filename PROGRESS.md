@@ -19,8 +19,10 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 - [x] Quip price: $412M (Salesforce 10-K)
 - [x] Rules v1.4: accelerator deals aren't entry rounds; total funding = money received; narrower verification scope (CLAUDE.md section 7)
 - [ ] Balance 2015 (and keep 2012 balanced) with failures in later batches
-- [x] Verification of the pilot batch (2 fresh subagents): 16 verified, 2 mismatch, 2 waiting
-- [~] Tianyun decisions A (angel/note seeds as entry rounds: Everpix, Blue Apron, uBiome) and B (round date convention: Hyperloop One); see data/raw/batch-01-review.md
+- [x] Verification of the pilot batch (2 fresh subagents)
+- [x] Rules v1.5: angel rounds, notes, and SAFEs count as entry rounds; press announcement dates. Batch 01 is now 19 records, all verified (Everpix dropped, Blue Apron → 2012, uBiome entry = Jan 2014 note seed)
+- [ ] Replace Everpix with a 2012 failure in a later batch (2012 has 0 failures out of 2 right now)
+- [ ] Batch 02 research brief: use rules v1.5 (angel and note rounds count, press dates) and the SEC email rule; check whether Yik Yak's Atlanta Ventures money was ≥ $500K
 - [ ] **(Tianyun)** Fully review the pilot batch of 20 (no more research until this is done)
 - [ ] **(Tianyun)** Research 5 companies by hand and time it (baseline; Claude doesn't help)
 

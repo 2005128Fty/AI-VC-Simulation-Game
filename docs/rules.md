@@ -1,6 +1,6 @@
 # Power Law — Game Rules
 
-> **Status: v1.4 — APPROVED by Tianyun on 2026-10-26.**
+> **Status: v1.5 — APPROVED by Tianyun on 2026-10-26.**
 > Every rule here comes from CLAUDE.md or from Tianyun's answers (see section 9). Any change needs her approval and a new version number.
 > Tianyun owns this file. Claude may not change it after approval without asking.
 
@@ -46,7 +46,7 @@ The random picks use a seeded random number generator. The same seed always give
 - **Check sizes:** $250K, $500K, $1M, $2M, $3M, or $5M.
 - **Limits:** a check can't be more than **50% of the round amount**, and it can't be more than the **cash left**. Check sizes above these limits are greyed out.
 - **Small rounds stay in the pools.** Many failed seed companies raised small rounds, so removing them would break the mix rule. The $250K and $500K checks make these rounds investable.
-- **Entry round:** the company's first seed or Series A round open to outside investors. Accelerator deals, such as YC's standard investment, never count as the entry round. **If no check size fits that round** (the 50% limit allows less than $250K, so the round is under $500K), the entry round is the company's next round instead. The company then goes in the pool for that round's year. *Example:* Snap's May 2012 seed was $485K, so its entry round is the February 2013 Series A, and Snap is in the 2013 pool.
+- **Entry round:** the company's first seed or Series A round in which outside investors put money in. Angel rounds, convertible notes, and SAFEs all count. Seed notes were normal in 2012–2016, and many failed startups never raised a priced round. Accelerator deals, such as YC's standard investment, never count as the entry round. **If no check size fits that round** (the 50% limit allows less than $250K, so the round is under $500K), the entry round is the company's next round instead. The company then goes in the pool for that round's year. *Example:* Snap's May 2012 seed was $485K, so its entry round is the February 2013 Series A, and Snap is in the 2013 pool.
 - **Price:** the real round's post-money valuation. The player's check is treated as part of the real round, so the post-money doesn't change.
 
 ```
@@ -126,6 +126,12 @@ These come from CLAUDE.md sections 3 and 11. Every estimated number is flagged i
 | Post-money of a round | `max(amount ÷ standard dilution, previous round's post-money + amount)`, with standard dilution of seed 20%, Series A 22%, Series B 18%, Series C and later 15%. The second term means an estimated round is never a down round (its pre-money can't be below the previous post-money) unless a source says it was a down round. Then only `amount ÷ standard dilution` is used, and the source is cited. |
 | A round between entry and exit | Apply the same rule for that stage |
 | Post-money reported only as a range | Use the midpoint, and flag it as an estimate |
+| Post-money of a convertible note or SAFE | Use the valuation cap if a source reports it. Otherwise use the estimate rule above. Flag both as estimates. |
+
+### Round dates
+
+A round's date is the date it was first reported in the press. If the round was never reported, use the date in its SEC filing (the Form D's date of first sale). If only the year is known, record month 01, set `date_estimated`, and explain in the notes. The game uses only the year.
+
 
 ### Total funding
 
@@ -219,6 +225,13 @@ For each portfolio company, the reveal shows the real name, the outcome, the fun
 
 There are no open questions. Tianyun's answers are listed below.
 
+### Changed in v1.4 → v1.5
+
+| # | Topic | Decision |
+|---|---|---|
+| A | Angel rounds, convertible notes, SAFEs | Count as the entry round if outside investors put money in. Accelerator deals still don't. For a note or SAFE, the post-money is the valuation cap if reported, otherwise the estimate rule; both flagged as estimates. Applied: Everpix dropped (first outside money in 2011), Blue Apron moved to 2012, uBiome entry = Jan 2014 note seed. Everpix will be replaced with another 2012 failure in a later batch. |
+| B | Round dates | Press announcement date. SEC filing date only when there's no announcement. Hyperloop One stays in 2015. |
+
 ### Changed in v1.3 → v1.4
 
 | # | Topic | Decision |
@@ -278,6 +291,7 @@ There are no open questions. Tianyun's answers are listed below.
 ---
 
 ## Changelog
+- v1.5 (2026-10-26): angel rounds, notes, and SAFEs count as entry rounds (cap or estimate rule for the post-money); press announcement dates for rounds.
 - v1.4 (2026-10-26): accelerator deals don't count as the entry round; total funding counts only money received; Quip at $412M.
 - v1.3 (2026-10-26): batch 01 decisions (next-round entry when no check fits, acquirer's SEC price, range midpoints flagged as estimates, no estimated down rounds, first trading day on or after the lock-up end).
 - v1.2 (2026-10-26): news articles that cite PitchBook or Crunchbase count as normal sources. The target is now 100 companies (about 20 per pool); 300 is a stretch goal.

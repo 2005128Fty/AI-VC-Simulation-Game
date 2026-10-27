@@ -14,8 +14,9 @@ const OUTCOME_TYPES = ['ipo', 'acquired', 'shutdown', 'private'];
 const STATUSES = ['unverified', 'verified', 'mismatch', 'unsupported'];
 const IPO_BASES = ['lockup_close', 'ipo_price', 'latest_close'];
 const ACQ_BASES = ['sec_filing', 'reported', 'reported_range', 'funding_1x'];
-const POST_BASES = ['reported', 'pre_plus_amount', 'range_midpoint', 'estimate_rule'];
-const ESTIMATED_POST_BASES = ['range_midpoint', 'estimate_rule'];
+const POST_BASES = ['reported', 'pre_plus_amount', 'range_midpoint', 'valuation_cap', 'estimate_rule'];
+const ESTIMATED_POST_BASES = ['range_midpoint', 'valuation_cap', 'estimate_rule'];
+const INSTRUMENTS = ['equity', 'convertible_note', 'safe'];
 const US_STATES = new Set(('AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM ' +
   'NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC').split(' '));
 // Paid databases are never accessed directly. News articles that cite them are fine (rules v1.2).
@@ -110,6 +111,13 @@ function checkRound(r, i, prev, err, warn) {
     else if (!close(r.post_money, expected)) err(`${label}: estimated post_money should be ${Math.round(expected)} (max of amount ÷ dilution and previous post-money + amount)`);
   }
   if (r.down_round === true && !r.notes) err(`${label}: down_round needs a note citing the source`);
+  // Notes and SAFEs have no priced post-money: valuation cap or estimate rule (rules v1.5).
+  if (r.instrument !== undefined && !INSTRUMENTS.includes(r.instrument)) err(`${label}: instrument must be one of ${INSTRUMENTS.join(', ')}`);
+  if ((r.instrument === 'convertible_note' || r.instrument === 'safe') && !['valuation_cap', 'estimate_rule'].includes(r.post_money_basis)) {
+    err(`${label}: a ${r.instrument} needs post_money_basis valuation_cap or estimate_rule`);
+  }
+  if (r.date_estimated !== undefined && typeof r.date_estimated !== 'boolean') err(`${label}: date_estimated must be true or false`);
+  if (r.date_estimated === true && !r.notes) err(`${label}: date_estimated needs a note explaining the date`);
   if (!Array.isArray(r.leads)) err(`${label}: leads must be a list (may be empty)`);
   checkSources(r.sources, label, err);
 }

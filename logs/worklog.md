@@ -106,3 +106,27 @@
   - **Not included:** my own coordination work. Plan usage (5-hour window) was 30% after the research and 46% after the v1.3 updates plus verification. The whole session, including all rules work, has used 46% so far.
   - **Projection for 80 more companies at the same rate:** about 3.8M agent tokens (2.5M research + 1.3M verification) and about 2 hours of wall-clock time in 4 batches with the same parallelism.
 - **Tianyun's time:** 
+
+## 2026-10-26 — Rules v1.5 applied to batch 01
+- **What I did:**
+  - Rules v1.5 (decision A: angel rounds, notes, and SAFEs count as entry rounds, with the cap or the estimate rule for the post-money; decision B: press announcement dates). Added to rules.md, CLAUDE.md section 3, and schema.md.
+  - validate.js now knows the `valuation_cap` basis, the `instrument` field, and the `date_estimated` flag.
+  - Records:
+    - Dropped Everpix (kept in logs/dropped/).
+    - Blue Apron's entry is now the 2012 $900K angel seed (the month is a placeholder).
+    - uBiome's entry is now the Jan 2014 note seed, plus a separate $3M a16z Series A.
+    - Re-dated 4 entry rounds to their first press reports (Gusto, Secret, Cheddar, Zume); no pool year changed.
+    - Hyperloop One stays 2015.
+    - Cruise's seed month is flagged as unsourced.
+    - Secret's seed is marked as a convertible note.
+  - Batch 01 is now 19 records, all verified. Rewrote the review sheet.
+- **What went wrong:**
+  - The batch 01 research brief told agents to skip pre-institutional angel checks, which rule A now counts. That's how Blue Apron's seed was missed, and other records may have missed angel rounds too.
+  - Blue Apron's seed month can't be sourced.
+  - 2012 now has 0 failures out of 2.
+- **How it was fixed:**
+  - The batch 02 brief will follow v1.5. The known lead (Yik Yak / Atlanta Ventures) is on PROGRESS.md.
+  - Month placeholders are flagged with `date_estimated`; the game uses only the year.
+  - A 2012 failure will replace Everpix in a later batch.
+- **Usage:** 2 quick web searches and 1 page fetch (Secret's and Blue Apron's seed dates). No subagents.
+- **Tianyun's time:** 

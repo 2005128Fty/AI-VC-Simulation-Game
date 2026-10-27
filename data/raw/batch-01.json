@@ -192,7 +192,7 @@
     ],
     "rounds": [
       {
-        "date": "2012-04",
+        "date": "2012-12",
         "type": "Seed",
         "amount": 6100000,
         "post_money": 30500000,
@@ -203,7 +203,7 @@
           "https://techcrunch.com/2012/12/11/zenpayroll-launches-cloud-based-payroll-service-with-6-1m-in-seed-funding-from-the-ceos-at-yammer-box-yelp-and-dropbox",
           "https://globalventuring.com/zenpayroll-banks-20m"
         ],
-        "notes": "TechCrunch (Dec 2012): $6.1M seed, 'raised its seed round in April'; leads not disclosed; investors included Google Ventures, Data Collective, Sherpalo Ventures, Salesforce.com and angels. Valuation not public, so post_money = 6.1M / 0.20 (estimate)."
+        "notes": "TechCrunch (Dec 2012): $6.1M seed, 'raised its seed round in April'; leads not disclosed; investors included Google Ventures, Data Collective, Sherpalo Ventures, Salesforce.com and angels. Valuation not public, so post_money = 6.1M / 0.20 (estimate). Rules v1.5 date = first press report: TechCrunch, Dec 11, 2012 ('launches ... with $6.1M in seed funding') (was 2012-04)."
       },
       {
         "date": "2014-02",
@@ -424,59 +424,6 @@
     "research_notes": "The assignment expected a 2012 entry. The company launched in July 2012, and the founders took YC money in 2010 for an earlier idea. Homejoy was bootstrapped until the March 2013 seed, so the entry round is 2013. Founded year: Wikipedia says 2010 (YC), while Fortune and Global Venturing say 2012; used 2012. total_funding: BetaKit says '$40 million in total' (the $1.7M seed plus $38M is $39.7M)."
   },
   {
-    "id": "c0004",
-    "real_name": "Everpix",
-    "founded": 2011,
-    "hq": "San Francisco, CA",
-    "sector": "Consumer / Photo Storage",
-    "entry_round_index": 0,
-    "total_funding": 2300000,
-    "total_funding_sources": [
-      "https://venturebeat.com/business/goodbye-everpix-photo-storage-startup-shuts-down-as-bills-pile-up"
-    ],
-    "rounds": [
-      {
-        "date": "2012-07",
-        "type": "Seed",
-        "amount": 1000000,
-        "post_money": 5000000,
-        "post_money_estimated": true,
-        "post_money_basis": "estimate_rule",
-        "leads": [
-          "Index Ventures"
-        ],
-        "sources": [
-          "https://techcrunch.com/2012/07/19/cloud-photos-service-everpix-raises-1-million-from-index-ventures-500-startups-others-prepares-its-public-debut",
-          "https://techcrunch.com/2013/11/05/everpix-shutting-down/amp/"
-        ],
-        "notes": "TechCrunch (July 19, 2012): $1M seed led by Index Ventures, with 500 Startups, Kii Capital, David Williams (2020 Ventures) and angels. This article returned 403 on fetch; the details come from its search-result snippet and the TechCrunch shutdown article, which links to it. Valuation not disclosed, so post_money = 1M / 0.20 (estimate)."
-      }
-    ],
-    "outcome": {
-      "type": "shutdown",
-      "year": 2013,
-      "value": 0,
-      "estimated": false,
-      "sources": [
-        "https://techcrunch.com/2013/11/05/everpix-shutting-down/amp/",
-        "https://venturebeat.com/business/goodbye-everpix-photo-storage-startup-shuts-down-as-bills-pile-up"
-      ],
-      "notes": "Shutdown announced November 5, 2013; operations ended completely on December 15, 2013. The company said it couldn't raise enough funding to scale."
-    },
-    "real_investors": [
-      "Index Ventures",
-      "500 Startups",
-      "Kii Capital",
-      "2020 Ventures"
-    ],
-    "pitch_card": null,
-    "verification": {
-      "status": "mismatch",
-      "notes": "Waiting on Tianyun: ~$800K came in during 2011 from 500 Startups and angels (TechCrunch Sep 2011 / Jul 2012). If that counts as the first outside seed, Everpix is outside 2012-2016 and should be dropped. Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.date: confirmed; extra:earlier_800K: unsupported."
-    },
-    "research_notes": "Entry-round caveat: TechCrunch's shutdown article says total funding was $1.8M, so about $800K came in before the July 2012 Index-led round. I couldn't find who provided that earlier money or when; it may have included an institutional seed fund (e.g. 500 Startups). The July 2012 Index-led round is treated as the first institutional round, and a verifier should check this. total_funding: VentureBeat says $2.3M (TechCrunch says $1.8M), so about $500K was likely raised after July 2012, but I found no details and listed no later round. Launched in 2011 (SF Disrupt), so founded is 2011; a SeedTable page gives August 2011, which I didn't use. Founders are French, but the company was based in San Francisco."
-  },
-  {
     "id": "c0005",
     "real_name": "Blue Apron Holdings, Inc.",
     "founded": 2012,
@@ -488,6 +435,20 @@
       "https://globalaginvesting.com/brief-blue-apron-announces-135-million-close/"
     ],
     "rounds": [
+      {
+        "date": "2012-01",
+        "date_estimated": true,
+        "type": "Seed",
+        "amount": 900000,
+        "post_money": 4500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2013/02/19/blue-apron-series-a/"
+        ],
+        "notes": "TechCrunch (Feb 19, 2013): Blue Apron 'previously raised a $900,000 seed round' from angels; Vator (search snippet only, page gone) says about $800K in early 2012 from angels and Graph Investments, and that it was included in the $3M Series A (so it was probably notes that converted). Entry round under rules v1.5 (angel rounds and notes count). No announcement or Form D found, so the month is a placeholder (early 2012). No cap reported: post-money = $900K / 0.20 (estimate rule)."
+      },
       {
         "date": "2013-02",
         "type": "Series A",
@@ -591,10 +552,10 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": "Numbers confirmed (lock-up $4.03 on 2017-12-29 confirmed by the 2018 proxy statement). Waiting on Tianyun: a $900K angel seed in 2012 may count as the entry round under the v1.4 wording, which would move Blue Apron to the 2012 pool. Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.date: confirmed; outcome.price_used: confirmed; outcome.price_date: confirmed; outcome.shares_outstanding: confirmed; outcome.value: confirmed."
+      "status": "verified",
+      "notes": "Verified 2026-10-26. Entry: the $900K 2012 seed is stated by TechCrunch (opened by the verifier); post-money is estimated and the month is a placeholder. Outcome confirmed: $4.03 close on 2017-12-29 per the 2018 proxy statement; shares 191,388,001 (10-K cover)."
     },
-    "research_notes": "Blue Apron raised about $800K–$900K of seed money in 2012 from angels (Invite Media cofounders, Seamless founder Jason Finger, the Gould brothers, Yipit's James Moran) and Graph Investments. That isn't an institutional VC round, so the entry round is the Feb 2013 $3M Series A (First Round, Bessemer). Vator says the earlier $800K was included in the $3M round; TechCrunch calls the seed $900K. The entry year is therefore 2013, not 2012. total_funding: Global AgInvesting says 'raised a total of $193 million', which equals 3 + 5 + 50 + 135. Founded 2012 (Wikipedia: August 2012; Global AgInvesting: launched April 2012). Name at outcome: Blue Apron Holdings, Inc. (IPO entity)."
+    "research_notes": "Blue Apron raised about $800K–$900K of seed money in 2012 from angels (Invite Media cofounders, Seamless founder Jason Finger, the Gould brothers, Yipit's James Moran) and Graph Investments. That isn't an institutional VC round, so the entry round is the Feb 2013 $3M Series A (First Round, Bessemer). Vator says the earlier $800K was included in the $3M round; TechCrunch calls the seed $900K. The entry year is therefore 2013, not 2012. total_funding: Global AgInvesting says 'raised a total of $193 million', which equals 3 + 5 + 50 + 135. Founded 2012 (Wikipedia: August 2012; Global AgInvesting: launched April 2012). Name at outcome: Blue Apron Holdings, Inc. (IPO entity). 2026-10-26: entry moved to the 2012 angel seed under rules v1.5, so Blue Apron is in the 2012 pool. The Series A amount ($3M) may include the converted seed, like Secret's."
   },
   {
     "id": "c0006",
@@ -703,8 +664,9 @@
     ],
     "rounds": [
       {
-        "date": "2013-11",
+        "date": "2013-12",
         "type": "Seed",
+        "instrument": "convertible_note",
         "amount": 1430000,
         "post_money": 7150000,
         "post_money_estimated": true,
@@ -713,9 +675,10 @@
         "sources": [
           "https://techcrunch.com/2014/03/09/shh-secret-raises-10m-at-a-50m-valuation/",
           "https://www.sec.gov/Archives/edgar/data/1592684/000159268413000001/primary_doc.xml",
-          "https://www.sec.gov/Archives/edgar/data/1592684/000159268413000002/primary_doc.xml"
+          "https://www.sec.gov/Archives/edgar/data/1592684/000159268413000002/primary_doc.xml",
+          "https://en.wikipedia.org/wiki/Secret_(app)"
         ],
-        "notes": "TechCrunch: '$1.43 million seed round' with Google Ventures and Kleiner Perkins among investors (also Initialized, SV Angel, Index per other reports). It was convertible notes: Form Ds show $1,225,000 (first sale 2013-11-25) + $200,000 (first sale 2013-12-20). No valuation (notes): estimated at $1.43M / 0.20. No lead identified."
+        "notes": "TechCrunch: '$1.43 million seed round' with Google Ventures and Kleiner Perkins among investors (also Initialized, SV Angel, Index per other reports). It was convertible notes: Form Ds show $1,225,000 (first sale 2013-11-25) + $200,000 (first sale 2013-12-20). No valuation (notes): estimated at $1.43M / 0.20. No lead identified. Rules v1.5 date = first press report: TechCrunch, Dec 6, 2013, 'Former Square Wallet Lead, Google PM Raise $1.2M For Secret (Which Is A Secret)', cited by Wikipedia (was 2013-11)."
       },
       {
         "date": "2014-03",
@@ -1030,7 +993,8 @@
           "https://news.crunchbase.com/startups/y-combinators-10-biggest-exits/",
           "https://techcrunch.com/2015/09/18/cruise-2/"
         ],
-        "notes": "Crunchbase News: '$4.3 million in its Seed round' in 2014. TechCrunch (Sept 2015) says the $12.5M Series A brought total funding to $16.8M, which implies about $4.3M earlier. The month is uncertain: Seedtable (secondary, not cited) lists Mar 1, 2014, around YC W14 Demo Day. Investors reportedly included Felicis, SV Angel and Quotidian Ventures besides YC. The seed was most likely notes/SAFEs that converted into the Series A (the June 2015 Form D shows $16,893,849 of preferred, about 12.5 + 4.3). No lead found. Estimated post-money at $4.3M / 0.20."
+        "notes": "Crunchbase News: '$4.3 million in its Seed round' in 2014. TechCrunch (Sept 2015) says the $12.5M Series A brought total funding to $16.8M, which implies about $4.3M earlier. The month is uncertain: Seedtable (secondary, not cited) lists Mar 1, 2014, around YC W14 Demo Day. Investors reportedly included Felicis, SV Angel and Quotidian Ventures besides YC. The seed was most likely notes/SAFEs that converted into the Series A (the June 2015 Form D shows $16,893,849 of preferred, about 12.5 + 4.3). No lead found. Estimated post-money at $4.3M / 0.20. Month not sourced (only the year 2014 is); date_estimated set under rules v1.5.",
+        "date_estimated": true
       },
       {
         "date": "2015-09",
@@ -1179,19 +1143,35 @@
     ],
     "rounds": [
       {
-        "date": "2014-08",
-        "type": "Series A",
-        "amount": 4500000,
-        "post_money": 20454545,
+        "date": "2014-01",
+        "type": "Seed",
+        "instrument": "convertible_note",
+        "amount": 1500000,
+        "post_money": 7500000,
         "post_money_estimated": true,
         "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://web.archive.org/web/2016/http://www.crowdfundinsider.com/2014/01/30423-ubiome-crowdfunded-350000-indiegogo-now-raising-capital-angellist/",
+          "https://techcrunch.com/2014/08/18/ubiome-raises-4-5m-from-angel-investors-andreessen-horowitz-to-crowdsource-microbiome-research/"
+        ],
+        "notes": "Crowdfund Insider (Jan 21, 2014): uBiome was 'looking to raise $1.5 million in convertible debt' on AngelList, with outside investors (Georges Harik, Dave McClure). TechCrunch (Aug 18, 2014): '$1.5 million from angel investors'. Entry round under rules v1.5 (convertible notes count). Date = the first press report (Jan 2014). No cap reported: post-money = $1.5M / 0.20 (estimate rule)."
+      },
+      {
+        "date": "2014-08",
+        "type": "Series A",
+        "amount": 3000000,
+        "post_money": 10000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Andreessen Horowitz"
         ],
         "sources": [
+          "https://web.archive.org/web/2015/https://www.crowdfundinsider.com/2014/08/47643-ubiome-raises-4-5-million-including-andreessen-horowitz/",
           "https://techcrunch.com/2014/08/18/ubiome-raises-4-5m-from-angel-investors-andreessen-horowitz-to-crowdsource-microbiome-research/"
         ],
-        "notes": "TechCrunch (Aug 18, 2014): 'uBiome raised $1.5 million from angel investors and $3 million from Andreessen Horowitz' ($4.5M total, announced together). Search snippets of Crowdfund Insider describe the a16z $3M as a Series A 'in June ... at a $10 million valuation' and the $1.5M as an AngelList seed; that page returned 403 so the valuation (and whether it is pre- or post-money) could not be checked. Post-money estimated at 22% Series A dilution instead. Type 'Series A' covers the combined $4.5M announcement."
+        "notes": "Crowdfund Insider (Aug 24, 2014): 'a $3.0 million series A round from Andreessen in June (at a $10 million valuation)'. Pre/post not stated; treated as post-money. Date = the first press report (TechCrunch, Aug 18, 2014) under rules v1.5. Replaces the earlier combined '$4.5M Series A' (4500000)."
       },
       {
         "date": "2016-11",
@@ -1247,8 +1227,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "mismatch",
-      "notes": "Waiting on Tianyun: the first outside round was a Jan 2014 AngelList convertible-note seed (~$1.5M), before the June 2014 a16z $3M Series A. Proposed: entry = the 2014-01 note seed. Pool year stays 2014. Checks: entry.date: corrected; entry.amount: corrected; entry.post_money: corrected; outcome.type: confirmed; outcome.date: confirmed; outcome.value: confirmed; extra:crowdfunding_rewards_based: confirmed; extra:series_c_valuation: unsupported."
+      "status": "verified",
+      "notes": "Verified 2026-10-26. Entry corrected by the verifier: the 'Series A' of $4.5M was a $1.5M Jan 2014 AngelList note seed plus a $3M a16z Series A. Accelerators (500 Startups 2012, YC S14, StartX) don't count. Outcome (shutdown 2019) confirmed."
     },
     "research_notes": "Founded 2012; Indiegogo crowdfunding (~$350K) and Y Combinator (S14 per YC blog title) came before the entry round and do not count as institutional. Entry = Aug 2014 a16z-backed round. total_funding = $22M (TechCrunch cumulative to Nov 2016, includes crowdfunding/angels) + $83M Series C = $105M; Business Insider (search snippet) also reports $105M raised. BioSpace says 'more than $109 million' as of Jan 2019. Exact entry month uncertain (June vs Aug 2014); Aug 2014 is the public announcement."
   },
@@ -1638,8 +1618,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": "Numbers confirmed. Waiting on Tianyun's date convention: the seed's Form D first sale is 2014-12-23; the press announcement is 2015-02. Form D date would move Hyperloop One to the 2014 pool. Checks: entry.date: corrected; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.date: confirmed; outcome.value: confirmed; extra:dec2017_instrument: unsupported."
+      "status": "verified",
+      "notes": "Verified 2026-10-26. The entry round and outcome are confirmed. The seed is dated by its press announcement (Feb 2015) under rules v1.5; the Form D first sale was 2014-12-23."
     },
     "research_notes": "Founded June 2014 in Los Angeles as Hyperloop Technologies (co-founded by Shervin Pishevar, whose Sherpa fund co-led the seed, and Brogan BamBrogan). Entry = $8.5M seed announced Feb 2015 (first institutional round). total_funding = $467M as of May 2019 (Global Venturing), which includes the Oct 2016 $50M convertible note. Fortune/Bloomberg (Dec 2023) say 'more than $450 million' citing PitchBook; Wikipedia cites Craft.co '$485M'. No funding rounds 2020-2023 found. All post-money values except Sep 2017 are estimates."
   },
@@ -1731,7 +1711,7 @@
     ],
     "rounds": [
       {
-        "date": "2016-02",
+        "date": "2016-01",
         "type": "Series A",
         "amount": 2999995,
         "post_money": 13636341,
@@ -1745,7 +1725,7 @@
           "https://globalventuring.com/comcast-gets-a-taste-of-cheddar-in-10m-round",
           "https://en.wikipedia.org/wiki/Cheddar_(TV_channel)"
         ],
-        "notes": "Form D (filed 2016-02-19): $2,999,995 equity sold, date of first sale 2016-02-04. Global Venturing (2016-09-07): 'almost $3m of series A funding led by Lightspeed in January this year'. Wikipedia also says January 2016. Date set to Form D first sale. Valuation not disclosed: estimated at 22% Series A dilution."
+        "notes": "Form D (filed 2016-02-19): $2,999,995 equity sold, date of first sale 2016-02-04. Global Venturing (2016-09-07): 'almost $3m of series A funding led by Lightspeed in January this year'. Wikipedia also says January 2016. Date set to Form D first sale. Valuation not disclosed: estimated at 22% Series A dilution. Rules v1.5 date = first press report: Global Venturing (Sep 7, 2016) and Wikipedia date the Series A to January 2016 (was 2016-02)."
       },
       {
         "date": "2016-09",
@@ -1845,7 +1825,7 @@
     ],
     "rounds": [
       {
-        "date": "2016-11",
+        "date": "2016-12",
         "type": "Series A",
         "amount": 22690000,
         "post_money": 50000000,
@@ -1857,7 +1837,7 @@
           "https://www.cnbc.com/2017/10/06/zume-pizza-uses-robots-to-make-pizza-raises-nearly-50-million.html",
           "https://globalventuring.com/softbank-drops-off-375m-for-zume/"
         ],
-        "notes": "Form D (filed 2016-12-07): $22,690,000 equity sold, first sale 2016-11-22. CNBC (2017-10-06): 'Last December, it raised $23 million at a $50 million post-money valuation from a round of series A funding, according to Pitchbook.' News citing PitchBook: a normal source under rules v1.2, used directly. No lead named; CNBC Upstart 25 (Feb 2017) names Kortschak Investments and SignalFire as investors."
+        "notes": "Form D (filed 2016-12-07): $22,690,000 equity sold, first sale 2016-11-22. CNBC (2017-10-06): 'Last December, it raised $23 million at a $50 million post-money valuation from a round of series A funding, according to Pitchbook.' News citing PitchBook: a normal source under rules v1.2, used directly. No lead named; CNBC Upstart 25 (Feb 2017) names Kortschak Investments and SignalFire as investors. Rules v1.5 date = first press report: CNBC (Oct 6, 2017): 'Last December, it raised $23 million' (was 2016-11)."
       },
       {
         "date": "2017-09",
