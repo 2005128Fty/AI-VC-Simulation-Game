@@ -1042,8 +1042,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Money went in during 2015; first press report May 2016 (decision 6 may change the pool year)."
     },
     "research_notes": "Pre-screened by earlier agents. Key judgment call: seed date (2015 actual vs 2016 first press report), see seed round notes. Sub-$500K check issue does not arise (seed $2M). total_funding 172M = TechCrunch 2024; consistent with itemized 2+15+25+50+80. Founded 2015 per FinTech Global/search snippet (not opened)."
   },
@@ -1087,6 +1087,7 @@
           "Redmile Group"
         ],
         "sources": [
+          "https://technical.ly/uncategorized/call9-funding-hospital-spending/",
           "https://www.mobihealthnews.com/news/call9-raises-24m-replace-seniors-er-visits-virtual-visits"
         ],
         "notes": "MobiHealthNews (Sept 14, 2017): $24M led by Redmile with Index, Refactor, YC, Western Technology Investments. Seen only in a search-result snippet; the page returns HTTP 403 when fetched, so VERIFIER please re-check. Consistency check: 10M + 24M = 34M, the total in TechCrunch and Skilled Nursing News (2019). Round label 'Series B' is my label (sources just say second round). Estimate rule: max(24M/0.18 = 133.33M, 45.45M + 24M = 69.45M) = 133.33M."
@@ -1117,8 +1118,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Technical.ly added as a source for the Sept 2017 $24M round."
     },
     "research_notes": "YC S15 (TechCrunch). HQ: Palo Alto in 2016 per TechCrunch; Brooklyn, NY at shutdown per Skilled Nursing News; recorded as Brooklyn, NY. Founded 2015 per TechCrunch ('nine-month-old' in Jan 2016, came together spring 2015)."
   },
@@ -1187,8 +1188,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Form D (Saurus, Inc.) shows the seed went in 2015-08-03; first press report May 2016 (decision 6 may change the pool year)."
     },
     "research_notes": "Total funding 11M = 3M + 8M (TechCrunch 2017 says $11 million). Founded 2015 per TechCrunch (founders moved to Salt Lake City in summer 2015 to start it); Wikipedia says 2016 (launch). HQ Salt Lake City per Wikipedia/TechCrunch."
   },
@@ -1278,8 +1279,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "mismatch",
+      "notes": "Waiting on Tianyun (decision 8, batch-03 sheet): a Form D shows a $655K debt offering to 10 investors, first sale 2015-09-14, never reported in the press. Read literally (notes count; Form D date if no press report), it is the entry round, which moves 6RS to the 2015 pool. The Shopify price ($393.7M gross, excluding $64.1M retention) is confirmed."
     },
     "research_notes": "Total funding: TechCrunch 2018 says $21M was raised 'over the past two years' before the $25M Series B, so 46M (CB Insights shows $46.66M; not used as a source). The Xconomy article for the 2017 round (cited as $21.6M total) could not be opened (certificate error). HQ: Waltham, MA per Shopify's filing; TechCrunch says Boston-based. Later (2023) Shopify sold 6RS to Ocado; the first exit (Shopify 2019) is used. Non-failure: price 393.7M >> 46M funding."
   },
@@ -1424,7 +1425,7 @@
     "pitch_card": null,
     "verification": {
       "status": "unverified",
-      "notes": ""
+      "notes": "Waiting on Tianyun (decision 9, batch-03 sheet): Series A first reported as $3M (TechCrunch, Oct 2016), but the 424B4 shows the whole Series A was $5.0M in three tranches. Which amount is the entry round? The lock-up (2021-03-08, single release), $12.35 close, and 251,695,138 shares are confirmed."
     },
     "research_notes": "WEAK SPOTS for the verifier: (1) entry round amount/date: $3M first reported Oct 2016 vs Crunchbase News's $5M Series A in Mar 2016; (2) 2017-2019 round valuations: C is an estimate; D and E are press 'valuation' figures not labeled pre/post; (3) lock-up end Mar 8, 2021 (8-K) and the Mar 8 close; (4) total_funding 523M is TechCrunch's 'total equity raised' after Series E (the Series E-1 $10M SAFE conversion is presumably included); no equity was sold between Sept 2019 and the IPO. Non-failure: market cap ~$3.1B at lock-up end, above funding."
   },
@@ -1600,8 +1601,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
     "research_notes": "Failure? No (IPO market cap at lock-up end $9.59B vs $166M total funding). Seed is the first equity round with outside investors (press Aug 2012, $1.75M, fits a $250K or $500K check under the 50% limit). Entry post-money is an estimate (no valuation ever published for the early rounds); every pre-IPO round uses the estimate rule, so all pre-IPO post-moneys are flagged. total_funding = aggregate liquidation preference of all convertible preferred in the 424B4 table ($166,257K at Dec 31, 2019 and Sep 30, 2020); the pre-IPO round amounts used above sum to $139.5M, lower than $166.3M because press-announced amounts are used for the C extension ($32.5M vs $55.6M C-1 in the 424B4) and Series D ($50M vs $54.1M). Upstart's Forge Global page could not be opened (HTTP 403). Series B date (month) and amount are the weakest items: verify against another source if one can be found."
   },
@@ -1618,7 +1619,7 @@
     ],
     "rounds": [
       {
-        "date": "2012-04",
+        "date": "2012-05",
         "type": "Seed",
         "amount": 2349996,
         "post_money": 11749980,
@@ -1630,10 +1631,11 @@
           "Flybridge Capital Partners"
         ],
         "sources": [
+          "https://www.vcnewsdaily.com/PLASTIQ/venture-funding.php",
           "https://www.sec.gov/Archives/edgar/data/1549783/000154978312000001/primary_doc.xml",
           "https://techcrunch.com/?p=766878"
         ],
-        "notes": "SEC Form D (filed 2012-05-11): equity offering, date of first sale 2012-04-27, $2,349,996 sold to 16 investors (offering $2.35M). TechCrunch (Feb 28, 2013, Series A article): 'prior seed funding $2.3 million from Atlas and Flybridge in April'. I found no contemporaneous April 2012 press report, so the date is the Form D first-sale month (rules v1.5). No valuation public; post_money = amount / 0.20 (estimate rule; Forge not checked for this company)."
+        "notes": "SEC Form D (filed 2012-05-11): equity offering, date of first sale 2012-04-27, $2,349,996 sold to 16 investors (offering $2.35M). TechCrunch (Feb 28, 2013, Series A article): 'prior seed funding $2.3 million from Atlas and Flybridge in April'. I found no contemporaneous April 2012 press report, so the date is the Form D first-sale month (rules v1.5). No valuation public; post_money = amount / 0.20 (estimate rule; Forge not checked for this company). Verification 2026-10-27: first press report VC News Daily 05/14/12, so the date is 2012-05 (was 2012-04, the Form D date)."
       },
       {
         "date": "2013-02",
@@ -1756,8 +1758,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Entry date corrected to the first press report (May 2012)."
     },
     "research_notes": "Failure: yes (asset sale $27.5M vs more than $140M raised). Weak spots for the verifier: (1) seed date/amount come from the SEC Form D (April 2012), no contemporaneous press found; TechCrunch Feb 2013 confirms an April seed of about $2.3M from Atlas and Flybridge. (2) Founding year 2012 is from a trade-press snippet (FinTech Futures, page blocked) and the 2012 Form D; not independently confirmed (some sources may say earlier). (3) The 2014, 2016 and May 2018 rounds rest on Form D / one trade article; names of those rounds are labels, not sourced. (4) total_funding is the TechCrunch 'more than $140 million' lower bound; rounds listed sum to about $150M, so validate.js will warn. (5) Plastiq was a SPAC target (Colonnade Acquisition Corp. II, reported $480M valuation) that failed; not a priced round, not used."
   }

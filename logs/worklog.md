@@ -160,3 +160,32 @@
   4. Paused at a clean point (batch 02 merged, validated, committed, not yet verified). Resume after the window resets (05:10 UTC).
 - **Decisions for Tianyun:** 4, listed in `data/raw/batch-02-review.md` (undisclosed asset sales as failures; Leaky; Skully's date; Circa's derived round).
 - **Tianyun's time:** 
+
+## 2026-10-27 (05:10–06:40 UTC) — Batch 02 verified; batch 03 done; batch 04 started (overnight run, part 2)
+- **What I did:**
+  - Resumed after the usage window reset.
+  - **Batch 02:** verified 13/14 (Hukkster corrected; ROSS held).
+  - Pre-screened YC Inactive companies for SEC Form Ds (EDGAR full-text search) to give agents named candidates.
+  - **Batch 03:** 4 research agents on **Sonnet**, at most 2 at once → 17 records; 2 fresh verifiers on the default model → 14 verified and merged, 3 held.
+  - **Batch 04:** part A gave 2 records (both held).
+  - Wrote verify brief v2 (`logs/verify-brief.md`) and clarified in both briefs that acquisition prices are gross, not net of cash acquired.
+  - **Totals:** 46 verified in `data/companies.json`, mix rule ok in every year; 8 held for decisions.
+- **What went wrong:**
+  1. Yields fell as the easy candidates ran out: 2012 gave 2/5, 2015 gave 2/5. Many pre-screened companies turned out to have entry rounds in other years.
+  2. Forge Global blocks automated access (HTTP 403), so it was never used.
+  3. More rule questions came up (decisions 5–9).
+- **How it was fixed:**
+  1. Added the TechCrunch WordPress API to the brief (it finds shutdown stories without using web searches).
+  2. Forge noted as unusable for agents.
+  3. Each question is written up in a review sheet and the company held, as Tianyun asked.
+- **Cost:**
+  - **Research:**
+    - Sonnet agents: 208K, 219K, 224K, 301K, and 218K tokens → 5, 5, 5, 2, and 2 records (about 61K per record on average).
+    - Batch 02's default-model agents averaged about 73K per record.
+  - **Verification:** 133K + 132K (batch 02), 160K + 188K (batch 03); about 20K per record.
+  - **Plan usage:** the 5-hour window went from 0% to about 40% between 05:10 and 06:40 UTC.
+- **Sonnet vs. default-model research quality (for Tianyun's presentation):**
+  - Batch 02 (default model): 1 correction in 14 records.
+  - Batch 03 (Sonnet): 5 corrections in 17 records.
+  - 2 of Sonnet's 5 came from a rule detail I only clarified mid-batch (use the gross acquisition price, not the price net of cash acquired). The other 3 (Checkr's missed 2022 round, FlightCar's missed 2015 round, and Plastiq's date) are real research misses.
+- **Tianyun's time:** 

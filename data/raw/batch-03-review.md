@@ -63,6 +63,12 @@
 - **Plastiq:** the 2014/2016/2018 round labels come only from Form Ds; check that the founding year and no earlier outside round exist.
 - **Tally:** confirm the first press report is May 2016.
 
+**Verification of parts C and D (2026-10-27):** 5 verified and merged: Tally, Call9, Imzy, Upstart, and Plastiq. Plastiq's entry date is corrected to May 2012, its first press report. 2 are held:
+- **Decision 8: 6 River Systems (c0054).** A Form D shows a $655K **debt** offering to 10 investors, first sale 2015-09-14, never reported in the press. It probably converted into the 2016 seed. Read literally (notes count; Form D date if no press report), it's the entry round, which moves 6RS to the **2015** pool. Shopify's $393.7M (gross, excluding $64.1M retention) is confirmed. Should it go in the 2015 pool?
+- **Decision 9: Root (c0055).** The Series A was first reported as **$3M** (TechCrunch, Oct 2016). The 424B4 shows the whole Series A was **$5.0M**, raised in three tranches. Which is the entry amount? The lock-up (2021-03-08, single release), the $12.35 close, and the 251.7M shares are all confirmed.
+
+Imzy is another case for decision 6: its Form D shows the seed went in on 2015-08-03, but it was first reported May 2016.
+
 **Decision 6 for Tianyun (same question as Skully in the batch-02 sheet): when the money went in a year before the first press report, which year counts?**
 - **Coursera:** its 424B4 shows a Series A closing in Dec 2011 and June 2012 ($22.2M total); the $16M press report is April 2012. By the press date it's in the 2012 pool; by the money date it's out of range (2011). It's an IPO (lock-up end likely 2021-08-06), so it's a non-failure. Skipped.
 - **Tally** (included above): closed in June 2015, first reported May 2016, so it's in the 2016 pool by the press-date rule.

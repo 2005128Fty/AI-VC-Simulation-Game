@@ -34,9 +34,13 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 - [ ] Research batches 02–05 (20 per batch; target 100 total, about 20 per entry year 2012–2016)
   - [x] Research brief v2 (`logs/research-brief.md`) with all rules through v1.7, plus merge.js
   - [x] **Batch 02:** 14 researched; 13 verified and merged (1 correction: Hukkster). ROSS (c0033) waits on Tianyun (US HQ at entry). 6 slots short; they'll be filled in later batches.
-  - [ ] Batch 03: 2013, 2014, 2016 + 2012 (run at most 2 research agents at once; the web-search budget is shared)
-  - [ ] Batch 04: 2013, 2014, 2015, 2016
-  - [ ] Batch 05: fill remaining gaps per year
+  - [x] **Batch 03:** 17 researched (Sonnet research agents); 14 verified and merged. Held: FlightCar (decision 1), 6 River Systems (decision 8), Root (decision 9).
+  - [~] **Batch 04 (PAUSED 2026-10-27 ~06:40 UTC, end of the 3-hour caffeinate window):** part A has 2 records (Phhhoto, Doorman), both held for decision 7. Parts B–D not started.
+  - [ ] **Next session:** first get Tianyun's answers to decisions 1–9 (batch-02/03/04 review sheets); several held records may become mergeable. Then continue research.
+    - Verified now: 46 (2012: 12, 2013: 9, 2014: 10, 2015: 8, 2016: 7); held: 8.
+    - Still needed for about 20 per year: 2012 ~8, 2013 ~11, 2014 ~10, 2015 ~12 (mostly failures), 2016 ~13, about 54 in total.
+    - Use the TechCrunch API and EDGAR (see `logs/research-brief.md`), at most 2 agents at once.
+  - [ ] Batch 05+: fill remaining gaps per year
   - Current verified totals per year: see `node scripts/validate.js data/companies.json`
 - [ ] Verification session for each batch
 - [ ] Check the mix rule after every batch (≥ 50% per year shut down or exited below total funding), and balance 2012 and 2015 in later batches if Tianyun chooses that
