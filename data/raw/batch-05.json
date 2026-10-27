@@ -88,8 +88,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
     "research_notes": "Strong performer (acquired $303.8M vs $22.7M raised, ~13x). Entry year 2014 via the SEC-date exception (Form D first sale 2014-08-11; press 2015-04-14). total_funding $22.7M = $2.7M + $6.5M + $13.5M, matches TechCrunch 2018 ($22.7M per Crunchbase). HQ per Form D (Woodside, CA); company later reported as Palo Alto. Founded 2014 (SDxCentral: May 2014; Form D year of incorporation 2014). No pre-entry business metrics found dated on or before 2014-08, so pitch_facts is empty. Seed amount note: only $2.35M of the $2.7M offering had been sold at Form D filing; the press amount ($2.7M) is used."
   },
@@ -108,7 +108,7 @@
     ],
     "rounds": [
       {
-        "date": "2014-09",
+        "date": "2014-02",
         "type": "Seed",
         "amount": 2400000,
         "instrument": "convertible_note",
@@ -117,10 +117,11 @@
           "Bessemer Venture Partners"
         ],
         "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1624287/000090571814000804/primary_doc.xml",
           "https://techcrunch.com/2014/09/17/auth0-raises-2-4m-to-help-developers-plug-into-identity-platforms-like-facebook/",
           "https://auth0.com/blog/auth0-raises-series-a-led-by-bessemer/"
         ],
-        "notes": "TechCrunch (2014-09-17): $2.4M seed led by Bessemer with K9 Ventures, Portland Seed Fund, NXTP Labs. Auth0's Series A post (2015-06-24) calls it 'a $2.4M convertible seed round the previous September' and gives total raised of $9.3M (= 2.4 + 6.875), so no earlier outside money. No valuation cap reported. post_money = 2.4M / 0.20 = 12M (seed estimate rule).",
+        "notes": "TechCrunch (2014-09-17): $2.4M seed led by Bessemer with K9 Ventures, Portland Seed Fund, NXTP Labs. Auth0's Series A post (2015-06-24) calls it 'a $2.4M convertible seed round the previous September' and gives total raised of $9.3M (= 2.4 + 6.875), so no earlier outside money. No valuation cap reported. post_money = 2.4M / 0.20 = 12M (seed estimate rule). Verification 2026-10-27: Form D (filed 2014-12-16) shows first sale 2014-02-10, more than 6 months before the TechCrunch report (2014-09-17), so the SEC date applies (was 2014-09).",
         "post_money": 12000000,
         "post_money_estimated": true
       },
@@ -247,21 +248,11 @@
       "Salesforce Ventures",
       "Silicon Valley Bank"
     ],
-    "pitch_facts": [
-      {
-        "date": "2014-09",
-        "metric": "customers",
-        "value": "8,000 customers, from startups to large enterprises",
-        "quote": "Auth0 says it has 8,000 customers",
-        "sources": [
-          "https://techcrunch.com/2014/09/17/auth0-raises-2-4m-to-help-developers-plug-into-identity-platforms-like-facebook/"
-        ]
-      }
-    ],
+    "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks). Entry date corrected to the Form D first sale (2014-02); a pitch fact dated after it was removed."
     },
     "research_notes": "Strong performer (~$5.7B acquisition vs ~$332M raised). Entry = $2.4M convertible seed, Sept 2014 (first outside money, per Auth0's own total-raised math). total_funding = 2.4 + 6.875 + 15 + 30 + 55 + 103 + 120 = $332.275M; consistent with press ('over $330 million'; running totals $24M after B, $54M after C, $110M after D, $210M after E). HQ Bellevue, WA per VentureBeat 2017 (TechCrunch 2018 says Seattle). Founded 2013 (TechCrunch 2019). Series E and F valuations are single reported figures treated as post-money (flagged in notes). Note that TechCrunch 2019 mis-states the seed as 2016; the 2014 TechCrunch article and Auth0's blog confirm Sept 2014."
   },
@@ -279,7 +270,7 @@
     ],
     "rounds": [
       {
-        "date": "2014-08",
+        "date": "2014-11",
         "type": "Seed",
         "amount": 4000000,
         "instrument": "convertible_note",
@@ -288,12 +279,13 @@
           "Thrive Capital"
         ],
         "sources": [
+          "https://alleywatch.com/2014/11/nyctech-week-in-review-16/",
           "https://www.sec.gov/Archives/edgar/data/1619315/000161931514000002/primary_doc.xml",
           "https://www.sec.gov/Archives/edgar/data/1619315/000161931514000004/primary_doc.xml",
           "https://fortune.com/2015/03/20/food-startup-maple-funding",
           "https://malaysia.news.yahoo.com/maple-startup-backed-ramen-king-130000723.html"
         ],
-        "notes": "Legal entity Omakase, Inc. (New York). SEC Form D (filed 2014-09-12) shows date of first sale 2014-08-28, debt-type security, offering $4.025M, $2.375M sold; amendments show $2.625M sold (2014-10-29) and $3.975M sold (2014-12-30). Press: Fortune (2015-03-20) 'Maple had previously raised a seed round of $4 million, led by Thrive' (no seed date); Yahoo/Business Insider (2015-04-28) says the ~$4M seed 'closed in November 2014'. The earliest press I could open (2015-03-20) is more than 6 months after the Form D first sale, so the Form D date applies (rules v1.8) - but an earlier press report (a Business Insider piece around Nov 2014, seen only in a search result and not opened) may exist; either way the entry year is 2014. Instrument is debt per Form D (treated as a convertible note); no valuation cap found. post_money = 4M / 0.20 = 20M (seed estimate rule).",
+        "notes": "Legal entity Omakase, Inc. (New York). SEC Form D (filed 2014-09-12) shows date of first sale 2014-08-28, debt-type security, offering $4.025M, $2.375M sold; amendments show $2.625M sold (2014-10-29) and $3.975M sold (2014-12-30). Press: Fortune (2015-03-20) 'Maple had previously raised a seed round of $4 million, led by Thrive' (no seed date); Yahoo/Business Insider (2015-04-28) says the ~$4M seed 'closed in November 2014'. The earliest press I could open (2015-03-20) is more than 6 months after the Form D first sale, so the Form D date applies (rules v1.8) - but an earlier press report (a Business Insider piece around Nov 2014, seen only in a search result and not opened) may exist; either way the entry year is 2014. Instrument is debt per Form D (treated as a convertible note); no valuation cap found. post_money = 4M / 0.20 = 20M (seed estimate rule). Verification 2026-10-27: first press report Nov 2014 (AlleyWatch; Yahoo/BI), within 6 months of the Form D first sale, so the press date applies (was 2014-08).",
         "post_money": 20000000,
         "post_money_estimated": true
       },
@@ -323,6 +315,7 @@
       "estimated": true,
       "value_basis": "funding_0_5x",
       "sources": [
+        "https://www.uktech.news/news/deliveroo-acquires-new-york-based-food-delivery-firm-maple-20170509",
         "https://pymnts.com/?p=370415",
         "https://techcrunch.com/2017/05/08/maple-shuts-down/",
         "https://agfundernews.com/lewis-clark-invests-prepped-food-delivery-startup-territory-nycs-maple-shuts"
@@ -341,8 +334,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks). Entry date corrected to the first press report (2014-11). Outcome: acquired by Deliveroo, undisclosed (UKTN)."
     },
     "research_notes": "Failure. Entry = $4M seed (Form D first sale 2014-08-28). total_funding = $4M seed + $22M Series A = $26M (TechCrunch 2017: 'raised over $25 million'; AgFunder: $29M across seed and Series A, which likely includes venture debt - at least $10M debt per Quartz via AgFunder - not used). Pre-launch company at entry (launched in Manhattan April 2015), so no pre-entry business metrics. Founded 2014 per Form D year of incorporation."
   },
@@ -431,8 +424,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "mismatch",
+      "notes": "Waiting on Tianyun (decision 14, batch-05 sheet): no seed Form D, and no press report before 2015-07-14 (only a 2015 retrospective says \"spring 2014\"). Keep as 2014 with an estimated month, or apply the strict first-press-report rule (2015-07) and move it to the 2015 pool? Amount and outcome (Square asset sale, undisclosed → 0.5×) confirmed."
     },
     "research_notes": "Failure (asset sale to Square 2018, undisclosed, 0.5x funding $10.35M < $20.7M). Risk for the verifier: the seed date is only 'spring of 2014' in a 2015 retrospective; if the first press report of the seed is judged to be 2015-07 the entry year would be 2015 (Series A is then the entry). Entry as written: $3.7M seed, 2014. Founded 2013 (launched as Hasty mid-2013; TechCrunch 2013-11-04 and 2018-04-19)."
   },
@@ -508,8 +501,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
     "research_notes": "Failure (subscription video service shut down Oct 2016 with tech/team bought by Verizon, undisclosed; 0.5x funding < funding). Entry = first reported $75M/$77M round (June 2014); pre-launch at entry (launched 2015-03-24), so no pre-entry business metrics. total_funding = $77M + $57.5M = $134.5M (TechCrunch 2015) vs TechCrunch 2016 'more than $130 million'. Founded year uncertain: Wikipedia infobox says 2015-01-21 (likely launch/incorporation of a later entity); a company page seen in search says 2013; used 2014 (round announced June 2014). HQ San Francisco per Fox Business/AP ('the San Francisco startup')."
   },

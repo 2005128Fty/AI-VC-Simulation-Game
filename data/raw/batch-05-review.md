@@ -18,6 +18,14 @@
 - **Vessel:** the round labels aren't public (Series A/B assumed for the estimate rule), and the founding year is uncertain.
 - **Auth0:** the Series E and F valuations are single reported figures, treated as post-money.
 
+**Verification of part A (2026-10-27):** 4 verified and merged: Phantom Cyber, Auth0, Maple, and Vessel. Corrections:
+- **Auth0:** its Form D first sale was 2014-02-10, more than 6 months before the press report, so it's dated **2014-02**. A pitch fact dated after that was removed.
+- **Maple:** first reported in **Nov 2014**, within 6 months of the Form D, so the press date applies.
+
+Confirmed: Phantom Cyber $303.8M (Splunk; founder retention excluded) and Auth0 $5.671B (Okta 10-K, gross).
+
+**Decision 14: Zesty (c0083).** There's no seed Form D, and no press report before 2015-07-14; only a 2015 retrospective says the seed was in "spring 2014". Keep it as a **2014** entry with an estimated month, or apply the strict first-press-report rule (**2015-07**) and move it to the 2015 pool? The amount and the outcome are confirmed (Square bought its assets; Square's 10-K lumps it into "$9.9M other immaterial acquisitions", so 0.5× applies).
+
 ## Part B (2016, mostly winners): 5 records, validated with 0 errors
 
 | id | Company | Entry round | Outcome | Failure |
