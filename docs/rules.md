@@ -1,6 +1,6 @@
 # Power Law — Game Rules
 
-> **Status: v1.3 — APPROVED by Tianyun on 2026-10-26.**
+> **Status: v1.4 — APPROVED by Tianyun on 2026-10-26.**
 > Every rule here comes from CLAUDE.md or from Tianyun's answers (see section 9). Any change needs her approval and a new version number.
 > Tianyun owns this file. Claude may not change it after approval without asking.
 
@@ -46,7 +46,7 @@ The random picks use a seeded random number generator. The same seed always give
 - **Check sizes:** $250K, $500K, $1M, $2M, $3M, or $5M.
 - **Limits:** a check can't be more than **50% of the round amount**, and it can't be more than the **cash left**. Check sizes above these limits are greyed out.
 - **Small rounds stay in the pools.** Many failed seed companies raised small rounds, so removing them would break the mix rule. The $250K and $500K checks make these rounds investable.
-- **Entry round:** the company's first institutional round (seed or Series A). **If no check size fits that round** (the 50% limit allows less than $250K, so the round is under $500K), the entry round is the company's next round instead. The company then goes in the pool for that round's year. *Example:* Snap's May 2012 seed was $485K, so its entry round is the February 2013 Series A, and Snap is in the 2013 pool.
+- **Entry round:** the company's first seed or Series A round open to outside investors. Accelerator deals, such as YC's standard investment, never count as the entry round. **If no check size fits that round** (the 50% limit allows less than $250K, so the round is under $500K), the entry round is the company's next round instead. The company then goes in the pool for that round's year. *Example:* Snap's May 2012 seed was $485K, so its entry round is the February 2013 Series A, and Snap is in the 2013 pool.
 - **Price:** the real round's post-money valuation. The player's check is treated as part of the real round, so the post-money doesn't change.
 
 ```
@@ -126,6 +126,10 @@ These come from CLAUDE.md sections 3 and 11. Every estimated number is flagged i
 | Post-money of a round | `max(amount ÷ standard dilution, previous round's post-money + amount)`, with standard dilution of seed 20%, Series A 22%, Series B 18%, Series C and later 15%. The second term means an estimated round is never a down round (its pre-money can't be below the previous post-money) unless a source says it was a down round. Then only `amount ÷ standard dilution` is used, and the source is cited. |
 | A round between entry and exit | Apply the same rule for that stage |
 | Post-money reported only as a range | Use the midpoint, and flag it as an estimate |
+
+### Total funding
+
+Total funding counts only money the company actually received. Announced amounts that never arrived are left out. *Example:* SoftBank announced $240M for Brandless, but only about $100M arrived. Total funding is used for the mix rule and for the 1.0× acquisition fallback.
 
 ### Data sources
 
@@ -215,6 +219,15 @@ For each portfolio company, the reveal shows the real name, the outcome, the fun
 
 There are no open questions. Tianyun's answers are listed below.
 
+### Changed in v1.3 → v1.4
+
+| # | Topic | Decision |
+|---|---|---|
+| 1 | Quip acquisition price | $412.0M from Salesforce's 10-K, which leaves out the retention part, like Cruise's $581M |
+| 2 | Accelerator deals | YC's standard investment and similar accelerator deals never count as the entry round. The entry round is the first seed or Series A open to outside investors. |
+| 3 | Total funding | Only money actually received counts |
+| 4 | 2015 mix rule | Balance in later batches |
+
 ### Changed in v1.2 → v1.3 (from the batch 01 review)
 
 | # | Topic | Decision |
@@ -265,6 +278,7 @@ There are no open questions. Tianyun's answers are listed below.
 ---
 
 ## Changelog
+- v1.4 (2026-10-26): accelerator deals don't count as the entry round; total funding counts only money received; Quip at $412M.
 - v1.3 (2026-10-26): batch 01 decisions (next-round entry when no check fits, acquirer's SEC price, range midpoints flagged as estimates, no estimated down rounds, first trading day on or after the lock-up end).
 - v1.2 (2026-10-26): news articles that cite PitchBook or Crunchbase count as normal sources. The target is now 100 companies (about 20 per pool); 300 is a stretch goal.
 - v1.1 (2026-10-26): Tianyun answered the 2 questions from the engine pseudocode. Same-year rounds are paid in the offer year, and IPO raises are never offered.

@@ -16,9 +16,11 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 - [x] Run `validate.js` on the pilot batch and fix errors (0 errors)
 - [x] Rules v1.2: news citing PitchBook or Crunchbase are normal sources; target changed to 100 companies
 - [x] Rules v1.3: Tianyun's batch 01 decisions applied to the data (Snap entry, SEC acquisition prices, post_money_basis, no estimated down rounds, first trading day on or after lock-up)
-- [~] Quip price: $582M (Salesforce 8-K) or $412M (10-K, no retention part)? Waiting on Tianyun
+- [x] Quip price: $412M (Salesforce 10-K)
+- [x] Rules v1.4: accelerator deals aren't entry rounds; total funding = money received; narrower verification scope (CLAUDE.md section 7)
 - [ ] Balance 2015 (and keep 2012 balanced) with failures in later batches
-- [ ] Separate verification session for the pilot batch
+- [x] Verification of the pilot batch (2 fresh subagents): 16 verified, 2 mismatch, 2 waiting
+- [~] Tianyun decisions A (angel/note seeds as entry rounds: Everpix, Blue Apron, uBiome) and B (round date convention: Hyperloop One); see data/raw/batch-01-review.md
 - [ ] **(Tianyun)** Fully review the pilot batch of 20 (no more research until this is done)
 - [ ] **(Tianyun)** Research 5 companies by hand and time it (baseline; Claude doesn't help)
 
@@ -68,4 +70,3 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 - [ ] 300 companies (about 60 per entry year); decide after 100, using the pilot's cost numbers in logs/worklog.md
 - [ ] Liquidation preferences
 - [ ] Shared leaderboard
-- [ ] China mode

@@ -174,8 +174,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.date: confirmed; outcome.price_used: confirmed; outcome.price_date: confirmed; outcome.shares_outstanding: confirmed; outcome.value: confirmed; extra:seed_size_vs_500K: confirmed."
     },
     "research_notes": "HQ: Venice (a Los Angeles neighborhood) at IPO, later Santa Monica; recorded as Los Angeles, CA. total_funding = sum of Fortune's S-1-based table (485,000 + 14.7M + 80M + 54.5M + 51.7M + 433.9M + 1.9B); other reports give $2.4B–$2.65B. The round amounts listed for Series A–C come from press reports (matching their valuation source) and are below the S-1 totals, which included extensions. Later-round press labels and S-1 labels differ, so dates and amounts for D–F are approximate groupings. Post-money values are all press-reported, never confirmed by the company. Entry round is the Feb 2013 Series A under rules v1.3: the May 2012 seed ($485K) is too small for any check under the 50% limit, so Snap is in the 2013 pool."
   },
@@ -348,8 +348,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.value: confirmed; outcome.date: confirmed; extra:last_priced_round: confirmed; extra:seed_open_to_outsiders: confirmed."
     },
     "research_notes": "Founded November 2011 as ZenPayroll (Y Combinator Winter 2012); renamed Gusto in September 2015. YC's standard deal isn't counted; the April 2012 $6.1M seed (with Google Ventures, Data Collective and others) is the first institutional round. total_funding: Wikipedia says 'raised over $746 million in funding' (as of 2024); the listed rounds add up to about $706M. A May 2022 Series E extension was the last priced round. Gusto agreed in Aug 2025 to buy Guideline for about $600M (Gusto was the buyer, so this isn't an exit)."
   },
@@ -418,8 +418,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.date: confirmed."
     },
     "research_notes": "The assignment expected a 2012 entry. The company launched in July 2012, and the founders took YC money in 2010 for an earlier idea. Homejoy was bootstrapped until the March 2013 seed, so the entry round is 2013. Founded year: Wikipedia says 2010 (YC), while Fortune and Global Venturing say 2012; used 2012. total_funding: BetaKit says '$40 million in total' (the $1.7M seed plus $38M is $39.7M)."
   },
@@ -471,8 +471,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "mismatch",
+      "notes": "Waiting on Tianyun: ~$800K came in during 2011 from 500 Startups and angels (TechCrunch Sep 2011 / Jul 2012). If that counts as the first outside seed, Everpix is outside 2012-2016 and should be dropped. Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.date: confirmed; extra:earlier_800K: unsupported."
     },
     "research_notes": "Entry-round caveat: TechCrunch's shutdown article says total funding was $1.8M, so about $800K came in before the July 2012 Index-led round. I couldn't find who provided that earlier money or when; it may have included an institutional seed fund (e.g. 500 Startups). The July 2012 Index-led round is treated as the first institutional round, and a verifier should check this. total_funding: VentureBeat says $2.3M (TechCrunch says $1.8M), so about $500K was likely raised after July 2012, but I found no details and listed no later round. Launched in 2011 (SF Disrupt), so founded is 2011; a SeedTable page gives August 2011, which I didn't use. Founders are French, but the company was based in San Francisco."
   },
@@ -592,7 +592,7 @@
     "pitch_card": null,
     "verification": {
       "status": "unverified",
-      "notes": ""
+      "notes": "Numbers confirmed (lock-up $4.03 on 2017-12-29 confirmed by the 2018 proxy statement). Waiting on Tianyun: a $900K angel seed in 2012 may count as the entry round under the v1.4 wording, which would move Blue Apron to the 2012 pool. Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.date: confirmed; outcome.price_used: confirmed; outcome.price_date: confirmed; outcome.shares_outstanding: confirmed; outcome.value: confirmed."
     },
     "research_notes": "Blue Apron raised about $800K–$900K of seed money in 2012 from angels (Invite Media cofounders, Seamless founder Jason Finger, the Gould brothers, Yipit's James Moran) and Graph Investments. That isn't an institutional VC round, so the entry round is the Feb 2013 $3M Series A (First Round, Bessemer). Vator says the earlier $800K was included in the $3M round; TechCrunch calls the seed $900K. The entry year is therefore 2013, not 2012. total_funding: Global AgInvesting says 'raised a total of $193 million', which equals 3 + 5 + 50 + 135. Founded 2012 (Wikipedia: August 2012; Global AgInvesting: launched April 2012). Name at outcome: Blue Apron Holdings, Inc. (IPO entity)."
   },
@@ -685,8 +685,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.value: confirmed; outcome.date: confirmed."
     },
     "research_notes": "Entry is a 2014 seed, not 2013 as the assignment guessed (app launched Nov 2013; company incorporated 2014 per Form D). HQ Atlanta per Form D and TechCrunch ('Atlanta-based'); Wikipedia's Nashville HQ refers to the 2021 relaunch under new owners. total_funding = sum of the two Form Ds (11,503,348 + 60,913,363); press figures are $73.4M (TechCrunch citing Crunchbase) and $73.5M (Global Venturing)."
   },
@@ -775,8 +775,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.date: confirmed; extra:seriesB_post_money: confirmed."
     },
     "research_notes": "total_funding: TechCrunch says 'just over $36 million' after the Series B, so 36,000,000 is a floor; AFP/Phys.org says about $35M. The Form Ds sum to $39.5M but likely double-count the converted notes. HQ San Francisco per Form D. Incorporated 2013 per Form D."
   },
@@ -831,7 +831,7 @@
       "type": "acquired",
       "year": 2016,
       "date": "2016-08",
-      "value": 582000000,
+      "value": 412000000,
       "value_basis": "sec_filing",
       "estimated": false,
       "sources": [
@@ -839,7 +839,7 @@
         "https://www.sec.gov/Archives/edgar/data/1108524/000110852417000006/crm-2017131x10k.htm",
         "https://techcrunch.com/2016/08/01/salesforce-buys-word-processing-app-quip-for-750m/embed/"
       ],
-      "notes": "Salesforce 8-K (Aug 1, 2016): shares for all outstanding Quip stock 'with an aggregate value of approximately $582 million not including consideration attributable to Salesforce Ventures' existing investment'. The deal closed in August 2016. Other figures: (a) Salesforce FY2017 10-K lists acquisition-date fair value consideration of $412.0M ($412,020K), which leaves out shares subject to post-closing vesting; (b) TechCrunch cited sources putting the total at $750M in cash and stock. The 8-K's $582M is used as the headline price paid to shareholders. SEC check 2026-10-26: Salesforce 8-K (Aug 2016) says shares 'with an aggregate value of approximately $582 million', and that a portion of the shares vest only with continued employment. Salesforce FY2017 10-K gives 'acquisition date fair value consideration transferred ... approximately $412.0 million'. $582M kept pending Tianyun's choice between the two filings."
+      "notes": "Salesforce 8-K (Aug 1, 2016): shares for all outstanding Quip stock 'with an aggregate value of approximately $582 million not including consideration attributable to Salesforce Ventures' existing investment'. The deal closed in August 2016. Other figures: (a) Salesforce FY2017 10-K lists acquisition-date fair value consideration of $412.0M ($412,020K), which leaves out shares subject to post-closing vesting; (b) TechCrunch cited sources putting the total at $750M in cash and stock. The 8-K's $582M is used as the headline price paid to shareholders. SEC check 2026-10-26: Salesforce 8-K (Aug 2016) says shares 'with an aggregate value of approximately $582 million', and that a portion of the shares vest only with continued employment. Salesforce FY2017 10-K gives 'acquisition date fair value consideration transferred ... approximately $412.0 million'. Tianyun chose $412.0M (10-K) on 2026-10-26: it leaves out the retention part, like Cruise's $581M."
     },
     "real_investors": [
       "Benchmark",
@@ -851,8 +851,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.value: confirmed; outcome.date: confirmed."
     },
     "research_notes": "Founded 2012 (Form D year of incorporation 2012). total_funding from Fortune: 'brings the company's total funding to $45 million'. Choice of exit value needs Tianyun's attention: $412M (10-K accounting), $582M (8-K deal value, used), or $750M (press)."
   },
@@ -999,8 +999,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.date: confirmed; outcome.price_used: confirmed; outcome.shares_outstanding: confirmed; outcome.value: confirmed; extra:lockup_close_search: unsupported."
     },
     "research_notes": "Incorporated 2013 per the Jan 2014 Form D; the product launched April 22, 2014. Round dates are announcement months; Form D first-sale dates are in each round's notes. total_funding: Global Venturing says '$340m in funding' including the April 2019 round (the round amounts also sum to about $340M). It leaves out the ~$13.0M Series D placement at IPO. Taken private by Durational Capital in Jan 2022 at $6.90/share (Fortune), which is after the game's lock-up date and does not affect the outcome."
   },
@@ -1073,8 +1073,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Entry month (2014-03) is not sourced; only the year 2014 is. The game uses the year only, so the record counts as verified. Checks: entry.date: unsupported; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.value: confirmed; outcome.date: confirmed; extra:seed_lead_and_openness: confirmed."
     },
     "research_notes": "Founded October 2013 (Wikipedia; Form D year of incorporation 2013). YC W14. Weakest data point: the seed's month and structure, which are sourced only to Crunchbase News plus the implied TechCrunch total. The verifier may want to confirm. total_funding: Crunchbase News's known total of $18.8M = $4.3M seed + $12.5M Series A + $2M note; TechCrunch gives $16.8M before the note, and the Nov 2015 Form D shows $2,000,000 sold."
   },
@@ -1160,8 +1160,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.date: confirmed; outcome.value: confirmed; extra:series_b_post_money_floor: confirmed."
     },
     "research_notes": "Entry = Sept 2013 seed (first institutional round, led by Homebrew and Sherpa Ventures). total_funding = $2.1M + $10M + $50M = $62.1M (Wikipedia: $62.1M; VentureBeat says the Series B 'brings Shyp's total funding to $62.2 million'). No priced rounds after the 2015 Series B were found. Seed and Series A post-money are estimates."
   },
@@ -1247,8 +1247,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "mismatch",
+      "notes": "Waiting on Tianyun: the first outside round was a Jan 2014 AngelList convertible-note seed (~$1.5M), before the June 2014 a16z $3M Series A. Proposed: entry = the 2014-01 note seed. Pool year stays 2014. Checks: entry.date: corrected; entry.amount: corrected; entry.post_money: corrected; outcome.type: confirmed; outcome.date: confirmed; outcome.value: confirmed; extra:crowdfunding_rewards_based: confirmed; extra:series_c_valuation: unsupported."
     },
     "research_notes": "Founded 2012; Indiegogo crowdfunding (~$350K) and Y Combinator (S14 per YC blog title) came before the entry round and do not count as institutional. Entry = Aug 2014 a16z-backed round. total_funding = $22M (TechCrunch cumulative to Nov 2016, includes crowdfunding/angels) + $83M Series C = $105M; Business Insider (search snippet) also reports $105M raised. BioSpace says 'more than $109 million' as of Jan 2019. Exact entry month uncertain (June vs Aug 2014); Aug 2014 is the public announcement."
   },
@@ -1394,8 +1394,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.price_date: confirmed; outcome.price_used: confirmed; outcome.shares_outstanding: confirmed; outcome.value: confirmed; outcome.date: confirmed."
     },
     "research_notes": "Entry = Dec 2015 seed led by Sequoia and Aleph (first institutional round; company founded April 2015). total_funding = 424B4 'aggregate liquidation preference of $480.8 million' for Series Seed-D (TechCrunch: total financing $480M). Seed/A/B post-money are estimates; preferred share prices from the 424B4 are in round notes for anyone who wants to cross-check."
   },
@@ -1517,8 +1517,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.value: confirmed; outcome.date: confirmed; extra:seed_pre_or_post: unsupported."
     },
     "research_notes": "Legal name JRSK, Inc.; trades as Away. Entry = Aug 2015 seed co-led by Forerunner and Accel (first institutional round). total_funding = $181M per TechCrunch May 2019 ('a total of $181 million, including the latest investment'), equal to the sum of the five rounds; Global Venturing says $156M equity; Wikipedia says $216M (likely includes the 2020 convertible note). The 2020 note is excluded from total_funding as it is not equity. All pre-Series D valuations come from a free TechCrunch table that credits PitchBook. Under rules v1.2 (2026-10-26), news articles citing PitchBook are normal public sources, so these numbers are used directly."
   },
@@ -1639,7 +1639,7 @@
     "pitch_card": null,
     "verification": {
       "status": "unverified",
-      "notes": ""
+      "notes": "Numbers confirmed. Waiting on Tianyun's date convention: the seed's Form D first sale is 2014-12-23; the press announcement is 2015-02. Form D date would move Hyperloop One to the 2014 pool. Checks: entry.date: corrected; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.date: confirmed; outcome.value: confirmed; extra:dec2017_instrument: unsupported."
     },
     "research_notes": "Founded June 2014 in Los Angeles as Hyperloop Technologies (co-founded by Shervin Pishevar, whose Sherpa fund co-led the seed, and Brogan BamBrogan). Entry = $8.5M seed announced Feb 2015 (first institutional round). total_funding = $467M as of May 2019 (Global Venturing), which includes the Oct 2016 $50M convertible note. Fortune/Bloomberg (Dec 2023) say 'more than $450 million' citing PitchBook; Wikipedia cites Craft.co '$485M'. No funding rounds 2020-2023 found. All post-money values except Sep 2017 are estimates."
   },
@@ -1712,8 +1712,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.date: confirmed; outcome.value: confirmed."
     },
     "research_notes": "Founded 2013 in Berkeley (Wikipedia); later based in San Francisco (SF District Attorney sued it in Jan 2017; Wikipedia cites a bizjournals piece titled 'S.F. drone maker Lily Robotics sued'). HQ set to San Francisco, CA. total_funding $15M = $1M seed + $14M Series A (Global Venturing gives both; TechCrunch gives both). The ~$34M of pre-orders was customer revenue, not equity. Entry seed is only $1M, so the 50%-of-round cap limits checks to $500K."
   },
@@ -1826,8 +1826,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.value: confirmed; outcome.date: confirmed."
     },
     "research_notes": "Founded early 2016 by Jon Steinberg (ex-BuzzFeed); Form D lists 2016 incorporation and New York, NY. total_funding: Crunchbase News says 'about $54 million'; Tubefilter (Mar 2018) says three prior rounds totaled $32M plus the $22M Series D (= $54M). Form D sums are 3.0 + 19.0 + 22.5 = $44.5M plus the $10M Sept 2016 round (no Form D found). Exit $200M > $54M funding, so not a failure under the mix rule. Series A/B labels: Global Venturing calls the Jan 2016 round 'series A'; Variety/Tubefilter call May 2017 'Series C'."
   },
@@ -1913,8 +1913,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.date: confirmed; outcome.value: confirmed; extra:series_a_pre_or_post: confirmed."
     },
     "research_notes": "Founded 2015 as Zume Pizza by Alex Garden and Julia Collins; HQ Mountain View, CA at entry (Form D, CNBC); later Camarillo, CA (Wikipedia). Pivoted to sustainable packaging in 2020. Wikipedia says Zume took $6M of 'Series A' from Jerry Yang and SignalFire in 2016; CNBC (Feb 2017) says total raised was $23M, so the $6M appears to be part of the $22.69M Series A (only three Form Ds exist: 2016, 2017, 2018). No priced rounds found after 2018. total_funding: Fortune and Restaurant Technology News say $445M (Form D sum: 22.69 + 48.0 + 375.0 = $445.7M); NRN cites Crunchbase at $423M and Bloomberg ~$450M."
   },
@@ -2007,8 +2007,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.value: confirmed; outcome.date: confirmed."
     },
     "research_notes": "SWAP: Bowery Farming (original c0019) did not fit. Its $7.5M seed (led by First Round Capital) was announced 2017-02-23 when it came out of stealth; Global Venturing (2017-06-19) says the seed 'closed in February this year' (2017), and Bowery's first SEC Form D is from June 2017. One AgFunderNews sentence says the seed was raised in October 2015, which conflicts with the other sources, so the entry date can't be pinned inside 2012-2016. Replaced with backup Anchor (entry 2016). Anchor: New York-based (TechCrunch 2016), founded 2015 (Global Venturing; Wikipedia on Mignano says 2016). Dealroom lists an Aug 2015 seed from Acequia and betaworks with no amount; both appear as participants in the Feb 2016 $1.6M round, so it is treated as the same first institutional round. total_funding: Global Venturing says 'approximately $15m'; VentureBeat says ~$4.5M before the $10M Series A. Rounds listed sum to $14.4M. Exit $154M >> funding, so not a failure under the mix rule."
   },
@@ -2019,11 +2019,11 @@
     "hq": "San Francisco, CA",
     "sector": "Consumer / E-commerce",
     "entry_round_index": 0,
-    "total_funding": 290000000,
+    "total_funding": 168000000,
     "total_funding_sources": [
-      "https://beautymatter.com/2020/02/softbank-backed-brandless-shuts-down-business/",
-      "https://www.retailtouchpoints.com/topics/digital-commerce/e-commerce-experience/brandless-abruptly-shuts-down-e-commerce-business",
-      "https://news.crunchbase.com/?p=25265"
+      "https://fortune.com/2016/12/07/brandless-procter-gamble/",
+      "https://www.retaildive.com/news/brandless-all-private-label-model-to-challenge-retailers/447007/",
+      "https://www.sec.gov/Archives/edgar/data/1668747/000166874718000002/primary_doc.xml"
     ],
     "rounds": [
       {
@@ -2077,7 +2077,7 @@
       {
         "date": "2018-07",
         "type": "Series C",
-        "amount": 240000000,
+        "amount": 116999979,
         "post_money": 500000000,
         "post_money_estimated": false,
         "post_money_basis": "reported",
@@ -2087,9 +2087,10 @@
         "sources": [
           "https://globalventuring.com/softbank-helps-produce-240m-for-brandless",
           "https://techcrunch.com/2020/02/10/softbank-backed-brandless-shuts-its-doors-for-good/",
-          "https://www.sec.gov/Archives/edgar/data/1668747/000166874718000002/primary_doc.xml"
+          "https://www.sec.gov/Archives/edgar/data/1668747/000166874718000002/primary_doc.xml",
+          "https://news.crunchbase.com/?p=25265"
         ],
-        "notes": "Announced ~2018-07-31: $240M Series C led by SoftBank Vision Fund, valuing Brandless at 'just over $500m according to Bloomberg' (Global Venturing); TechCrunch: 'a little over $500 million'. Pre/post not stated; treated as post-money. IMPORTANT: TechCrunch (2020) says 'SoftBank wound up investing $100 million altogether' and Crunchbase News (citing Axios) says a ~$120M milestone tranche never came. Form D (filed 2018-09-07) shows $116,999,979 sold of $240,000,000 offered. Announced $240M used for the round amount; actual cash in may have been ~$117M."
+        "notes": "Announced ~2018-07-31: $240M Series C led by SoftBank Vision Fund, valuing Brandless at 'just over $500m according to Bloomberg' (Global Venturing); TechCrunch: 'a little over $500 million'. Pre/post not stated; treated as post-money. IMPORTANT: TechCrunch (2020) says 'SoftBank wound up investing $100 million altogether' and Crunchbase News (citing Axios) says a ~$120M milestone tranche never came. Form D (filed 2018-09-07) shows $116,999,979 sold of $240,000,000 offered. Announced $240M used for the round amount; actual cash in may have been ~$117M. Verification 2026-10-26 (rules v1.4, money actually received): amount changed from the announced $240,000,000 to $116,999,979 sold per the Form D (filed 2018-09-07); the unsold ~$123M matches the ~$120M tranche that 'never came' (Axios via Crunchbase News). The $500M post-money was reported against the full $240M and is kept as reported."
       }
     ],
     "outcome": {
@@ -2115,9 +2116,9 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Series C amount and total_funding corrected to money actually received (rules v1.4). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.date: confirmed; outcome.value: confirmed; total_funding: corrected; extra:softbank_actual: corrected."
     },
-    "research_notes": "Co-founded by Tina Sharkey and Ido Leffler, incubated by Sherpa Capital. Founded: Form Ds list 2015 as the year of incorporation (Wikipedia infobox says 2016). HQ San Francisco per Form D and Retail Dive (which says San Francisco and Minneapolis). Wikipedia's later Draper, Utah HQ and the 2021 $118M round belong to the post-2020 relaunched brand owner, not this company. total_funding: BeautyMatter (citing PitchBook) and Retail TouchPoints say ~$290M; Crunchbase News says $292.5M. Those totals count the full announced $240M, but only ~$100M of SoftBank money arrived (TechCrunch), so actual equity raised was likely lower (Form D sum: 1.5 + 12.5 + 32.0 + 117.0 = ~$163M). Entry seed is only $1.5M per Form D, so the 50%-of-round cap limits checks to $750K."
+    "research_notes": "Co-founded by Tina Sharkey and Ido Leffler, incubated by Sherpa Capital. Founded: Form Ds list 2015 as the year of incorporation (Wikipedia infobox says 2016). HQ San Francisco per Form D and Retail Dive (which says San Francisco and Minneapolis). Wikipedia's later Draper, Utah HQ and the 2021 $118M round belong to the post-2020 relaunched brand owner, not this company. total_funding: BeautyMatter (citing PitchBook) and Retail TouchPoints say ~$290M; Crunchbase News says $292.5M. Those totals count the full announced $240M, but only ~$100M of SoftBank money arrived (TechCrunch), so actual equity raised was likely lower (Form D sum: 1.5 + 12.5 + 32.0 + 117.0 = ~$163M). Entry seed is only $1.5M per Form D, so the 50%-of-round cap limits checks to $750K. total_funding changed from ~$290M (announced) to $168M actually received (rules v1.4): $16M seed + Series A (Fortune) + $35M Series B (Retail Dive) + $117M Series C sold (Form D)."
   }
 ]

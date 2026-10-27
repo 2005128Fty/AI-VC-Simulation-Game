@@ -34,8 +34,8 @@ A batch file is a JSON array of company records.
 | `founded` | Year as a number |
 | `hq` | US only: `"City, ST"` with a 2-letter state code **(checked)** |
 | `sector` | `"Group / Subgroup"`, for example `"Fintech / Insurance"` |
-| `entry_round_index` | Index in `rounds` of the round the player can invest in, dated 2012–2016. It's the company's first institutional round (seed or Series A). If that round is under $500K, so no check fits, the entry round is the next round (rules v1.3). The entry round must fit at least a $250K check. **(checked)** |
-| `total_funding` | All equity raised before the exit (or to date for private companies), excluding IPO proceeds. Used for the mix rule and the 1.0× acquisition fallback. `null` only if no source gives it, with a note. **(checked)** |
+| `entry_round_index` | Index in `rounds` of the round the player can invest in, dated 2012–2016. It's the company's first seed or Series A open to outside investors; accelerator deals like YC's standard investment never count (rules v1.4). If that round is under $500K, so no check fits, the entry round is the next round (rules v1.3). The entry round must fit at least a $250K check. **(checked)** |
+| `total_funding` | All equity actually received before the exit (or to date for private companies), excluding IPO proceeds. Announced money that never arrived is left out (rules v1.4). Used for the mix rule and the 1.0× acquisition fallback. `null` only if no source gives it, with a note. **(checked)** |
 | `rounds` | Every priced round from the entry round onward, oldest first. Rounds before the entry round may be included for context, but they don't affect the game. **(checked)** |
 | `real_investors` | Notable investors across all rounds, for the reveal screen |
 | `pitch_card` | `null` until cards are written (CLAUDE.md section 4) **(checked when present)** |

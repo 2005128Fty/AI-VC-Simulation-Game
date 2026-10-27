@@ -85,7 +85,9 @@ Rounds after 2020, including the IPO raise, are applied automatically with amoun
 
 ## 3. Data Plan
 
-**Universe:** US startups whose entry round happened from 2012 to 2016. The entry round is the first institutional round (seed or Series A), or the next round if the first is under $500K (section 2). The target is 100 companies, about 20 per entry year. 300 companies (about 60 per year) is a stretch goal only.
+**Universe:** US startups whose entry round happened from 2012 to 2016. The entry round is the first seed or Series A open to outside investors, or the next round if that one is under $500K (section 2). Accelerator deals, such as YC's standard investment, never count as the entry round.
+
+**Total funding** counts only money the company actually received. Announced amounts that were never delivered are left out. (Example: SoftBank announced $240M for Brandless, but only about $100M arrived.) The target is 100 companies, about 20 per entry year. 300 companies (about 60 per year) is a stretch goal only.
 
 **Mix rule:** Each year's pool should look like a real early-stage cohort. At least half the companies must have shut down or exited for less than their total funding. Research failures as carefully as successes. Otherwise the game is too easy and the data has survivorship bias. The only outcome types are IPO, acquired, shut down, and still private.
 
@@ -308,10 +310,15 @@ hindsight(state):
 for each batch of 20 candidates:
   research rounds + outcome → data/raw/batch-NN.json (every number with a URL)
   run validate.js → fix errors
-  NEW session: verify each number against its source → set status
+  FRESH subagent (one that didn't do the research): verify the game-driving numbers → set status
   merge verified records into companies.json
   report counts by year and outcome type, and check the mix rule
 ```
+
+**Verification scope (to save usage):**
+- A fresh subagent that didn't do the research checks only the numbers that drive the game: the entry round's amount and post-money, and the outcome's type, value, and date (for IPOs, the lock-up price, its date, and shares outstanding). It also checks every item listed under "weak spots" in the batch review sheet.
+- All other numbers stay as researched. `validate.js` still checks every record in full.
+- A record counts as `verified` once those checks pass. Any correction is logged in `logs/errors.md` with its type.
 
 **Rules for you:**
 - Never invent a number or a URL. If a number can't be found, write null and add a note.

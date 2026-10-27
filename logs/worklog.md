@@ -84,3 +84,25 @@
   2. Rebuilt candidates.csv from output earlier in the session. Edits in this folder now use the Edit/Write tools (iCloud syncs it), with a 0-byte file check before every commit.
   3. Waited about 5 seconds between price requests.
 - **Tianyun's time:** 
+
+## 2026-10-26 — Rules v1.4 and verification of batch 01
+- **What I did:**
+  - Quip set to $412.0M (Salesforce 10-K).
+  - Rules v1.4: accelerator deals never count as the entry round, and total funding counts only money actually received. Added to rules.md, CLAUDE.md section 3, and schema.md.
+  - CLAUDE.md section 7 now has the narrower verification scope.
+  - Ran 2 fresh verification subagents (10 records each), using the brief in `logs/verify-brief-batch-01.md`.
+  - Applied the Brandless correction (Series C $240M → $117.0M sold per the Form D; total funding $290M → $168M).
+  - Set statuses: 16 verified, 2 mismatch (Everpix, uBiome), 2 waiting (Blue Apron, Hyperloop One).
+  - Rewrote the review sheet.
+- **What went wrong:**
+  - The accelerator-rule check found that "first seed open to outside investors" is ambiguous for angel-only and convertible-note seeds (Everpix, Blue Apron, uBiome).
+  - The research used two different round-date conventions: press announcement dates and Form D first-sale dates.
+  - The Casper lock-up close is still not findable from allowed sources.
+- **How it was fixed:** Decisions A and B are asked in the review sheet; the affected records are not marked verified. Casper keeps the flagged IPO-price fallback.
+- **Pilot cost, research plus verification (20 companies):**
+  - **Research:** 630,123 agent tokens, 379 tool calls, about 59 agent-minutes, about 17 minutes wall-clock (4 agents in parallel).
+  - **Verification:** 149,715 + 165,052 = 314,767 agent tokens, 149 tool calls, 747 + 638 seconds (about 23 agent-minutes), about 12.5 minutes wall-clock (2 agents in parallel). That's about one-third of the research cost.
+  - **Total:** about 945,000 agent tokens (about 47,000 per company), 528 tool calls, about 82 agent-minutes (about 4 per company), and about 30 minutes of agent wall-clock time.
+  - **Not included:** my own coordination work. Plan usage (5-hour window) was 30% after the research and 46% after the v1.3 updates plus verification. The whole session, including all rules work, has used 46% so far.
+  - **Projection for 80 more companies at the same rate:** about 3.8M agent tokens (2.5M research + 1.3M verification) and about 2 hours of wall-clock time in 4 batches with the same parallelism.
+- **Tianyun's time:** 
