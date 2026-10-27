@@ -1,6 +1,6 @@
 # Power Law — Game Rules
 
-> **Status: v1.1 — APPROVED by Tianyun on 2026-10-26.**
+> **Status: v1.2 — APPROVED by Tianyun on 2026-10-26.**
 > Every rule here comes from CLAUDE.md or from Tianyun's answers (see section 9). Any change needs her approval and a new version number.
 > Tianyun owns this file. Claude may not change it after approval without asking.
 
@@ -26,7 +26,7 @@
 Each turn has two steps, in this order:
 
 1. **Follow-on offers** (2013–2020). For every portfolio company that raises a new round this year, the player chooses full pro rata, half pro rata, or skip (section 4).
-2. **New deals** (2012–2016 only). The game shows 10 companies picked at random from that year's pool. A company's pool year is the year of its entry round. Each pool has about 60 companies, so every game is different. The player can invest in any number of the 10, or none.
+2. **New deals** (2012–2016 only). The game shows 10 companies picked at random from that year's pool. A company's pool year is the year of its entry round. The target is about 20 companies per pool (100 in total), so every game is different. 300 companies (about 60 per pool) is a stretch goal. Every pool follows the mix rule: at least half its companies shut down or exited for less than their total funding. The player can invest in any number of the 10, or none.
 
 From 2017 to 2020 there are no new deals. A year with no follow-on offers is skipped automatically.
 
@@ -123,6 +123,12 @@ These come from CLAUDE.md sections 3 and 11. Every estimated number is flagged i
 | Post-money of a round | round amount ÷ standard dilution (seed 20%, Series A 22%, Series B 18%, Series C and later 15%) |
 | A round between entry and exit | Apply standard dilution for that stage |
 
+### Data sources
+
+- Allowed sources are listed in CLAUDE.md section 3: Wikipedia, press releases, tech and business news, SEC filings, acquisition announcements, and historical stock prices.
+- **News articles that cite PitchBook or Crunchbase count as normal public sources.** Their numbers are used directly and aren't flagged as secondhand.
+- PitchBook and Crunchbase Pro are never accessed directly. Free Crunchbase pages can only be a secondary source.
+
 ---
 
 ## 6. Scoring
@@ -205,6 +211,13 @@ For each portfolio company, the reveal shows the real name, the outcome, the fun
 
 There are no open questions. Tianyun's answers are listed below.
 
+### Changed in v1.1 → v1.2
+
+| # | Topic | Decision |
+|---|---|---|
+| 1 | News articles that cite PitchBook or Crunchbase | Normal public sources. Their numbers are used directly, with no secondhand flag. PitchBook and Crunchbase Pro are still never accessed directly. |
+| 2 | Company target | 100 companies, about 20 per entry year. 300 is a stretch goal only. The mix rule stays. |
+
 ### Answered in v1.0 → v1.1
 
 | # | Question | Decision |
@@ -237,6 +250,7 @@ There are no open questions. Tianyun's answers are listed below.
 ---
 
 ## Changelog
+- v1.2 (2026-10-26): news articles that cite PitchBook or Crunchbase count as normal sources. The target is now 100 companies (about 20 per pool); 300 is a stretch goal.
 - v1.1 (2026-10-26): Tianyun answered the 2 questions from the engine pseudocode. Same-year rounds are paid in the offer year, and IPO raises are never offered.
 - v1.0 (2026-10-26): Tianyun approved v0.3 with no changes.
 - v0.3 (2026-10-26): added Tianyun's answers to the 3 v0.2 questions (investment tracker and $40M warning before 2016, no floor for IRR, random-fund edge cases). No open questions. Waiting for approval.

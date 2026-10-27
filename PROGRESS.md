@@ -14,16 +14,17 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 - [~] Build `data/candidates.csv` (pilot 20 plus backups so far; long list still to do)
 - [x] Pilot batch: research 20 companies → `data/raw/batch-01.json`
 - [x] Run `validate.js` on the pilot batch and fix errors (0 errors)
-- [~] Tianyun's decisions on the pilot (see `data/raw/batch-01-review.md`): mix rule in 2012 and 2015, Snap's seed, sources that credit PitchBook, acquisition prices, a label for range midpoints, fake down rounds from the estimate rule, weekend lock-ups
+- [x] Rules v1.2: news citing PitchBook or Crunchbase are normal sources; target changed to 100 companies
+- [~] Tianyun's decisions on the pilot (see `data/raw/batch-01-review.md`): mix rule in 2012 and 2015, Snap's seed, acquisition prices, a label for range midpoints, fake down rounds from the estimate rule, weekend lock-ups
 - [ ] Separate verification session for the pilot batch
 - [ ] **(Tianyun)** Fully review the pilot batch of 20 (no more research until this is done)
 - [ ] **(Tianyun)** Research 5 companies by hand and time it (baseline; Claude doesn't help)
 
 ## Weeks 2–4 — Research at scale
 - [ ] Write `scripts/merge.js` and `scripts/export.js`
-- [ ] Research batches 02+ (20 per batch, target 300, minimum 100)
+- [ ] Research batches 02–05 (20 per batch; target 100 total, about 20 per entry year 2012–2016)
 - [ ] Verification session for each batch
-- [ ] Check the mix rule after every batch (≥ 50% per year shut down or exited below total funding)
+- [ ] Check the mix rule after every batch (≥ 50% per year shut down or exited below total funding), and balance 2012 and 2015 in later batches if Tianyun chooses that
 - [ ] 100 verified companies (target: end of week 3)
 - [ ] Collect 2012-vintage US VC benchmarks → `data/benchmarks.json` (every number sourced)
 - [ ] **(Tianyun)** Check the benchmark numbers against their sources
@@ -62,6 +63,7 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 - [ ] **(Tianyun)** Prepare the presentation from the logs
 
 ## Stretch
+- [ ] 300 companies (about 60 per entry year); decide after 100, using the pilot's cost numbers in logs/worklog.md
 - [ ] Liquidation preferences
 - [ ] Shared leaderboard
 - [ ] China mode

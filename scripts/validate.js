@@ -16,8 +16,11 @@ const IPO_BASES = ['lockup_close', 'ipo_price', 'latest_close'];
 const ACQ_BASES = ['reported', 'reported_range', 'funding_1x'];
 const US_STATES = new Set(('AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM ' +
   'NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC').split(' '));
+// Paid databases are never accessed directly. News articles that cite them are fine (rules v1.2).
 const BANNED_DOMAINS = ['pitchbook.com', 'cbinsights.com'];
+// Free Crunchbase profile pages are secondary only. Crunchbase News is a news site, so it's a normal source.
 const SECONDARY_ONLY_DOMAINS = ['crunchbase.com'];
+const NORMAL_SUBDOMAINS = ['news.crunchbase.com'];
 const MIN_CHECK = 250000;
 const ENTRY_YEARS = [2012, 2016];
 const PITCH_FIELDS = ['problem', 'product', 'business_model', 'traction', 'team', 'terms', 'risk'];
@@ -70,7 +73,8 @@ function checkSources(sources, label, err) {
     domains.push(d);
     if (BANNED_DOMAINS.some((b) => d === b || d.endsWith('.' + b))) err(`${label}: paid database source not allowed (${d})`);
   }
-  if (domains.length && domains.every((d) => SECONDARY_ONLY_DOMAINS.some((b) => d === b || d.endsWith('.' + b)))) {
+  const secondaryOnly = (d) => !NORMAL_SUBDOMAINS.includes(d) && SECONDARY_ONLY_DOMAINS.some((b) => d === b || d.endsWith('.' + b));
+  if (domains.length && domains.every(secondaryOnly)) {
     err(`${label}: Crunchbase can only be a secondary source`);
   }
 }

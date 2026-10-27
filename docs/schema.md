@@ -59,7 +59,7 @@ A batch file is a JSON array of company records.
 | `post_money` | US dollars. Must be greater than `amount`. Never `null`: if no source gives it, use the estimate rule below. **(checked)** |
 | `post_money_estimated` | `true` if the estimate rule was used. Then `post_money = amount ÷ dilution`, with seed 20%, Series A 22%, Series B 18%, Series C and later 15%. **(checked)** |
 | `leads` | Lead investors (may be empty) |
-| `sources` | At least one URL that supports the amount and, unless estimated, the post-money. Free Crunchbase pages can't be the only source. **(checked)** |
+| `sources` | At least one URL that supports the amount and, unless estimated, the post-money. News articles that cite PitchBook or Crunchbase are normal sources (rules v1.2). pitchbook.com itself is never used, and free Crunchbase profile pages can't be the only source. **(checked)** |
 
 **IPO raise:** an IPO is a round with `type: "IPO"`. `amount` is the primary money raised by the company. `post_money` is the market cap at the IPO price. Under rules v1.1, the IPO raise is never offered as a follow-on. It always dilutes the fund with no new money, even before 2021.
 

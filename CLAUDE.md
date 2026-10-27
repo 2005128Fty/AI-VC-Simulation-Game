@@ -29,7 +29,7 @@ You are helping Tianyun build **Power Law**, a VC fund simulation game. This is 
 3. Shows real VC mechanics: ownership, dilution, follow-ons, reserves, lock-ups, power law, and TVPI/DPI/IRR.
 4. Free to host on GitHub Pages, so there is a link for Tianyun's resume.
 
-**Done means:** 300 verified companies (minimum 100), every game mechanic working, fund math confirmed by an independent spreadsheet check, and at least 2 players have playtested it.
+**Done means:** 100 verified companies (about 20 per entry year, 2012–2016; 300 is a stretch goal only), every game mechanic working, fund math confirmed by an independent spreadsheet check, and at least 2 players have playtested it.
 
 ## 2. Game Rules
 
@@ -42,7 +42,7 @@ You are helping Tianyun build **Power Law**, a VC fund simulation game. This is 
 - All companies are valued as of 2026.
 
 **Each turn (one year)**
-- Show 10 random companies whose entry round happened that year. Each year has a pool of about 60 companies, so every game is different.
+- Show 10 random companies whose entry round happened that year. Each year has a pool of about 20 companies (about 60 if the 300-company stretch goal is reached), so every game is different.
 - Check sizes are $250K, $500K, $1M, $2M, $3M, or $5M. A check can't be more than 50% of the round or more than the cash left. Small rounds stay in the pools (removing them would break the mix rule).
 - Entry price is the real round's post-money valuation, so ownership = check ÷ post-money.
 - At the start of each year, show follow-on offers for any portfolio company raising a new round that year. The options are full pro rata, half pro rata, or skip. A follow-on option needs enough cash for it.
@@ -84,7 +84,7 @@ Rounds after 2020, including the IPO raise, are applied automatically with amoun
 
 ## 3. Data Plan
 
-**Universe:** US startups whose first institutional round (seed or Series A) happened from 2012 to 2016. The target is 300 companies, about 60 per year.
+**Universe:** US startups whose first institutional round (seed or Series A) happened from 2012 to 2016. The target is 100 companies, about 20 per entry year. 300 companies (about 60 per year) is a stretch goal only.
 
 **Mix rule:** Each year's pool should look like a real early-stage cohort. At least half the companies must have shut down or exited for less than their total funding. Research failures as carefully as successes. Otherwise the game is too easy and the data has survivorship bias. The only outcome types are IPO, acquired, shut down, and still private.
 
@@ -93,7 +93,7 @@ Rounds after 2020, including the IPO raise, are applied automatically with amoun
 - **Acquisitions:** acquisition news; YC companies marked "Acquired"
 - **Failures:** YC directory companies marked "Inactive" (batches 2012–2016), startup post-mortem collections, shutdown news
 
-**Where to find the numbers:** Wikipedia, company press releases, tech news, SEC S-1 filings (these list pre-IPO round history), SEC Form D filings, acquisition announcements, and historical stock prices for lock-up end dates (or the latest closing price, if the lock-up hasn't ended). Do not use paid databases (PitchBook, Crunchbase Pro). Free Crunchbase pages can only be a secondary source.
+**Where to find the numbers:** Wikipedia, company press releases, tech news, SEC S-1 filings (these list pre-IPO round history), SEC Form D filings, acquisition announcements, and historical stock prices for lock-up end dates (or the latest closing price, if the lock-up hasn't ended). News articles that cite PitchBook or Crunchbase count as normal public sources: use their numbers directly, with no secondhand flag. Never access paid databases (PitchBook, Crunchbase Pro) directly. Free Crunchbase pages can only be a secondary source.
 
 **Estimation rules (use only when the real number isn't public; always flag as estimates):**
 - **Unknown post-money:** post-money = round amount ÷ standard dilution. Seed 20%, Series A 22%, Series B 18%, Series C and later 15%.
@@ -336,14 +336,14 @@ Track status in `PROGRESS.md`.
 | Week | Work | Deliverable |
 |---|---|---|
 | 1 | Draft `docs/rules.md` from section 2 for Tianyun to approve. Set up the repo and data schema. Run a pilot batch of 20. | Approved rules; pilot data |
-| 2–4 | Research up to 300 companies; verification runs alongside. Collect benchmark data. | 100 verified by week 3 |
+| 2–4 | Research 100 companies (about 20 per entry year); verification runs alongside. Collect benchmark data. | 100 verified by week 3 |
 | 3–4 | Engine with tests, plus the simplest playable version (100 companies, invest and reveal) | Working game |
 | 4–5 | Pitch cards and leak tests | All cards approved |
 | 5–7 | Follow-ons, lock-ups, IRR/DPI/net TVPI, benchmark quartile, power-law chart, random-fund benchmark, reveal screen | v1 complete |
 | 8–9 | Playtests (at least 2 players), fixes, spreadsheet math check, deploy | Live link |
 | 10 | Tianyun prepares the presentation from the logs | Slides |
 
-**Stretch features:** liquidation preferences, a shared leaderboard, a China mode.
+**Stretch features:** 300 companies (about 60 per entry year), liquidation preferences, a shared leaderboard, a China mode.
 
 ## 9. Logging
 
@@ -371,7 +371,8 @@ Do not change these without Tianyun's approval:
 - Still-private companies: last post-money valuation, with a 50% haircut if the last round was before 2022
 - Undisclosed acquisition price: 1.0× total funding
 - No liquidation preferences in v1
-- Company count: target 300, minimum 100
+- Company count: target 100 (about 20 per entry year, 2012–2016), with the mix rule in every year. 300 is a stretch goal only.
+- News articles that cite PitchBook or Crunchbase are normal public sources (no secondhand flag). PitchBook and Crunchbase Pro are never accessed directly.
 - Check sizes: $250K, $500K, $1M, $2M, $3M, $5M. Small rounds stay in the deal pools.
 - Scoring floor: TVPI, DPI, and net TVPI divide by max(invested, $80M). IRR doesn't use the floor.
 - Investment tracker: always show "Invested so far: $X of $80M". Warn at the start of the 2016 turn if less than $40M has been invested. The warning never blocks a choice.

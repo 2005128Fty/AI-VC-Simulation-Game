@@ -1371,7 +1371,7 @@
           "https://techcrunch.com/2015/08/17/away-the-direct-to-consumer-luggage-brand-packs-up-2-5-million/",
           "https://techcrunch.com/2019/05/14/away-packs-on-100m/"
         ],
-        "notes": "TechCrunch (Aug 17, 2015): '$2.5 million in seed funding co-led by Forerunner Ventures and Accel Partners.' Valuation $7.2M from TechCrunch (May 2019) funding-history table, which TechCrunch attributes to PitchBook data; TechCrunch does not say pre- or post-money (treated as post-money). Flag: if Tianyun excludes PitchBook-derived figures, use estimate 2.5M/0.20 = $12.5M."
+        "notes": "TechCrunch (Aug 17, 2015): '$2.5 million in seed funding co-led by Forerunner Ventures and Accel Partners.' Valuation $7.2M from TechCrunch (May 2019) funding-history table, which TechCrunch attributes to PitchBook data; TechCrunch does not say pre- or post-money (treated as post-money). Allowed under rules v1.2 (news citing PitchBook)."
       },
       {
         "date": "2016-09",
@@ -1461,7 +1461,7 @@
       "status": "unverified",
       "notes": ""
     },
-    "research_notes": "Legal name JRSK, Inc.; trades as Away. Entry = Aug 2015 seed co-led by Forerunner and Accel (first institutional round). total_funding = $181M per TechCrunch May 2019 ('a total of $181 million, including the latest investment'), equal to the sum of the five rounds; Global Venturing says $156M equity; Wikipedia says $216M (likely includes the 2020 convertible note). The 2020 note is excluded from total_funding as it is not equity. IMPORTANT: all pre-Series D valuations come from a TechCrunch table that credits PitchBook. They are published free on TechCrunch, but Tianyun should decide whether that counts as an allowed source; fallback estimates would be Seed $12.5M, A $38.6M, B $111.1M, C $333.3M."
+    "research_notes": "Legal name JRSK, Inc.; trades as Away. Entry = Aug 2015 seed co-led by Forerunner and Accel (first institutional round). total_funding = $181M per TechCrunch May 2019 ('a total of $181 million, including the latest investment'), equal to the sum of the five rounds; Global Venturing says $156M equity; Wikipedia says $216M (likely includes the 2020 convertible note). The 2020 note is excluded from total_funding as it is not equity. All pre-Series D valuations come from a free TechCrunch table that credits PitchBook. Under rules v1.2 (2026-10-26), news articles citing PitchBook are normal public sources, so these numbers are used directly."
   },
   {
     "id": "c0015",
@@ -1785,7 +1785,7 @@
           "https://www.cnbc.com/2017/10/06/zume-pizza-uses-robots-to-make-pizza-raises-nearly-50-million.html",
           "https://globalventuring.com/softbank-drops-off-375m-for-zume/"
         ],
-        "notes": "Form D (filed 2016-12-07): $22,690,000 equity sold, first sale 2016-11-22. CNBC (2017-10-06): 'Last December, it raised $23 million at a $50 million post-money valuation from a round of series A funding, according to Pitchbook.' The post-money is a news report that cites PitchBook; verifier may want to judge this. No lead named; CNBC Upstart 25 (Feb 2017) names Kortschak Investments and SignalFire as investors."
+        "notes": "Form D (filed 2016-12-07): $22,690,000 equity sold, first sale 2016-11-22. CNBC (2017-10-06): 'Last December, it raised $23 million at a $50 million post-money valuation from a round of series A funding, according to Pitchbook.' News citing PitchBook: a normal source under rules v1.2, used directly. No lead named; CNBC Upstart 25 (Feb 2017) names Kortschak Investments and SignalFire as investors."
       },
       {
         "date": "2017-09",

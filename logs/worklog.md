@@ -45,3 +45,22 @@
   4. validate.js now reads the series letter inside labels like "Pre-Series C" and "Series B-1". Tianyun is asked to review this choice.
   5. The mix rule is waiting on Tianyun's decision. I didn't research beyond 20.
 - **Tianyun's time:** 
+
+## 2026-10-26 — Rules v1.2 (sources, 100-company target); pilot cost numbers
+- **What I did:**
+  - Rules v1.2: news articles that cite PitchBook or Crunchbase are now normal sources. The target is now 100 companies (about 20 per entry year), and 300 is a stretch goal.
+  - Updated CLAUDE.md sections 1, 2, 3, 8, and 11. Section 2 also had "about 60 per pool", so I updated it too.
+  - Updated PROGRESS.md and schema.md.
+  - validate.js now treats news.crunchbase.com as a normal news source.
+  - Removed the "Tianyun should decide" PitchBook flags from the Away and Zume notes.
+  - Saved the SEC User-Agent rule to Claude's memory: Tianyun's email is allowed for sec.gov only, within SEC rate limits.
+- **What went wrong:** Nothing.
+- **How it was fixed:** n/a
+- **Pilot cost (batch 01, 20 companies)**, from the app's agent reports and file timestamps:
+  - Research wall-clock time: about 17 minutes (4 agents in parallel, 22:12–22:30). The whole pilot task took about 30 minutes (schema, validate.js, research, merge, review sheet).
+  - Agent time: 795 + 864 + 869 + 1026 seconds, about 59 agent-minutes in total, or about 3 per company.
+  - Agent tokens: 139,311 + 147,023 + 156,107 + 187,682 = 630,123 tokens (about 31,500 per company). Tool calls: 379 (about 19 per company).
+  - Not included: my own orchestration tokens, which can't be separated from the rest of this session, and the verification session, which hasn't run yet.
+  - Plan usage: the 5-hour window was 30% used after this whole session (rules work plus the pilot), so the pilot's share can't be isolated.
+  - Projection at the same rate: 80 more companies ≈ 2.5M agent tokens, about 4 agent-hours, about 70 minutes wall-clock with 4 parallel agents. 280 more (for 300) ≈ 8.8M tokens and about 14 agent-hours. Verification adds to both.
+- **Tianyun's time:** 

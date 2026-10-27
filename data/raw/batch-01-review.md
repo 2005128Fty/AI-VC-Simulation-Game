@@ -46,7 +46,7 @@ Changes from the candidate list: Homejoy and Blue Apron turned out to be 2013 en
 
 1. **Mix rule in 2012 and 2015.** Each has only 1 failure out of 3. You could swap a success for a failure now, or accept it for the pilot and balance each year's pool in later batches. The rule applies to the full pool of about 60 per year.
 2. **Snap's seed round is too small to invest in.** At $485K, the 50% limit allows at most $242.5K, which is below the $250K minimum check. You could drop Snap, add a smaller check size, or keep it as a deal the player can't invest in.
-3. **Valuations that free news sites credit to PitchBook.** Away's seed through Series C valuations come from a free TechCrunch table that credits PitchBook. Zume's Series A post-money comes from CNBC citing PitchBook. Should these count as allowed sources? If not, they become estimates.
+3. ~~**Valuations that free news sites credit to PitchBook.**~~ **Decided 2026-10-26 (rules v1.2):** news articles that cite PitchBook or Crunchbase are normal sources. Away's and Zume's numbers stay as they are.
 4. **Which acquisition price to use:**
    - **Quip:** $582M from Salesforce's 8-K was used. The other figures are $412M (accounting value) and $750M (press).
    - **Cruise:** $581M from GM's 10-Q was used. The widely reported "over $1B" includes retention pay.
