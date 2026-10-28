@@ -210,3 +210,29 @@
   - **Plan usage:** the 5-hour window went from ~40% to ~80%.
 - **Research quality (cumulative):** the Sonnet researchers needed corrections in 11 of 52 records (about 21%). Most were dates and missed later rounds, and the fresh verifiers caught all of them before merging. The default-model researchers needed corrections in 1 of 14 (batch 02).
 - **Tianyun's time:** 
+
+## 2026-10-27 (evening, ET) — Held records verified; batch 06 (21 companies); 99 verified
+- **What I did:**
+  - Ran `git fsck --full` after the move to `~/Project/AI VC GAME`: clean.
+  - Node was missing from this Mac, so with Tianyun's OK I downloaded the official Node v24.22.1 LTS tarball from nodejs.org (SHA-256 checked) into the session scratchpad. Nothing was installed system-wide.
+  - Updated both briefs to v3: the new project path, the Node path, and the rules v1.9 changes (debt ignored, multi-closing amounts, US HQ at entry, product-shutdown coding, earliest supported date, estimate cap).
+  - Verified the 6 held records with a fresh verifier: 5 merged; Robinhood held for decision 15.
+  - Batch 06: 4 research agents on the default model (at most 2 research agents at once), then 4 fresh verifiers. 21 records, all verified and merged.
+  - **99 verified** (2012: 20, 2013: 19, 2014: 20, 2015: 20, 2016: 20); the mix rule is ok in every year.
+- **What went wrong:**
+  1. Node wasn't on the Mac after the move, so validate.js couldn't run.
+  2. The decision 11 re-code for Robinhood (the 2021 notes round) had been noted as applied, but the round was missing from batch-04.json.
+  3. Pebble's 2015–16 raise wasn't in its rounds, despite decision 10, and the $26M source couldn't be opened.
+  4. SpoonRocket was coded as acquired at 0.5×, but iFood bought only its technology.
+  5. validate.js rejects a `convertible_note` with a reported post-money, which doesn't fit decision 11's conversion-price notes.
+- **How it was fixed:**
+  1. Portable Node in the scratchpad (see above).
+  2. Robinhood's round added from the 424B4; logged in errors.md.
+  3. Pebble's round added ($28M per TechCrunch; estimated post-money); logged in errors.md.
+  4. SpoonRocket corrected to a $0 shutdown; logged in errors.md.
+  5. Robinhood's notes round is recorded as `instrument: "equity"` (decision 11 treats it as an equity round at the conversion price).
+- **Cost:**
+  - **Research (default model):** 233K, 198K, 337K, and 229K tokens → 5, 5, 7, and 4 records (about 47K per record; the Sonnet runs averaged about 50–61K).
+  - **Verification:** 157K (6 held), 125K, 90K, 119K, 155K → about 24K per record.
+- **Research quality:** the default-model researchers needed 1 correction in 21 records (SpoonRocket, about 5%), against about 21% for the Sonnet researchers. This supports Tianyun's v1.9 switch to the default model.
+- **Tianyun's time:** 

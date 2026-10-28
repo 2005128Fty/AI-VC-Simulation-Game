@@ -916,6 +916,816 @@
     "research_notes": "Natural-language API for developers ('Twilio for natural language'). Founded ~mid-2013 (TechCrunch Jan 2015: 'founded 18 months ago') by Alexandre Lebrun (previously sold VirtuOz to Nuance); team worked out of Pebble's Palo Alto offices (TechCrunch, Mar 2014); YC W14. The Oct 2014 TechCrunch figure '4,5000' is a typo in the source, read as 4,500. Failure by rule (undisclosed acquisition)."
   },
   {
+    "id": "c0109",
+    "real_name": "GitHub, Inc.",
+    "founded": 2008,
+    "hq": "San Francisco, CA",
+    "sector": "Developer Tools / Code Collaboration",
+    "entry_round_index": 0,
+    "total_funding": 350500055,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1555920/000155592012000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1555920/000155592015000001/primary_doc.xml",
+      "https://techcrunch.com/2015/07/29/github-raises-250m-series-b-round-to-take-risks/"
+    ],
+    "rounds": [
+      {
+        "date": "2012-07",
+        "type": "Series A",
+        "amount": 99500055,
+        "post_money": 750000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Andreessen Horowitz"
+        ],
+        "sources": [
+          "https://techcrunch.com/2012/07/09/github-pours-energies-into-enterprise-raises-100-million-from-power-vc-andreesen-horowitz/",
+          "https://www.sec.gov/Archives/edgar/data/1555920/000155592012000001/primary_doc.xml",
+          "https://techcrunch.com/2015/07/29/github-raises-250m-series-b-round-to-take-risks/"
+        ],
+        "notes": "TechCrunch (July 9, 2012): a16z 'is investing an eye-popping $100 million into GitHub... It's GitHub's first infusion of venture capital... Reports state GitHub has been valued at $750 million.' TC 2015 repeats 'valuation was said to be around $750 million'. Amount = Form D total sold $99,500,055 (first sale 2012-07-03, filed 2012-08-31; offering $100,000,000). Press date July 2012 is within 6 months of the Form D first sale. GitHub was bootstrapped 2008-2012, so this is the first round with outside investors."
+      },
+      {
+        "date": "2015-07",
+        "type": "Series B",
+        "amount": 251000000,
+        "post_money": 2000000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Sequoia Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/07/29/github-raises-250m-series-b-round-to-take-risks/",
+          "https://www.sec.gov/Archives/edgar/data/1555920/000155592015000001/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (July 29, 2015): '$250 million funding round led by Sequoia Capital'; 'the WSJ reports that it's currently hovering around $2 billion'; total outside funding $350M. Amount = Form D total sold $251,000,000 (first sale 2015-07-23). Andreessen Horowitz, Thrive Capital and IVP also participated."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2018,
+      "date": "2018-10",
+      "value": 6924000000,
+      "value_basis": "sec_filing",
+      "estimated": false,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/789019/000156459019027952/msft-10k_20190630.htm",
+        "https://techcrunch.com/2018/06/04/microsoft-has-acquired-github-for-7-5b-in-microsoft-stock/",
+        "https://techcrunch.com/2018/10/26/microsoft-closes-its-7-5b-purchase-of-code-sharing-platform-github/"
+      ],
+      "notes": "Microsoft FY2019 10-K, Note 8: 'On October 25, 2018, we acquired GitHub... in a $7.5 billion stock transaction (inclusive of total cash payments of $1.3 billion in respect of vested GitHub equity awards and an indemnity escrow).' Purchase price allocation table: cash and short-term investments $234M, goodwill $5,497M, intangibles $1,267M, other assets $143M, other liabilities $(217)M = total $6,924M. Used the $6,924M purchase consideration (gross, includes GitHub's own cash, per rule); the $7.5B headline also includes amounts not allocated to the purchase price (e.g. post-combination compensation). Flag for verifier: if Tianyun prefers the $7.5B headline, the record is a success either way."
+    },
+    "real_investors": [
+      "Andreessen Horowitz",
+      "Sequoia Capital",
+      "Thrive Capital",
+      "Institutional Venture Partners"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
+    },
+    "research_notes": "Entry year 2012: first outside money was the July 2012 a16z Series A (TC: 'first infusion of venture capital'). Form D lists year of incorporation 2012 (reincorporation); company founded 2008. Total funding = sum of the two Form Ds ($350.5M); TC says 'a total of $350 million'. No pitch facts saved (no pre-July-2012 user metric found in opened sources)."
+  },
+  {
+    "id": "c0110",
+    "real_name": "SmartThings, Inc.",
+    "founded": 2012,
+    "hq": "Washington, DC",
+    "sector": "Hardware / Smart Home IoT",
+    "entry_round_index": 0,
+    "total_funding": 15500000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2014/08/14/smartthings-acquired-by-samsung-for-around-200-million/"
+    ],
+    "rounds": [
+      {
+        "date": "2012-12",
+        "type": "Seed",
+        "amount": 3000000,
+        "post_money": 15000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "First Round Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2012/12/04/smartthings-closes-3m-seed-round-led-by-first-round-capital-launches-competition-to-grow-community-of-smart-object-developers/"
+        ],
+        "notes": "TechCrunch (Dec 4, 2012): SmartThings 'has closed a $3 million seed round. The round was led by First Round Capital' with SV Angel, Lerer Ventures, CrunchFund, Max Levchin, Start Fund and others. No post-money reported and no Form D found (searched EDGAR for SmartThings and Physical Graph). Estimate rule: 3,000,000 / 0.20 = 15,000,000. The $1.2M Kickstarter campaign (2012) was pre-sales, not equity, so it isn't a round."
+      },
+      {
+        "date": "2013-11",
+        "type": "Series A",
+        "amount": 12500000,
+        "post_money": 56818182,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Greylock Partners",
+          "Highland Capital Partners"
+        ],
+        "sources": [
+          "https://techcrunch.com/2013/11/12/smartthings-12-5m-greylock-highland/"
+        ],
+        "notes": "TechCrunch (Nov 12, 2013): '$12.5 million Series A round of financing led by Greylock Partners and Highland Capital Partners.' No post-money reported. Estimate rule: max(12,500,000 / 0.22 = 56,818,182; 15,000,000 + 12,500,000 = 27,500,000) = 56,818,182."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2014,
+      "date": "2014-08",
+      "value": 200000000,
+      "value_basis": "reported",
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/2014/08/14/smartthings-acquired-by-samsung-for-around-200-million/",
+        "https://techcrunch.com/2014/08/15/a-qa-with-smartthings-ceo-alex-hawkinson-after-selling-to-samsung-for-200m/",
+        "https://techcrunch.com/2014/07/15/samsung-to-scoop-up-smartthings-for-around-200-million/"
+      ],
+      "notes": "TechCrunch (Aug 14, 2014): 'SmartThings acquired by Samsung for around $200 million' ('It just happened'). Samsung (not an SEC filer for this deal) did not disclose terms; $200M is the reported figure from sources."
+    },
+    "real_investors": [
+      "First Round Capital",
+      "SV Angel",
+      "Lerer Ventures",
+      "CrunchFund",
+      "Max Levchin",
+      "Greylock Partners",
+      "Highland Capital Partners"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2012-10",
+        "metric": "Kickstarter pre-sales",
+        "value": "$1.2 million",
+        "quote": "It previously secured $1.2 million in a Kickstarter campaign",
+        "sources": [
+          "https://techcrunch.com/2012/10/20/dublin-web-summit-picks-smartthings-out-of-100-strong-startup-competition/"
+        ]
+      },
+      {
+        "date": "2012-12",
+        "metric": "developers and makers signed up",
+        "value": "more than 1,000",
+        "quote": "The startup said it now has more than 1,000 developers and makers signed up",
+        "sources": [
+          "https://techcrunch.com/2012/12/04/smartthings-closes-3m-seed-round-led-by-first-round-capital-launches-competition-to-grow-community-of-smart-object-developers/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
+    },
+    "research_notes": "HQ: CEO Alex Hawkinson (TC Q&A, Aug 2014): 'We've been in Washington D.C. with a developer center in Minneapolis'; HQ moved to Palo Alto after the Samsung deal. Total funding: TC Aug 2014 'had raised about $15.5 million to date (not including the $1.2 million raised on Kickstarter)' = $3M seed + $12.5M Series A."
+  },
+  {
+    "id": "c0111",
+    "real_name": "Tilt (formerly Crowdtilt)",
+    "founded": 2012,
+    "hq": "San Francisco, CA",
+    "sector": "Fintech / Group Payments",
+    "entry_round_index": 0,
+    "total_funding": 62000000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2017/01/24/airbnb-is-in-talks-to-acquire-social-payments-startup-tilt/",
+      "https://techcrunch.com/2017/02/22/airbnb-finalizes-deal-to-buy-social-payments-startups-tilt/"
+    ],
+    "rounds": [
+      {
+        "date": "2012-05",
+        "type": "Seed",
+        "amount": 2100000,
+        "post_money": 10500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2012/05/17/kickstarter-for-groups-and-events-yc-alum-crowdtilt-picks-up-2-1m-from-sv-angel-yc-partners-and-more/",
+          "https://techcrunch.com/2013/04/18/crowdtilt-confirms-12m-raise-from-andreessen-sean-parker-dave-morin-others-tables-mobile-acquisition/"
+        ],
+        "notes": "TechCrunch (May 17, 2012): Crowdtilt 'is today announcing a funding round of $2.1 million'; 'the seed round is coming from SV Angel, Crunch Fund, Y Combinator partners... and DCM and Felicis Ventures'. YC W12 investment before it is an accelerator deal and doesn't count. No post-money reported, no Form D found. Estimate rule: 2,100,000 / 0.20 = 10,500,000."
+      },
+      {
+        "date": "2013-03",
+        "type": "Series A",
+        "amount": 12000000,
+        "post_money": 54545455,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Andreessen Horowitz"
+        ],
+        "sources": [
+          "https://techcrunch.com/2013/03/22/crowdfunding-platform-crowdtilt-lands-12m-from-sean-parker-andreessen-more-now-acquiring-to-expand-into-mobile/",
+          "https://techcrunch.com/2013/04/18/crowdtilt-confirms-12m-raise-from-andreessen-sean-parker-dave-morin-others-tables-mobile-acquisition/"
+        ],
+        "notes": "TechCrunch (Mar 22, 2013, from sources): '$12 million in Series A financing'; confirmed Apr 18, 2013 (a16z partner Jeff Jordan joined the board; total funding 'just over $14 million'). No post-money reported. Estimate rule: max(12,000,000 / 0.22 = 54,545,455; 10,500,000 + 12,000,000 = 22,500,000) = 54,545,455."
+      },
+      {
+        "date": "2013-12",
+        "type": "Series B",
+        "amount": 23000000,
+        "post_money": 127777778,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Andreessen Horowitz"
+        ],
+        "sources": [
+          "https://techcrunch.com/2013/12/16/crowdtilt-raises-another-23-million-from-andreessen-horowitz-others-for-international-expansion-enterprise-tools/"
+        ],
+        "notes": "TechCrunch (Dec 16, 2013): 'announcing $23 million in new funding', B round led by Series A lead Andreessen Horowitz. No post-money reported. Estimate rule: max(23,000,000 / 0.18 = 127,777,778; 54,545,455 + 23,000,000 = 77,545,455) = 127,777,778; below the cap (next reported pre-money 400M - 30M = 370M)."
+      },
+      {
+        "date": "2015-05",
+        "type": "Series C",
+        "amount": 30000000,
+        "post_money": 400000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2015/05/20/tilts-global-ambitions-grow-as-it-seeks-to-raise-at-a-400m-valuation/",
+          "https://techcrunch.com/2017/01/24/airbnb-is-in-talks-to-acquire-social-payments-startup-tilt/"
+        ],
+        "notes": "TechCrunch (May 20, 2015): Tilt 'seeks to raise at a $400M valuation'. TechCrunch (Jan 24, 2017): 'the $400 million valuation it picked up in May 2015. Tilt raised around $30 million in that financing round, and in total has raised around $62 million.' Amount is approximate ('around'). Note: 2.1 + 12 + 23 + 30 = 67.1M, above the reported ~$62M total, so the C round may have been somewhat smaller; total_funding uses the reported $62M."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2017,
+      "date": "2017-02",
+      "value": 12000000,
+      "value_basis": "reported",
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/2017/02/22/airbnb-finalizes-deal-to-buy-social-payments-startups-tilt/",
+        "https://techcrunch.com/2017/01/24/airbnb-is-in-talks-to-acquire-social-payments-startup-tilt/"
+      ],
+      "notes": "TechCrunch (Feb 22, 2017): 'investors will be getting back about $12 million in cash, but the deal value is tens of millions of dollars higher if you include employee retention packages'; 'Airbnb is obtaining the Tilt assets'; described as close to an acqui-hire. Used the ~$12M that goes to investors (retention excluded, per rule). Airbnb filed nothing with the SEC on this deal. Failure: $12M vs ~$62M raised."
+    },
+    "real_investors": [
+      "Andreessen Horowitz",
+      "SV Angel",
+      "CrunchFund",
+      "DCM",
+      "Felicis Ventures",
+      "Sean Parker",
+      "Dave Morin",
+      "Alexis Ohanian"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2012-05",
+        "metric": "group funding volume since launch",
+        "value": "nearly $1 million (Feb-May 2012)",
+        "quote": "it has now seen nearly $1 million of events funded since launching in February 2012",
+        "sources": [
+          "https://techcrunch.com/2012/05/17/kickstarter-for-groups-and-events-yc-alum-crowdtilt-picks-up-2-1m-from-sv-angel-yc-partners-and-more/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
+    },
+    "research_notes": "Renamed Crowdtilt -> Tilt in July 2014. Rounds sum ($67.1M) exceeds the reported total (~$62M) because the Series C amount is only reported as 'around $30 million'; validate.js warns about this. Outcome is a failure under any reading."
+  },
+  {
+    "id": "c0112",
+    "real_name": "Cerebras Systems Inc.",
+    "founded": 2016,
+    "hq": "Sunnyvale, CA",
+    "sector": "Hardware / AI Semiconductors",
+    "entry_round_index": 0,
+    "total_funding": 2922514998,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/2021728/000162828026035214/cerebras-424b4.htm"
+    ],
+    "rounds": [
+      {
+        "date": "2016-05",
+        "type": "Series A",
+        "amount": 26972000,
+        "post_money": 122600000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Benchmark",
+          "Foundation Capital",
+          "Eclipse Ventures"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/2021728/000162828026035214/cerebras-424b4.htm",
+          "https://en.wikipedia.org/wiki/Cerebras_Systems",
+          "https://techcrunch.com/2026/02/06/benchmark-raises-225m-in-special-funds-to-double-down-on-cerebras/",
+          "https://techcrunch.com/2026/05/14/cerebras-ipo-makes-billions-for-benchmark-but-vc-eric-vishria-almost-didnt-take-the-meeting/"
+        ],
+        "notes": "Entry round settled (Tianyun approved Cerebras if the entry is clearly 2016): 424B4 says the company 'was incorporated in Delaware in April 2016', so no round can predate 2016, and its preferred table lists Series A as the first series (31,731,394 shares, liquidation preference $26,972K = $0.85/share); no notes/SAFEs mentioned. TechCrunch (Feb 6, 2026): Benchmark 'led the startup's $27 million Series A in 2016.' Wikipedia: 'In May 2016, Cerebras raised $27 million in a series A round led by Benchmark, Foundation Capital and Eclipse Ventures.' 424B4: Steve Vassallo (Foundation Capital) and Eric Vishria (Benchmark) on the board 'since May 2016', elected by Series A holders. No Form D exists (EDGAR CIK created 2024). Month: May 2016 per Wikipedia and the board dates. The first press mention (TC Dec 19, 2016, 'around $25 million', Benchmark) may describe this round or the Series B; the pool year is 2016 either way. Amount = 424B4 liquidation preference (original issue price x shares). No post-money public (Forge page blocked by bot check, not bypassed). Estimate rule: 26,972,000 / 0.22 = 122,600,000."
+      },
+      {
+        "date": "2016-12",
+        "type": "Series B",
+        "amount": 25000000,
+        "post_money": 147600000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Coatue Management"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/2021728/000162828026035214/cerebras-424b4.htm",
+          "https://en.wikipedia.org/wiki/Cerebras_Systems",
+          "https://techcrunch.com/2016/12/19/a-stealthy-startup-called-cerebras-raised-around-25-million-to-build-deep-learning-hardware/"
+        ],
+        "notes": "424B4: Series B 9,076,079 shares, liquidation preference $25,000K ($2.754/share). Wikipedia: 'In December 2016, the company raised a series B round led by Coatue Management' (citing Forbes, Aug 2017). TC Dec 19, 2016 reported a ~$25M Benchmark-backed round. No post-money public. Estimate rule: max(25,000,000 / 0.18 = 138,888,889; 122,600,000 + 25,000,000 = 147,600,000) = 147,600,000."
+      },
+      {
+        "date": "2017-01",
+        "type": "Series C",
+        "amount": 65000000,
+        "post_money": 433333333,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "VY Capital"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/2021728/000162828026035214/cerebras-424b4.htm",
+          "https://en.wikipedia.org/wiki/Cerebras_Systems"
+        ],
+        "notes": "424B4: Series C 7,264,680 shares, liquidation preference $65,000K ($8.947/share). Wikipedia: 'In January 2017, it raised a series C round led by VY Capital.' No post-money opened (Forbes Aug 2017 headline says 'worth almost a billion' but the article couldn't be opened). Estimate rule: max(65,000,000 / 0.15 = 433,333,333; 147,600,000 + 65,000,000 = 212,600,000) = 433,333,333."
+      },
+      {
+        "date": "2018-11",
+        "type": "Series D",
+        "amount": 79822000,
+        "post_money": 532146667,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/2021728/000162828026035214/cerebras-424b4.htm",
+          "https://www.crn.com/news/components-peripherals/ai-chip-startup-cerebras-systems-raises-88-million-series-d-round",
+          "https://en.wikipedia.org/wiki/Cerebras_Systems"
+        ],
+        "notes": "CRN: '$88 million Series D round that was raised in November 2018'. 424B4: Series D 4,943,849 shares, liquidation preference $79,822K; used the SEC figure (multi-closing rule). No post-money opened. Estimate rule: max(79,822,000 / 0.15 = 532,146,667; 433,333,333 + 79,822,000 = 513,155,333) = 532,146,667; below cap (Series E pre-money 2.4B - 0.272B)."
+      },
+      {
+        "date": "2019-11",
+        "type": "Series E",
+        "amount": 272096000,
+        "post_money": 2400000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/2021728/000162828026035214/cerebras-424b4.htm",
+          "https://www.eetimes.com/cerebras-crams-more-compute-into-second-gen-dinner-plate-sized-chip/",
+          "https://en.wikipedia.org/wiki/Cerebras_Systems"
+        ],
+        "notes": "EE Times (Apr 2021): raised 'more than $475 million with its last round, a Series E in November 2019' at a $2.4 billion post-money valuation. Wikipedia: 'In November 2019, Cerebras raised $270 million in a series E round at a valuation of $2.4 billion.' Amount = 424B4 liquidation preference $272,096K."
+      },
+      {
+        "date": "2021-11",
+        "type": "Series F",
+        "amount": 254376000,
+        "post_money": 4000000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Alpha Wave Ventures"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/2021728/000162828026035214/cerebras-424b4.htm",
+          "https://techcrunch.com/2025/09/30/a-year-after-filing-to-ipo-still-private-cerebras-systems-raises-1-1b/",
+          "https://en.wikipedia.org/wiki/Cerebras_Systems"
+        ],
+        "notes": "TechCrunch (Sep 30, 2025): 'a $250 million Series F round in 2021 that was led by Alpha Wave Ventures and valued the company at more than $4 billion.' Wikipedia dates it November 2021 (Reuters). Used $4.0B ('more than $4 billion'). Amount = 424B4 liquidation preference $254,376K."
+      },
+      {
+        "date": "2024-07",
+        "type": "Series F-1",
+        "amount": 85000000,
+        "post_money": 4085000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/2021728/000162828026035214/cerebras-424b4.htm",
+          "https://en.wikipedia.org/wiki/Cerebras_Systems"
+        ],
+        "notes": "424B4: Series F-1 purchase agreement May 2024; investors bought shares in July-August 2024 and Alpha Wave in September 2024; 5,798,089 shares at $14.66, ~$85.0M. Dated by first sales (no press report found). No post-money public. Estimate rule: max(85,000,000 / 0.15 = 566,666,667; 4,000,000,000 + 85,000,000 = 4,085,000,000) = 4,085,000,000, below the cap (Series G pre-money 8.1B - 1.1B = 7.0B). Note: the F-1 price per share ($14.66) is below Series F ($27.74), but no source calls it a down round, so the rule's no-down-round term applies."
+      },
+      {
+        "date": "2025-09",
+        "type": "Series G",
+        "amount": 1100000000,
+        "post_money": 8100000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Fidelity",
+          "Atreides Management"
+        ],
+        "sources": [
+          "https://techcrunch.com/2025/09/30/a-year-after-filing-to-ipo-still-private-cerebras-systems-raises-1-1b/",
+          "https://www.sec.gov/Archives/edgar/data/2021728/000162828026035214/cerebras-424b4.htm"
+        ],
+        "notes": "TechCrunch (Sep 30, 2025): '$1.1 billion Series G round... that valued the AI hardware company at $8.1 billion', co-led by Fidelity and Atreides. 424B4: 30,359,557 shares at $36.2324, ~$1.1B, closings through Oct 2025."
+      },
+      {
+        "date": "2026-02",
+        "type": "Series H",
+        "amount": 1014248998,
+        "post_money": 23000000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Tiger Global"
+        ],
+        "sources": [
+          "https://techcrunch.com/2026/02/06/benchmark-raises-225m-in-special-funds-to-double-down-on-cerebras/",
+          "https://www.sec.gov/Archives/edgar/data/2021728/000162828026035214/cerebras-424b4.htm"
+        ],
+        "notes": "TechCrunch (Feb 6, 2026): 'This week... Cerebras... raised $1 billion in fresh capital at a valuation of $23 billion', led by Tiger Global; Benchmark invested at least $225M. 424B4: agreement January 2026, 11,394,059 shares at $89.0156 (= $1,014,248,998) in closings through February 2026. Dated by the first press report."
+      },
+      {
+        "date": "2026-05",
+        "type": "IPO",
+        "amount": 6382500000,
+        "post_money": 43949347585,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/2021728/000162828026056357/cbrs-20260630.htm",
+          "https://techcrunch.com/2026/05/14/cerebras-raises-5-5b-kicking-off-2026s-ipo-season-with-a-bang/",
+          "https://www.sec.gov/Archives/edgar/data/2021728/000162828026035214/cerebras-424b4.htm"
+        ],
+        "notes": "Q2 2026 10-Q: 'On May 15, 2026, we completed the IPO, in which we issued and sold 34,500,000 shares of Class A common stock at $185.00 per share' (all primary, over-allotment included): 34.5M x $185 = $6,382,500,000. post_money = 237,564,041 shares (10-Q cover, Aug 5, 2026: 112,247,109 Class A + 111,601,424 Class B + 13,715,508 Class N) x $185 = $43,949,347,585 (nearest share count to the IPO; TC gives a $56.4B fully diluted value at $185)."
+      }
+    ],
+    "outcome": {
+      "type": "ipo",
+      "ipo_date": "2026-05-14",
+      "lockup_end": "2026-11-10",
+      "lockup_basis": "filing",
+      "value_basis": "latest_close",
+      "price_used": 119.31,
+      "price_date": "2026-10-27",
+      "shares_outstanding": 237564041,
+      "value": 28343765732,
+      "estimated": true,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/2021728/000162828026035214/cerebras-424b4.htm",
+        "https://www.sec.gov/Archives/edgar/data/2021728/000162828026056357/cbrs-20260630.htm",
+        "https://query1.finance.yahoo.com/v8/finance/chart/CBRS?period1=1792382400&period2=1793242800&interval=1d&events=split",
+        "https://techcrunch.com/2026/05/14/cerebras-raises-5-5b-kicking-off-2026s-ipo-season-with-a-bang/"
+      ],
+      "notes": "Tianyun approved (lock-up not ended -> latest_close, unrealized in 2026). 424B4 lock-up: the Lock-up Period runs to 'the earlier of (i) 6:00 a.m. Eastern Time on the second trading day following our release of earnings for the quarter ending September 30, 2026 or (ii) 180 days after the date of this prospectus' (prospectus May 13, 2026 -> Nov 9, 2026), with staged early releases (first trading day, after Q1 and Q2 2026 earnings, Aug 19, Sep 2, Sep 16, Sep 30, Oct 14 and Oct 28, 2026). The last shares release at the end of the Lock-up Period, so lockup_end = 2026-11-10 (day after the 180-day period; earlier if Q3 earnings come first). No Q3 2026 earnings 8-K on EDGAR as of 2026-10-27, so the lock-up hasn't ended. Price: CBRS close on 2026-10-27 = $119.31 (Yahoo chart API; no splits). Shares: 237,564,041 (Q2 2026 10-Q cover, as of Aug 5, 2026). value = 119.31 x 237,564,041 = 28,343,765,732. First trading day May 14, 2026 (priced May 13 at $185; closed $311.07 on day one)."
+    },
+    "real_investors": [
+      "Benchmark",
+      "Foundation Capital",
+      "Eclipse Ventures",
+      "Coatue Management",
+      "VY Capital",
+      "Altimeter Capital",
+      "Alpha Wave Ventures",
+      "Fidelity",
+      "Atreides Management",
+      "Tiger Global"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed. Entry date May 2016 = earliest supported date (no Form D; the Dec 2016 TechCrunch story describes the later Series B). Lock-up not ended (Nov 10, 2026 or earlier after Q3 earnings; none filed by 2026-10-27)."
+    },
+    "research_notes": "Total funding = all preferred stock in the 424B4 table ($1,908,266K liquidation preference, Series A-G) + Series H $1,014,248,998 = $2,922,514,998. Excludes the OpenAI Working Capital Loan (debt) and IPO proceeds. Round amounts use the 424B4's original-issue amounts rather than rounded press figures. Weak spots for the verifier: (1) entry month (May 2016 per Wikipedia/board dates vs. TC Dec 2016 first press mention; same year either way); (2) all pre-2019 post-money values are estimate-rule (Forge page blocked); (3) lock-up interpretation."
+  },
+  {
+    "id": "c0113",
+    "real_name": "Lattice (Degree, Inc.)",
+    "founded": 2015,
+    "hq": "San Francisco, CA",
+    "sector": "Enterprise Software / HR & People Management",
+    "entry_round_index": 0,
+    "total_funding": 328648539,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1673900/000167390016000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1673900/000160584517000004/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1673900/000173907419000004/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1673900/000173907419000009/primary_doc.xml",
+      "https://techcrunch.com/2020/07/14/lattice-a-people-management-platform-picks-up-45m-at-a-400m-valuation/",
+      "https://www.sec.gov/Archives/edgar/data/1673900/000173907421000006/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1673900/000173907422000001/primary_doc.xml",
+      "https://techcrunch.com/2022/01/19/lattice-raises-175m-more-at-a-3b-valuation-for-its-people-management-platform/"
+    ],
+    "rounds": [
+      {
+        "date": "2016-05",
+        "type": "Seed",
+        "amount": 3701328,
+        "post_money": 18506640,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Thrive Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/05/12/lattice-be-productive/",
+          "https://www.sec.gov/Archives/edgar/data/1673900/000167390016000001/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (May 12, 2016): 'investors are betting $2.8 million on Lattice... The seed round was led by Thrive Capital, with participation from Khosla Ventures, SV Angel, Marc Benioff, Slack Fund and Fuel Capital' plus angels. Form D (Degree, Inc., filed 2016-05-06): first sale 2016-04-19, total sold $3,701,328. Amount = SEC total per the multi-closing rule (difference from press likely includes converted YC/angel SAFEs; YC W16's standard deal itself doesn't count). Press date is within 6 months of the first sale. No post-money public. Estimate rule: 3,701,328 / 0.20 = 18,506,640."
+      },
+      {
+        "date": "2017-05",
+        "type": "Series A",
+        "amount": 6426029,
+        "post_money": 29209223,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1673900/000160584517000004/primary_doc.xml",
+          "https://techcrunch.com/2019/04/26/lattice-raises-another-15m-to-improve-performance-reviews/"
+        ],
+        "notes": "Form D (filed 2017-10-16): first sale 2017-05-18, total sold $6,426,029 (offering $6,426,117). No press report found, so dated by the Form D first sale. Labeled Series A because TC (Apr 2019) calls the next round the Series B. Estimate rule: max(6,426,029 / 0.22 = 29,209,223; 18,506,640 + 6,426,029 = 24,932,669) = 29,209,223 (below cap: Series C pre-money 200M - 25M = 175M)."
+      },
+      {
+        "date": "2019-04",
+        "type": "Series B",
+        "amount": 17046983,
+        "post_money": 94705461,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Shasta Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2019/04/26/lattice-raises-another-15m-to-improve-performance-reviews/",
+          "https://www.sec.gov/Archives/edgar/data/1673900/000173907419000004/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (Apr 26, 2019): 'raised $15 million in Series B funding... Shasta Ventures led the round'. Form D: first sale 2019-03-22, total sold $17,046,983 (SEC total used). Estimate rule: max(17,046,983 / 0.18 = 94,705,461; 29,209,223 + 17,046,983 = 46,256,206) = 94,705,461 (below the 175M cap)."
+      },
+      {
+        "date": "2019-10",
+        "type": "Series C",
+        "amount": 24999966,
+        "post_money": 200000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Tiger Global"
+        ],
+        "sources": [
+          "https://techcrunch.com/2019/10/10/tiger-global-values-people-management-tool-lattice-at-200m/",
+          "https://www.sec.gov/Archives/edgar/data/1673900/000173907419000009/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (Oct 10, 2019): 'Tiger Global Management has led a $25 million Series C investment... The round... values Lattice in the ballpark of $200 million'; total raised $49.2M. Form D: first sale 2019-08-14, total sold $24,999,966; press within 6 months."
+      },
+      {
+        "date": "2020-07",
+        "type": "Series D",
+        "amount": 45000000,
+        "post_money": 400000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Tiger Global"
+        ],
+        "sources": [
+          "https://techcrunch.com/2020/07/14/lattice-a-people-management-platform-picks-up-45m-at-a-400m-valuation/"
+        ],
+        "notes": "TechCrunch (Jul 14, 2020): 'closed a round of $45 million... a Series D, is being led by Tiger Global... It values the company at around $400 million'. No 2020 Form D on EDGAR; press amount used."
+      },
+      {
+        "date": "2021-03",
+        "type": "Series E",
+        "amount": 56474467,
+        "post_money": 1000000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1673900/000173907421000006/primary_doc.xml",
+          "https://techcrunch.com/2022/01/19/lattice-raises-175m-more-at-a-3b-valuation-for-its-people-management-platform/"
+        ],
+        "notes": "Form D (filed 2021-04-07): first sale 2021-03-23, total sold $56,474,467 (offering $60.5M). TechCrunch (Jan 19, 2022): the Series F came 'just 10 months after the company last raised (a Series E at a $1 billion valuation)'. Dated by the Form D first sale (March 2021)."
+      },
+      {
+        "date": "2022-01",
+        "type": "Series F",
+        "amount": 174999766,
+        "post_money": 3000000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Thrive Capital",
+          "Tiger Global",
+          "Dragoneer",
+          "Elad Gil"
+        ],
+        "sources": [
+          "https://techcrunch.com/2022/01/19/lattice-raises-175m-more-at-a-3b-valuation-for-its-people-management-platform/",
+          "https://www.sec.gov/Archives/edgar/data/1673900/000173907422000001/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (Jan 19, 2022): '$175 million, a Series F that values Lattice at $3 billion'; total raised $330 million. Form D: first sale 2021-12-20, total sold $174,999,766; press within 6 months."
+      }
+    ],
+    "outcome": {
+      "type": "private",
+      "last_round_date": "2022-01",
+      "value": 3000000000,
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/2022/01/19/lattice-raises-175m-more-at-a-3b-valuation-for-its-people-management-platform/",
+        "https://techcrunch.com/2025/06/06/humans-provide-neccessary-checks-and-balance-for-ai-says-lattice-ceo/"
+      ],
+      "notes": "Still private: TechCrunch (June 6, 2025) describes Lattice as 'now worth $3 billion' (i.e., still at the Series F valuation); no IPO or acquisition found. Last priced round: Jan 2022 Series F at $3B. Last round is 2022, so the engine applies no haircut. No later priced round found in TechCrunch's archive or EDGAR (last Form D Jan 2022)."
+    },
+    "real_investors": [
+      "Thrive Capital",
+      "Khosla Ventures",
+      "SV Angel",
+      "Y Combinator",
+      "Shasta Ventures",
+      "Tiger Global",
+      "Founders Fund",
+      "Dragoneer",
+      "Elad Gil"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2016-05",
+        "metric": "pilot customers",
+        "value": "several dozen companies",
+        "quote": "Lattice already has several dozen companies piloting it, including Reddit, Teespring and WePay",
+        "sources": [
+          "https://techcrunch.com/2016/05/12/lattice-be-productive/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
+    },
+    "research_notes": "Legal name Degree, Inc. (EDGAR CIK 1673900; year of incorporation 2015). YC W16. Round amounts use Form D totals where filed; Series D uses the press figure (no Form D). Sum $328.6M vs TC's $330M total after the Series F. Pitch-card note: the seed card's pilot customers are named in the source; keep them out of the card."
+  },
+  {
+    "id": "c0114",
+    "real_name": "Kite",
+    "founded": 2014,
+    "hq": "San Francisco, CA",
+    "sector": "Developer Tools / AI Coding Assistant",
+    "entry_round_index": 0,
+    "total_funding": 21000000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2016/04/14/kite-wants-to-be-every-developers-pair-programming-buddy/",
+      "https://techcrunch.com/2019/01/28/kite-raises-17m-for-its-ai-driven-code-completion-tool/"
+    ],
+    "rounds": [
+      {
+        "date": "2016-04",
+        "type": "Seed",
+        "amount": 4000000,
+        "post_money": 20000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2016/04/14/kite-wants-to-be-every-developers-pair-programming-buddy/"
+        ],
+        "notes": "TechCrunch (Apr 14, 2016, launch story): 'The company has already raised $4 million from a group of angel investors that includes... Drew Houston... Max Levchin... Joe Lonsdale... Emmett Shear.' Angel rounds count. No Form D found on EDGAR (searched company names and full text). Under the date rule (first press report; no Form D), dated April 2016; the money may have been raised earlier during the company's stealth period (founded 2014), but no source dates it. Estimate rule: 4,000,000 / 0.20 = 20,000,000."
+      },
+      {
+        "date": "2019-01",
+        "type": "Series A",
+        "amount": 17000000,
+        "post_money": 77272727,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Trinity Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2019/01/28/kite-raises-17m-for-its-ai-driven-code-completion-tool/"
+        ],
+        "notes": "TechCrunch (Jan 28, 2019): 'announced that it has raised a $17 million funding round. The round was led by Trinity Ventures, with personal participation from now-GitHub CEO Nat Friedman.' Labeled Series A (first VC-led round). Estimate rule: max(17,000,000 / 0.22 = 77,272,727; 20,000,000 + 17,000,000 = 37,000,000) = 77,272,727."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2022,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/2022/12/10/with-kites-demise-can-generative-ai-for-code-succeed/",
+        "https://devclass.com/2022/11/21/kite-ai-coding-pulled-down-to-earth-because-our-500k-developers-would-not-pay-to-use-it-now-open-source/",
+        "https://techcrunch.com/2022/12/20/remembering-the-startups-we-lost-in-2022/"
+      ],
+      "notes": "TechCrunch (Dec 10, 2022): 'Kite, a startup developing an AI-powered coding assistant, abruptly shut down last month', per founder Adam Smith's postmortem (product didn't monetize). DevClass (Nov 21, 2022): work on the product stopped and code was open-sourced. Listed in TC's 'startups we lost in 2022'."
+    },
+    "real_investors": [
+      "Trinity Ventures",
+      "Nat Friedman",
+      "Drew Houston",
+      "Max Levchin",
+      "Joe Lonsdale",
+      "Emmett Shear"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
+    },
+    "research_notes": "Total funding = $4M angel round + $17M round = $21M (TC). TC's 2022 postmortem says 'tens of millions of dollars in VC backing'; no other rounds found. Entry-date weak spot: the $4M may predate 2016 (no Form D, no earlier press found)."
+  },
+  {
+    "id": "c0115",
+    "real_name": "The Outline (Independent Media)",
+    "founded": 2016,
+    "hq": "New York, NY",
+    "sector": "Media / Digital Publishing",
+    "entry_round_index": 0,
+    "total_funding": 10150000,
+    "total_funding_sources": [
+      "https://en.wikipedia.org/wiki/The_Outline_(website)",
+      "https://fortune.com/2016/12/05/the-outline-new-media/",
+      "https://variety.com/2019/digital/news/bustle-digital-the-outline-1203174450/"
+    ],
+    "rounds": [
+      {
+        "date": "2016-08",
+        "type": "Seed",
+        "amount": 5000000,
+        "post_money": 15850000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "RRE Ventures"
+        ],
+        "sources": [
+          "https://fortune.com/2016/12/05/the-outline-new-media/",
+          "https://en.wikipedia.org/wiki/The_Outline_(website)"
+        ],
+        "notes": "Fortune (Dec 5, 2016, launch): 'The company raised $5 million in venture funding from a number of backers, including RRE Ventures.' Wikipedia: founded in 2016 under holding company Independent Media 'with funding from RRE Ventures, Advancit Capital, Boat Rocker Ventures and Nextview Ventures', citing WSJ, Aug 1, 2016 ('Joshua Topolsky, Former Verge Editor, Raises Funding for Digital Media Venture'; WSJ itself not opened). Dated by that first press report (no Form D found). Estimate rule with the v1.9 cap: max(5,000,000 / 0.20 = 25,000,000) capped at the next reported round's pre-money (21,000,000 - 5,150,000 = 15,850,000) = 15,850,000."
+      },
+      {
+        "date": "2018-05",
+        "type": "Series A",
+        "amount": 5150000,
+        "post_money": 21000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [],
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_Outline_(website)",
+          "https://variety.com/2019/digital/news/bustle-digital-the-outline-1203174450/",
+          "https://pulse2.com/bustle-digital-group-acquires-the-outline/"
+        ],
+        "notes": "Wikipedia: 'The company announced a second fund-raising in May 2018 of $5.15M' (WSJ, May 2, 2018); TEGNA joined. Variety (Mar 2019): 'most recently adding $5 million to its coffers in May of 2018'. Pulse 2.0 (Mar 27, 2019): 'raised $10 million in funding at a $21 million valuation as according to Pitchbook' (news citing PitchBook counts as a normal source); used as this latest round's post-money. Labeled Series A (second priced round; some sources call it that)."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2019,
+      "date": "2019-03",
+      "value": 5075000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://variety.com/2019/digital/news/bustle-digital-the-outline-1203174450/",
+        "https://pulse2.com/bustle-digital-group-acquires-the-outline/",
+        "https://en.wikipedia.org/wiki/The_Outline_(website)",
+        "https://techcrunch.com/2020/12/22/remember-the-startups-we-lost-in-2020/"
+      ],
+      "notes": "Bustle Digital Group acquired The Outline (announced Mar 27, 2019). Variety: 'Financial details of the transaction were not disclosed.' Pulse 2.0: 'The terms of The Outline deal were undisclosed.' Sources say the company itself was acquired (Topolsky and staff joined BDG), so the undisclosed-price rule applies: 0.5 x 10,150,000 = 5,075,000. BDG laid off the whole editorial team on Apr 3, 2020 (TC; Wikipedia)."
+    },
+    "real_investors": [
+      "RRE Ventures",
+      "Advancit Capital",
+      "NextView Ventures",
+      "Boat Rocker Ventures",
+      "TEGNA"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
+    },
+    "research_notes": "Total funding = $5M (2016) + $5.15M (2018) = $10.15M; Variety 'around $10 million', TC Dec 2020 'Total Raised: $10.2 million'. Recode (Jan 2016) reported Topolsky was raising; the round was first reported closed by WSJ in Aug 2016."
+  },
+  {
     "id": "c0116",
     "real_name": "Allbirds, Inc.",
     "founded": 2015,
