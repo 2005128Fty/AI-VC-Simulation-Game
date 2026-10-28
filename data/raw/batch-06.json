@@ -1,5 +1,491 @@
 [
   {
+    "id": "c0095",
+    "real_name": "Flatiron Health, Inc.",
+    "founded": 2012,
+    "hq": "New York, NY",
+    "sector": "Healthcare / Oncology Data Software",
+    "entry_round_index": 0,
+    "total_funding": 313000000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2018/02/15/swiss-pharma-company-roche-is-buying-flatiron-health-for-1-9-billion/"
+    ],
+    "rounds": [
+      {
+        "date": "2013-01",
+        "type": "Series A",
+        "amount": 8000000,
+        "post_money": 42000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Google Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2013/01/15/flatiron-health-raises-8m-from-google-ventures-first-round-to-build-an-intelligent-data-platform-for-oncology/",
+          "https://globalventuring.com/blog/2018/02/19/big-deal-gv-exits-flatiron-health/?format=md",
+          "https://www.sec.gov/Archives/edgar/data/1604118/000114036114014758/primary_doc.xml"
+        ],
+        "notes": "TechCrunch Jan 15, 2013: $8M Series A led by Google Ventures with First Round, LabCorp, Great Oaks, Social+Capital, SV Angel, IA Ventures and angels. No earlier outside round found (company founded 2012). Post-money: Global Venturing (Feb 2018) says 'PitchBook Data placed the Flatiron's series A post-money valuation at $42m' (news citing PitchBook = normal source). Form D (filed Mar 31, 2014) shows $7,999,997 sold, first sale Oct 29, 2012; the press date (Jan 15, 2013) is under 6 months after the first sale, so the press date is used (rules v1.8). Forge Global page returned HTTP 403 and has no archive.org copy."
+      },
+      {
+        "date": "2014-05",
+        "type": "Series B",
+        "amount": 130000000,
+        "post_money": 350000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Google Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/05/07/google-ventures-leads-130m-series-b-in-cancer-data-startup-flatiron-health/",
+          "https://globalventuring.com/blog/2018/02/19/big-deal-gv-exits-flatiron-health/?format=md"
+        ],
+        "notes": "TechCrunch May 7, 2014: $130M Series B led by Google Ventures with First Round, LabCorp and angels; total raised $138M. Post-money: Global Venturing (citing PitchBook) says the valuation rose 'to $350m for the series B'."
+      },
+      {
+        "date": "2016-01",
+        "type": "Series C",
+        "amount": 175000000,
+        "post_money": 1200000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Roche"
+        ],
+        "sources": [
+          "https://globalventuring.com/blog/2016/01/07/flatiron-health-warms-up-with-175m/?format=md",
+          "https://techcrunch.com/2018/02/15/swiss-pharma-company-roche-is-buying-flatiron-health-for-1-9-billion/",
+          "https://globalventuring.com/blog/2018/02/19/big-deal-gv-exits-flatiron-health/?format=md"
+        ],
+        "notes": "Global Venturing Jan 7, 2016: Roche led a $175M Series C 'yesterday'. TechCrunch (2018): Roche 'led a $175 million deal in the startup at a $1.2 billion valuation'; Global Venturing (2018) also says the Series C 'valued Flatiron at $1.2bn'. Treated as post-money."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2018,
+      "date": "2018-02",
+      "value": 2150000000,
+      "value_basis": "reported",
+      "estimated": false,
+      "sources": [
+        "https://www.roche.com/media/releases/med-cor-2018-02-15",
+        "https://globalventuring.com/blog/2018/02/19/big-deal-gv-exits-flatiron-health/?format=md",
+        "https://techcrunch.com/2018/02/15/swiss-pharma-company-roche-is-buying-flatiron-health-for-1-9-billion/"
+      ],
+      "notes": "Roche release (Feb 15, 2018): Roche 'will acquire all shares of Flatiron Health, following on from an existing equity stake of 12.6%' and 'will make a payment of USD 1.9 billion to Flatiron Health on a fully diluted basis'. So $1.9B buys the 87.4% Roche didn't own. Global Venturing: 'Roche has agreed to pay $1.9bn for the outstanding shares ... valuing the company at about $2.15bn.' The whole-company value ($2.15B; consistent with 1.9 / 0.874 = $2.17B) is used because the fund's ownership is a share of the whole company. Using the headline $1.9B instead would understate it by about 12%. Roche is not an SEC filer, so there is no SEC filing price. Deal announced Feb 2018, expected to close in H1 2018."
+    },
+    "real_investors": [
+      "Google Ventures (GV)",
+      "First Round Capital",
+      "LabCorp",
+      "Social+Capital",
+      "SV Angel",
+      "IA Ventures",
+      "Great Oaks Capital",
+      "Roche",
+      "Baillie Gifford",
+      "Allen & Company"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
+    },
+    "research_notes": "Entry year 2013 is settled by the TechCrunch press date (Jan 2013) under the 6-month rule; Form D first sale was Oct 29, 2012. Founders previously sold Invite Media to Google (2010). All three post-money values are from news reports (two citing PitchBook). Outcome value choice ($2.15B whole-company vs $1.9B paid for remaining 87.4%) explained in outcome notes; flag for Tianyun if she prefers the headline."
+  },
+  {
+    "id": "c0096",
+    "real_name": "Sunrise Atelier, Inc.",
+    "founded": 2012,
+    "hq": "New York, NY",
+    "sector": "Consumer / Productivity Apps",
+    "entry_round_index": 0,
+    "total_funding": 8200000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2015/02/11/microsoft-confirms-sunrise-acquisition-adds-depth-to-it-mobile-productivity-offerings/",
+      "https://techcrunch.com/2014/07/22/sunrise-raises-6-million-from-balderton-and-others-to-build-the-perfect-calendar/"
+    ],
+    "rounds": [
+      {
+        "date": "2013-06",
+        "type": "Seed",
+        "amount": 2200000,
+        "post_money": 11000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Resolute.vc",
+          "NextView Ventures"
+        ],
+        "sources": [
+          "https://thenextweb.com/news/sunrise-seed-round",
+          "https://www.sec.gov/Archives/edgar/data/1578375/000157837513000001/primary_doc.xml"
+        ],
+        "notes": "The Next Web (June 4, 2013): '$2.2 million seed round led by Resolute and NextView Ventures', angels incl. Dave Morin, Loic Le Meur, Hunter Walk; the company had been bootstrapped before. Form D: first sale May 23, 2013, offering $2,200,250, $2,075,549 sold at filing (31 investors); press date is within 6 months, so 2013-06. Amount = the reported $2.2M (matches the Form D offering size; no amended Form D). Post-money not reported: estimate rule 2.2M / 0.20 = 11.0M."
+      },
+      {
+        "date": "2014-07",
+        "type": "Series A",
+        "amount": 6000000,
+        "post_money": 27272727,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Balderton Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/07/22/sunrise-raises-6-million-from-balderton-and-others-to-build-the-perfect-calendar/",
+          "https://www.sec.gov/Archives/edgar/data/1578375/000123191914000027/primary_doc.xml"
+        ],
+        "notes": "TechCrunch July 22, 2014: '$6 million Series A round from Balderton Capital and existing investors'; previously raised $2.2M. Form D: first sale July 10, 2014, $5,999,956 sold. Post-money not reported: max(6M / 0.22 = 27.27M, 11.0M + 6M = 17.0M) = 27.27M."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2015,
+      "date": "2015-02",
+      "value": 100000000,
+      "value_basis": "reported",
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/2015/02/04/microsoft-sunrise/",
+        "https://techcrunch.com/2015/02/11/microsoft-confirms-sunrise-acquisition-adds-depth-to-it-mobile-productivity-offerings/",
+        "https://en.wikipedia.org/wiki/Sunrise_Calendar"
+      ],
+      "notes": "TechCrunch Feb 4, 2015: Microsoft 'shelled out at least $100 million for' Sunrise, 'according to our sources'; Microsoft confirmed the acquisition Feb 11, 2015 but declined to comment on price. Wikipedia: 'acquired by Microsoft for US$100 million'. $100M used (the reported figure, which TechCrunch calls a floor). Microsoft's SEC filings don't list the price of this small deal. The app was shut down after being folded into Outlook (announced Oct 2015)."
+    },
+    "real_investors": [
+      "Resolute.vc",
+      "NextView Ventures",
+      "Lerer Hippeau Ventures",
+      "SV Angel",
+      "Balderton Capital",
+      "Dave Morin",
+      "Loic Le Meur",
+      "Fabrice Grinda"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2013-06",
+        "metric": "registered users (iOS app)",
+        "value": "200,000",
+        "quote": "The iOS app now boasts 200,000 registered users",
+        "sources": [
+          "https://thenextweb.com/news/sunrise-seed-round"
+        ]
+      },
+      {
+        "date": "2013-06",
+        "metric": "weekly retention of early adopters",
+        "value": "20%",
+        "quote": "20% of early adopters continue to use it on at least a weekly basis",
+        "sources": [
+          "https://thenextweb.com/news/sunrise-seed-round"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
+    },
+    "research_notes": "Founders were ex-Foursquare designers based in New York; Form Ds list New York, NY. Daily email digest launched 2012; iPhone app launched Feb 19, 2013 (Wikipedia). Outcome is a 'reported, at least' figure: $100M treated as reported value, not flagged as an estimate; tell Tianyun if she wants it flagged."
+  },
+  {
+    "id": "c0097",
+    "real_name": "Casetext, Inc.",
+    "founded": 2013,
+    "hq": "Palo Alto, CA",
+    "sector": "Enterprise / Legal Tech",
+    "entry_round_index": 0,
+    "total_funding": 64314620,
+    "total_funding_sources": [
+      "https://www.lawnext.com/2022/01/legal-research-company-casetext-raises-25m-in-undisclosed-funding-round.html",
+      "https://techcrunch.com/2023/06/26/thomson-reuters-buys-casetext-an-ai-legal-tech-startup-for-650m-in-cash/"
+    ],
+    "rounds": [
+      {
+        "date": "2013-10",
+        "type": "Seed",
+        "amount": 1800000,
+        "post_money": 9000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://lawnext.com/2015/02/crowdsourced-research-site-casetext-raises-7m-series-financing.html",
+          "https://www.sec.gov/Archives/edgar/data/1590439/000159043913000001/primary_doc.xml"
+        ],
+        "notes": "LawNext (Feb 2015): 'the $1.8 million in seed funding the company secured in October 2013, bringing its total funding to $8.8 million' (with the $7M Series A). No Casetext Form D and no contemporary press report for the seed were found, so the date is the earliest a source supports (rules v1.9): October 2013. An AngelList syndicate vehicle (AL-Casetext-Fund, LLC) filed a Form D with first sale Oct 25, 2013 ($178,000), consistent with that date. YC S13 company; the YC standard deal doesn't count, but YC money may be inside the $1.8M total. Investors named in later coverage: SV Angel, Crosslink, A-Grade, Susa, Red Sea Ventures, BoxGroup. Post-money not reported: 1.8M / 0.20 = 9.0M."
+      },
+      {
+        "date": "2015-02",
+        "type": "Series A",
+        "amount": 7000000,
+        "post_money": 31818182,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Union Square Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/02/03/legal-tech-startup-casetext-raises-7-million-series-a-round-led-by-union-square-ventures/",
+          "https://www.sec.gov/Archives/edgar/data/1632585/000163258515000001/primary_doc.xml"
+        ],
+        "notes": "TechCrunch Feb 3, 2015: $7M Series A led by Union Square Ventures with Formation 8 and Tom Glocer; total funding $8.8M. Form D (first sale Jan 20, 2015) shows $8,835,567 sold, about $1.8M more than the press figure, which matches the seed converting into Series A shares; an amended Form D (Nov 2016) shows $10,482,940 sold, suggesting a ~$1.65M extension later. The press $7M is used because the LawNext total ($64.3M) adds up only with $7M. Post-money not reported: max(7M / 0.22 = 31.82M, 9.0M + 7M) = 31.82M."
+      },
+      {
+        "date": "2017-03",
+        "type": "Series B",
+        "amount": 12000000,
+        "post_money": 66666667,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Canvas Ventures"
+        ],
+        "sources": [
+          "https://abovethelaw.com/legal-innovation-center/2017/03/27/this-week-in-legal-tech-a-big-investment-a-virtual-lawyer-a-price-quoting-chatbot-and-a-notable-pivot/"
+        ],
+        "notes": "Above the Law (Mar 27, 2017): Casetext 'closed on a $12 million Series B funding round' led by Canvas Ventures; total funding $20.8M. No Form D found for it. Post-money not reported: max(12M / 0.18 = 66.67M, 31.82M + 12M) = 66.67M."
+      },
+      {
+        "date": "2019-03",
+        "type": "Series B-1",
+        "amount": 10314620,
+        "post_money": 76981287,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1632585/000163258519000001/primary_doc.xml",
+          "https://www.lawnext.com/2022/01/legal-research-company-casetext-raises-25m-in-undisclosed-funding-round.html"
+        ],
+        "notes": "No press report found; Form D first sale Mar 29, 2019, $10,314,620 sold (equity). The Form D doesn't name the series; the label 'Series B-1' is assumed (it falls between the 2017 Series B and the 2022 Series C), so the Series B dilution is used. LawNext's $64.3M total only adds up with this round included. Post-money not reported: max(10.31M / 0.18 = 57.30M, 66.67M + 10.31M = 76.98M) = 76.98M."
+      },
+      {
+        "date": "2020-03",
+        "type": "Series B-2",
+        "amount": 8200000,
+        "post_money": 85181287,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.lawnext.com/2020/03/top-law-firm-invests-8-2m-in-legal-research-company-casetext.html",
+          "https://www.sec.gov/Archives/edgar/data/1632585/000163258520000001/primary_doc.xml"
+        ],
+        "notes": "LawNext (Mar 26, 2020): $8.2M 'in new funding in a round led by one of the top revenue-generating law firms in the country' (unnamed), with USV, Canvas and YC Continuity; total 'over $40 million'. Form D first sale Feb 28, 2020, $8,229,956 sold (press is within 6 months). Not labeled in the press; 'Series B-2' is an assumed label (before the 2022 Series C). Post-money not reported: max(8.2M / 0.18 = 45.56M, 76.98M + 8.2M = 85.18M) = 85.18M."
+      },
+      {
+        "date": "2022-01",
+        "type": "Series C",
+        "amount": 25000000,
+        "post_money": 166666667,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "BuildGroup"
+        ],
+        "sources": [
+          "https://www.lawnext.com/2022/01/legal-research-company-casetext-raises-25m-in-undisclosed-funding-round.html",
+          "https://www.sec.gov/Archives/edgar/data/1632585/000163258522000001/primary_doc.xml"
+        ],
+        "notes": "LawNext (Jan 17, 2022): '$25 million in a Series C funding round, bringing its total amount raised to $64.3 million'; led by BuildGroup. Form D first sale Dec 23, 2021, $25,000,003 sold; press within 6 months, so 2022-01. Post-money not reported: max(25M / 0.15 = 166.67M, 85.18M + 25M) = 166.67M. After 2020, so applied automatically."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2023,
+      "date": "2023-08",
+      "value": 650000000,
+      "value_basis": "sec_filing",
+      "estimated": false,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1075124/000119312523175381/d502605dex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1075124/000119312523267708/d569744dex991.htm",
+        "https://techcrunch.com/2023/06/26/thomson-reuters-buys-casetext-an-ai-legal-tech-startup-for-650m-in-cash/"
+      ],
+      "notes": "Thomson Reuters 6-K exhibit (June 26, 2023): definitive agreement 'to acquire Casetext ... for $650 million cash'. Thomson Reuters Q3 2023 results (6-K exhibit, Nov 1, 2023): 'In August 2023, the company acquired Casetext for $650 million.' No retention amount is broken out."
+    },
+    "real_investors": [
+      "Union Square Ventures",
+      "Canvas Ventures",
+      "BuildGroup",
+      "Y Combinator",
+      "SV Angel",
+      "Crosslink Capital",
+      "Formation 8",
+      "8VC",
+      "Red Sea Ventures",
+      "BoxGroup"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). Verifier proposed relabeling the unnamed 2019/2020 rounds Series C/D; kept as B-1/B-2 because the 2022 round is reported as Series C. Post-money values are the same under either label (previous post + amount dominates)."
+    },
+    "research_notes": "Total funding = sum of the six listed rounds = $64,314,620, matching LawNext's $64.3M (Jan 2022) and TechCrunch's 'over $64 million' (2023). A possible ~$1.65M 2016 Series A extension (Form D/A) is not counted, because the reported totals exclude it. HQ: Palo Alto, CA on the 2015 Form D (later San Francisco). Labels 'Series B-1' and 'Series B-2' are assumptions (explained in notes); the amounts and dates are sourced."
+  },
+  {
+    "id": "c0098",
+    "real_name": "SpoonRocket",
+    "founded": 2013,
+    "hq": "Berkeley, CA",
+    "sector": "Consumer / Food Delivery",
+    "entry_round_index": 0,
+    "total_funding": 13500000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2016/03/15/spoonrocket-shuts-down/"
+    ],
+    "rounds": [
+      {
+        "date": "2013-01",
+        "type": "Seed",
+        "amount": 2500000,
+        "post_money": 12500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2016/03/15/spoonrocket-shuts-down/",
+          "https://techcrunch.com/2014/05/15/spoonrocket-confirms-11m/"
+        ],
+        "notes": "TechCrunch (Mar 15, 2016): 'SpoonRocket raised $13.5 million through a 2013 seed from Y Combinator and several angels, and a 2014 Series A'. The Series A was $11M (TechCrunch May 15, 2014), so seed = 13.5M - 11M = 2.5M (amount_estimated; it may include YC's standard investment). Only the year 2013 is sourced and no Form D was found (EDGAR full-text search), so month 01 is a placeholder (date_estimated). The company was in YC Summer 2013 and launched in Berkeley/Emeryville in summer 2013, so the real seed was mid/late 2013. Post-money not reported: 2.5M / 0.20 = 12.5M.",
+        "amount_estimated": true,
+        "date_estimated": true
+      },
+      {
+        "date": "2014-04",
+        "type": "Series A",
+        "amount": 11000000,
+        "post_money": 50000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Foundation Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/04/09/spoonrocket-10m/",
+          "https://techcrunch.com/2014/05/15/spoonrocket-confirms-11m/"
+        ],
+        "notes": "First reported by TechCrunch Apr 9, 2014 (sources said Foundation Capital and General Catalyst invested 'at least $10 million'); confirmed by TechCrunch May 15, 2014 as 'an $11 million round of Series A funding' from Foundation. Dated to the first report (2014-04); amount = the confirmed $11M. TechCrunch 2016 lists Series A investors Foundation Capital, Base Ventures and Sherpa Capital. Post-money not reported: max(11M / 0.22 = 50.0M, 12.5M + 11M) = 50.0M."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2016,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/2016/03/15/spoonrocket-shuts-down/",
+        "https://techcrunch.com/2016/03/16/spoonrocket-finds-a-home-with-brazil-based-ifood/",
+        "https://www.baguete.com.br/noticias/18/03/2016/ifood-compra-solucao-da-spoonrocket/"
+      ],
+      "notes": "SpoonRocket shut down its US service Mar 15, 2016 (TechCrunch: no remaining venture capital to hand back to investors). The next day iFood bought its technology (Baguete: 'aquisição da tecnologia'; TechCrunch quotes 'home for our technology', and iFood would work only with the CTO), terms undisclosed. Rules v1.9: only technology/team, not the company itself, with no price → shutdown $0. (Research had coded it acquired at 0.5× = $6.75M from TechCrunch calling it iFood's '15th acquisition'; corrected at verification. A failure either way.)"
+    },
+    "real_investors": [
+      "Y Combinator",
+      "Foundation Capital",
+      "General Catalyst",
+      "Base Ventures",
+      "Sherpa Capital"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). Outcome corrected: acquired 0.5× → shutdown $0 (technology-only purchase)."
+    },
+    "research_notes": "YC S13. Seed amount derived from TechCrunch's $13.5M total minus the $11M Series A; seed date only known to the year. No Form D found for 'SpoonRocket' or 'Spoon Rocket'. Outcome coded as acquired (0.5x) per rules v1.9 because TechCrunch says iFood acquired it; note it had already shut down the day before."
+  },
+  {
+    "id": "c0099",
+    "real_name": "Sprig, Inc.",
+    "founded": 2013,
+    "hq": "San Francisco, CA",
+    "sector": "Consumer / Food Delivery",
+    "entry_round_index": 0,
+    "total_funding": 56700000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2017/05/26/on-demand-food-startup-sprig-is-shutting-down-today/"
+    ],
+    "rounds": [
+      {
+        "date": "2013-11",
+        "type": "Seed",
+        "amount": 1200000,
+        "post_money": 6000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2013/11/06/sprig/",
+          "https://www.sec.gov/Archives/edgar/data/1579439/000157943913000001/primary_doc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1579439/000157943913000004/primary_doc.xml"
+        ],
+        "notes": "TechCrunch Nov 6, 2013: 'Sprig has raised $1.2 million in seed funding', investors incl. Battery's Brian O'Malley, Greylock's Simon Rothman, Andrew McCollum, MHS Capital, Dan Martell and others. Form Ds: GB Fresh, Inc. (Sprig's former name; same CIK) first sale June 7, 2013 ($500K offered, $180K sold at filing, equity and debt) and Sprig, Inc. first sale Dec 19, 2013 ($800K offered, $500K sold). The press date (Nov 2013) is within 6 months of the first sale (June 7, 2013), so 2013-11. Amount = the reported $1.2M: the Form Ds were filed partway through the raise ($680K sold at filing out of $1.3M offered, no amendments), so they don't give a final total. Either way the entry is in 2013. Post-money not reported: 1.2M / 0.20 = 6.0M."
+      },
+      {
+        "date": "2014-03",
+        "type": "Series A",
+        "amount": 10000000,
+        "post_money": 45454545,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Greylock Partners"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/03/27/sprig-raises-10m-from-greylock-to-bring-healthy-inexpensive-meals-to-your-door/",
+          "https://www.sec.gov/Archives/edgar/data/1579439/000157943914000001/primary_doc.xml"
+        ],
+        "notes": "TechCrunch Mar 27, 2014: '$10 million in Series A funding from Greylock Partners with Battery Ventures and Accel participating'. Form D first sale Mar 24, 2014 shows $11,733,229 sold; the extra over $10M likely includes seed notes converting, so the press amount is used. Post-money not reported: max(10M / 0.22 = 45.45M, 6.0M + 10M) = 45.45M."
+      },
+      {
+        "date": "2015-04",
+        "type": "Series B",
+        "amount": 45000000,
+        "post_money": 250000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Social+Capital Partnership",
+          "Greylock Partners"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/04/15/on-demand-food-delivery-service-sprig-has-raised-45-million/",
+          "https://www.sec.gov/Archives/edgar/data/1579439/000157943915000002/primary_doc.xml"
+        ],
+        "notes": "TechCrunch Apr 15, 2015: '$45 million in a funding round led by Social+Capital and Greylock Partners'. Form D first sale Apr 10, 2015, $44,659,932 sold. Round label not stated in the article; treated as Series B (the round after the Series A). Post-money not reported: max(45M / 0.18 = 250.0M, 45.45M + 45M) = 250.0M."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2017,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/2017/05/26/on-demand-food-startup-sprig-is-shutting-down-today/"
+      ],
+      "notes": "TechCrunch May 26, 2017: on-demand food startup Sprig 'is shutting down today'; it 'had raised $56.7 million'. About 200 people affected."
+    },
+    "real_investors": [
+      "Greylock Partners",
+      "Social+Capital Partnership",
+      "Battery Ventures",
+      "Accel",
+      "MHS Capital"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
+    },
+    "research_notes": "Founded 2013 by Gagan Biyani (ex-Udemy) and others; launched in San Francisco Nov 2013. Total funding $56.7M per TechCrunch (listed rounds add to $56.2M). The Series B post-money isn't reported, so the estimate rule gives $250M."
+  },
+  {
     "id": "c0102",
     "real_name": "Gimlet Media, Inc.",
     "founded": 2014,
