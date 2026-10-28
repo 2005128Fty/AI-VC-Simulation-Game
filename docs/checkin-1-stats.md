@@ -1,6 +1,6 @@
 # Check-in 1: Project stats (as of 2026-10-27)
 
-Sources: `logs/worklog.md`, `logs/errors.md`, `logs/spotcheck.csv`, `PROGRESS.md`, `docs/rules.md` changelog, and git history. No new research. Times are US Eastern (git timestamps).
+Sources: `logs/worklog.md`, `logs/errors.md`, `logs/spotcheck.csv`, `PROGRESS.md`, `docs/rules.md` changelog, git history, and (for token counts) the local Claude Code transcripts. No new research. Times are US Eastern (git timestamps).
 
 ## 1. Timeline
 
@@ -17,21 +17,38 @@ Sources: `logs/worklog.md`, `logs/errors.md`, `logs/spotcheck.csv`, `PROGRESS.md
 
 ## 2. Usage
 
-All agent figures come from the worklog. ~ means an estimate.
+These counts are exact: they come from the local Claude Code transcripts (`~/.claude/projects/`). There are 2 conversations: the earlier one (Oct 26 20:18 to Oct 27 21:01 ET, filed under the old Desktop path) and this one. Each API call records its tokens in 4 parts:
+- **input:** new prompt text
+- **cache write:** context saved for reuse
+- **cache read:** the conversation re-read from cache on every call; billed at about 1/10 of the input price
+- **output:** what the model wrote
 
-| Work | Agent tokens | Records | Basis |
-|---|---|---|---|
-| Research | **~5.3M** | 100 kept, ~120 researched | Pilot 630K; batch 02 1.02M; batch 03–04A 1.17M; batch 04B–05C ~1.5M (6 runs of "216K–297K" each, midpoint used); batch 06 1.0M |
-| Verification | **~2.2M** | ~125 checks | Pilot 315K; batch 02 265K; batch 03 348K; batches 04–05 ~640K (5 runs of "114K–142K" each, midpoint used); this session 646K |
-| Other work (main sessions: rules, scripts, coordination, logs) | **not measured** | — | The main session's own tokens can't be separated out. At the end, this session's context held ~190K tokens, but that isn't the same as tokens billed. |
-| **Total agent tokens** | **~7.5M** | | Excludes main sessions and the v1.7 lock-up re-check agent (not logged) |
+| Work | Agents | API calls | New tokens (input + cache write) | Output | Cache reads | **Total processed** | Share |
+|---|---|---|---|---|---|---|---|
+| Research | 24 | 2,138 | 5.13M | 1.70M | 312M | **319M** | 60% |
+| Verification | 18 | 813 | 2.30M | 0.59M | 80M | **83M** | 16% |
+| Other work (the 2 main sessions: rules, scripts, coordination, merging, logs) | — | 369 | 1.74M | 0.48M | 126M | **128M** | 24% |
+| **Total** | **42** | **3,320** | **9.16M** | **2.76M** | **519M** | **531M** | |
 
-- **Per record:** about 47–73K for research (it was cheapest when strong performers were allowed), and about 20–25K for verification.
-- **5-hour usage windows:** about 4 (estimate).
-  1. Oct 26 evening: reached 94%.
-  2. Oct 27, 01:10–03:57: reached about 80%.
-  3. Oct 27 evening (rules v1.9 plus this session's held records and batch 06): % not logged.
-  4. The current window, used by this summary: 3%.
+- **Two ways to count:**
+  - **New tokens plus output: about 11.9M.** This is the closest to "work done".
+  - **Total processed: about 531M.** About 98% of this is cache reads, which happen because every call re-reads the whole conversation so far.
+- **Checking the earlier estimates:** the "agent tokens" in the worklog (~5.3M research, ~2.2M verification) were the app's per-agent figures. They match the "new tokens" column (5.13M and 2.30M), so the earlier estimates hold up.
+- **Split by conversation:**
+  - Earlier conversation: 33 agents, 442M processed.
+  - This conversation: 9 agents, 89M processed (through the check-in summary).
+- **Work not in the worklog:**
+  - 1 research agent from the v1.9 session (0.40M new tokens, 13.4M processed). It doesn't appear in the worklog, so its output was probably not used.
+  - 1 verification of the held records from the v1.9 session. It was repeated in this session.
+- **Per record (new tokens):**
+  - Research: about 51K per kept company (5.13M ÷ 100).
+  - Verification: about 18K per record checked (2.30M ÷ ~125).
+- **5-hour usage windows:** 4.
+  1. Oct 26 20:18 to Oct 27 01:10 ET: reached 94%.
+  2. Oct 27 01:10 to 06:10 ET: reached about 80% by 03:57.
+  3. Oct 27 evening, about 17:40 to 22:40 ET (rules v1.9, the held records, and batch 06): % not logged.
+  4. From 22:40 ET (this summary): 3% at the time of writing.
+  - Windows 1, 2 and 4 come from the worklog and the app's reset times. Window 3's start time is inferred from the next reset (Oct 28, 03:40 ET).
 
 ## 3. Models
 
@@ -41,6 +58,7 @@ All agent figures come from the worklog. ~ means an estimate.
   - **Sonnet** for batches 03–05, to save usage.
   - Default model again for batch 06 (Tianyun's v1.9 decision).
 - **Verifiers:** always a fresh agent on the default model that didn't do the research.
+- **Research tokens by model (transcripts):** default model 13 agents, 2.82M new tokens; Sonnet 11 agents, 2.30M new tokens.
 - **Sonnet vs. default model**, counting research errors caught by the verifiers:
   - **Sonnet:** 11 of 52 records needed corrections (**~21%**), at ~50–61K tokens per record. Most were dates and missed later rounds.
   - **Default model:** 2 of 35 records (batch 02: 1/14; batch 06: 1/21), about **6%**, at 47K (batch 06) to 73K (batch 02) tokens per record.

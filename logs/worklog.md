@@ -248,3 +248,9 @@
 - **What went wrong:** Main-session tokens were never logged, the batch 04–05 costs were logged only as ranges, and the window % for the v1.9 session wasn't recorded. errors.md has 9 rows for batches 03–05, but the worklog counts 11 Sonnet corrections.
 - **How it was fixed:** Estimates are labeled in the stats file, and the gaps are stated there.
 - **Tianyun's time:** 
+
+## 2026-10-27 (late evening, ET) — Exact token counts for check-in 1
+- **What I did:** Summed per-call token usage from the local Claude Code transcripts (2 conversations, 42 subagents, 3,320 API calls) with a script in the session scratchpad, deduplicating by message id. Section 2 of `docs/checkin-1-stats.md` now has exact research, verification, and main-session figures: 531M tokens processed, 11.9M new tokens plus output.
+- **What went wrong:** The transcripts show 2 agents with no worklog entry: a v1.9-session research agent (0.40M new tokens) and a first verification of the held records, which was repeated in this session.
+- **How it was fixed:** Both are noted in the stats file.
+- **Tianyun's time:** 
