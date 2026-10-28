@@ -7958,5 +7958,435 @@
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks). Value corrected to $777.6M; Sept 2017 Series B extension added from Form D."
     },
     "research_notes": "Strong performer (YC W12). The known rounds sum to $59.1M but TechCrunch (Nov 2018) says PlanGrid raised $69M in total; the roughly $10M gap has no sourced round (Clay lists the Series B as $50M and a Sept 2017 secondary sale), so no extra round is included and total_funding uses the $69M. Autodesk's 10-K price is below the $875M press figure."
+  },
+  {
+    "id": "c0102",
+    "real_name": "Gimlet Media, Inc.",
+    "founded": 2014,
+    "hq": "Brooklyn, NY",
+    "sector": "Media / Podcasts",
+    "entry_round_index": 0,
+    "total_funding": 27332013,
+    "total_funding_sources": [
+      "https://en.wikipedia.org/wiki/Gimlet_Media",
+      "https://www.sec.gov/Archives/edgar/data/1621126/000162112617000002/xslFormDX01/primary_doc.xml"
+    ],
+    "rounds": [
+      {
+        "date": "2014-11",
+        "type": "Seed",
+        "amount": 1500000,
+        "post_money": 10000000,
+        "post_money_estimated": true,
+        "post_money_basis": "valuation_cap",
+        "leads": [
+          "Betaworks",
+          "Lowercase Capital"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gimlet_Media",
+          "https://technical.ly/?p=86433",
+          "https://www.sec.gov/Archives/edgar/data/1621126/000162112614000001/xslFormDX01/primary_doc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1621126/000162112614000003/xslFormDX01/primary_doc.xml"
+        ],
+        "notes": "Wikipedia (citing NYT, June 17, 2015): 'raised $1.5 million in seed funding at a $10 million valuation'; most came from Betaworks, Lowercase Capital and Knight Enterprise Fund, and listeners raised 'the last $200,000' by equity crowdfunding. Technical.ly (Nov 11, 2014; first press report found): the crowdfunded $200K was 'a convertible note, with a $10 million valuation cap and a 20 percent discount rate'. Form D (filed 2014-10-01, issuer American Podcasting Corp, Brooklyn): debt-type offering of $1.5M, first sale 2014-09-16, $675K sold at filing; second Form D (2014-12-05): $500K offering of notes/options, first sale 2014-11-20, $275K sold. Instrument is a convertible note, so the $10M cap is used as post-money (estimated). Date: first press report Nov 2014, within 6 months of the Form D first sale (Sept 2014). Amount = the $1.5M seed total per Wikipedia/NYT (lead labels approximate: Betaworks and Lowercase named as main investors).",
+        "instrument": "convertible_note"
+      },
+      {
+        "date": "2015-12",
+        "type": "Series A",
+        "amount": 6000000,
+        "post_money": 30000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gimlet_Media",
+          "https://www.sec.gov/Archives/edgar/data/1621126/000162112615000005/xslFormDX01/primary_doc.xml"
+        ],
+        "notes": "Wikipedia (citing Nieman Lab, Dec 8, 2015; Nieman page blocked to our fetch): 'In December 2015, Gimlet closed a Series A round of funding that raised $6 million at a $30 million valuation.' Not stated whether pre or post; treated as post-money. Form D (filed 2015-12-09): equity, first sale 2015-11-24, $6.15M offered, $5,432,331 sold at filing. Graham Holdings (Panoply's parent) took a stake; lead not confirmed."
+      },
+      {
+        "date": "2017-08",
+        "type": "Series B",
+        "amount": 19832013,
+        "post_money": 110177850,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Stripes Group"
+        ],
+        "sources": [
+          "https://techcrunch.com/2017/08/02/podcast-network-gimlet-media-scores-15-million-in-funding/",
+          "https://www.sec.gov/Archives/edgar/data/1621126/000162112617000001/xslFormDX01/primary_doc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1621126/000162112617000002/xslFormDX01/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (Aug 2, 2017): 'closed a $15 million round led by Stripes Group'; Series B includes Cross Culture Ventures, Betaworks and newcomer Emerson Collective. Raised in several closings: Form D (2017-08-04) first sale 2017-07-20, $14,145,103 sold; Form D/A (2017-09-11) final total sold $19,832,013. Amount = SEC final total (rules v1.9). No valuation found: post_money = max(19,832,013/0.18 = 110,177,850, 30,000,000 + 19,832,013 = 49,832,013) = 110,177,850."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2019,
+      "date": "2019-02",
+      "value": 195000000,
+      "value_basis": "sec_filing",
+      "estimated": false,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1639920/000156459019013731/ck0001639920-6k_20190429.htm",
+        "https://www.musicbusinessworldwide.com/spotify-has-acquired-three-podcast-companies-this-year-total-cost-404m/"
+      ],
+      "notes": "Spotify Q1 2019 Form 6-K (interim financial statements): 'On February 15, 2019, the Group acquired Gimlet Media Inc.' and 'The total purchase consideration was EUR 172 million which consisted of EUR 170 million in cash and EUR 2 million related to the fair value of partially vested share based payment awards replaced.' Separately, up to EUR 40M of post-combination cash pay-outs (Gimlet and Anchor) are compensation expense and excluded. Music Business Worldwide (Aug 5, 2019) converts EUR 172M to $195M (cash EUR 170M = $193M). Same treatment as the Anchor record (c0019, total consideration incl. replaced awards, MBW conversion). Press in Feb 2019 reported ~$230M (Wikipedia, TechCrunch); the SEC-filed figure is used."
+    },
+    "real_investors": [
+      "Betaworks",
+      "Lowercase Capital",
+      "Knight Enterprise Fund",
+      "Graham Holdings",
+      "Stripes Group",
+      "Emerson Collective",
+      "Cross Culture Ventures"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
+    },
+    "research_notes": "Founded 2014 in Brooklyn by Alex Blumberg (ex-This American Life / Planet Money) and Matt Lieber; documented its own founding in the podcast StartUp. Entry round = the 2014 seed notes (first outside money; no accelerator). total_funding = 1.5M seed + 6.0M Series A (press) + 19,832,013 Series B (Form D/A) = 27,332,013; Form D amounts sold at filing for the seed/A were lower (0.95M and 5.43M) because filings were made mid-raise. Outcome is a clear success (~7x total funding)."
+  },
+  {
+    "id": "c0103",
+    "real_name": "Nervana Systems, Inc.",
+    "founded": 2014,
+    "hq": "San Diego, CA",
+    "sector": "Deep Tech / AI Chips & Software",
+    "entry_round_index": 0,
+    "total_funding": 24400000,
+    "total_funding_sources": [
+      "https://venturebeat.com/ai/deep-learning-startup-nervana-raises-20-5m",
+      "https://techcrunch.com/2016/08/09/intel-buys-deep-learning-startup-nervana-systems-for-a-reported-350-million/"
+    ],
+    "rounds": [
+      {
+        "date": "2014-04",
+        "type": "Seed",
+        "amount": 600000,
+        "post_money": 3000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2014/04/21/nervana/"
+        ],
+        "notes": "TechCrunch (Apr 21, 2014): Nervana 'just raised $600,000 from investors including Ali and Hadi Partovi, Y Combinator's Sam Altman and Geoff Ralston, Scott Banister and Allen & Co.' plus other angels. No valuation or instrument reported. post_money = max(600,000/0.20 = 3,000,000; no previous round) = 3,000,000. Cap check: the next round (Aug 2014) has no reported valuation; the first reported pre-money ($60M, 2015) is far above. No Form D found for this round (EDGAR full-text search shows Form Ds only from Aug 2014)."
+      },
+      {
+        "date": "2014-08",
+        "type": "Series A",
+        "amount": 3300000,
+        "post_money": 15000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "DFJ"
+        ],
+        "sources": [
+          "https://socaltech.com/nervana_nabs_3_3m_for_machine_learning_hardware/s-0056585.html",
+          "https://www.sec.gov/Archives/edgar/data/1617559/000161755914000001/primary_doc.xml"
+        ],
+        "notes": "SoCalTech (Aug 21, 2014): 'Nervana System has raised $3.3M'; 'the Series A funding was led by DFJ, and also included Allen & Co., AME Cloud Ventures, and Fuel Capital.' Form D (filed 2014-08-22): equity, first sale 2014-08-08, $3,910,124 sold. The ~$610K gap likely reflects conversion of the April seed (inference, not sourced), so the press $3.3M is used, which also matches VentureBeat's $24.4M total (0.6 + 3.3 + 20.5). No valuation: post_money = max(3.3M/0.22 = 15,000,000; 3,000,000 + 3,300,000 = 6,300,000) = 15,000,000; below the next reported pre-money ($60M), so no cap."
+      },
+      {
+        "date": "2015-06",
+        "type": "Series B",
+        "amount": 20500000,
+        "post_money": 80500000,
+        "post_money_estimated": false,
+        "post_money_basis": "pre_plus_amount",
+        "leads": [
+          "Data Collective"
+        ],
+        "sources": [
+          "https://venturebeat.com/ai/deep-learning-startup-nervana-raises-20-5m",
+          "https://globalventuring.com/blog/2016/08/10/intel-finds-nervana-in-408m-deal/?format=md",
+          "https://www.sec.gov/Archives/edgar/data/1617559/000161755915000001/primary_doc.xml"
+        ],
+        "notes": "VentureBeat (June 4, 2015): 'a $20.5 million round of funding'; 'Data Collective led the new round'; others Allen & Co., AME Cloud Ventures, Playground Global, CME Group, DFJ, Fuel Capital, Lux Capital, Omidyar Network; 'To date Nervana has raised $24.4 million'. Series label not given in press; labeled Series B here. Global Venturing (Aug 10, 2016): CME Ventures 'invested at a $60m pre-money valuation last year' (this round); post = 60M + 20.5M. Form D (filed 2015-06-04): first sale 2015-05-29, $20,510,870 sold; press date (June 2015) is within 6 months."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2016,
+      "date": "2016-08",
+      "value": 408000000,
+      "value_basis": "reported",
+      "estimated": false,
+      "sources": [
+        "https://globalventuring.com/blog/2016/08/10/intel-finds-nervana-in-408m-deal/?format=md",
+        "https://techcrunch.com/2016/08/09/intel-buys-deep-learning-startup-nervana-systems-for-a-reported-350-million/"
+      ],
+      "notes": "Intel announced the acquisition Aug 9, 2016. Global Venturing (Aug 10, 2016): 'for a price reported by Recode to be $408m'. TechCrunch (Aug 9, 2016) cited Recode's initial report that the price was 'north of $350 million'. The later, specific $408M figure is used. EDGAR full-text search finds no Intel 10-Q/10-K that names Nervana or its price (only an 8-K exhibit and Mobileye tender docs mention it), so no SEC price exists."
+    },
+    "real_investors": [
+      "DFJ",
+      "Data Collective",
+      "Allen & Co.",
+      "AME Cloud Ventures",
+      "Fuel Capital",
+      "Lux Capital",
+      "Playground Global",
+      "CME Ventures",
+      "Omidyar Network",
+      "Sam Altman"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
+    },
+    "research_notes": "San Diego deep-learning hardware/software startup founded 2014 (Wikipedia) by Naveen Rao (ex-Qualcomm, Sun), Amir Khosrowshahi and Arjun Bansal; later also Palo Alto. Entry round = April 2014 $600K angel seed (>= $500K, outside investors). Strong performer: $408M exit on $24.4M raised."
+  },
+  {
+    "id": "c0104",
+    "real_name": "Navdy Inc.",
+    "founded": 2012,
+    "hq": "San Francisco, CA",
+    "sector": "Hardware / Automotive",
+    "entry_round_index": 0,
+    "total_funding": 42000000,
+    "total_funding_sources": [
+      "https://fortune.com/2016/12/06/harman-navdy-car-display/",
+      "https://techcrunch.com/2017/11/27/navdy-contacts-would-be-creditors-prepares-to-liquidate/"
+    ],
+    "rounds": [
+      {
+        "date": "2014-10",
+        "type": "Seed",
+        "amount": 6500000,
+        "post_money": 32500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Upfront Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/10/02/navdy-raises-6-5m-for-its-in-car-heads-up-display-platform/",
+          "https://siliconangle.com/2015/04/16/navdy-the-head-up-display-system-for-every-car-raises-20m/"
+        ],
+        "notes": "TechCrunch (Oct 2, 2014; first press report found): 'Navdy has raised a $6.5 million seed funding round'; 'The company closed the funding on August 1, and the round includes Upfront Ventures, Ludow [Ludlow] Ventures, Lightbank, MESA+ and more.' SiliconANGLE (Apr 2015) calls it a 'highly oversubscribed seed round in August 2014, which raised $6.5 million'; Upfront listed first (lead per later reports). No Form D found on EDGAR (only a MESA follow-on SPV, 2015). No valuation: post_money = 6.5M/0.20 = 32,500,000; next round has no reported valuation, so no cap. Fortune (Dec 2016) says seed+A totaled $26.8M ('Series A and early seed rounds'), implying ~$0.3M of other early money, too small to be an entry round."
+      },
+      {
+        "date": "2015-04",
+        "type": "Series A",
+        "amount": 20000000,
+        "post_money": 90909091,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Upfront Ventures"
+        ],
+        "sources": [
+          "https://siliconangle.com/2015/04/16/navdy-the-head-up-display-system-for-every-car-raises-20m/",
+          "https://socaltech.com/upfront_ventures_leads___m_investment_in_heads_up_display_developer_navdy/s-0059853.html"
+        ],
+        "notes": "SiliconANGLE (Apr 16, 2015): 'has closed a $20 million Series A round of funding. The round was led by Upfront Ventures with participation from Formation8, Qualcomm Ventures, Promus Ventures, Ludlow Ventures and Wareness.io.' SoCalTech (Apr 17, 2015) same, total $33M 'in funding' (that total includes ~$6M of pre-orders). A search snippet (Xconomy, page not loadable) mentioned an $80M-$100M valuation 'in the ballpark'; not opened, so not used. post_money = max(20M/0.22 = 90,909,091; 32.5M + 20M = 52.5M) = 90,909,091."
+      },
+      {
+        "date": "2016-12",
+        "type": "Series B",
+        "amount": 15200000,
+        "post_money": 106109091,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Harman"
+        ],
+        "sources": [
+          "https://fortune.com/2016/12/06/harman-navdy-car-display/"
+        ],
+        "notes": "Strategic investment by Harman announced Dec 6, 2016; no series label (labeled Series B here for the estimate rule). Fortune: 'Navdy and Harman didn't disclose the specific investment amount. However, ... Doug Simpson told Fortune that the latest investment brings its total funding, to date, to $42 million. ... previous funding rounds - $26.8 million in a Series A and early seed rounds - ... Harman likely invested about $15 million.' amount = 42.0M - 26.8M = 15.2M (amount_estimated). post_money = max(15.2M/0.18 = 84,444,444; 90,909,091 + 15,200,000) = 106,109,091.",
+        "amount_estimated": true
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2017,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/2017/11/27/navdy-contacts-would-be-creditors-prepares-to-liquidate/"
+      ],
+      "notes": "TechCrunch (Nov 27, 2017): Navdy, Inc. undertook an assignment for the benefit of creditors as of October 26, 2017; the assignee 'shall liquidate the Assets, wind down Assignor and distribute the net liquidation proceeds to creditors'. No equity recovery reported; coded as shutdown in 2017."
+    },
+    "real_investors": [
+      "Upfront Ventures",
+      "Ludlow Ventures",
+      "Lightbank",
+      "MESA+",
+      "Formation8",
+      "Qualcomm Ventures",
+      "Promus Ventures",
+      "Eniac Ventures",
+      "Wareness.io",
+      "Harman"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2014-10",
+        "metric": "pre-orders",
+        "value": "$2.4 million in committed orders",
+        "quote": "has netted the startup $2.4 million in committed orders since it began on August 5",
+        "sources": [
+          "https://techcrunch.com/2014/10/02/navdy-raises-6-5m-for-its-in-car-heads-up-display-platform/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
+    },
+    "research_notes": "Aftermarket heads-up display for cars (projects navigation, calls, messages). Founded Oct 2012 in San Francisco by Doug Simpson and Karl Guttag (DisplayDaily, https://displaydaily.com/a-heads-up-on-automotive-display-applications/). Device shipped 2016 at $799, later $499. total_funding = $42M per the CEO (Fortune, Dec 2016); TechCrunch (2017) says 'just under $42 million'. Pre-order sales (~$7M) are not equity and are excluded. Failure: shutdown."
+  },
+  {
+    "id": "c0105",
+    "real_name": "Hello Inc.",
+    "founded": 2012,
+    "hq": "San Francisco, CA",
+    "sector": "Hardware / Consumer Health",
+    "entry_round_index": 0,
+    "total_funding": 50507283,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1598151/000159815114000001/xslFormDX01/primary_doc.xml",
+      "https://techcrunch.com/2015/06/15/sense-sleep-tracker-maker-hello-valued-between-250m-and-300m-in-latest-funding-round/"
+    ],
+    "rounds": [
+      {
+        "date": "2014-01",
+        "type": "Series A",
+        "amount": 10507283,
+        "post_money": 47760377,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1598151/000159815114000001/xslFormDX01/primary_doc.xml",
+          "https://techcrunch.com/2014/07/23/thiel-fellows-elegant-sleep-sensor-the-sense-crushes-kickstarter-with-120k-in-a-few-hours/"
+        ],
+        "notes": "Form D (Hello Inc, San Francisco, filed 2014-01-28): equity, date of first sale 2014-01-16, $18,232,987 offered, $10,507,283 sold, 44 investors. First press report: TechCrunch (July 23, 2014) update: 'Strictly VC found this $10.5 million SEC filing. Investors are undisclosed.' The press date is more than 6 months after the first sale, so the Form D date is used (rules v1.8). No series label in sources (labeled Series A). This is Hello's first Form D (EDGAR lists only 2014 and 2015 filings); no earlier outside round found. No valuation: post_money = max(10,507,283/0.22 = 47,760,377; no previous round) = 47,760,377; well below the next reported pre-money (range midpoint 275M - 40M = 235M)."
+      },
+      {
+        "date": "2015-06",
+        "type": "Series B",
+        "amount": 40000000,
+        "post_money": 275000000,
+        "post_money_estimated": true,
+        "post_money_basis": "range_midpoint",
+        "leads": [
+          "Temasek"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/06/15/sense-sleep-tracker-maker-hello-valued-between-250m-and-300m-in-latest-funding-round/",
+          "https://www.sec.gov/Archives/edgar/data/1598151/000159815115000002/xslFormDX01/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (June 15, 2015): 'valued between $250 million and $300 million as part of its latest funding round'; 'raised $40 million in a round led by Temasek, according to a report by the Financial Times.' Post-money = midpoint of the range (whether the range is pre or post isn't stated). Form D (filed 2015-06-15): equity, first sale 2015-06-03, $41,090,577 offered, $21,090,621 sold at filing, $19,999,956 remaining (no later amendment on EDGAR). The reported $40M is used; TechCrunch's 2017 shutdown story repeats the $40M raise."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2017,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/2017/06/12/sense-sleep-tracker-maker-hello-is-winding-down-and-looking-for-a-buyer/"
+      ],
+      "notes": "TechCrunch (June 12, 2017), 'Sense sleep tracker maker Hello is shutting down': Hello is 'shutting down as after looking for a buyer', with part of the team headed to Casper's San Francisco R&D team. No price or company acquisition reported, so coded as a shutdown ($0) under rules v1.9."
+    },
+    "real_investors": [
+      "Temasek"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
+    },
+    "research_notes": "Maker of the Sense bedside sleep tracker. Founded Aug 28, 2012 (Wikipedia, citing the California corporate record) by Thiel Fellow James Proud; Potrero Hill, San Francisco HQ. Kickstarter (July-Aug 2014) raised $2.4M in pre-orders (not equity, excluded). 2014 investors were undisclosed in press. total_funding = 10,507,283 (2014 Form D) + 40,000,000 (2015, FT via TechCrunch) = 50,507,283; if only the $21.1M sold at the 2015 Form D filing arrived, the total would be ~$31.6M (the company is a failure either way). Failure: shutdown."
+  },
+  {
+    "id": "c0106",
+    "real_name": "Wit.ai",
+    "founded": 2013,
+    "hq": "Palo Alto, CA",
+    "sector": "Software / Developer Tools (NLP)",
+    "entry_round_index": 0,
+    "total_funding": 3000000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2014/10/15/natural-language-platform-wit-ai-raises-3m-seed-round-led-by-andreessen-horowitz/",
+      "https://techcrunch.com/2015/01/05/facebook-wit-ai/"
+    ],
+    "rounds": [
+      {
+        "date": "2014-10",
+        "type": "Seed",
+        "amount": 3000000,
+        "post_money": 15000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Andreessen Horowitz"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/10/15/natural-language-platform-wit-ai-raises-3m-seed-round-led-by-andreessen-horowitz/"
+        ],
+        "notes": "TechCrunch (Oct 15, 2014): 'a $3 million seed round led by Andreessen Horowitz. Other participants in this round include Ignition Partners, NEA, A-Grade, SV Angel, Eric Hahn, Alven Capital, and TenOneTen.' Earlier money was YC's standard W14 investment, which never counts. No Form D found on EDGAR. No valuation or instrument reported: post_money = 3M/0.20 = 15,000,000."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2015,
+      "date": "2015-01",
+      "value": 1500000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://techcrunch.com/2015/01/05/facebook-wit-ai/"
+      ],
+      "notes": "TechCrunch (Jan 5, 2015): 'Facebook today acquired Wit.ai, a Y Combinator startup founded 18 months ago'; Wit.ai 'went on to raise a $3 million seed round in October'. Price not disclosed and no reported range; Facebook's SEC filings don't name it. value = 0.5 x total funding (3.0M) = 1.5M (rules v1.8), which makes it a failure under the mix rule even though the company itself was acquired."
+    },
+    "real_investors": [
+      "Andreessen Horowitz",
+      "NEA",
+      "Ignition Partners",
+      "SV Angel",
+      "A-Grade Investments",
+      "Alven Capital",
+      "TenOneTen Ventures",
+      "Y Combinator"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2014-03",
+        "metric": "developer sign-ups",
+        "value": "2,000 developers within two months of beta",
+        "quote": "Within two months of opening up a beta of its service and just on word of mouth, it has picked up registrations from 2,000 developers",
+        "sources": [
+          "https://techcrunch.com/2014/03/17/with-a-voice-interface-api-for-any-app-wit-ai-wants-to-be-the-twilio-for-natural-language/"
+        ]
+      },
+      {
+        "date": "2014-10",
+        "metric": "developer sign-ups",
+        "value": "over 4,500 developers; hundreds of apps",
+        "quote": "The service has now signed up over 4,5000 developers and powers hundreds of apps, wearables and home automation systems",
+        "sources": [
+          "https://techcrunch.com/2014/10/15/natural-language-platform-wit-ai-raises-3m-seed-round-led-by-andreessen-horowitz/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
+    },
+    "research_notes": "Natural-language API for developers ('Twilio for natural language'). Founded ~mid-2013 (TechCrunch Jan 2015: 'founded 18 months ago') by Alexandre Lebrun (previously sold VirtuOz to Nuance); team worked out of Pebble's Palo Alto offices (TechCrunch, Mar 2014); YC W14. The Oct 2014 TechCrunch figure '4,5000' is a typo in the source, read as 4,500. Failure by rule (undisclosed acquisition)."
   }
 ]
