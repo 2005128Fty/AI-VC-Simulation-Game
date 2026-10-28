@@ -1,10 +1,10 @@
-# Verification brief v2: Power Law (batches 02+)
+# Verification brief v3: Power Law (batches 02+, rules v1.9)
 
 You are a fresh verifier for "Power Law", a VC fund simulation game built on real US startup data. A different agent researched these records. Check specific numbers against sources; don't redo the research.
 
 **Read first:**
 - The batch file named in your assignment (read only; DON'T edit it).
-- `/Users/tiana/Desktop/AI VC GAME/logs/research-brief.md`: section 2 lists every data rule (v1.7).
+- `/Users/tiana/Project/AI VC GAME/logs/research-brief.md`: section 2 lists every data rule (v1.9).
 - The batch review sheet named in your assignment: its "weak spots" list.
 
 ## What to check (scope set by Tianyun; CLAUDE.md section 7)
@@ -21,6 +21,7 @@ For each of your records, check ONLY:
    - **Rules v1.8 checks:**
      - Undisclosed acquisition prices must use 0.5× total funding (`funding_0_5x`), or the lower of a reported upper limit and 0.5× (`upper_bound`).
      - If the entry round has a Form D whose first sale is more than 6 months before the first press report, the SEC date must be used. Check EDGAR for the entry round's Form D.
+   - **Rules v1.9 checks:** debt is ignored (no debt-only round may be the entry round or count in total funding); a multi-closing round uses the final SEC/prospectus total and the first-announcement date; HQ must be in the US on the entry date; product shut down + team joined elsewhere with no price = shutdown $0; estimated post-money ≤ the next reported round's pre-money.
    - **Pitch facts:** if the record has `pitch_facts`, spot-check one per record: it must be dated before the entry round and supported by its source.
 5. **Every weak spot** listed for your records in the review sheet.
 

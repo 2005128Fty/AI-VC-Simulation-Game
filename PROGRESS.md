@@ -35,26 +35,13 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
   - [x] Research brief v2 (`logs/research-brief.md`) with all rules through v1.7, plus merge.js
   - [x] **Batch 02:** 14 researched; 13 verified and merged (1 correction: Hukkster). ROSS (c0033) waits on Tianyun (US HQ at entry). 6 slots short; they'll be filled in later batches.
   - [x] **Batch 03:** 17 researched (Sonnet research agents); 14 verified and merged. Held: FlightCar (decision 1), 6 River Systems (decision 8), Root (decision 9).
-  - [~] **Batch 04 (paused around 06:50 UTC, the end of the 3-hour caffeinate window):** part A has 2 records (Phhhoto, Doorman), both held for decision 7. Part B (2016, a short run) started at 06:20; if `data/raw/batch-04.json` has no c0066–c0069, its output is in the scratchpad (b04-B.json) or was lost when the Mac slept. Parts C–D not started.
+  - [x] **Batch 04:** resumed after the overnight pause and finished (see the next lines).
   - [x] Rules v1.8 (decisions 1–4): undisclosed price at 0.5× funding, the SEC date when the press is more than 6 months later, derived amounts allowed. New direction: include strong performers; collect `pitch_facts`. Applied: Couple, Skurt, FlightCar (merged), Imzy (→ 2015). **47 verified.**
   - [x] Batches 04 and 05 (parts A–C) researched and verified. **70 verified companies** (2012: 16, 2013: 13, 2014: 14, 2015: 14, 2016: 13); the mix rule is ok in every year.
-  - [ ] **Decisions still open (11 records held):**
-    - 5: ROSS's US HQ
-    - 7: Phhhoto, Doorman
-    - 8: 6 River Systems' debt Form D
-    - 9: Root and Coursera ($3M/$16M press vs. $5.0M/$22.2M SEC total)
-    - 10: Pebble's debt/equity split
-    - 11: Robinhood's notes
-    - 12: Vreal's earlier convertible
-    - 13: cap estimates at the next reported pre-money (rule question; not blocking)
-    - 14: Zesty's entry date
-    - Candidates: Cerebras (`latest_close`), Sixa (fraud/silent)
-
-    See the batch-02 to batch-05 review sheets.
-  - [ ] **Next (PAUSED 2026-10-27 ~07:50 UTC at ~80% plan usage; the window resets 10:10 UTC):** about 30 more for ~20 per year (2012: ~4, 2013: ~7, 2014: ~6, 2015: ~6, 2016: ~7), fewer if the held records are released. Run at most 2 Sonnet research agents at once (`logs/research-brief.md`), then fresh verifiers (`logs/verify-brief.md`). Candidates already found: CoreOS (2013, Red Hat $250M), Coin (likely 2013), Instacart (likely 2013), Meerkat/Houseparty (2013, undisclosed → 0.5×), Allbirds (2015, Form D Aug 2015).
-    - Verified now: 46 (2012: 12, 2013: 9, 2014: 10, 2015: 8, 2016: 7); held: 8.
-    - Still needed for about 20 per year: 2012 ~8, 2013 ~11, 2014 ~10, 2015 ~12 (mostly failures), 2016 ~13, about 54 in total.
-    - Use the TechCrunch API and EDGAR (see `logs/research-brief.md`), at most 2 agents at once.
+  - [x] Rules v1.9 (decisions 5–14) applied: **73 verified**; ROSS dropped (not US at entry); Sixa skipped; Cerebras allowed (`latest_close`).
+  - [~] **Session 2026-10-27 (evening, after the move to ~/Project/AI VC GAME):** `git fsck` clean; Node was missing, so a portable Node v24 LTS runs from the session scratchpad (briefs updated to v3 with the new path and the v1.9 rules).
+    - [ ] Verify the 6 held records (Root, Phhhoto, Doorman, Pebble, Robinhood, Coursera)
+    - [ ] Batch 06: about 21 more to reach 100 (2012 +3, 2013 +5, 2014 +5, 2015 +4, 2016 +4, assuming all 6 held records verify). Default model for research (decision from v1.9), at most 2 research agents at once.
   - [ ] Batch 05+: fill remaining gaps per year
   - Current verified totals per year: see `node scripts/validate.js data/companies.json`
 - [ ] Verification session for each batch

@@ -1,11 +1,11 @@
-# Research brief v2: Power Law, batches 02–05
+# Research brief v3: Power Law, batches 02+ (rules v1.9)
 
 You research real US startups for "Power Law", a VC fund simulation game. Accuracy matters more than speed. A separate fresh agent will check every game-driving number you write against its source. Invented or unsupported numbers will be caught and logged as errors.
 
 **Read first:**
-- `/Users/tiana/Desktop/AI VC GAME/docs/schema.md`: the exact record format. Follow it exactly.
-- `/Users/tiana/Desktop/AI VC GAME/docs/rules.md` (v1.7), sections 3 and 5.
-- `/Users/tiana/Desktop/AI VC GAME/data/raw/batch-01.json`: worked examples of finished records.
+- `/Users/tiana/Project/AI VC GAME/docs/schema.md`: the exact record format. Follow it exactly.
+- `/Users/tiana/Project/AI VC GAME/docs/rules.md` (v1.9), sections 3 and 5.
+- `/Users/tiana/Project/AI VC GAME/data/raw/batch-01.json`: worked examples of finished records.
 
 Your assignment message gives you: the entry year, how many companies, how many must be failures, your discovery lane, the ids to use, the exclusion list, and the output path.
 
@@ -21,12 +21,12 @@ Your assignment message gives you: the entry year, how many companies, how many 
 - **Success sources:** IPO lists, unicorn lists, and acquisition news.
 - Candidate lists (CB Insights articles, Crunchbase lists) may be used to **find names only**, never as a source for a number.
 - **Save web searches:** TechCrunch's WordPress API works with a plain fetch and costs no WebSearch calls. For example, `https://techcrunch.com/wp-json/wp/v2/posts?search=shuts+down&after=2016-01-01T00:00:00&before=2017-01-01T00:00:00&per_page=50` finds shutdown stories, and `search=<company>` finds funding stories.
-- **Unclear outcomes:** if only a product shut down while the company continued, or the company "joined" another team with no acquirer or price named, don't include it. Report it as a decision for Tianyun.
+- **Unclear outcomes (rules v1.9):** if the product shut down and the team joined another company with **no reported price**, code it as a **shutdown ($0)**. Use the 0.5× undisclosed-price rule only when sources say **the company itself was acquired**. If the outcome can't be sourced at all, skip the company.
 - **Mix of companies (Tianyun, 2026-10-27):** include the **strong performers** of 2012–2016 too (well-known IPOs, big acquisitions, top private companies), not only lesser-known or YC companies. The fun of the game is judging each company like a VC, from its business model and numbers. Each year must still meet the mix rule, so meet your failure quota. Failures should be researched as carefully as successes.
 - Don't pick anything on the exclusion list.
 
 **Quick fit check (at most about 4 fetches per candidate; if it fails, move on):**
-1. HQ in the US.
+1. HQ in the US **on the entry round's date** (rules v1.9). If sources disagree, it counts as US if it filed a Form D for that round.
 2. Its entry round (rule in section 2) is dated in your assigned year.
 3. The entry round is at least $500K. Otherwise the entry is the next round, and that round's year must be your year. If there's no usable round, skip the company.
 4. A public source gives the entry round amount and the outcome.
@@ -44,6 +44,13 @@ Your assignment message gives you: the entry year, how many companies, how many 
 - Use the date the round was **first reported in the press**.
 - Use the SEC Form D "date of first sale" if there was no press report, **or if the press date is more than 6 months after the Form D first sale** (rules v1.8). Check EDGAR for a Form D for the entry round.
 - If only the year is known, record month 01, set `"date_estimated": true`, and explain in `notes`.
+- If there's no Form D and no contemporary press report, use the **earliest date a source supports** (for example a later article saying "spring 2014"), with `date_estimated` if the month is approximate (rules v1.9).
+
+**Which rounds count (rules v1.9)**
+- Only equity rounds, convertible notes, and SAFEs. **Debt** (venture loans, credit lines, debt-only Form Ds) is ignored for the entry round, the round list, and total funding.
+- A round mixing debt and equity with no reported split: treat it all as equity and set `"total_funding_estimated": true`.
+- A round raised in **several closings**: amount = the **final total from the SEC filings or IPO prospectus**; date = the **first announcement** (subject to the date rules above).
+- **Pre-IPO convertible notes** that convert at the IPO: list them as an equity round at their conversion price.
 
 **Post-money**, in this order:
 1. **A source states it** → `post_money_basis: "reported"`. News citing PitchBook or Crunchbase counts as a normal source.
@@ -52,6 +59,7 @@ Your assignment message gives you: the entry year, how many companies, how many 
 4. **Only a range is reported** → use the midpoint, `"range_midpoint"`, `post_money_estimated: true`.
 5. **A note or SAFE with a reported valuation cap** → post = cap, `"valuation_cap"`, estimated true. Set `"instrument": "convertible_note"` or `"safe"`.
 6. **Nothing public** → the estimate rule, `"estimate_rule"`, estimated true: `post = max(amount ÷ dilution, previous round's post_money + amount)`. Dilution: seed 0.20, Series A 0.22, Series B 0.18, Series C and later 0.15. Use only `amount ÷ dilution` if a source says it was a down round; then set `"down_round": true` and cite it.
+   - **Cap (rules v1.9):** an estimated post-money can't be higher than the **next reported round's pre-money** (its reported post-money minus its amount), unless that next round was a reported down round. So the estimate = `min(max(...), next reported pre-money)`. Show the arithmetic in `notes`.
 
 **Round amounts**
 - If a round's amount was never reported, it may be worked out from reported totals, **if the totals and all the other rounds are sourced**. Set `"amount_estimated": true` and show the arithmetic in `notes`.
@@ -106,10 +114,10 @@ Your assignment message gives you: the entry year, how many companies, how many 
 
 ## 4. Check your work with validate.js
 
-Node is installed at `~/.local/node`. Before you reply, run:
+Node is at `/private/tmp/claude-501/-Users-tiana--claude-spares-spare-dBCydv/f74f50ec-2796-43b9-aa42-5d415d7a8d9a/scratchpad/nodedl/node-v24.22.1-darwin-arm64/bin/node`. Before you reply, run:
 
 ```
-~/.local/node/bin/node "/Users/tiana/Desktop/AI VC GAME/scripts/validate.js" <your output file>
+"/private/tmp/claude-501/-Users-tiana--claude-spares-spare-dBCydv/f74f50ec-2796-43b9-aa42-5d415d7a8d9a/scratchpad/nodedl/node-v24.22.1-darwin-arm64/bin/node" "/Users/tiana/Project/AI VC GAME/scripts/validate.js" <your output file>
 ```
 
 Fix every ERROR. Warnings about `pitch_card` are expected.

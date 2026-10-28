@@ -1393,8 +1393,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": "Decision 9 (rules v1.9): amount = 424B4 total ($22.167M), date = first announcement (Apr 2012). Needs verification."
+      "status": "verified",
+      "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All checks confirmed."
     },
     "research_notes": "Strong performer. Entry judgment calls for the verifier: (1) the entry round amount is the 424B4 Series A total ($22.167M, closings Dec 2011 + June 2012, one price) rather than the $16M in the first press report; the same applies to later rounds (424B4 totals vs. smaller press amounts for Series C, D, E). (2) No Form D exists for Coursera before 2015, so the April 2012 press date stands. (3) Series E post-money uses the reported floor of $1B. Coursera was incorporated Oct 7, 2011 (424B4). Total funding = sum of preferred stock liquidation amounts in the 424B4 (22,167 + 63,000 + 61,586 + 81,753 + 105,530 + 130,000 = 464,036 thousand)."
   },

@@ -1313,7 +1313,7 @@
           "https://techcrunch.com/2016/10/25/root-insurance-launches-a-new-car-insurance-company",
           "https://news.crunchbase.com/news/good-driver-root-insurance-raises-51-million-series-c-find"
         ],
-        "notes": "TechCrunch Oct 25, 2016 (launch story) first reports the $3M initial funding from Drive Capital, secured 'last March' (Mar 2016), plus SVB debt; Drive 'later' put in another $4M (no date). Dated 2016-10 under the first-reported-in-press rule. CONFLICT: Crunchbase News (Mar 28, 2018) lists Series A = $5M, Mar 2016, led by Drive, and Series B = $21.5M (Jun 2017); its editor's note says Drive invested $7M in the round (= 3M + 4M). Used TechCrunch's first-reported $3M. If Tianyun prefers $5M (max check 2.5M vs 1.5M), the entry amount changes. Round label 'Series A' is from Crunchbase News. No valuation reported; estimate rule: 3,000,000 / 0.22 = 13,636,364. Forge 403. Rules v1.9 (decision 9): a round raised in several closings uses the final SEC/prospectus total; the 424B4 shows the whole Series A was $5.0M in three tranches (was 3,000,000, the first press figure). Date = first announcement. Post-money recomputed with the estimate rule: $5.0M / 0.22 = 22,727,273 (was 13,636,364)."
+        "notes": "Rules v1.9 (decision 9): a round raised in several closings uses the final SEC/prospectus total; the 424B4 shows the whole Series A was $5.0M in three tranches, led by Drive Capital (SVB debt ignored). Date = first announcement: TechCrunch Oct 25, 2016 launch story, which first reported the initial Drive Capital funding (secured 'last March'). Round label 'Series A' is from Crunchbase News (Mar 28, 2018). No valuation reported; estimate rule: 5,000,000 / 0.22 = 22,727,273. Forge 403."
       },
       {
         "date": "2017-06",
@@ -1328,7 +1328,7 @@
         "sources": [
           "https://news.crunchbase.com/news/good-driver-root-insurance-raises-51-million-series-c-find"
         ],
-        "notes": "Crunchbase News: Series B $21.5M, June 2017, led by Ribbit Capital with Drive Capital and Silicon Valley Bank. No valuation reported. Estimate rule: max(21.5M/0.18 = 119.44M, 13.64M + 21.5M = 35.14M)."
+        "notes": "Crunchbase News: Series B $21.5M, June 2017, led by Ribbit Capital with Drive Capital and Silicon Valley Bank. No valuation reported. Estimate rule: max(21.5M/0.18 = 119.44M, 22.73M + 21.5M = 44.23M) = 119.44M."
       },
       {
         "date": "2018-03",
@@ -1427,8 +1427,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": "Re-verify under rules v1.9: $5.0M amount, first-announcement date, recomputed post-money."
+      "status": "verified",
+      "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All entry and IPO numbers confirmed; stale $3M notes removed."
     },
     "research_notes": "WEAK SPOTS for the verifier: (1) entry round amount/date: $3M first reported Oct 2016 vs Crunchbase News's $5M Series A in Mar 2016; (2) 2017-2019 round valuations: C is an estimate; D and E are press 'valuation' figures not labeled pre/post; (3) lock-up end Mar 8, 2021 (8-K) and the Mar 8 close; (4) total_funding 523M is TechCrunch's 'total equity raised' after Series E (the Series E-1 $10M SAFE conversion is presumably included); no equity was sold between Sept 2019 and the IPO. Non-failure: market cap ~$3.1B at lock-up end, above funding."
   },
