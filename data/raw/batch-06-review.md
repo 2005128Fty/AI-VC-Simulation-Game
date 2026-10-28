@@ -40,4 +40,21 @@ Research: default model (rules v1.9 decision), brief v3. Verification: fresh age
 
 **Skipped:** Sprig and SpoonRocket (seeds in 2013), Kimono Labs (round can't be sourced), Luxe (Volvo bought assets, not clearly the company).
 
+## Part D (2015)
+
+| id | Company | Entry round | Outcome | Failure |
+|---|---|---|---|---|
+| c0116 | Allbirds | 2015-08 seed $2.33M (Form D date; amount from 424B4; post estimated) | IPO Nov 2021; lock-up end 2022-02-25, $7.86 (1-for-20 reverse split undone), $1.158B | no |
+| c0117 | Convoy | 2015-10 seed $2.5M (post estimated) | shutdown 2023 ($0; Flexport bought assets, price undisclosed — rules v1.9) | yes |
+| c0118 | Cockroach Labs | 2015-06 Series A $6.25M at $25.05M post (Forge) | private, last round 2021-12 at $5B | no |
+| c0119 | Samsara | 2015-05 Series A $25M at $115M post (Form D date; Forge) | IPO Dec 2021; lock-up end 2022-06-04, $10.87 on 2022-06-06, $5.535B | no |
+
+**Weak spots for the verifier:**
+- **Allbirds:** seed dated by the Form D (earliest press found is 2016); confirm no earlier outside round and that the Form D is the same seed. Check the reverse-split adjustment and shares outstanding. Series D dated by Form D.
+- **Samsara:** Series A post-money, the Series B round and the Series F post-money come from Forge archive pages (archive.org). Check for any earlier outside round (seed) before May 2015.
+- **Convoy:** a 2018 TechCrunch article dates the Series A to 2015; GeekWire and Forge say March 2016. Check the seed date and that it's the first outside round.
+- **Cockroach Labs:** check for an earlier seed before the June 2015 Series A, and the Dec 2021 $5B round (priced round, not a tender).
+
+**Skipped:** Airtable (Aug 2026 Bending Spoons deal not confirmed closed; seed timing unclear). Lacework (Series A May 2015) noted as a backup failure, not researched.
+
 **Note for Tianyun:** Wit.ai is a failure only because of the undisclosed-price rule (rules v1.8); Facebook's purchase may have been a good outcome, but no price exists.
