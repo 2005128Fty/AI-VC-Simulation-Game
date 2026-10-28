@@ -242,3 +242,9 @@
 - **What went wrong:** nothing.
 - **How it was fixed:** n/a
 - **Tianyun's time:** 
+
+## 2026-10-27 (late evening, ET) — Check-in 1 stats
+- **What I did:** Wrote `docs/checkin-1-stats.md` from the logs, errors.md, spotcheck.csv, PROGRESS.md, the rules changelog, and git history (no new research).
+- **What went wrong:** Main-session tokens were never logged, the batch 04–05 costs were logged only as ranges, and the window % for the v1.9 session wasn't recorded. errors.md has 9 rows for batches 03–05, but the worklog counts 11 Sonnet corrections.
+- **How it was fixed:** Estimates are labeled in the stats file, and the gaps are stated there.
+- **Tianyun's time:** 
