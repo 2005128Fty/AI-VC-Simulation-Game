@@ -96,3 +96,5 @@ Held records (verified this session): Root, Phhhoto, Doorman, Pebble, Coursera m
 - Convoy (c0117): Flexport bought the assets after the 2023 shutdown, price undisclosed → shutdown $0 (decision 7).
 - Wit.ai (c0106): failure only because of the undisclosed-price rule.
 - Cerebras (c0112): entry dated May 2016 by the earliest supported date (no Form D); lock-up not ended → latest close on 2026-10-27, unrealized.
+
+**Decision 15 answered (Tianyun, 2026-10-27):** (a) keep the Dec 2013 $3M seed as Robinhood's entry round. Robinhood is verified and merged as record 100.

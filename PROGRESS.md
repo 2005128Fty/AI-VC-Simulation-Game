@@ -42,13 +42,13 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
   - [~] **Session 2026-10-27 (evening, after the move to ~/Project/AI VC GAME):** `git fsck` clean; Node was missing, so a portable Node v24 LTS runs from the session scratchpad (briefs updated to v3 with the new path and the v1.9 rules).
     - [x] Held records verified: Root, Phhhoto, Doorman, Pebble (2015–16 raise added as a round under decision 10), Coursera merged. Robinhood's 2021 notes round added (the decision 11 re-code had never been applied).
     - [x] Batch 06: 21 researched (default model, at most 2 research agents at once), all 21 verified and merged (1 correction: SpoonRocket → shutdown).
-    - **99 verified** (2012: 20, 2013: 19, 2014: 20, 2015: 20, 2016: 20); mix rule ok in every year.
-    - [ ] **Decision 15 (Tianyun): Robinhood (c0074).** TechCrunch (2013-04-18) reports an earlier Google Ventures-led seed with no amount. Keep the Dec 2013 $3M seed as the entry round? If yes, it's verified and becomes record 100 (2013 → 20). See `data/raw/batch-06-review.md`.
-  - [ ] Batch 05+: fill remaining gaps per year
+    - [x] **Decision 15 (Tianyun, 2026-10-27): Robinhood (c0074)** keeps the Dec 2013 $3M seed as its entry round (the earlier Google Ventures seed has no reported amount). Verified and merged.
+    - **100 verified** (20 per entry year, 2012–2016); mix rule ok in every year.
+  - [x] Batch 05+: fill remaining gaps per year
   - Current verified totals per year: see `node scripts/validate.js data/companies.json`
 - [ ] Verification session for each batch
 - [ ] Check the mix rule after every batch (≥ 50% per year shut down or exited below total funding), and balance 2012 and 2015 in later batches if Tianyun chooses that
-- [~] 100 verified companies (target: end of week 3): 99 verified; the 100th (Robinhood) waits on decision 15
+- [x] 100 verified companies (2026-10-27; 20 per entry year)
 - [ ] Collect 2012-vintage US VC benchmarks → `data/benchmarks.json` (every number sourced)
 - [ ] **(Tianyun)** Check the benchmark numbers against their sources
 - [ ] **(Tianyun)** Weekly spot check of 10–15% of records → `logs/spotcheck.csv`

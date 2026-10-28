@@ -236,3 +236,9 @@
   - **Verification:** 157K (6 held), 125K, 90K, 119K, 155K → about 24K per record.
 - **Research quality:** the default-model researchers needed 1 correction in 21 records (SpoonRocket, about 5%), against about 21% for the Sonnet researchers. This supports Tianyun's v1.9 switch to the default model.
 - **Tianyun's time:** 
+
+## 2026-10-27 (evening, ET) — Decision 15; 100 verified
+- **What I did:** Applied Tianyun's decision 15 (Robinhood keeps the Dec 2013 $3M seed as its entry round), marked c0074 verified, and merged. **100 verified companies, 20 per entry year**; the mix rule is ok in every year (failures: 11, 11, 12, 12, 11).
+- **What went wrong:** nothing.
+- **How it was fixed:** n/a
+- **Tianyun's time:** 
