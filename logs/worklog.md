@@ -410,3 +410,25 @@
   3. Re-ran the apply and merge steps.
   4. Logged in the review sheet. Tianyun may want to spot-check the source dates.
 - **Tianyun's time:** 
+
+## 2026-11-22 — Data fixes, held-card research, short-card samples
+- **What I did:**
+  - **Data fixes** (Tianyun's decision 2): one agent researched the five questions and a fresh agent verified them by opening the sources.
+    - Applied: Blue Apron (2012-09, $800K), Cheddar (2016-02), Tally (2015-06, new pool), SpoonRocket (amount now sourced).
+    - No change for Compass.
+    - Logged with sources in PROGRESS.md and errors.md. Validation shows 0 errors; tests pass (one test updated for 21/19 pools).
+    - Balance simulation rerun: the data effect is under 0.2x. A before/after run on the old data isolated it from the cap's effect.
+  - **Held cards** (decision 1): two agents drafted pitch-time cards for 15 held companies. Blue Apron waits on its pitch, a crowdfunding site for scientists at the 2012 seed. They're drafts in the new short format, not applied (waiting for format approval).
+  - **Short cards and flip** (decisions 4–5):
+    - 3 sample cards (Leaky, PlanGrid, Lattice; 46–57 words), from their existing sourced text.
+    - Flip CSS added to `game/style.css`; standalone sample page `game/card-samples.html`, published as a private artifact for phone testing.
+    - Tested in light and dark mode, at phone width, with keyboard focus moving between faces and the hidden face inert.
+  - Saved a memory: Tianyun's replies count as approval only when she says so.
+- **What went wrong:**
+  1. A researcher's claim that Compass's press date was Dec 2012 was wrong (The Verge reported it Nov 27).
+  2. The flip card first showed a doubled border, inherited from the old deal-card style.
+- **How it was fixed:**
+  1. The data check caught it; no change was made.
+  2. Overrode the border on flip cards.
+- **Waiting on Tianyun:** explicit approval of the short flip format before cutting all cards and changing validate.js and CLAUDE.md.
+- **Tianyun's time:** 

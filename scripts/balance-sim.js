@@ -11,7 +11,8 @@
 //   hindsight    timing of the engine's hindsight fund on real games
 const path = require('path');
 const E = require(path.join(__dirname, '..', 'game', 'engine.js'));
-const base = require(path.join(__dirname, '..', 'data', 'companies.json'));
+// POWER_LAW_DATA can point to another companies.json (for before/after comparisons).
+const base = require(process.env.POWER_LAW_DATA || path.join(__dirname, '..', 'data', 'companies.json'));
 
 const BIG = 50;  // "big winner": an entry check, no follow-ons, returns ≥ 50x
 const multCache = new Map();

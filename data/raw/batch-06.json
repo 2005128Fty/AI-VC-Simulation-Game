@@ -522,11 +522,10 @@
         "post_money_basis": "estimate_rule",
         "leads": [],
         "sources": [
-          "https://techcrunch.com/2016/03/15/spoonrocket-shuts-down/",
-          "https://techcrunch.com/2014/05/15/spoonrocket-confirms-11m/"
+          "https://techcrunch.com/2014/04/09/spoonrocket-10m/",
+          "https://techcrunch.com/2016/03/15/spoonrocket-shuts-down/"
         ],
-        "notes": "TechCrunch (Mar 15, 2016): 'SpoonRocket raised $13.5 million through a 2013 seed from Y Combinator and several angels, and a 2014 Series A'. The Series A was $11M (TechCrunch May 15, 2014), so seed = 13.5M - 11M = 2.5M (amount_estimated; it may include YC's standard investment). Only the year 2013 is sourced and no Form D was found (EDGAR full-text search), so month 01 is a placeholder (date_estimated). The company was in YC Summer 2013 and launched in Berkeley/Emeryville in summer 2013, so the real seed was mid/late 2013. Post-money not reported: 2.5M / 0.20 = 12.5M.",
-        "amount_estimated": true,
+        "notes": "Seed of $2.5M: TechCrunch (Apr 9, 2014) says SpoonRocket, 'a Y Combinator graduate last year, had previously raised $2.5 million in seed funding'; TechCrunch (Mar 15, 2016) says it raised $13.5M 'through a 2013 seed from Y Combinator and several angels' and a 2014 Series A. No Form D found on EDGAR (full-text search for SpoonRocket, Spoon Rocket, the founders' names; no company of that name). No contemporary 2013 press report of the seed found (TechCrunch's July 9, 2013 launch story mentions only YC backing). Under decision 14 (no Form D, no contemporary press: the earliest date a source supports, as with Zesty), the sources support only the year 2013, so month 01 is a placeholder (date_estimated). The real seed was probably Aug-Sep 2013, after YC Summer 2013 Demo Day (data-aggregator listings seen in search results: ZoomInfo Sep 10, 2013; CB Insights Aug 20 and Sep 21, 2013; not allowed as sources, not opened). The amount may include YC's standard investment. Post-money not reported: 2.5M / 0.20 = 12.5M.",
         "date_estimated": true
       },
       {
@@ -568,7 +567,7 @@
     "pitch_card": null,
     "verification": {
       "status": "verified",
-      "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). Outcome corrected: acquired 0.5× → shutdown $0 (technology-only purchase)."
+      "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). Outcome corrected: acquired 0.5× → shutdown $0 (technology-only purchase). Entry round corrected 2026-11-22 (decision of Tianyun to fix data; verified by a fresh agent)."
     },
     "research_notes": "YC S13. Seed amount derived from TechCrunch's $13.5M total minus the $11M Series A; seed date only known to the year. No Form D found for 'SpoonRocket' or 'Spoon Rocket'. Outcome coded as acquired (0.5x) per rules v1.9 because TechCrunch says iFood acquired it; note it had already shut down the day before."
   },

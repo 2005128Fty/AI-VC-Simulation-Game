@@ -644,18 +644,20 @@
     ],
     "rounds": [
       {
-        "date": "2012-01",
-        "date_estimated": true,
+        "date": "2012-09",
         "type": "Seed",
-        "amount": 900000,
-        "post_money": 4500000,
+        "amount": 800000,
+        "post_money": 4000000,
         "post_money_estimated": true,
         "post_money_basis": "estimate_rule",
         "leads": [],
         "sources": [
-          "https://techcrunch.com/2013/02/19/blue-apron-series-a/"
+          "https://techcrunch.com/2012/09/18/blue-apron-delivers-all-the-ingredients-you-need-to-cook-fresh-meals-every-week/",
+          "https://thenextweb.com/news/food-subscription-service-blue-apron-raises-3m-to-expand-us-service-as-it-delivers-6k-mealsweek",
+          "https://techcrunch.com/2013/02/19/blue-apron-series-a/",
+          "https://www.sec.gov/Archives/edgar/data/1701114/000104746917004316/a2232581z424b4.htm"
         ],
-        "notes": "TechCrunch (Feb 19, 2013): Blue Apron 'previously raised a $900,000 seed round' from angels; Vator (search snippet only, page gone) says about $800K in early 2012 from angels and Graph Investments, and that it was included in the $3M Series A (so it was probably notes that converted). Entry round under rules v1.5 (angel rounds and notes count). No announcement or Form D found, so the month is a placeholder (early 2012). No cap reported: post-money = $900K / 0.20 (estimate rule)."
+        "notes": "Seed of $800K from angels and Graph Investments (Nat Turner & Zach Weinberg, Jason Finger, Eric & Alan Gould, Graph Investments, James Moran). Same legal entity as Blue Apron: the 424B4 says Blue Apron, Inc. was incorporated in Delaware on Dec 5, 2011 as Petridish Media, Inc. and renamed Blue Apron, Inc. on Aug 29, 2012. A 2019 PitchBook News article (republished on Yahoo Finance) says the founders first raised seed money for a crowdfunding platform for scientists (Petridish, public beta March 2012) before pivoting; the rules care only that outside investors put >= $500K into this company, so this is the entry round. Date = first press report: TechCrunch, Sep 18, 2012 ('has raised $800,000'). No Form D found on EDGAR under Petridish Media or Blue Apron (full-text search), so the 6-month SEC exception can't apply. Vator (search snippet only, page gone) says the money came in early 2012; same year either way. Amount: $800K per TechCrunch (Sep 2012) and The Next Web (Feb 19, 2013, which lists the same investors); TechCrunch (Feb 19, 2013) says $900K. JUDGMENT CALL: used $800K (first report, two sources). The Next Web quotes Salzberg that the $3M Series A 'includes the $800,000' (the seed probably converted into the Series A). No cap reported: post-money = 800K / 0.20 = 4.0M (estimate rule)."
       },
       {
         "date": "2013-02",
@@ -766,7 +768,7 @@
     "pitch_card": null,
     "verification": {
       "status": "verified",
-      "notes": "Verified 2026-10-26: lock-up end per the 424B4 (fresh subagent); price = actual Feb 20, 2018 close found by the verifier, chosen by Tianyun."
+      "notes": "Verified 2026-10-26: lock-up end per the 424B4 (fresh subagent); price = actual Feb 20, 2018 close found by the verifier, chosen by Tianyun. Entry round corrected 2026-11-22 (decision of Tianyun to fix data; verified by a fresh agent)."
     },
     "research_notes": "Blue Apron raised about $800K–$900K of seed money in 2012 from angels (Invite Media cofounders, Seamless founder Jason Finger, the Gould brothers, Yipit's James Moran) and Graph Investments. That isn't an institutional VC round, so the entry round is the Feb 2013 $3M Series A (First Round, Bessemer). Vator says the earlier $800K was included in the $3M round; TechCrunch calls the seed $900K. The entry year is therefore 2013, not 2012. total_funding: Global AgInvesting says 'raised a total of $193 million', which equals 3 + 5 + 50 + 135. Founded 2012 (Wikipedia: August 2012; Global AgInvesting: launched April 2012). Name at outcome: Blue Apron Holdings, Inc. (IPO entity). 2026-10-26: entry moved to the 2012 angel seed under rules v1.5, so Blue Apron is in the 2012 pool. The Series A amount ($3M) may include the converted seed, like Secret's."
   },
@@ -2483,7 +2485,7 @@
     ],
     "rounds": [
       {
-        "date": "2016-01",
+        "date": "2016-02",
         "type": "Series A",
         "amount": 2999995,
         "post_money": 13636341,
@@ -2494,10 +2496,11 @@
         ],
         "sources": [
           "https://www.sec.gov/Archives/edgar/data/1667357/000166735716000001/primary_doc.xml",
-          "https://globalventuring.com/comcast-gets-a-taste-of-cheddar-in-10m-round",
-          "https://en.wikipedia.org/wiki/Cheddar_(TV_channel)"
+          "https://newrepublic.com/article/130229/comes-cheddar-a-cnbc-millennials-proof-run-names-startups",
+          "https://en.wikipedia.org/wiki/Cheddar_(TV_channel)",
+          "https://globalventuring.com/comcast-gets-a-taste-of-cheddar-in-10m-round"
         ],
-        "notes": "Form D (filed 2016-02-19): $2,999,995 equity sold, date of first sale 2016-02-04. Global Venturing (2016-09-07): 'almost $3m of series A funding led by Lightspeed in January this year'. Wikipedia also says January 2016. Date set to Form D first sale. Valuation not disclosed: estimated at 22% Series A dilution. Rules v1.5 date = first press report: Global Venturing (Sep 7, 2016) and Wikipedia date the Series A to January 2016 (was 2016-02)."
+        "notes": "Form D (filed 2016-02-19, signed 2016-02-11): $2,999,995 equity sold to 6 investors, date of first sale 2016-02-04. First press report: Business Insider, Feb 19, 2016 (Alyson Shontell, 'Former BuzzFeed president Jon Steinberg launches Cheddar, a CNBC for millennials, with $3 million in funding'; cited by Wikipedia; businessinsider.com could not be fetched), picked up the same day by The New Republic (Feb 19, 2016, opened). The press date is within 6 months of the Form D first sale, so the date is the press date: 2016-02. Later sources (Wikipedia, Global Venturing Sep 2016, Variety) say the round was in January 2016, but that is not the first press report and the Form D first sale is Feb 4. Led by Lightspeed (Jeremy Liew). Valuation not disclosed: estimated at 22% Series A dilution."
       },
       {
         "date": "2016-09",
@@ -2579,7 +2582,7 @@
     "pitch_card": null,
     "verification": {
       "status": "verified",
-      "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.value: confirmed; outcome.date: confirmed."
+      "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.value: confirmed; outcome.date: confirmed. Entry round corrected 2026-11-22 (decision of Tianyun to fix data; verified by a fresh agent)."
     },
     "research_notes": "Founded early 2016 by Jon Steinberg (ex-BuzzFeed); Form D lists 2016 incorporation and New York, NY. total_funding: Crunchbase News says 'about $54 million'; Tubefilter (Mar 2018) says three prior rounds totaled $32M plus the $22M Series D (= $54M). Form D sums are 3.0 + 19.0 + 22.5 = $44.5M plus the $10M Sept 2016 round (no Form D found). Exit $200M > $54M funding, so not a failure under the mix rule. Series A/B labels: Global Venturing calls the Jan 2016 round 'series A'; Variety/Tubefilter call May 2017 'Series C'."
   },
@@ -6532,7 +6535,7 @@
     ],
     "rounds": [
       {
-        "date": "2016-05",
+        "date": "2015-06",
         "type": "Seed",
         "amount": 2000000,
         "post_money": 10000000,
@@ -6542,10 +6545,10 @@
           "Cowboy Ventures"
         ],
         "sources": [
-          "https://techcrunch.com/2016/05/19/tally-raises-15-million-for-app-to-make-credit-cards-less-expensive-easier-to-manage",
-          "https://en.wikipedia.org/wiki/Tally_Technologies"
+          "https://en.wikipedia.org/wiki/Tally_Technologies",
+          "https://techcrunch.com/2016/05/19/tally-raises-15-million-for-app-to-make-credit-cards-less-expensive-easier-to-manage"
         ],
-        "notes": "TechCrunch (May 19, 2016) first reports the earlier $2M seed led by Cowboy Ventures (with AITV) but gives no date. Wikipedia says the seed closed in June 2015, citing a May 29, 2016 Mashable piece. Under the 'date first reported in the press' rule I dated it 2016-05, which puts the entry year in 2016. JUDGMENT CALL for Tianyun: the money actually arrived in 2015. No valuation reported; estimate rule (seed 20%): 2,000,000 / 0.20 = 10,000,000. Forge page returned HTTP 403 and could not be checked. Max check = $1M (50%)."
+        "notes": "$2M seed led by Cowboy Ventures (Aileen Lee), with AITV and Sherpalo Ventures. Wikipedia: 'In June 2015, Tally received $2 million in seed funding led by Aileen Lee at Cowboy Ventures', citing Mashable (May 29, 2016; mashable.com could not be fetched). TechCrunch (May 19, 2016) confirms the $2M Cowboy-led seed without a date and says the company had been 'operating in stealth for longer than a year'. No Form D found on EDGAR (no company named Tally Technologies; full-text search for the founders' names finds nothing). The seed was first mentioned in the press only in May 2016, about 11 months later, alongside the Series A; under decision 14 (no Form D, no contemporary press: the earliest date a source supports, as with Zesty), it is dated June 2015, so the company is in the 2015 pool. No valuation reported; estimate rule (seed 20%): 2,000,000 / 0.20 = 10,000,000. The May 2016 Series A is now offered as a follow-on in 2016."
       },
       {
         "date": "2016-05",
@@ -6637,7 +6640,7 @@
     "pitch_card": null,
     "verification": {
       "status": "verified",
-      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Money went in during 2015; first press report May 2016 (decision 6 may change the pool year)."
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Money went in during 2015; first press report May 2016 (decision 6 may change the pool year). Entry round corrected 2026-11-22 (decision of Tianyun to fix data; verified by a fresh agent)."
     },
     "research_notes": "Pre-screened by earlier agents. Key judgment call: seed date (2015 actual vs 2016 first press report), see seed round notes. Sub-$500K check issue does not arise (seed $2M). total_funding 172M = TechCrunch 2024; consistent with itemized 2+15+25+50+80. Founded 2015 per FinTech Global/search snippet (not opened)."
   },
@@ -12976,11 +12979,10 @@
         "post_money_basis": "estimate_rule",
         "leads": [],
         "sources": [
-          "https://techcrunch.com/2016/03/15/spoonrocket-shuts-down/",
-          "https://techcrunch.com/2014/05/15/spoonrocket-confirms-11m/"
+          "https://techcrunch.com/2014/04/09/spoonrocket-10m/",
+          "https://techcrunch.com/2016/03/15/spoonrocket-shuts-down/"
         ],
-        "notes": "TechCrunch (Mar 15, 2016): 'SpoonRocket raised $13.5 million through a 2013 seed from Y Combinator and several angels, and a 2014 Series A'. The Series A was $11M (TechCrunch May 15, 2014), so seed = 13.5M - 11M = 2.5M (amount_estimated; it may include YC's standard investment). Only the year 2013 is sourced and no Form D was found (EDGAR full-text search), so month 01 is a placeholder (date_estimated). The company was in YC Summer 2013 and launched in Berkeley/Emeryville in summer 2013, so the real seed was mid/late 2013. Post-money not reported: 2.5M / 0.20 = 12.5M.",
-        "amount_estimated": true,
+        "notes": "Seed of $2.5M: TechCrunch (Apr 9, 2014) says SpoonRocket, 'a Y Combinator graduate last year, had previously raised $2.5 million in seed funding'; TechCrunch (Mar 15, 2016) says it raised $13.5M 'through a 2013 seed from Y Combinator and several angels' and a 2014 Series A. No Form D found on EDGAR (full-text search for SpoonRocket, Spoon Rocket, the founders' names; no company of that name). No contemporary 2013 press report of the seed found (TechCrunch's July 9, 2013 launch story mentions only YC backing). Under decision 14 (no Form D, no contemporary press: the earliest date a source supports, as with Zesty), the sources support only the year 2013, so month 01 is a placeholder (date_estimated). The real seed was probably Aug-Sep 2013, after YC Summer 2013 Demo Day (data-aggregator listings seen in search results: ZoomInfo Sep 10, 2013; CB Insights Aug 20 and Sep 21, 2013; not allowed as sources, not opened). The amount may include YC's standard investment. Post-money not reported: 2.5M / 0.20 = 12.5M.",
         "date_estimated": true
       },
       {
@@ -13022,7 +13024,7 @@
     "pitch_card": null,
     "verification": {
       "status": "verified",
-      "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). Outcome corrected: acquired 0.5× → shutdown $0 (technology-only purchase)."
+      "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). Outcome corrected: acquired 0.5× → shutdown $0 (technology-only purchase). Entry round corrected 2026-11-22 (decision of Tianyun to fix data; verified by a fresh agent)."
     },
     "research_notes": "YC S13. Seed amount derived from TechCrunch's $13.5M total minus the $11M Series A; seed date only known to the year. No Form D found for 'SpoonRocket' or 'Spoon Rocket'. Outcome coded as acquired (0.5x) per rules v1.9 because TechCrunch says iFood acquired it; note it had already shut down the day before."
   },

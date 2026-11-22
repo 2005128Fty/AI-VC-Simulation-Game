@@ -398,7 +398,13 @@ function playRandomly(seed) {
 }
 
 test('real data: pools, seeds, and deals', () => {
-  for (let y = 2012; y <= 2016; y++) assert.equal(realDb.pools[y].length, 20);
+  // about 20 per year (CLAUDE.md); Tally moved to 2015 after a date fix, so 2015 has 21 and 2016 has 19
+  let total = 0;
+  for (let y = 2012; y <= 2016; y++) {
+    total += realDb.pools[y].length;
+    assert.ok(realDb.pools[y].length >= 18 && realDb.pools[y].length <= 22, `${y}: ${realDb.pools[y].length}`);
+  }
+  assert.equal(total, 100);
   const a = E.newGame(realDb, 42);
   const b = E.newGame(realDb, 42);
   const c = E.newGame(realDb, 43);

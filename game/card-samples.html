@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pitch Card Samples</title>
+  <meta name="description" content="Three sample pitch cards in the short flip format, for review before the format is applied to all 100 companies.">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .samples { max-width: 980px; margin: 0 auto; padding: 28px 16px 48px; }
+    .samples h1 { font-size: 1.6rem; letter-spacing: -0.02em; }
+    .samples > p { color: var(--text-secondary); max-width: 64ch; }
+    .sample-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; margin-top: 18px; align-items: stretch; }
+    .reveal-note { margin-top: 6px; font-size: 0.8rem; color: var(--text-muted); }
+  </style>
+</head>
+<body>
+  <main class="samples">
+    <p class="eyebrow">Sample for review · not in the game yet</p>
+    <h1>Short pitch cards with a flip</h1>
+    <p>Front: round size, a one-line hook, check sizes. "See pitch" flips the card to the full pitch; "Back" flips it again. Works with a tap, a click, or the keyboard (Tab to the button, then Enter or Space). Picking a check size here does nothing but highlight it.</p>
+    <div class="sample-grid" id="grid"></div>
+    <p class="reveal-note">The companies (shown only on this review page): 1 = a 2012 insurance-price startup that shut down, 2 = a 2012 construction software startup that was acquired, 3 = a 2016 HR software startup still private.</p>
+  </main>
+  <script>
+    // Same markup and behavior the game will use (ported into ui.js after approval).
+    var CARDS = [
+      { id: 's1', codename: 'Project Glacier', stage: 'Seed', sector: 'Fintech', region: 'SF Bay Area', founded: 2011,
+        amount: '$675K', post: '$3.4M', est: true, maxCheck: 337500,
+        hook: 'See what every car insurer would charge you, without a single sales call.',
+        lines: [['Problem', 'Prices for the same driver vary widely, and comparison sites show only a few partners.'],
+                ['Product', 'Free website that estimates each insurer\'s price from public rate filings, earning referral fees.'],
+                ['Traction', 'Covers 100+ insurers; expanding from one state to nationwide.']] },
+      { id: 's2', codename: 'Project Rowan', stage: 'Seed', sector: 'Enterprise Software', region: 'SF Bay Area', founded: 2011,
+        amount: '$1.1M', post: '$5.5M', est: true, maxCheck: 550000,
+        hook: 'Construction crews still build from paper blueprints. This puts the latest drawings in their pocket.',
+        lines: [['Problem', 'Printed plans are costly and go out of date as soon as designs change.'],
+                ['Product', 'Mobile app keeping drawings in the cloud, with notes and photos. Free tier, then monthly plans.'],
+                ['Traction', 'Launched months ago, already used on thousands of projects with paying customers.']] },
+      { id: 's3', codename: 'Project Mira', stage: 'Seed', sector: 'Enterprise Software', region: 'SF Bay Area', founded: 2015,
+        amount: '$3.7M', post: '$18.5M', est: true, maxCheck: 1850000,
+        hook: 'Company goals live in slide decks and get forgotten. This keeps everyone on track.',
+        lines: [['Product', 'Web software for company, team and personal goals, with progress updates everyone can see. Free to start; per-seat pricing planned.'],
+                ['Traction', 'Several dozen companies are piloting it.'],
+                ['Team', 'Two co-founders with startup operating experience.']] },
+    ];
+    var CHECKS = [250e3, 500e3, 1e6, 2e6, 3e6, 5e6];
+    var money = function (x) { return x >= 1e6 ? '$' + (x / 1e6) + 'M' : '$' + (x / 1e3) + 'K'; };
+    var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+    var picked = {}, flipped = {};
+    function words(c) { return (c.hook + ' ' + c.lines.map(function (l) { return l[1]; }).join(' ')).split(/\s+/).length; }
+    function card(c) {
+      var isF = !!flipped[c.id];
+      return '<article class="flip deal' + (isF ? ' is-flipped' : '') + (picked[c.id] ? ' chosen' : '') + '" data-id="' + c.id + '">' +
+        '<div class="flip-inner">' +
+          '<section class="face front" ' + (isF ? 'inert aria-hidden="true"' : '') + ' aria-label="' + esc(c.codename) + ', front">' +
+            '<div class="face-top"><h3>' + esc(c.codename) + '</h3><span class="chip strong">' + esc(c.stage) + '</span></div>' +
+            '<p class="round-size">Raising ' + c.amount + '<span class="post">at a ' + c.post + ' post-money valuation' + (c.est ? ' <span class="est" title="Post-money estimated by the rules">est.</span>' : '') + '</span></p>' +
+            '<p class="hook">' + esc(c.hook) + '</p>' +
+            '<div class="checks" role="group" aria-label="Check size">' + CHECKS.map(function (x) {
+              var ok = x <= c.maxCheck;
+              return '<button class="check' + (picked[c.id] === x ? ' on' : '') + '" data-check="' + x + '"' + (ok ? '' : ' disabled title="More than 50% of the round"') + '>' + money(x) + '</button>';
+            }).join('') + '</div>' +
+            '<button class="flip-btn" data-flip="open" aria-label="See the full pitch for ' + esc(c.codename) + '">See pitch →</button>' +
+          '</section>' +
+          '<section class="face back" ' + (isF ? '' : 'inert aria-hidden="true"') + ' aria-label="' + esc(c.codename) + ', full pitch">' +
+            '<div class="face-top"><h3>' + esc(c.codename) + '</h3><span class="chip">' + words(c) + ' words</span></div>' +
+            '<div class="chips"><span class="chip strong">' + esc(c.stage) + '</span><span class="chip">' + esc(c.sector) + '</span><span class="chip">' + esc(c.region) + '</span><span class="chip">founded ' + c.founded + '</span></div>' +
+            '<p class="back-hook">' + esc(c.hook) + '</p>' +
+            '<ul class="back-lines">' + c.lines.map(function (l) { return '<li><span class="k">' + l[0] + '</span>' + esc(l[1]) + '</li>'; }).join('') + '</ul>' +
+            '<button class="flip-btn" data-flip="close" aria-label="Back to the terms for ' + esc(c.codename) + '">← Back to terms</button>' +
+          '</section>' +
+        '</div></article>';
+    }
+    function render(focusSel) {
+      document.getElementById('grid').innerHTML = CARDS.map(card).join('');
+      if (focusSel) { var el = document.querySelector(focusSel); if (el) el.focus({ preventScroll: true }); }
+    }
+    document.addEventListener('click', function (e) {
+      var art = e.target.closest('.flip'); if (!art) return;
+      var id = art.dataset.id;
+      var fb = e.target.closest('[data-flip]');
+      if (fb) {
+        flipped[id] = fb.dataset.flip === 'open';
+        render('.flip[data-id="' + id + '"] [data-flip="' + (flipped[id] ? 'close' : 'open') + '"]');
+        return;
+      }
+      var ck = e.target.closest('.check');
+      if (ck && !ck.disabled) {
+        var x = Number(ck.dataset.check);
+        picked[id] = picked[id] === x ? undefined : x;
+        render('.flip[data-id="' + id + '"] .check[data-check="' + x + '"]');
+      }
+    });
+    render();
+  </script>
+</body>
+</html>

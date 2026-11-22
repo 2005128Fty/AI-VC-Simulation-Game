@@ -1565,7 +1565,7 @@
     ],
     "rounds": [
       {
-        "date": "2016-05",
+        "date": "2015-06",
         "type": "Seed",
         "amount": 2000000,
         "post_money": 10000000,
@@ -1575,10 +1575,10 @@
           "Cowboy Ventures"
         ],
         "sources": [
-          "https://techcrunch.com/2016/05/19/tally-raises-15-million-for-app-to-make-credit-cards-less-expensive-easier-to-manage",
-          "https://en.wikipedia.org/wiki/Tally_Technologies"
+          "https://en.wikipedia.org/wiki/Tally_Technologies",
+          "https://techcrunch.com/2016/05/19/tally-raises-15-million-for-app-to-make-credit-cards-less-expensive-easier-to-manage"
         ],
-        "notes": "TechCrunch (May 19, 2016) first reports the earlier $2M seed led by Cowboy Ventures (with AITV) but gives no date. Wikipedia says the seed closed in June 2015, citing a May 29, 2016 Mashable piece. Under the 'date first reported in the press' rule I dated it 2016-05, which puts the entry year in 2016. JUDGMENT CALL for Tianyun: the money actually arrived in 2015. No valuation reported; estimate rule (seed 20%): 2,000,000 / 0.20 = 10,000,000. Forge page returned HTTP 403 and could not be checked. Max check = $1M (50%)."
+        "notes": "$2M seed led by Cowboy Ventures (Aileen Lee), with AITV and Sherpalo Ventures. Wikipedia: 'In June 2015, Tally received $2 million in seed funding led by Aileen Lee at Cowboy Ventures', citing Mashable (May 29, 2016; mashable.com could not be fetched). TechCrunch (May 19, 2016) confirms the $2M Cowboy-led seed without a date and says the company had been 'operating in stealth for longer than a year'. No Form D found on EDGAR (no company named Tally Technologies; full-text search for the founders' names finds nothing). The seed was first mentioned in the press only in May 2016, about 11 months later, alongside the Series A; under decision 14 (no Form D, no contemporary press: the earliest date a source supports, as with Zesty), it is dated June 2015, so the company is in the 2015 pool. No valuation reported; estimate rule (seed 20%): 2,000,000 / 0.20 = 10,000,000. The May 2016 Series A is now offered as a follow-on in 2016."
       },
       {
         "date": "2016-05",
@@ -1670,7 +1670,7 @@
     "pitch_card": null,
     "verification": {
       "status": "verified",
-      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Money went in during 2015; first press report May 2016 (decision 6 may change the pool year)."
+      "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Money went in during 2015; first press report May 2016 (decision 6 may change the pool year). Entry round corrected 2026-11-22 (decision of Tianyun to fix data; verified by a fresh agent)."
     },
     "research_notes": "Pre-screened by earlier agents. Key judgment call: seed date (2015 actual vs 2016 first press report), see seed round notes. Sub-$500K check issue does not arise (seed $2M). total_funding 172M = TechCrunch 2024; consistent with itemized 2+15+25+50+80. Founded 2015 per FinTech Global/search snippet (not opened)."
   },
