@@ -286,3 +286,12 @@
   1–2. Fixed as above.
   3. Not changed, because it's a data/rules decision. Logged as decision 16 for Tianyun. The random-fund percentile still measures skill against luck, but the historical quartile would put almost everyone in the top quartile.
 - **Tianyun's time:** 
+
+## 2026-11-22 — Decision 16 options (game balance)
+- **What I did:** Simulated 11 balance options, each with 400 games for each of three no-skill player styles. Wrote up the results in `docs/decision-16-balance.md` and saved the simulation as `scripts/balance-sim.js` so it can be rerun.
+  - **Finding:** 21 big winners (≥ 50x) average 181x each. Adding failures alone barely helps: even 200 more failures leaves a random player at 2.3x median net.
+  - **Options compared:** a cap on how many big winners are shown, research into more failures, a deal limit, option-pool dilution, and framing only.
+  - **Recommendation:** cap big winners per game (C2 or C3) plus framing; set the final cap level once the 2012 benchmark cutoffs are collected.
+- **What went wrong:** (1) A shell heredoc that wrote the script was blocked by a safety check, even though it deleted nothing. (2) The first draft of the write-up said a game shows about 21 big winners; it's about 10 (21 is the dataset total).
+- **How it was fixed:** (1) Wrote the script with the file tool instead. (2) Corrected before committing.
+- **Tianyun's time:** 
