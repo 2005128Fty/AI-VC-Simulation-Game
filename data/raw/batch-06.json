@@ -94,13 +94,11 @@
       "stage": "Series A",
       "region": "New York area",
       "sector": "Healthcare",
-      "problem": "Cancer centers and oncologists have few tools to analyze their own clinical data, which sits in scattered records.",
-      "product": "A cloud data platform for cancer care that structures clinical data, tracks adherence to treatment guidelines and matches patients to clinical trials.",
-      "business_model": "Software subscriptions sold to oncology practices and hospitals.",
-      "traction": "In private beta. Five major hospital systems have signed on, mostly on the East Coast, including an academic cancer center.",
-      "team": "Experienced software founders. Twelve employees.",
+      "hook": "Turning cancer centers' scattered clinical records into data they can analyze.",
+      "product": "Cloud platform that structures clinical data, tracks guideline adherence and matches patients to trials. Sold as subscriptions to practices and hospitals.",
+      "team": "Experienced software founders; twelve employees.",
+      "traction": "Private beta. Five major hospital systems have signed on, including an academic cancer center.",
       "terms": "Raising $8M at a $42M post-money valuation",
-      "risk": "Hospital sales cycles are long, clinical data is messy, and pilot results are not in yet.",
       "sources": [
         {
           "field": "traction",
@@ -260,13 +258,11 @@
       "stage": "Seed",
       "region": "New York area",
       "sector": "Consumer",
+      "hook": "A phone calendar that adds useful context about your events and the people in them.",
       "problem": "Phone calendars show little beyond times and titles, so people often lack context before meetings.",
-      "product": "A redesigned free mobile calendar app that pulls in useful context about events and the people in them. Versions for other platforms and desktop are planned.",
-      "business_model": "Free, with no revenue model announced yet.",
-      "traction": "Launched this year. About 200,000 registered users, and about 20% of early adopters still use it weekly.",
-      "team": "Two co-founders with consumer mobile product experience. Bootstrapped so far; three staff, growing to six.",
+      "product": "Redesigned free mobile app; other platforms and desktop planned. No revenue model yet.",
+      "traction": "Launched this year; about 200,000 registered users, and about 20% of early adopters still use it weekly.",
       "terms": "Raising $2.2M at a $11M post-money valuation",
-      "risk": "Funded calendar apps compete, and built-in phone calendars are free and good enough for many people.",
       "sources": [
         {
           "field": "traction",
@@ -435,13 +431,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "problem": "Court decisions are public, but the main legal research services charge high prices for access.",
-      "product": "A legal research platform with over a million court decisions and community-contributed analysis.",
-      "business_model": "Free core access. Paid premium features are planned.",
+      "hook": "Court decisions are public. So why does legal research cost so much?",
+      "product": "Legal research platform with over a million court decisions and community-contributed analysis. Free core access; premium features planned.",
+      "team": "Two co-founders with legal backgrounds; one has also built websites.",
       "traction": "Covers the top federal courts and one state so far. Early contributors include legal academics and practicing lawyers.",
-      "team": "Two co-founders with legal backgrounds. One has also built websites.",
       "terms": "Raising $1.8M at a $9M post-money valuation",
-      "risk": "Incumbents dominate, most lawyers practice in state courts it doesn't yet cover, and it needs busy lawyers to contribute for free.",
       "sources": [
         {
           "field": "traction",
@@ -564,7 +558,49 @@
       "Base Ventures",
       "Sherpa Capital"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Juniper",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "hook": "Healthy chef-made meals delivered in about ten minutes, priced like fast food.",
+      "problem": "Fast food is cheap and quick but unhealthy; healthier options are slower or pricier.",
+      "product": "A short daily menu cooked in bulk and carried in heated cars, so orders arrive within minutes.",
+      "traction": "Live in two neighboring cities.",
+      "terms": "Raising $2.5M at a $12.5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Positioned as an alternative to overly processed fast food and to cooking at home; $6 meals",
+          "date": "2013-07",
+          "published": "2013-07",
+          "url": "https://techcrunch.com/2013/07/09/spoonrocket/"
+        },
+        {
+          "field": "product",
+          "claim": "Two meals a day cooked in bulk; delivery cars carry heating units; average delivery about 10 minutes",
+          "date": "2013-07",
+          "published": "2013-07",
+          "url": "https://techcrunch.com/2013/07/09/spoonrocket/"
+        },
+        {
+          "field": "traction",
+          "claim": "Delivering in Berkeley and Emeryville; launched end of June 2013; seven delivery cars",
+          "date": "2013-08",
+          "published": "2013-08",
+          "url": "https://alumni.berkeley.edu/california-magazine/online/spoonrocket-liftoff-two-cal-grads-launch-startup-transform/"
+        },
+        {
+          "field": "traction",
+          "claim": "Demo Day (2013-08-20): $2M annual run rate and fast weekly growth; more daily deliveries in its first market than a large delivery marketplace does in a month",
+          "date": "2013-08",
+          "published": "2013-08",
+          "url": "https://techcrunch.com/2013/08/20/y-combinator-demo-day-summer-2013"
+        }
+      ],
+      "pitch_time": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). Outcome corrected: acquired 0.5× → shutdown $0 (technology-only purchase). Entry round corrected 2026-11-22 (decision of Tianyun to fix data; verified by a fresh agent)."
@@ -655,13 +691,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Consumer",
+      "hook": "Healthy chef-prepared dinners, ordered from a phone and delivered fast.",
       "problem": "Busy city workers want healthy dinners fast, but restaurant delivery is often slow and uneven.",
-      "product": "A mobile app for ordering chef-prepared dinners, delivered quickly.",
-      "business_model": "A low flat price per meal plus a small delivery fee.",
-      "traction": "Soft launch began this month in a few city neighborhoods, dinner hours only. Wider coverage is planned for early next year.",
       "team": "A repeat founder and an experienced chef.",
+      "traction": "Soft launch this month in a few neighborhoods, dinner hours only. Wider coverage planned for early next year.",
       "terms": "Raising $1.2M at a $6M post-money valuation",
-      "risk": "Several funded rivals offer similar prepared-meal delivery. Cooking and delivering fast is costly, and the economics depend on dense orders.",
       "sources": [
         {
           "field": "product",
@@ -814,13 +848,11 @@
       "stage": "Seed",
       "region": "New York area",
       "sector": "Media",
-      "problem": "Most podcasts are made by hobbyists or public radio. Few companies produce high-quality narrative shows as a for-profit business.",
-      "product": "A podcast company with one show live and more in development.",
-      "business_model": "Advertising in its shows. A paid listener subscription is being considered.",
-      "traction": "The first show is climbing the podcast charts. Download numbers are not disclosed.",
-      "team": "Two co-founders with audio production and business backgrounds.",
+      "hook": "High-quality narrative podcasts, produced as a for-profit business.",
+      "problem": "Most podcasts are made by hobbyists or public radio. Few companies produce narrative shows for profit.",
+      "product": "Podcast company with one show live and more in development. Earns from advertising; a paid subscription is being considered.",
+      "traction": "The first show is climbing the podcast charts.",
       "terms": "Raising $1.5M at a $10M post-money valuation",
-      "risk": "Podcast advertising is a small market and shows are costly to make. Listener numbers are hard to measure.",
       "sources": [
         {
           "field": "product",
@@ -952,13 +984,11 @@
       "stage": "Seed",
       "region": "Southern California",
       "sector": "Hardware",
-      "problem": "Deep learning is spreading, but general-purpose hardware is becoming the bottleneck for running these models at scale.",
-      "product": "Specialized processors for machine learning, designed to cut data movement between parallel processors for higher performance at lower power. Still in development.",
-      "business_model": "Not yet announced. Target users are companies running large machine-learning workloads, such as recommendations and drug research.",
-      "traction": "Early research and development. No product or revenue yet.",
-      "team": "The founding team includes an experienced processor designer from large chip companies.",
+      "hook": "Deep learning is outgrowing general-purpose hardware. This team is designing processors built for it.",
+      "product": "Machine-learning processors that cut data movement between parallel processors, for higher performance at lower power. Still in development.",
+      "team": "Includes an experienced processor designer from large chip companies.",
+      "traction": "Early research and development; no product or revenue yet.",
       "terms": "Raising $600K at a $3M post-money valuation",
-      "risk": "Chip development is slow and expensive, and large chipmakers could build competing products. Demand for dedicated deep-learning hardware is unproven.",
       "sources": [
         {
           "field": "problem",
@@ -1112,13 +1142,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Hardware",
+      "hook": "A connected-car accessory that keeps drivers' eyes off their phones.",
       "problem": "Drivers look at their phones for navigation, calls and messages, which is distracting.",
-      "product": "A connected-car accessory that reduces phone distraction while driving. It pairs with the driver's smartphone and works in existing cars without complex installation.",
-      "business_model": "Consumer hardware priced at a few hundred dollars, sold through pre-orders now and retail later.",
-      "traction": "Strong pre-order demand, well above its goal. Hundreds of retailers and distributors have asked to carry it.",
-      "team": "Co-founded by a CEO and an experienced inventor.",
+      "product": "Pairs with the driver's smartphone and works in existing cars without complex installation. A few hundred dollars; pre-orders now, retail later.",
+      "traction": "Pre-orders well above its goal. Hundreds of retailers and distributors have asked to carry it.",
       "terms": "Raising $6.5M at a $32.5M post-money valuation",
-      "risk": "Consumer hardware is hard to build, and units ship next year. Carmakers and navigation-device makers offer competing products.",
       "sources": [
         {
           "field": "product",
@@ -1215,7 +1243,43 @@
     "real_investors": [
       "Temasek"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Marble",
+      "year": 2014,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Hardware",
+      "hook": "A bedside device that tracks sleep and the bedroom conditions behind it.",
+      "problem": "We spend a third of our lives asleep, but nothing measures what in the bedroom disrupts it.",
+      "product": "A bedside sensor for temperature, humidity, light and particles, a pillow clip tracking movement, and an app scoring each night.",
+      "team": "A young repeat founder.",
+      "terms": "Raising $10.5M at a $47.8M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Founder: 'No one's even looking at the most important room in your life'; people spend about a third of their lives asleep",
+          "date": "2013-2014",
+          "published": "2014-07",
+          "url": "https://techcrunch.com/2014/07/23/thiel-fellows-elegant-sleep-sensor-the-sense-crushes-kickstarter-with-120k-in-a-few-hours/"
+        },
+        {
+          "field": "product",
+          "claim": "Device measuring temperature, humidity, ambient light and small particles; clip-on pillow sensor tracking movement; app gives a sleep score out of 100; worked on secretly for about a year",
+          "date": "2013-2014",
+          "published": "2014-07",
+          "url": "https://techcrunch.com/2014/07/23/thiel-fellows-elegant-sleep-sensor-the-sense-crushes-kickstarter-with-120k-in-a-few-hours/"
+        },
+        {
+          "field": "team",
+          "claim": "Founder sold his earlier company, a consumer gig-listings website, in an asset sale",
+          "date": "2012-06",
+          "published": "2012-06",
+          "url": "https://techcrunch.com/2012/06/20/giglocator-james-proud/amp/"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
@@ -1308,13 +1372,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "problem": "Adding voice and natural-language commands to an app or device is costly. Each interface has taken months of specialist work.",
-      "product": "A developer API that turns spoken or typed phrases into structured data an app can act on, so developers can add voice commands without building their own language system.",
-      "business_model": "A developer platform. Pricing has not been announced.",
-      "traction": "Thousands of developers have signed up, and it powers hundreds of apps and devices. Early customers include hardware makers.",
-      "team": "Led by a founder with prior experience in language technology.",
+      "hook": "Add voice commands to any app or device without building a language system.",
+      "problem": "Each voice or natural-language interface has taken months of specialist work.",
+      "product": "Developer API that turns spoken or typed phrases into structured data apps can act on. Pricing not yet announced.",
+      "traction": "Thousands of developers signed up; powers hundreds of apps and devices. Early customers include hardware makers.",
       "terms": "Raising $3M at a $15M post-money valuation",
-      "risk": "Large tech companies are investing heavily in speech technology and could offer competing tools cheaply.",
       "sources": [
         {
           "field": "traction",
@@ -1428,13 +1490,11 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "problem": "Software teams need better tools to store, review and share code together.",
-      "product": "Developer collaboration software for storing, reviewing and sharing code, used by individual developers and by companies.",
-      "business_model": "Revenue comes from paid plans for private projects and from licenses for companies.",
-      "traction": "Profitable, with revenue growing about 300% a year and over a million users.",
+      "hook": "Code collaboration for developers and companies: profitable, with over a million users.",
+      "product": "Software for storing, reviewing and sharing code. Paid plans for private projects, plus company licenses.",
       "team": "Four founders. About 100 staff, with only a handful in sales and marketing.",
+      "traction": "Revenue growing about 300% a year.",
       "terms": "Raising $99.5M at a $750M post-money valuation",
-      "risk": "Established enterprise software vendors and other code-hosting services compete, and many users pay nothing.",
       "sources": [
         {
           "field": "traction",
@@ -1635,13 +1695,11 @@
       "stage": "Seed",
       "region": "Mid-Atlantic",
       "sector": "Hardware",
-      "problem": "Connected home devices come with separate, closed systems that rarely work together, so homes end up with a pile of apps.",
-      "product": "Sensors and a small hub that connect everyday household devices to one phone app. The company is opening the platform to outside developers.",
-      "business_model": "Sells hardware kits. The longer-term revenue model is still open.",
-      "traction": "Strong pre-orders through a crowdfunding campaign and an active early community of developers and hobbyists.",
-      "team": "Software founders without a hardware background.",
+      "hook": "Connect everyday household devices to one phone app, on a platform open to developers.",
+      "problem": "Connected home devices use closed systems that rarely work together, leaving homes with a pile of apps.",
+      "product": "Sensors and a small hub, sold as hardware kits. The longer-term revenue model is still open.",
+      "traction": "Strong crowdfunding pre-orders and an active early community of developers and hobbyists.",
       "terms": "Raising $3M at a $15M post-money valuation",
-      "risk": "Demand for smart home products is unproven, and hardware is costly to build. The platform needs many device makers and developers to join.",
       "sources": [
         {
           "field": "product",
@@ -1824,13 +1882,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Fintech",
-      "problem": "When friends split the cost of a trip or event, one person usually pays and then chases everyone for money.",
-      "product": "A web service that lets a private group pool money toward a shared event or purchase. Payouts arrive within a day of closing.",
-      "business_model": "A small percentage fee on money collected.",
-      "traction": "About $1M pooled in the three months since launch. Around 10,000 users came by word of mouth, and about a third come back.",
+      "hook": "Split a trip's cost without one friend chasing everyone for money.",
+      "product": "Private groups pool money toward a shared event or purchase, with payouts within a day of closing. Small percentage fee.",
       "team": "A founder who previously helped set up a fundraising platform.",
+      "traction": "About $1M pooled in three months since launch. Around 10,000 users via word of mouth; about a third return.",
       "terms": "Raising $2.1M at a $10.5M post-money valuation",
-      "risk": "Payment apps and crowdfunding sites could add group features, and small fees add up slowly.",
       "sources": [
         {
           "field": "traction",
@@ -2082,13 +2138,11 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Hardware",
-      "problem": "AI workloads run on chips that were not designed for them, so the work is slow and costly.",
-      "product": "Specialized AI computing hardware. It is still in design; no product exists yet.",
-      "business_model": "Not disclosed. There is no product to sell yet.",
-      "traction": "Pre-product. The company is the founders and a plan; the hardware must still be designed and manufactured.",
+      "hook": "AI runs on chips that weren't designed for it. This team is building dedicated hardware.",
+      "product": "Specialized AI computing hardware, still in design. No product or business model yet.",
       "team": "Experienced hardware founders with a prior exit.",
+      "traction": "Pre-product: the founders and a plan. The hardware must still be designed and manufactured.",
       "terms": "Raising $27M at a $123M post-money valuation",
-      "risk": "Hardware development is slow and very expensive. Others have tried and failed, and demand for dedicated AI hardware is unproven.",
       "sources": [
         {
           "field": "product",
@@ -2307,13 +2361,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "problem": "Companies set goals in emails, spreadsheets and slide decks, and teams quickly lose track of them as the company grows.",
-      "product": "Web software for setting company, team and individual goals, with regular progress updates that managers and employees can see.",
-      "business_model": "Free to start, with per-seat pricing planned.",
-      "traction": "Several dozen companies are piloting it.",
+      "hook": "Company goals live in slide decks and get forgotten. This keeps everyone on track.",
+      "product": "Web software for company, team and personal goals, with progress updates everyone can see. Free to start; per-seat pricing planned.",
       "team": "Two co-founders with startup operating experience.",
+      "traction": "Several dozen companies are piloting it.",
       "terms": "Raising $3.7M at a $18.5M post-money valuation",
-      "risk": "Large HR suites and task tools could add goal tracking, and buyers may not pay per seat for it.",
       "sources": [
         {
           "field": "problem",
@@ -2439,13 +2491,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "problem": "Programmers often leave their editor to search documentation and code examples, which breaks their focus.",
-      "product": "A developer productivity tool that surfaces relevant documentation and code examples inside the editor as the programmer types.",
-      "business_model": "The basic product will stay free. Paid team features are under consideration.",
-      "traction": "Just unveiled and still very early, with no usage numbers yet.",
+      "hook": "Programmers lose focus searching docs. This brings documentation and examples into the editor as they type.",
+      "product": "Developer tool that surfaces relevant documentation and code examples while coding. Basic product stays free; paid team features under consideration.",
       "team": "Led by a repeat software founder.",
+      "traction": "Just unveiled and very early, with no usage numbers yet.",
       "terms": "Raising $4M at a $20M post-money valuation",
-      "risk": "The core product is promised free, and how it will make money is still unsettled. Developers may be slow to adopt a new tool.",
       "sources": [
         {
           "field": "product",
@@ -2560,13 +2610,11 @@
       "stage": "Seed",
       "region": "New York area",
       "sector": "Media",
+      "hook": "A new mobile-focused digital publication for readers aged about 20 to 40.",
       "problem": "Digital news sites depend on social platforms and cheap banner ads, and many look alike.",
-      "product": "A new digital publication covering politics, technology and culture, aimed at readers aged about 20 to 40. Launch is planned within months, with a focus on mobile readers.",
-      "business_model": "Advertising, including branded content made in-house. Events and niche subscriptions may come later.",
-      "traction": "Pre-launch. Hiring an initial staff of 20 to 30.",
+      "product": "Covers politics, technology and culture, launching within months. Advertising, including in-house branded content; events and niche subscriptions may follow.",
       "team": "Led by a veteran digital media editor and a revenue chief with publishing experience.",
       "terms": "Raising $5M at a $15.8M post-money valuation",
-      "risk": "Digital media is crowded, and two big platforms capture most ad growth. Building a large audience may take years.",
       "sources": [
         {
           "field": "product",
@@ -2789,13 +2837,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Consumer",
-      "problem": "Most casual sneakers are made from synthetic materials. Shoppers who want comfortable, simple shoes made from natural materials have few options.",
-      "product": "Minimalist casual sneakers made from a natural, sustainable material, using a fabric the founders developed.",
-      "business_model": "Plans to sell directly to consumers online rather than through retailers.",
-      "traction": "An earlier crowdfunding pre-sale of a first version reached its goal in about a day and closed well above it.",
+      "hook": "Simple, comfortable sneakers made from natural materials instead of synthetics.",
+      "product": "Minimalist casual sneakers from a sustainable natural fabric the founders developed, sold directly to consumers online.",
       "team": "Two co-founders: a designer and an engineer.",
+      "traction": "An earlier crowdfunding pre-sale reached its goal in about a day and closed well above it.",
       "terms": "Raising $2.3M at a $11.7M post-money valuation",
-      "risk": "Footwear is crowded and dominated by large brands, and the new material is unproven at scale.",
       "sources": [
         {
           "field": "traction",
@@ -2988,13 +3034,11 @@
       "stage": "Seed",
       "region": "Seattle area",
       "sector": "Transportation",
-      "problem": "Booking a local truck is slow. Shippers rely on brokers who coordinate by phone and take a large share of each job.",
-      "product": "A digital freight marketplace that connects shippers with local trucking companies and tracks each shipment.",
-      "business_model": "Takes a percentage of each job, smaller than a traditional broker's cut.",
-      "traction": "Launching now in one state, with a first shipper already using the service.",
+      "hook": "Booking a local truck shouldn't take phone calls and a broker's big cut.",
+      "product": "Digital freight marketplace connecting shippers with local trucking companies and tracking each shipment. Takes a smaller cut than a traditional broker.",
       "team": "Founder is an experienced product executive from the tech industry.",
+      "traction": "Launching now in one state, with a first shipper already using it.",
       "terms": "Raising $2.5M at a $12.5M post-money valuation",
-      "risk": "Brokers could improve their own service, and other startups and large tech companies are entering logistics.",
       "sources": [
         {
           "field": "product",
@@ -3214,13 +3258,11 @@
       "stage": "Series A",
       "region": "New York area",
       "sector": "Enterprise Software",
-      "problem": "Traditional data systems are hard to scale across many servers, and many scalable alternatives make trade-offs on correctness.",
-      "product": "Open-source data infrastructure software designed to keep running reliably when servers fail.",
-      "business_model": "The software is open source. The near-term focus is developer adoption, and the revenue model is not yet set.",
-      "traction": "The open-source project has been public for more than a year and released an early alpha. The company formed this year and has nine engineers.",
+      "hook": "Open-source data infrastructure that keeps running reliably when servers fail.",
+      "problem": "Traditional data systems are hard to scale across servers, and many scalable alternatives trade off correctness.",
       "team": "Three experienced infrastructure engineers.",
+      "traction": "The open-source project has been public for over a year, with an early alpha. The company formed this year with nine engineers.",
       "terms": "Raising $6.3M at a $25.1M post-money valuation",
-      "risk": "The product is early and not yet production-ready. Companies switch core infrastructure slowly, and open-source revenue is unproven.",
       "sources": [
         {
           "field": "traction",
@@ -3427,13 +3469,11 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "problem": "Operational data from industrial equipment and supply chains is hard to collect, so large monitoring projects are expensive custom jobs.",
-      "product": "Wireless sensors, connectivity and cloud software sold as one integrated system. Data can be viewed online, exported or pulled through an API.",
-      "business_model": "Sells sensor hardware plus subscriptions to its cloud software and analytics.",
-      "traction": "Pre-revenue. First shipments to early-access customers are a few weeks away.",
-      "team": "Experienced founders, plus engineers from top universities and big tech companies.",
+      "hook": "Sensors, connectivity and cloud software in one system for industrial data.",
+      "problem": "Industrial equipment and supply-chain data is hard to collect, so large monitoring projects are expensive custom jobs.",
+      "product": "Wireless sensors plus cloud software; data viewable online, exportable or via API. Hardware sales plus software subscriptions.",
+      "traction": "Pre-revenue; first shipments to early-access customers are weeks away.",
       "terms": "Raising $25M at a $115M post-money valuation",
-      "risk": "Dozens of companies already sell connected sensors, and industrial buyers are slow to adopt new systems.",
       "sources": [
         {
           "field": "traction",

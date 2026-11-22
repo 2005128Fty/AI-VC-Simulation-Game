@@ -86,7 +86,64 @@
       "Zach Nelson"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Zircon",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Automating how security teams respond to attacks, using the tools they already own.",
+      "problem": "Security teams get more alerts than they can investigate, and manual response is slow.",
+      "product": "Software that connects to existing security products and runs responses automatically, involving people only when necessary.",
+      "team": "An experienced security entrepreneur and a veteran security engineer.",
+      "terms": "Raising $2.7M at a $13.5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Cybersecurity is 'entirely too manual'; staffing people to watch and act by hand can't keep up with threat volume",
+          "date": "2014",
+          "published": "2015-04",
+          "url": "https://techcrunch.com/2015/04/14/phantom-cyber-lands-2-7m-seed-round-to-automate-cybersecureity/"
+        },
+        {
+          "field": "problem",
+          "claim": "Intrusion-detection alerts outnumber what teams can investigate (context from a 2014 breach analysis)",
+          "date": "2014-03",
+          "published": "2014-03",
+          "url": "https://www.schneier.com/blog/archives/2014/03/details_of_the_.html"
+        },
+        {
+          "field": "product",
+          "claim": "Automate most security activity and 'take humans out of the loop unless absolutely necessary'; coordinate across an organization's security tools",
+          "date": "2014",
+          "published": "2015-04",
+          "url": "https://techcrunch.com/2015/04/14/phantom-cyber-lands-2-7m-seed-round-to-automate-cybersecureity/"
+        },
+        {
+          "field": "team",
+          "claim": "CEO is a serial security entrepreneur who helped found several earlier security companies; his previous startup sold to a larger security vendor for $21M",
+          "date": "2011-01",
+          "published": "2011-01",
+          "url": "https://techcrunch.com/2011/01/05/cloud-security-heats-up-as-sourcefire-pays-21m-for-immunet"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founder founded the company in July 2014 and is CTO",
+          "date": "2014-07",
+          "published": "unknown",
+          "url": "https://uk.marketscreener.com/insider/SOURABH-SATISH-A1TRYT/"
+        },
+        {
+          "field": "traction",
+          "claim": "Form D: incorporated 2014, first sale 2014-08-11 (no product or customers public at the round)",
+          "date": "2014-08",
+          "published": "2014-08",
+          "url": "https://www.sec.gov/Archives/edgar/data/1617791/000161779114000001/primary_doc.xml"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
@@ -274,13 +331,11 @@
       "stage": "Seed",
       "region": "Seattle area",
       "sector": "Enterprise Software",
-      "problem": "Most apps need the same security plumbing, and building it in-house is slow, brittle and risky.",
-      "product": "A developer tool that handles a common piece of app security, so teams add it with a small integration instead of building it themselves.",
-      "business_model": "A hosted service, or customers can deploy their own instance in any cloud or on their own servers.",
-      "traction": "Launched a year ago. More than 1,700 sign-ups, and several companies run a self-hosted version daily.",
-      "team": "Two technical co-founders with long experience in security software, including work for a large software company.",
+      "hook": "Every app needs the same security plumbing. Add it with a small integration.",
+      "product": "Developer tool handling a common piece of app security, instead of slow, risky in-house builds. Hosted, or self-deployed in any cloud or on-premises.",
+      "team": "Two technical co-founders with long experience in security software.",
+      "traction": "Launched a year ago. More than 1,700 sign-ups; several companies run a self-hosted version daily.",
       "terms": "Raising $2.4M at a $12M post-money valuation",
-      "risk": "Security is critical, so buyers may hesitate to trust a young startup. Established vendors compete.",
       "sources": [
         {
           "field": "traction",
@@ -396,7 +451,50 @@
       "Aspiration Growth"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Willow",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Consumer",
+      "hook": "A delivery company that cooks its own meals instead of relying on restaurants.",
+      "problem": "Restaurant delivery is inconsistent: food often arrives cold or badly packed, because restaurants aren't built for delivery.",
+      "product": "A delivery-only kitchen making restaurant-quality meals, controlling every step from order to cooking to doorstep. Launch planned early next year.",
+      "team": "Two co-founders with investing backgrounds.",
+      "terms": "Raising $4M at a $20M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "A new service that will deliver high quality chef-inspired meals to your door; slated to launch early next year",
+          "date": "2014-11",
+          "published": "2014-11",
+          "url": "https://alleywatch.com/2014/11/nyctech-week-in-review-16/"
+        },
+        {
+          "field": "problem",
+          "claim": "Founders hatched the idea after realizing how inconsistent and disappointing restaurant delivery could be; food arrives poorly packaged and cold",
+          "date": "2014",
+          "published": "2015-03",
+          "url": "https://fortune.com/2015/03/20/food-startup-maple-funding"
+        },
+        {
+          "field": "product",
+          "claim": "Plans a delivery-only kitchen designed to control the entire chain from ordering to food preparation to delivery",
+          "date": "2014",
+          "published": "2015-03",
+          "url": "https://fortune.com/2015/03/20/food-startup-maple-funding"
+        },
+        {
+          "field": "team",
+          "claim": "One co-founder joined a venture firm as entrepreneur-in-residence in early 2014; the other was a venture partner there; they began working in June 2014",
+          "date": "2014-06",
+          "published": "2015-08",
+          "url": "https://www.restaurantgirl.com/q-a-with-maples-cofounder-caleb-merkl.html"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks). Entry date corrected to the first press report (2014-11). Outcome: acquired by Deliveroo, undisclosed (UKTN)."
@@ -510,13 +608,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Consumer",
-      "problem": "Office workers who get catered lunches often have few healthy options, and office managers spend time arranging food.",
-      "product": "A meal ordering and office catering service focused on healthier dishes from local restaurants, with catering planned around each office's budget.",
-      "business_model": "Offices pay for catered meals. Individuals pay per order.",
-      "traction": "Launched a few months ago. A multi-million-dollar annual revenue run rate, growing quickly since catering began.",
-      "team": "Two co-founders, one an experienced founder.",
+      "hook": "Healthier office lunches from local restaurants, without the office manager's hassle.",
+      "problem": "Office workers with catered lunches often have few healthy options, and office managers spend time arranging food.",
+      "product": "Meal ordering and office catering from local restaurants, planned around each office's budget.",
+      "traction": "Launched a few months ago. Multi-million-dollar annual run rate, growing quickly since catering began.",
       "terms": "Raising $3.7M at a $18.5M post-money valuation",
-      "risk": "Catering is low-margin and operations-heavy, and quality depends on outside restaurants.",
       "sources": [
         {
           "field": "problem",
@@ -644,13 +740,11 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Consumer",
+      "hook": "Experienced media and tech executives are building a new short-form video service for creators.",
       "problem": "Online video creators want better ways to make money from their work.",
-      "product": "A new online video service focused on short-form content from creators. Still in development; details are promised later this year.",
-      "business_model": "Not yet disclosed.",
-      "traction": "Pre-launch. No product or users yet.",
-      "team": "Experienced media and technology executives, with a team of product and engineering staff.",
+      "product": "Still in development, with details promised later this year. Business model not yet disclosed.",
+      "traction": "Pre-launch, with no product or users yet.",
       "terms": "Raising $77M at a $350M post-money valuation",
-      "risk": "This is a very large round at a high valuation before any product exists, and online video is crowded with free options.",
       "sources": [
         {
           "field": "product",
@@ -736,13 +830,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Fintech",
-      "problem": "Many young people find bank statements and budgeting tools hard to read, so they rarely track their spending.",
-      "product": "A mobile app that links to bank accounts and explains spending through a chat-style conversation, with weekly summaries, category breakdowns and comparisons. Users tap suggested replies instead of typing.",
-      "business_model": "Free to use. No revenue yet; the company is still testing how to make money.",
-      "traction": "Live on both major mobile platforms. User numbers are not disclosed.",
-      "team": "A small founding team that plans to hire machine-learning engineers.",
+      "hook": "A chat-style money app that explains spending to young people.",
+      "problem": "Many young people find bank statements and budgeting tools hard to read, so they rarely track spending.",
+      "product": "Links to bank accounts and explains spending in conversation, with weekly summaries, category breakdowns and comparisons. Users tap suggested replies. Free; still testing how to make money.",
+      "traction": "Live on both major mobile platforms.",
       "terms": "Raising $1.2M at a $6M post-money valuation",
-      "risk": "There is no business model yet, and banks and established finance apps offer similar spending insights for free.",
       "sources": [
         {
           "field": "traction",
@@ -880,13 +972,11 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Transportation",
-      "problem": "Self-driving vehicles could move people and goods without drivers, but the software that makes driving decisions is still a hard, unsolved problem.",
-      "product": "Self-driving software and hardware for commercial fleets.",
-      "business_model": "Sales to business fleets on fixed routes, such as delivery, ride-hailing and transit. Automaker deals are possible later.",
-      "traction": "Has approval to test on public roads. A few test vehicles are being prepared, and pilots with partners are planned.",
+      "hook": "Self-driving software and hardware for commercial fleets on fixed routes.",
+      "product": "Sold to business fleets such as delivery, ride-hailing and transit. Automaker deals possible later.",
       "team": "A team of AI researchers.",
+      "traction": "Approved to test on public roads. A few test vehicles being prepared; partner pilots planned.",
       "terms": "Raising $12M at a $54.5M post-money valuation",
-      "risk": "Large tech companies and automakers are spending far more on autonomy, and safety of the approach is unproven.",
       "sources": [
         {
           "field": "traction",
@@ -1031,13 +1121,11 @@
       "stage": "Series A",
       "region": "Seattle area",
       "sector": "Enterprise Software",
-      "problem": "Large companies want to run modern cloud software across providers without lock-in, but the open-source tools for this are still hard to set up.",
-      "product": "No product yet. Plans cloud infrastructure tooling, plus support and services, to help enterprises adopt popular open-source software.",
-      "business_model": "Sells products, plus support and services, around open-source software.",
-      "traction": "None yet. Its first offerings are expected in a few months.",
-      "team": "Two co-founders, a senior engineer and a senior product leader from a large tech company, both with deep open-source infrastructure experience.",
+      "hook": "Helping large companies run popular open-source cloud software across providers, without lock-in.",
+      "problem": "The open-source tools for this are still hard to set up.",
+      "product": "No product yet. Planned infrastructure tooling plus support and services; first offerings expected in a few months.",
+      "team": "A senior engineer and a senior product leader from a large tech company, both deep in open-source infrastructure.",
       "terms": "Raising $8.5M at a $38.6M post-money valuation",
-      "risk": "Large cloud providers offer competing managed services, and open-source companies often struggle to convert free users into paying customers.",
       "sources": [
         {
           "field": "problem",
@@ -1142,13 +1230,11 @@
       "stage": "Series A",
       "region": "Elsewhere in the US",
       "sector": "Hardware",
-      "problem": "Self-driving cars need to see fine detail and judge how fast nearby objects are moving.",
-      "product": "A lidar sensor for autonomous vehicles that also measures how fast objects are moving. The current unit is about the size of a drink can. A smaller version with no moving parts is in development.",
-      "business_model": "Plans to sell units to carmakers, autonomous-vehicle developers and suppliers, plus security customers.",
-      "traction": "A working system, not yet tuned on a vehicle. 22 full-time staff.",
+      "hook": "A lidar sensor for self-driving cars that also measures how fast objects are moving.",
+      "product": "Current unit is about drink-can size; a smaller version with no moving parts is in development. Aimed at carmakers, autonomous-vehicle developers, suppliers and security customers.",
       "team": "Engineers with a laser research background.",
+      "traction": "A working system, not yet tuned on a vehicle; 22 full-time staff.",
       "terms": "Raising $3.5M at a $15.9M post-money valuation",
-      "risk": "Better-funded lidar makers lead the market, and it must shrink the unit and cut cost.",
       "sources": [
         {
           "field": "product",
@@ -1355,13 +1441,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "problem": "Product teams gather feature requests from support tickets, emails and research, but track them in spreadsheets and wikis, so prioritizing is hard.",
-      "product": "Software that collects customer feedback, links it to planned features and goals, and scores features by user impact. Connects to common support tools.",
-      "business_model": "Monthly software subscriptions in tiers, with custom pricing for large companies.",
-      "traction": "Launched publicly last month after a paid beta. Over 150 customers, up from over 100 paying beta customers.",
-      "team": "An experienced product leader from an enterprise software company, with an engineering co-founder as CTO.",
+      "hook": "Feature requests scattered across tickets and spreadsheets? This scores them by user impact.",
+      "product": "Collects customer feedback, links it to planned features and goals, and connects to common support tools. Tiered monthly subscriptions.",
+      "team": "An experienced enterprise-software product leader, with an engineering co-founder as CTO.",
+      "traction": "Launched publicly last month after a paid beta. Over 150 customers, up from 100+ paying beta customers.",
       "terms": "Raising $1.3M at a $6.5M post-money valuation",
-      "risk": "A narrow category: teams may stick with free general tools, and larger vendors could add similar features.",
       "sources": [
         {
           "field": "traction",
@@ -1501,13 +1585,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Consumer",
-      "problem": "Busy professionals lose time on errands, and existing ways to hire help are slow and inconsistent.",
-      "product": "An app that sends a background-checked worker to handle errands and odd jobs on demand. Companies can set up accounts for their staff.",
-      "business_model": "Simple hourly pricing for customers. The company keeps a share.",
-      "traction": "Live in one city for a few months. About 100 active workers and a couple thousand jobs done. Most app reviews give five stars.",
-      "team": "An experienced founding team.",
+      "hook": "Tap an app, and a background-checked worker handles your errands on demand.",
+      "problem": "Busy professionals lose time on errands, and hiring help is slow and inconsistent.",
+      "product": "Simple hourly pricing; the company keeps a share. Companies can set up staff accounts.",
+      "traction": "Live in one city for a few months: about 100 active workers, a couple thousand jobs done, mostly five-star reviews.",
       "terms": "Raising $3.3M at a $16.5M post-money valuation",
-      "risk": "Barriers to entry are low and funded rivals exist. Margins depend on keeping workers busy at one fixed price.",
       "sources": [
         {
           "field": "product",
@@ -1653,13 +1735,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Fintech",
-      "problem": "Car insurance prices vary widely by insurer and state. Most comparison sites show only a few partners or lead to sales calls.",
-      "product": "A website that estimates what each insurer would charge a given driver, using public rate filings. It alerts users to possible savings.",
-      "business_model": "Free for consumers. Plans to earn referral fees from insurers.",
-      "traction": "Now covers more than 100 insurers and is expanding from one state to nationwide.",
-      "team": "Two co-founders who are alumni of a well-known accelerator.",
+      "hook": "See what every car insurer would charge you, without a single sales call.",
+      "problem": "Prices for the same driver vary widely, and comparison sites show only a few partners.",
+      "product": "Free website that estimates each insurer's price from public rate filings, earning referral fees.",
+      "traction": "Covers 100+ insurers; expanding from one state to nationwide.",
       "terms": "Raising $675K at a $3.4M post-money valuation",
-      "risk": "Insurers may resist price comparison. Estimates come from a model, not live quotes. Insurance lead generation is crowded.",
       "sources": [
         {
           "field": "problem",
@@ -1815,13 +1895,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Media",
-      "problem": "Readers face more news than they can keep up with, especially on mobile devices.",
-      "product": "A mobile news app with its own editorial approach, still in development, meant to help people get informed quickly. Most details are not yet public.",
-      "business_model": "Not yet disclosed.",
-      "traction": "Pre-launch. A five-person team, backed by experienced angel investors, plans to hire more engineers.",
+      "hook": "Too much news, too little time: a mobile app to help people get informed quickly.",
+      "product": "Mobile news app with its own editorial approach, still in development. Most details are not yet public.",
       "team": "Two experienced internet entrepreneurs.",
+      "traction": "Pre-launch; a five-person team backed by experienced angel investors, hiring more engineers.",
       "terms": "Raising $750K at a $3.8M post-money valuation",
-      "risk": "The product is unproven, consumer news apps are crowded, and there is no business model yet.",
       "sources": [
         {
           "field": "product",
@@ -2053,13 +2131,11 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Education",
-      "problem": "Quality university teaching reaches relatively few students, and most online offerings are recorded lectures with little interaction.",
-      "product": "An online learning platform that partners with universities to offer free interactive courses at large scale.",
-      "business_model": "Courses are free to students. The revenue model is not yet set.",
-      "traction": "Several universities have signed on and pilot courses have run, with more planned. The founders' earlier free online classes drew large international enrollments.",
+      "hook": "Quality university teaching reaches relatively few. This platform puts interactive courses online, free.",
+      "product": "Partners with universities to offer free interactive courses at large scale. The revenue model is not yet set.",
       "team": "Two university faculty members with technical backgrounds.",
+      "traction": "Several universities have signed on and pilot courses have run. The founders' earlier free online classes drew large international enrollments.",
       "terms": "Raising $22.2M at a $101M post-money valuation",
-      "risk": "Courses carry no formal credit, faculty buy-in is uncertain, and rival platforms are launching.",
       "sources": [
         {
           "field": "traction",
@@ -2248,13 +2324,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "problem": "Construction crews rely on paper blueprints, which are costly to print and quickly go out of date as designs change.",
-      "product": "Mobile software that keeps construction drawings in the cloud, so field teams always work from the latest version and can add notes and photos.",
-      "business_model": "Tiered monthly subscription, with a free starter tier.",
-      "traction": "Launched a few months ago. Used on thousands of projects, with fast user growth and paying customers.",
-      "team": "Founders with construction-industry and software backgrounds.",
+      "hook": "Construction crews still build from paper blueprints. This puts the latest drawings in their pocket.",
+      "problem": "Printed plans are costly and go out of date as soon as designs change.",
+      "product": "Mobile app keeping drawings in the cloud, with notes and photos. Free tier, then monthly plans.",
+      "traction": "Launched months ago, already used on thousands of projects with paying customers.",
       "terms": "Raising $1.1M at a $5.5M post-money valuation",
-      "risk": "Construction adopts technology slowly, and many field workers do not own tablets.",
       "sources": [
         {
           "field": "problem",

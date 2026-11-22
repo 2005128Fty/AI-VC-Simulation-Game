@@ -432,3 +432,28 @@
   2. Overrode the border on flip cards.
 - **Waiting on Tianyun:** explicit approval of the short flip format before cutting all cards and changing validate.js and CLAUDE.md.
 - **Tianyun's time:** 
+
+## 2026-11-22 — Short flip cards for all 100 companies
+- **What I did** (Tianyun approved the format explicitly):
+  - **Condensed cards:** four agents condensed the 84 existing cards to a hook plus 2–3 lines, 44–60 words, using only their existing text. The three approved samples were copied exactly. One card had 4 lines (Drive.ai) and was trimmed.
+  - **Pitch-time cards:** all 16 written as the pitch at the round. One agent wrote Blue Apron's card as the science-crowdfunding pitch the seed was raised for. Review edits:
+    - Imzy: post-round revenue model removed.
+    - Secret: team pedigree generalized.
+    - Skully: cut to 3 lines.
+    - SpoonRocket: unsure traction dropped.
+    - After a leak test of the 16 (14 high, 2 medium), 11 team lines with decodable backstories became roles and skills.
+  - **Validation:** `validate.js` now enforces the short format: hook and terms, 2–3 lines from problem/product/team/traction, 40–60 words, no business_model or risk.
+  - **Game:** flip cards in the UI.
+    - Front: round size, hook, check sizes, "See pitch".
+    - Back: chips, hook, lines, "Back to terms".
+    - Keyboard focus moves between sides, the hidden side is inert, flip state survives re-renders, and reduced motion gets an instant swap.
+  - **Docs:** CLAUDE.md section 4, `docs/schema.md` and the style guide updated.
+  - **Checks:** validation 0 errors; 32 tests pass; full game played in the browser with flips, no errors.
+  - **Review sheet:** `data/raw/pitch-cards-03-review.md` lists all 100 cards, with the pitch-time ones marked.
+- **What went wrong:**
+  1. Lily's card used "robotics", part of its real name.
+  2. The preview server had stopped.
+- **How it was fixed:**
+  1. Reworded (caught by validate.js).
+  2. Restarted.
+- **Tianyun's time:** 

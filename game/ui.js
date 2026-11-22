@@ -18,7 +18,8 @@
   const db = E.buildDb(window.COMPANIES);
   const SAVE_KEY = 'powerlaw.save.v1';
   const YEARS = [2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2026];
-  let G = null;        // the current game: {seed, state, log, offersDone, pendingOffers, pendingDeals, dealOrder, bench, hind}
+  let G = null;
+  const flipped = new Set();  // deal cards showing their back (this year only; not saved)        // the current game: {seed, state, log, offersDone, pendingOffers, pendingDeals, dealOrder, bench, hind}
   let charts = [];
 
   // ---------- formatting ----------
@@ -102,6 +103,7 @@
     G.pendingOffers = {};
     G.pendingDeals = {};
     G.dealOrder = [];
+    flipped.clear();
     G.offersDone = currentOffers().length === 0;
     save();
     renderTurn();
@@ -298,18 +300,58 @@
 
   function dealsSection(deals, offers) {
     const locked = !G.offersDone;
-    const placeholder = deals.some((id) => card(id).placeholder);
+    const placeholder = deals.some((id) => card(id).placeholder && !card(id).hook);
     return `<section class="panel deals ${locked ? 'locked' : ''}">
       <div class="panel-head">
         <h2>New deals for ${G.state.year} <span class="count">${deals.length}</span> <span class="picked ${pickedCount() >= E.DEAL_CAP ? 'full' : ''}">${pickedCount()} of ${E.DEAL_CAP} picked</span></h2>
-        <p class="muted">Back up to ${E.DEAL_CAP} companies a year. Pick a check size to invest; click it again to undo. Checks can be at most 50% of the round.${placeholder ? ' <em>Placeholder cards: the full pitch (problem, product, traction, team) comes in a later milestone.</em>' : ''}</p>
+        <p class="muted">Back up to ${E.DEAL_CAP} companies a year. Pick a check size to invest; click it again to undo. "See pitch" flips a card to the full pitch. Checks can be at most 50% of the round.${placeholder ? ' <em>Placeholder cards: the full pitch (problem, product, traction, team) comes in a later milestone.</em>' : ''}</p>
       </div>
       ${locked ? '<div class="lock-note">Answer this year\'s follow-on offers first.</div>' : ''}
       <div class="deal-grid">${deals.map((id) => dealCard(id, offers, locked)).join('')}</div>
     </section>`;
   }
 
+  // Flip card (approved format, 2026-11-22). Front: round size, one-line hook, check sizes, "See pitch".
+  // Back: the full pitch (2–3 lines) and "Back to terms". Cards without a hook use the older layout.
+  const PITCH_LINES = [['problem', 'Problem'], ['product', 'Product'], ['traction', 'Traction'], ['team', 'Team']];
   function dealCard(id, offers, locked) {
+    const c = company(id);
+    const k = c.card;
+    if (!k.hook) return legacyDealCard(id, offers, locked);
+    const entry = E.entryRound(c);
+    const chosen = G.pendingDeals[id];
+    const checks = dealChecks(id, offers);
+    const isFlipped = flipped.has(id);
+    const est = entry.post_money_estimated ? ' <span class="est" title="Post-money estimated by the rules in docs/rules.md (the real number isn\'t public)">est.</span>' : '';
+    const lines = PITCH_LINES.filter(([f]) => k[f]);
+    return `<article class="flip deal ${isFlipped ? 'is-flipped' : ''} ${chosen ? 'chosen' : ''}">
+      <div class="flip-inner">
+        <section class="face front" ${isFlipped ? 'inert aria-hidden="true"' : ''} aria-label="${esc(k.codename)}: terms">
+          <div class="face-top"><h3>${esc(k.codename)}</h3><span class="chip strong">${esc(k.stage)}</span></div>
+          <p class="round-size">Raising ${money(entry.amount)}<span class="post">at a ${money(entry.post_money)} post-money valuation${est}</span></p>
+          <p class="hook">${esc(k.hook)}</p>
+          <div class="checks" role="group" aria-label="Check size for ${esc(k.codename)}">
+            ${checks.map(({ check, fits, affordable, capFull }) => {
+              const ok = fits && affordable && !locked && !capFull;
+              const why = !fits ? 'More than 50% of the round' : capFull ? `You can back at most ${E.DEAL_CAP} companies a year` : !affordable ? 'Not enough cash' : `${pct(check / entry.post_money)} ownership`;
+              return `<button class="check ${chosen === check ? 'on' : ''}" data-action="deal" data-id="${id}" data-check="${check}" ${ok || chosen === check ? '' : 'disabled'} title="${why}">${money(check)}</button>`;
+            }).join('')}
+          </div>
+          <p class="own-preview">${chosen ? `You'd own <strong>${pct(chosen / entry.post_money)}</strong>` : checks[0].capFull && !locked ? '<span class="muted">5 companies picked this year</span>' : '&nbsp;'}</p>
+          <button class="flip-btn" data-action="flip" data-dir="open" data-id="${id}" aria-label="See the full pitch for ${esc(k.codename)}">See pitch →</button>
+        </section>
+        <section class="face back" ${isFlipped ? '' : 'inert aria-hidden="true"'} aria-label="${esc(k.codename)}: full pitch">
+          <div class="face-top"><h3>${esc(k.codename)}</h3></div>
+          <div class="chips"><span class="chip strong">${esc(k.stage)}</span><span class="chip">${esc(k.sector)}</span><span class="chip">${esc(k.region)}</span>${k.founded ? `<span class="chip">founded ${esc(k.founded)}</span>` : ''}</div>
+          <p class="back-hook">${esc(k.hook)}</p>
+          <ul class="back-lines">${lines.map(([f, label]) => `<li><span class="k">${label}</span>${esc(k[f])}</li>`).join('')}</ul>
+          <button class="flip-btn" data-action="flip" data-dir="close" data-id="${id}" aria-label="Back to the terms for ${esc(k.codename)}">← Back to terms</button>
+        </section>
+      </div>
+    </article>`;
+  }
+
+  function legacyDealCard(id, offers, locked) {
     const c = company(id);
     const k = c.card;
     const entry = E.entryRound(c);
@@ -702,6 +744,12 @@
         if (!G.dealOrder.includes(id)) G.dealOrder.push(id);
       }
       renderTurn();
+    } else if (a === 'flip') {
+      const id = el.dataset.id, open = el.dataset.dir === 'open';
+      if (open) flipped.add(id); else flipped.delete(id);
+      renderTurn();
+      const other = document.querySelector(`[data-action="flip"][data-id="${id}"][data-dir="${open ? 'close' : 'open'}"]`);
+      if (other) other.focus({ preventScroll: true });
     } else if (a === 'end-year') {
       endYear();
     } else if (a === 'share') {

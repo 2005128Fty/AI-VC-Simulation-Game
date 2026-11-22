@@ -104,7 +104,57 @@
       "Intel Capital",
       "Caterpillar Ventures"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Hawthorn",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Hardware",
+      "hook": "Commercial drones are coming. This startup sells the autopilot inside them, not the aircraft.",
+      "problem": "Drone builders rely on closed, costly autopilots that are hard to adapt for civilian jobs.",
+      "product": "Modular autopilot hardware with computer, sensors and radio, plus flight software buyers may modify royalty-free.",
+      "traction": "On sale for a few months and shipping to customers in the US and abroad.",
+      "terms": "Raising $3M at a $15M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Modular, open-architecture autopilots with integrated INS/GPS, air data, datalink radio, payload interfaces and a Linux computer; flight and mission software under a royalty-free license allowing modification and use in proprietary products",
+          "date": "2013-01",
+          "published": "2013-01",
+          "url": "https://www.gpsworld.com/unmanned-innovation-autopilots-integrate-vectornav-imu-into-its-insgps/"
+        },
+        {
+          "field": "traction",
+          "claim": "Product line launched commercially in November 2012 and the complete line is shipping to customers in the USA and abroad",
+          "date": "2013-01",
+          "published": "2013-01",
+          "url": "https://www.gpsworld.com/unmanned-innovation-autopilots-integrate-vectornav-imu-into-its-insgps/"
+        },
+        {
+          "field": "traction",
+          "claim": "Company was incorporated as Unmanned Innovation, Inc. (links the Jan 2013 product article to this company)",
+          "date": "2011",
+          "published": "undated (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Airware"
+        },
+        {
+          "field": "problem",
+          "claim": "Founded out of frustration with inflexible and costly autopilot systems for unmanned aircraft",
+          "date": "2011",
+          "published": "undated (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Airware"
+        },
+        {
+          "field": "problem",
+          "claim": "Fills the gap between military drone work and hobbyist drones; available technology was limited and 'black-boxy'; FAA opening US airspace to commercial drones",
+          "date": "2013-03",
+          "published": "2013-05",
+          "url": "https://techcrunch.com/2013/05/15/airware-raises-10-7m-to-build-brains-for-unmanned-drones"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
@@ -195,13 +245,11 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Consumer",
-      "problem": "Privately owned cars often sit unused for days while their owners travel, and renters pay high rates at rental counters.",
-      "product": "A car-sharing marketplace that puts idle privately owned cars to work as rentals. The company handles drop-off, cleaning and insurance.",
-      "business_model": "Renters pay less than traditional rental rates. Owners save on parking and get a small credit for each day their car is rented.",
-      "traction": "Live in one market since February. Rented more than 100 cars in its first weeks with little marketing. A second market is next.",
+      "hook": "Cars sitting idle while their owners travel, rented out for less than the rental counter.",
+      "product": "Car-sharing marketplace that handles drop-off, cleaning and insurance. Owners save on parking and earn a small credit per rental day.",
       "team": "Three first-time founders.",
+      "traction": "Live in one market since February; rented more than 100 cars in its first weeks with little marketing.",
       "terms": "Raising $5.5M at a $25M post-money valuation",
-      "risk": "Established rental and parking operators may push back. Damage and insurance costs could squeeze margins.",
       "sources": [
         {
           "field": "traction",
@@ -369,13 +417,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "problem": "Small companies handle HR tasks such as benefits, payroll deductions and new-hire paperwork with paper forms and outside advisers.",
-      "product": "Online HR software for small businesses that automates onboarding paperwork, benefits enrollment and payroll deductions.",
-      "business_model": "The software is free to clients. Revenue comes from commissions on related products that clients buy through it.",
-      "traction": "Launched about five months ago. More than 110 client companies, adding about 10 a week. A team of 12.",
-      "team": "Two co-founders: a business-focused founder with earlier startup experience and an engineer.",
+      "hook": "Small businesses still do HR on paper. This software automates it, free to clients.",
+      "product": "Online tool for onboarding paperwork, benefits enrollment and payroll deductions. Earns commissions on related products clients buy through it.",
+      "team": "A business founder with earlier startup experience and an engineer.",
+      "traction": "Launched about five months ago; more than 110 client companies, adding about 10 a week.",
       "terms": "Raising $2.1M at a $10.5M post-money valuation",
-      "risk": "Revenue depends on commission rates the company does not control. It needs regulatory approval state by state, and new rivals are likely.",
       "sources": [
         {
           "field": "traction",
@@ -509,13 +555,11 @@
       "stage": "Series A",
       "region": "Southern California",
       "sector": "Hardware",
-      "problem": "Immersive gaming displays have existed for decades but remain expensive and unconvincing.",
-      "product": "An immersive display headset for gaming that connects to a PC. Developer versions are out now, and a consumer version is planned.",
-      "business_model": "Sells developer kits now. Plans a consumer headset and a wider software platform.",
-      "traction": "Developer kits have shipped, and several major game-engine makers support the device.",
+      "hook": "Immersive gaming displays have disappointed for decades. This headset aims to change that.",
+      "product": "PC-connected gaming headset. Developer kits on sale now; a consumer version and wider software platform planned.",
       "team": "A hardware founder who built the prototype, and a CEO who previously co-founded and sold a technology company.",
+      "traction": "Developer kits have shipped, and several major game-engine makers support the device.",
       "terms": "Raising $16M at a $72.7M post-money valuation",
-      "risk": "Consumer demand is unproven, there is no consumer release date, and the hardware still needs major improvements.",
       "sources": [
         {
           "field": "traction",
@@ -633,13 +677,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "problem": "Small teams share logins to many web apps through spreadsheets and email, and removing a departing employee's access is slow and risky.",
-      "product": "A web tool for managing a team's access to its web apps. Admins grant and revoke each employee's access in one place.",
-      "business_model": "Free for very small teams. Paid monthly plans for larger companies.",
-      "traction": "Launched early this year and gained early users in its first weeks.",
+      "hook": "Grant and revoke a team's access to all its web apps from one place.",
+      "problem": "Small teams share logins through spreadsheets and email, and removing a departing employee's access is slow and risky.",
+      "product": "Web tool for managing each employee's app access. Free for very small teams; paid monthly plans for larger companies.",
       "team": "Three technical co-founders with experience at large software companies.",
       "terms": "Raising $1M at a $5M post-money valuation",
-      "risk": "Several startups are building team password tools, and big identity vendors could move down to small businesses.",
       "sources": [
         {
           "field": "problem",
@@ -796,13 +838,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Consumer",
-      "problem": "Buying and selling used furniture online is a hassle, because large items are hard to transport and listings are unreliable.",
-      "product": "An online used-furniture store. The company picks up sellers' items, photographs and lists them, and delivers them to buyers.",
-      "business_model": "Consignment: sellers receive a share of the sale price. Buyers pay a delivery fee on cheaper items, and prices drop if items don't sell.",
-      "traction": "Live in one city since late last year. Growing about 40% a month, and recently expanded its storage space.",
-      "team": "Four co-founders covering operations, technology, product and the business side.",
+      "hook": "Used furniture, bought and sold online without the hauling.",
+      "problem": "Large items are hard to transport, and online listings are unreliable.",
+      "product": "Online used-furniture store that picks up, photographs, lists and delivers items. Consignment: sellers get a share of the sale price.",
+      "traction": "Live in one city since late last year and growing about 40% a month.",
       "terms": "Raising $2.8M at a $14M post-money valuation",
-      "risk": "Pickup, storage and delivery are costly, and each new city needs its own warehouse and staff.",
       "sources": [
         {
           "field": "traction",
@@ -951,13 +991,11 @@
       "stage": "Seed",
       "region": "Southern California",
       "sector": "Consumer",
+      "hook": "Professional interior design, done remotely for a fixed price per project.",
       "problem": "Hiring an interior designer is costly and usually only practical for large budgets.",
-      "product": "Online interior design. Customers describe their room and style, and professional designers create designs remotely.",
-      "business_model": "Customers pay a fixed price per project rather than hourly. Independent designers do the work.",
-      "traction": "A basic test site drew about 1,500 sign-ups in six weeks. Early on, a few dozen designers finished about 50 paid projects in two to three months. The full site launched this summer.",
-      "team": "A founder with interior-design industry experience. Two staff when fundraising.",
+      "product": "Customers describe their room and style; independent designers create designs remotely.",
+      "traction": "A test site drew about 1,500 sign-ups in six weeks, and about 50 paid projects followed early on. The full site launched this summer.",
       "terms": "Raising $1.1M at a $5.5M post-money valuation",
-      "risk": "Revenue per project is small and online design demand is unproven. Designers and clients may take work off the platform.",
       "sources": [
         {
           "field": "traction",
@@ -1111,13 +1149,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Consumer",
-      "problem": "Busy parents struggle to get children to school and activities, and standard ride-hailing services are not built for kids riding alone.",
-      "product": "An app for booking rides for children in advance. Drivers have childcare experience and pass background checks, and parents can track each ride.",
-      "business_model": "A small monthly family membership plus per-ride fares.",
-      "traction": "Just launched in one metro area, with more than 100 drivers signed up.",
+      "hook": "Safe, pre-booked rides for kids, so busy parents can stop juggling school runs.",
+      "product": "App for booking children's rides in advance. Drivers have childcare experience and pass background checks; parents track each ride. Monthly family membership plus per-ride fares.",
       "team": "Led by a repeat founder with transportation-startup experience.",
+      "traction": "Just launched in one metro area, with more than 100 drivers signed up.",
       "terms": "Raising $2.6M at a $13M post-money valuation",
-      "risk": "Parents may need a long safety record before trusting it. Pre-booking and extra driver screening raise costs, and large ride-hailing companies could enter.",
       "sources": [
         {
           "field": "product",
@@ -1312,13 +1348,11 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "problem": "Companies that hire many workers need fast background checks. Traditional providers are slow and hard to connect to.",
-      "product": "An HR compliance service that screens candidates for companies hiring at high volume. It connects to clients' hiring systems. Most reports are ready within a day, from the same data sources as incumbents.",
-      "business_model": "Employers pay per report, with standard and premium tiers and volume discounts.",
-      "traction": "Launched six months ago. About 50 business customers, mostly from inbound leads. In July it ran about 1,500 checks a month, growing about 25% a week.",
-      "team": "Two software engineers.",
+      "hook": "Background checks for high-volume hiring, with most reports ready within a day.",
+      "problem": "Traditional background check providers are slow and hard to connect to.",
+      "product": "Plugs into clients' hiring systems, using the same data sources as incumbents. Employers pay per report.",
+      "traction": "About 50 business customers in six months, mostly inbound. About 1,500 checks in July, growing about 25% a week.",
       "terms": "Raising $9M at a $40.9M post-money valuation",
-      "risk": "Consumer reporting rules make compliance hard. Demand depends on fast-growing startup customers.",
       "sources": [
         {
           "field": "product",
@@ -1510,13 +1544,11 @@
       "stage": "Series A",
       "region": "New York area",
       "sector": "Consumer",
-      "problem": "Online shopping carries hidden costs, such as shipping and fulfillment, that shoppers pay without seeing. A few very large retailers dominate.",
-      "product": "A new general online store, still in development, that aims to be more efficient and give shoppers more control than existing retailers. Launch is planned for next year.",
-      "business_model": "Retail margins on products sold online. Details of the pricing model are not public.",
-      "traction": "Pre-launch. No customers or revenue yet.",
-      "team": "Led by a repeat e-commerce founder with a prior exit, joined by two former colleagues.",
+      "hook": "A new general online store that aims to be more efficient than today's retailers.",
+      "problem": "Online shopping hides shipping and fulfillment costs, and a few very large retailers dominate.",
+      "product": "A general online store, still in development, giving shoppers more control. Earns retail margins; launch planned next year.",
+      "team": "A repeat e-commerce founder with a prior exit, joined by two former colleagues.",
       "terms": "Raising $55M at a $250M post-money valuation",
-      "risk": "Competing with the largest online retailers on price takes huge capital, and the valuation is high for a company with no product yet.",
       "sources": [
         {
           "field": "traction",
@@ -1667,7 +1699,57 @@
       "Sway Ventures",
       "Menora Mivtachim"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Sycamore",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Fintech",
+      "hook": "An app that pays off credit cards from one cheaper line of credit.",
+      "problem": "Many adults carry balances on several credit cards, paying high interest rates and late fees.",
+      "product": "Users add their cards and pass a credit check; the app pays them from a lower-rate credit line.",
+      "team": "Two repeat founders.",
+      "terms": "Raising $2M at a $10M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "'Most adults in the U.S. have multiple personal credit cards'; 'at least 4 out of 10 of all U.S. households carry a balance'",
+          "date": "2015-2016",
+          "published": "2016-05",
+          "url": "https://techcrunch.com/2016/05/19/tally-raises-15-million-for-app-to-make-credit-cards-less-expensive-easier-to-manage"
+        },
+        {
+          "field": "problem",
+          "claim": "Card APRs typically 15-20 percent and late fees common (citing NYT 2016-05 and CFPB 2015-12)",
+          "date": "2015",
+          "published": "2016-05",
+          "url": "https://en.wikipedia.org/wiki/Tally_Technologies"
+        },
+        {
+          "field": "product",
+          "claim": "Users scan their cards, pass a brief credit check, and authorize the startup to pay the bills from its own line of credit; in stealth for longer than a year",
+          "date": "2015",
+          "published": "2016-05",
+          "url": "https://techcrunch.com/2016/05/19/tally-raises-15-million-for-app-to-make-credit-cards-less-expensive-easier-to-manage"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founders previously founded a solar energy company funded by a large venture firm",
+          "date": "2012-05",
+          "published": "2012-05",
+          "url": "https://venturebeat.com/entrepreneur/gen110-grabs-funding"
+        },
+        {
+          "field": "team",
+          "claim": "Founded May 2015 by the two co-founders; seed of $2M in June 2015",
+          "date": "2015-06",
+          "published": "2016-05",
+          "url": "https://en.wikipedia.org/wiki/Tally_Technologies"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Money went in during 2015; first press report May 2016 (decision 6 may change the pool year). Entry round corrected 2026-11-22 (decision of Tianyun to fix data; verified by a fresh agent)."
@@ -1749,13 +1831,11 @@
       "stage": "Series A",
       "region": "New York area",
       "sector": "Healthcare",
-      "problem": "Residents of long-term care facilities are often sent to hospital for problems that could be handled on site, at high cost.",
-      "product": "Remote care services for long-term care facilities, so staff can get a physician's help quickly and avoid unnecessary transfers.",
-      "business_model": "Facilities pay a subscription. The company also bills public and private insurers for patient visits.",
-      "traction": "Live in three facilities since last summer. Says hospital transfers fell by roughly half among patients seen. Twelve full-time staff.",
-      "team": "A founding team that includes an emergency physician and a technical co-founder.",
+      "hook": "Bring a physician to long-term care residents remotely, and avoid costly hospital trips.",
+      "problem": "Residents are often sent to hospital for problems that could be handled on site.",
+      "product": "Remote physician help for facility staff. Facilities pay a subscription, and insurers are billed for visits.",
+      "traction": "Live in three facilities since last summer; says hospital transfers fell by roughly half among patients seen.",
       "terms": "Raising $10M at a $45.5M post-money valuation",
-      "risk": "Results come from a small sample, malpractice liability is a concern, and revenue depends on insurer reimbursement.",
       "sources": [
         {
           "field": "traction",
@@ -1888,7 +1968,64 @@
       "O'Reilly AlphaTech Ventures",
       "Index Ventures"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Petrel",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "Elsewhere in the US",
+      "sector": "Consumer",
+      "hook": "Online communities without the harassment: a discussion platform designed for kindness from day one.",
+      "problem": "Big discussion sites are full of harassment, and rules added later rarely fix a toxic culture.",
+      "product": "A planned home for interest communities with clear conduct rules and no ads.",
+      "team": "Experienced consumer-internet product leaders.",
+      "terms": "Raising $3M at a $15M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Founders left a large discussion site in summer 2015 because they couldn't find the inclusive community they wanted; set out to build a platform encouraging kinder interactions",
+          "date": "2015-07",
+          "published": "2017-04",
+          "url": "https://techcrunch.com/2017/04/25/a-chat-with-imzy-co-founder-jessica-moreno-on-building-a-kinder-online-community/"
+        },
+        {
+          "field": "problem",
+          "claim": "Founder argues social sites attract harassers and the culture can't be addressed in retrospect, so problems must be handled early",
+          "date": "2015-2016",
+          "published": "2016-04",
+          "url": "https://thenextweb.com/news/fired-reddit-exec-quietly-launches-izzy-a-warmer-fuzzier-reddit"
+        },
+        {
+          "field": "product",
+          "claim": "Platform started with basic rules for how people should treat each other",
+          "date": "2016",
+          "published": "2017-04",
+          "url": "https://techcrunch.com/2017/04/25/a-chat-with-imzy-co-founder-jessica-moreno-on-building-a-kinder-online-community/"
+        },
+        {
+          "field": "product",
+          "claim": "No advertising; main revenue from tips users give each other, plus a small cut of transactions",
+          "date": "2016-04",
+          "published": "2016-04",
+          "url": "https://thenextweb.com/news/fired-reddit-exec-quietly-launches-izzy-a-warmer-fuzzier-reddit"
+        },
+        {
+          "field": "team",
+          "claim": "CEO was product chief at a large discussion site until July 2015; co-founder was its head of community until August 2015; they had spent about six years building community there",
+          "date": "2015-08",
+          "published": "2017-04",
+          "url": "https://techcrunch.com/2017/04/25/a-chat-with-imzy-co-founder-jessica-moreno-on-building-a-kinder-online-community/"
+        },
+        {
+          "field": "traction",
+          "claim": "None public: in stealth; product launched quietly in early 2016",
+          "date": "2016-04",
+          "published": "2016-04",
+          "url": "https://thenextweb.com/news/fired-reddit-exec-quietly-launches-izzy-a-warmer-fuzzier-reddit"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Form D (Saurus, Inc.) shows the seed went in 2015-08-03; first press report May 2016 (decision 6 may change the pool year). Entry date moved to 2015-08 under rules v1.8 (SEC first sale > 6 months before press)."
@@ -1985,13 +2122,11 @@
       "stage": "Seed",
       "region": "Elsewhere in the US",
       "sector": "Hardware",
-      "problem": "Warehouses need to pick orders faster as e-commerce grows.",
-      "product": "Robots and software to automate order fulfillment in e-commerce and retail warehouses. Still in development.",
-      "business_model": "Will sell its systems to e-commerce and retail warehouse operators. Pricing is not public.",
+      "hook": "As e-commerce grows, warehouses must pick orders faster. These robots are built for it.",
+      "product": "Robots and software to automate order fulfillment in e-commerce and retail warehouses. Still in development; sold to warehouse operators.",
+      "team": "Founders with warehouse-automation, robotics and hardware product experience.",
       "traction": "Founded last year. Pilot programs with customers are under way.",
-      "team": "Founders with warehouse-automation, robotics and hardware product experience. The new money will grow the engineering team.",
       "terms": "Raising $6M at a $30M post-money valuation",
-      "risk": "Robots are costly and slow to deploy, and several funded startups are chasing the same opening.",
       "sources": [
         {
           "field": "traction",
@@ -2181,13 +2316,11 @@
       "stage": "Series A",
       "region": "Elsewhere in the US",
       "sector": "Fintech",
-      "problem": "Many insurance prices rest mainly on demographic data rather than actual behavior, so low-risk customers end up paying for high-risk ones.",
-      "product": "An insurance startup that sells and services policies through a mobile app and uses mobile data to price them.",
-      "business_model": "A licensed insurer that earns premiums, backed by reinsurance.",
-      "traction": "Just launched in one state after a private trial, and has applied in more. It says its best-rated customers save substantially.",
+      "hook": "Insurance priced on how customers actually behave, not on their demographics.",
+      "product": "Licensed insurer that sells and services policies through a mobile app, using mobile data to price them.",
       "team": "A founder with industry experience and a technical co-founder.",
+      "traction": "Just launched in one state after a private trial, and has applied in more. Says its best-rated customers save substantially.",
       "terms": "Raising $5M at a $22.7M post-money valuation",
-      "risk": "Getting licensed state by state is slow and needs capital, and behavior-based pricing is unproven at scale.",
       "sources": [
         {
           "field": "traction",
@@ -2429,13 +2562,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Fintech",
-      "problem": "Recent graduates often lack credit history, so they struggle to fund a new business or an unusual career path.",
-      "product": "An online platform that funds recent graduates using their academic records. Individual backers supply the money.",
-      "business_model": "Takes a small percentage of money raised and a small cut of repayments to backers.",
+      "hook": "Funding recent graduates based on their academic records, not their credit history.",
+      "problem": "Graduates without credit history struggle to fund a new business or an unusual career path.",
+      "product": "Online platform where individual backers fund graduates. Takes a small percentage of money raised and a small cut of repayments.",
       "traction": "Early stage. A few graduates have been funded so far.",
-      "team": "An experienced technology executive.",
       "terms": "Raising $1.8M at a $8.8M post-money valuation",
-      "risk": "Returns for backers are untested, and many funded graduates may not succeed.",
       "sources": [
         {
           "field": "product",
@@ -2657,7 +2788,57 @@
       "Accomplice",
       "Harvey Golub"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Jasper",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "Elsewhere in the US",
+      "sector": "Fintech",
+      "hook": "Many large bills still can't go on a card. This startup changes that.",
+      "problem": "Many schools and billers refuse cards on large payments because card fees are too high.",
+      "product": "An online service for paying multi-thousand-dollar bills by card. Payers cover a small fee; billers pay nothing upfront.",
+      "team": "Two recent university graduates.",
+      "terms": "Raising $2.3M at a $11.7M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Card processing start-up that intermediates online credit card payment of large purchases, typically in the USD 5,000-10,000 range; about 10 employees",
+          "date": "2012-05",
+          "published": "2012-05",
+          "url": "https://www.electronicpaymentsinternational.com/?p=44070"
+        },
+        {
+          "field": "problem",
+          "claim": "University only accepted bank payments because card fees are prohibitive for large transactions",
+          "date": "2011-2012",
+          "published": "undated",
+          "url": "https://research.contrary.com/company/plastiq"
+        },
+        {
+          "field": "product",
+          "claim": "Brings card payments to industries that avoid them (tuition, tax, rent); consumers pay a small per-transaction fee; no upfront cost to merchants",
+          "date": "2013-02",
+          "published": "2013-02",
+          "url": "https://techcrunch.com/?p=766878"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founded by two recent graduates; idea came after the founder couldn't use a credit card for tuition",
+          "date": "2011-2012",
+          "published": "2013-02",
+          "url": "https://techcrunch.com/?p=766878"
+        },
+        {
+          "field": "team",
+          "claim": "Founder recruited a fellow student as co-founder after graduating",
+          "date": "2011-2012",
+          "published": "undated",
+          "url": "https://research.contrary.com/company/plastiq"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Entry date corrected to the first press report (May 2012)."

@@ -57,13 +57,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Consumer",
+      "hook": "Long-distance rides in the empty seats of drivers already making the trip.",
       "problem": "Long-distance travel is costly, while many road-trip drivers have empty seats.",
-      "product": "A website where drivers offer spare seats on long-distance trips and passengers book them. Profiles, reviews, mutual friends and references build trust.",
-      "business_model": "Riders pay in cash or by card. The company takes a small cut of card payments.",
-      "traction": "An early pilot produced several hundred completed rides in three weeks. Hundreds of rides have since been posted on major routes in its home region.",
-      "team": "Three co-founders, including one with sales and marketing experience in online advertising.",
+      "product": "Website where drivers offer spare seats and passengers book them, with profiles, reviews and mutual friends to build trust. Takes a small cut of card payments.",
+      "traction": "An early pilot produced several hundred rides in three weeks.",
       "terms": "Raising $1.3M at a $6.5M post-money valuation",
-      "risk": "Competing ridesharing services exist. Each route needs enough drivers and riders, and cash payments earn nothing.",
       "sources": [
         {
           "field": "traction",
@@ -242,13 +240,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Consumer",
-      "problem": "Players like sharing their game moments online, but mobile games offer few built-in ways to do it.",
-      "product": "A developer tool that adds social sharing features to mobile games. Developers can integrate it quickly.",
-      "business_model": "Free for developers, and pitched as free marketing for their games. No revenue model yet.",
-      "traction": "Hundreds of developers signed up within two months of launch, and the number of live games using it has more than doubled.",
-      "team": "Three engineering co-founders.",
+      "hook": "Players love sharing game moments. This lets any mobile game add social sharing quickly.",
+      "problem": "Mobile games offer few built-in ways to share moments online.",
+      "product": "Developer tool for social sharing, free and pitched as free marketing for games. No revenue model yet.",
+      "traction": "Hundreds of developers signed up within two months of launch; live games using it have more than doubled.",
       "terms": "Raising $1.5M at a $7.5M post-money valuation",
-      "risk": "There is no revenue yet, and platform owners could build similar features.",
       "sources": [
         {
           "field": "traction",
@@ -386,13 +382,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Fintech",
-      "problem": "Online platforms must collect money from buyers and pay out many third parties. Standard payment processors handle only the first part well.",
-      "product": "Payment tools for online platforms that pay out to many third parties: card collection, fee handling, fraud checks, tax reporting and payouts to sellers' bank accounts.",
-      "business_model": "No upfront cost. Earns a percentage fee on each card payment and a flat fee per seller payout.",
+      "hook": "Payments for platforms that collect from buyers and pay out many sellers.",
+      "problem": "Standard processors handle collecting money well, but not paying out many third parties.",
+      "product": "Card collection, fees, fraud checks, tax reporting and seller payouts. No upfront cost: a percentage per card payment plus a flat fee per payout.",
       "traction": "More than 150 companies are in its beta program.",
-      "team": "Three co-founders with early-stage e-commerce startup experience. Accelerator alumni.",
       "terms": "Raising $1.4M at a $7M post-money valuation",
-      "risk": "Larger, better-funded payment processors offer similar collection tools. Handling payouts adds fraud and compliance exposure.",
       "sources": [
         {
           "field": "traction",
@@ -504,13 +498,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Consumer",
-      "problem": "Couples' conversations are scattered across texts, email and social networks, none of which is built for just two people.",
-      "product": "A private mobile app for couples to share messages, photos, sketches, locations, a shared to-do list and milestone reminders.",
-      "business_model": "Free. No revenue model has been announced.",
-      "traction": "Over 200,000 downloads since launch earlier this year, with heavy messaging activity in the first days.",
+      "hook": "Texts, email and social networks aren't built for two. This app is just for couples.",
+      "product": "Private mobile app to share messages, photos, sketches, locations, a shared to-do list and milestone reminders. Free.",
       "team": "A team of accelerator alumni.",
+      "traction": "Over 200,000 downloads since launch earlier this year, with heavy messaging in the first days.",
       "terms": "Raising $4.2M at a $21M post-money valuation",
-      "risk": "Early downloads may not turn into lasting use. Several similar couples apps exist, and a larger private social network could add the same features.",
       "sources": [
         {
           "field": "product",
@@ -701,13 +693,11 @@
       "stage": "Seed",
       "region": "Southern California",
       "sector": "Consumer",
-      "problem": "Name-brand personal-care refills are expensive, and buying them means regular trips to a store.",
-      "product": "A subscription service that mails personal-care consumables to members every month, starting with one everyday item. The reusable starter part comes free.",
-      "business_model": "Low-priced monthly plans in a few tiers by quantity, plus shipping. Plans to add other grooming products for men and women.",
-      "traction": "A bootstrapped beta site tested the concept for most of last year. The full public launch is happening this month. No customer numbers are public yet.",
-      "team": "A founder who bootstrapped the early version before raising outside money.",
+      "hook": "Low-priced personal-care refills mailed every month, with no store trips.",
+      "problem": "Name-brand personal-care refills are expensive and mean regular trips to a store.",
+      "product": "Subscription mailing one everyday item monthly; the reusable starter part is free. A few tiers by quantity, plus shipping.",
+      "traction": "A bootstrapped beta ran most of last year. Full public launch is this month.",
       "terms": "Raising $1M at a $5M post-money valuation",
-      "risk": "Large incumbent brands dominate the category and could respond on price. How long subscribers stay is unproven.",
       "sources": [
         {
           "field": "traction",
@@ -953,7 +943,49 @@
       "Canada Pension Plan Investment Board",
       "Dragoneer Investment Group"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Osprey",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Real Estate",
+      "hook": "Mapping the local knowledge online search lacks, starting in one big city.",
+      "problem": "Location services know where people go, but local, real-world questions still get little help from tech.",
+      "product": "Paid staff gather data on the ground; software turns it into a consumer service.",
+      "team": "A technical founder and a co-founder with a finance background.",
+      "terms": "Raising $8M at a $40M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Existing location services 'know where you have been, but don't really know who you are'; aim to fix real-world problems in areas with little technology",
+          "date": "2012-12",
+          "published": "2012-12",
+          "url": "https://techcrunch.com/2012/12/16/urban-compass/"
+        },
+        {
+          "field": "product",
+          "claim": "Still in stealth; a human network of employed data collectors in urban areas, followed by software; direct-to-consumer; data drive starts in New York, later London and San Francisco",
+          "date": "2012-12",
+          "published": "2012-12",
+          "url": "https://techcrunch.com/2012/12/16/urban-compass/"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founder is a search-and-discovery engineer who previously sold businesses to two large internet companies; other co-founder is a former investment banker",
+          "date": "2012-12",
+          "published": "2012-12",
+          "url": "https://techcrunch.com/2012/12/16/urban-compass/"
+        },
+        {
+          "field": "traction",
+          "claim": "No product launched yet; 15 people working there",
+          "date": "2012-12",
+          "published": "2012-12",
+          "url": "https://techcrunch.com/2012/12/16/urban-compass/"
+        }
+      ],
+      "pitch_time": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
@@ -1046,13 +1078,11 @@
       "stage": "Series A",
       "region": "Southern California",
       "sector": "Consumer",
-      "problem": "Young women who want distinctive, trend-led clothing find most online fashion stores bland and hard to browse.",
-      "product": "An online women's fashion retailer with a strong brand voice, selling trend-led clothing.",
-      "business_model": "Buys inventory and sells directly to consumers online at moderate prices. It has a large social media following.",
-      "traction": "Tens of millions of dollars in revenue last year, growing several-fold each year, and profitable. About 150,000 customers.",
+      "hook": "A trend-led women's fashion brand with a strong voice, and it's already profitable.",
+      "product": "Online retailer that buys inventory and sells direct at moderate prices, with a large social media following.",
       "team": "Founder-led, with about 100 staff.",
+      "traction": "Tens of millions of dollars in revenue last year, growing several-fold each year. About 150,000 customers.",
       "terms": "Raising $9M at a $70M post-money valuation",
-      "risk": "Fashion taste shifts quickly, and the brand relies heavily on its founder's eye. Fast-fashion chains and large online retailers compete for the same shoppers.",
       "sources": [
         {
           "field": "traction",
@@ -1223,13 +1253,11 @@
       "stage": "Seed",
       "region": "New York area",
       "sector": "Consumer",
-      "problem": "Online shoppers waiting for an item to go on sale must keep checking retailer sites, and they often miss short-lived discounts and coupon codes.",
-      "product": "A free web tool that lets shoppers save products from online stores and get an alert when the price drops or a coupon code appears.",
-      "business_model": "Free for shoppers. The company has not disclosed how it will make money.",
-      "traction": "In an invite-only beta since spring. User numbers have not been disclosed.",
+      "hook": "Never miss a sale again: get alerted the moment a saved product drops in price.",
+      "problem": "Shoppers waiting for a sale must keep checking retailer sites, and often miss short-lived discounts and coupon codes.",
+      "product": "Free web tool to save products from online stores and get alerts on price drops or new coupon codes.",
       "team": "Two co-founders with retail-industry experience.",
       "terms": "Raising $750K at a $3.8M post-money valuation",
-      "risk": "Price alerts are easy to copy, and large retailers and shopping sites could offer the same feature.",
       "sources": [
         {
           "field": "traction",
@@ -1341,13 +1369,11 @@
       "stage": "Seed",
       "region": "Seattle area",
       "sector": "Media",
-      "problem": "Self-published authors pay for editing, design and marketing up front, while traditional publishers take on few new writers.",
-      "product": "A publishing platform that connects selected authors with freelance editors, designers and marketers. Books sell as e-books and print-on-demand through major online and physical stores.",
-      "business_model": "No up-front fees for authors. The company and its contributors share in book profits.",
+      "hook": "Authors get a professional publishing team and pay nothing up front.",
+      "problem": "Self-published authors pay for editing, design and marketing up front; traditional publishers take on few new writers.",
+      "product": "Matches selected authors with freelance editors, designers and marketers, who share book profits with the company. Books sell through major stores.",
       "traction": "Several hundred titles published, with more than two million copies distributed.",
-      "team": "Founders from outside traditional publishing, including a technical co-founder who built the platform.",
       "terms": "Raising $1.2M at a $6.2M post-money valuation",
-      "risk": "Most books sell few copies, and freelancers paid only from sales may not stay.",
       "sources": [
         {
           "field": "traction",
@@ -1486,13 +1512,11 @@
       "stage": "Series A",
       "region": "New York area",
       "sector": "Hardware",
-      "problem": "Travelers often lose track of their belongings and run out of phone battery on the road.",
-      "product": "A connected consumer travel product with a companion app and a built-in battery that charges devices. The app adds tracking and security features.",
-      "business_model": "Premium-priced hardware, with more connected travel products planned.",
-      "traction": "A crowdfunding pre-sale raised far more than its goal, and first deliveries began a few months ago.",
-      "team": "Several co-founders with travel-startup and hardware engineering experience.",
+      "hook": "A connected travel product that keeps your belongings tracked and your phone charged.",
+      "problem": "Travelers often lose track of belongings and run out of phone battery.",
+      "product": "Premium-priced travel hardware with a built-in battery that charges devices, plus an app for tracking and security.",
+      "traction": "A crowdfunding pre-sale raised far more than its goal; first deliveries began a few months ago.",
       "terms": "Raising $11.5M at a $52.3M post-money valuation",
-      "risk": "Mass-producing electronics overseas is hard, and premium pricing pits it against established consumer brands.",
       "sources": [
         {
           "field": "traction",
@@ -1638,13 +1662,10 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "problem": "Apps need to reach users by email, push notification and text, but triggered campaigns across these channels usually take a lot of engineering work.",
-      "product": "Software that lets marketers set up messages triggered by what users do in an app, across push, email, text and in-app channels, with A/B tests and dashboards.",
-      "business_model": "Monthly subscription priced by active users messaged, from about $150 to about $900 a month.",
-      "traction": "Launched last summer. Used by 16 companies, mostly in education, financial services and healthcare.",
-      "team": "Two co-founders who worked on growth and engineering at a consumer marketplace startup.",
+      "hook": "Let marketers trigger push, email and text messages from in-app behavior, without heavy engineering.",
+      "product": "Triggered campaigns across push, email, text and in-app, with A/B tests and dashboards. Monthly plans from about $150 to $900, priced by active users messaged.",
+      "traction": "Launched last summer; used by 16 companies, mostly in education, financial services and healthcare.",
       "terms": "Raising $550K at a $2.8M post-money valuation",
-      "risk": "Marketing automation is crowded with larger vendors, and the customer base is small.",
       "sources": [
         {
           "field": "traction",
@@ -1772,13 +1793,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Hardware",
-      "problem": "Specialty drinks taste very different depending on how they are brewed, and most people brew them at home by guesswork.",
-      "product": "A connected kitchen appliance for specialty beverages that tailors brewing via an app.",
-      "business_model": "Sells the appliance at a premium price, plus its own consumables.",
-      "traction": "A first pre-order batch of several hundred machines sold out, bringing in a few hundred thousand dollars. A second batch is on pre-order for spring delivery.",
+      "hook": "Most people brew specialty drinks by guesswork. This connected appliance gets it right.",
+      "product": "Kitchen appliance that tailors brewing via an app. Sold at a premium price, plus its own consumables.",
       "team": "Led by an experienced consumer-hardware engineer.",
+      "traction": "A first pre-order batch of several hundred machines sold out, bringing in a few hundred thousand dollars. A second batch is on pre-order.",
       "terms": "Raising $5.1M at a $25.5M post-money valuation",
-      "risk": "It costs many times more than ordinary brewing appliances, so demand beyond early adopters is unproven. Building hardware is expensive.",
       "sources": [
         {
           "field": "product",
@@ -1911,13 +1930,11 @@
       "stage": "Seed",
       "region": "Southern California",
       "sector": "Consumer",
-      "problem": "Renting a car at the airport means shuttles, counters and lines. Three large companies control most of the market.",
-      "product": "An app that delivers a rental car to the customer at the airport curb. Delivery to homes and hotels is in beta.",
-      "business_model": "Owns no cars. It rents out spare cars from independent rental companies through its app.",
-      "traction": "Just launched at one major airport, with access to more than 5,000 partner cars in that metro area. A second city is planned next.",
-      "team": "Three co-founders with earlier startup and consulting experience.",
+      "hook": "Skip the airport rental counter. Your rental car meets you at the curb.",
+      "problem": "Airport rentals mean shuttles, counters and lines. Three large companies control most of the market.",
+      "product": "Owns no cars: rents spare cars from independent rental companies. Home and hotel delivery in beta.",
+      "traction": "Live at one major airport, with 5,000+ partner cars there. A second city is next.",
       "terms": "Raising $1.3M at a $6.5M post-money valuation",
-      "risk": "Delivery adds labor and logistics cost to every rental, and the large rental companies could offer the same service.",
       "sources": [
         {
           "field": "problem",

@@ -49,13 +49,10 @@
       "stage": "Seed",
       "region": "New York area",
       "sector": "Consumer",
-      "problem": "People want playful ways to capture moments with friends.",
-      "product": "A photo-sharing app with animated formats, a feed and group sharing, plus a paid events product for brands.",
-      "business_model": "The consumer app is free. Brands pay for the events product and sponsored filters.",
-      "traction": "Over a million registered users within nine months of launch and tens of millions of posts. The events product has hundreds of corporate clients. Said it was profitable in late 2014.",
-      "team": "A three-person founding team.",
+      "hook": "A playful photo-sharing app for friends, with a side business brands pay for.",
+      "product": "Animated formats, a feed and group sharing, free for consumers. Brands pay for an events product and sponsored filters.",
+      "traction": "Over a million registered users within nine months and tens of millions of posts. Hundreds of corporate event clients; said it was profitable in late 2014.",
       "terms": "Raising $1.5M at a $7.5M post-money valuation",
-      "risk": "Large photo platforms can copy new formats quickly, and keeping a consumer app growing is hard.",
       "sources": [
         {
           "field": "product",
@@ -235,13 +232,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Consumer",
-      "problem": "Online orders usually arrive during the day, when many people are at work, so packages get missed.",
-      "product": "Shoppers send online orders to the company's warehouse, then pick an evening delivery hour in an app, any day. Retailers can add it through an API.",
-      "business_model": "A small flat fee per delivery or a monthly subscription. Partners can offer it free to their customers.",
-      "traction": "Live in one city with over 25,000 packages delivered. One API partner signed, others testing. Two more cities planned this summer.",
-      "team": "Two co-founders: a technical founder and an engineer who built the partner API.",
+      "hook": "Online orders, delivered in the evening hour you choose, any day.",
+      "problem": "Orders usually arrive during the day, when people are at work, so packages get missed.",
+      "product": "Orders go to its warehouse; shoppers pick an hour in an app. Per-delivery fee or monthly subscription; retailers can integrate via API.",
+      "traction": "Live in one city with 25,000+ packages delivered; one API partner signed.",
       "terms": "Raising $1.5M at a $7.5M post-money valuation",
-      "risk": "Late-evening delivery is costly to run, and large retailers and carriers are building faster delivery of their own.",
       "sources": [
         {
           "field": "traction",
@@ -362,13 +357,11 @@
       "stage": "Seed",
       "region": "Seattle area",
       "sector": "Consumer",
-      "problem": "Watching other people play games online is popular, but virtual reality games are hard to share with viewers.",
-      "product": "A platform for sharing and watching VR game experiences, built to keep the immersive feel for viewers.",
-      "business_model": "Advertising and sponsorships, including branded virtual items.",
-      "traction": "Has met with more than 50 game studios about building its technology into their games. Beta planned for this summer.",
+      "hook": "Watching others play games online is popular. This makes virtual reality games watchable.",
+      "product": "Platform for sharing and watching VR game experiences that keeps the immersive feel. Earns from ads and sponsorships, including branded virtual items.",
       "team": "Founder is a former executive in game technology.",
+      "traction": "Has met with more than 50 game studios about integration. Beta planned this summer.",
       "terms": "Raising $3.3M at a $16.5M post-money valuation",
-      "risk": "VR headsets are still rare, and the product depends on studios building it into their games.",
       "sources": [
         {
           "field": "product",
@@ -464,13 +457,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Healthcare",
-      "problem": "Breast pumps are loud, uncomfortable and give mothers little information about how much milk they produce.",
-      "product": "A redesigned breast pump with app connectivity, built to be quieter and more comfortable. It measures milk output.",
-      "business_model": "Sells the pump to consumers at a premium price. Aims for insurance coverage and retail distribution.",
-      "traction": "Pre-revenue. Medical-device clearance is expected within a few months, with first shipments planned for later this year. About three years of development.",
-      "team": "Two co-founders with medical-device and healthcare experience.",
+      "hook": "A breast pump redesigned to be quieter, more comfortable, and app-connected.",
+      "problem": "Breast pumps are loud, uncomfortable and tell mothers little about how much milk they produce.",
+      "product": "Connected pump that measures milk output, sold at a premium price. Aims for insurance coverage and retail distribution.",
+      "traction": "About three years of development. Device clearance expected within months; first shipments later this year.",
       "terms": "Raising $3.9M at a $19.5M post-money valuation",
-      "risk": "It needs regulatory clearance before selling, and established pump brands dominate the category.",
       "sources": [
         {
           "field": "traction",
@@ -589,13 +580,11 @@
       "stage": "Series A",
       "region": "Seattle area",
       "sector": "Enterprise Software",
-      "problem": "People's documents, messages and web pages are spread across many apps and devices, and finding something seen weeks ago is hard.",
-      "product": "A cross-app personal search tool that indexes a user's documents, messages and browsing history in one place, on desktop and mobile. Users can block apps or delete items.",
-      "business_model": "Free basic version. Paid team and admin features are planned. No advertising.",
-      "traction": "Just opened a public beta on two platforms, with two more coming. User numbers are not disclosed.",
+      "hook": "One search for everything you've seen across your apps and devices.",
+      "problem": "Documents, messages and web pages are spread across many apps, so finding something seen weeks ago is hard.",
+      "product": "Indexes documents, messages and browsing history on desktop and mobile; users can block apps or delete items. Free basic version, no ads.",
       "team": "Led by a repeat founder with a security-engineering background.",
       "terms": "Raising $20.7M at a $94.1M post-money valuation",
-      "risk": "Indexing so much personal data raises privacy concerns, and large platform companies could build similar search.",
       "sources": [
         {
           "field": "traction",
@@ -698,7 +687,64 @@
       "Techstars",
       "Western Technology Investments"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Aspen",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "hook": "A motorcycle helmet that lets riders see behind them without turning their heads.",
+      "problem": "Riders glance away from the road at mirrors, maps and phones, and blind spots cause crashes.",
+      "product": "A helmet with a heads-up display and rear-view camera, plus voice-controlled navigation, calls and music.",
+      "team": "A transportation-safety researcher and a co-founder.",
+      "terms": "Raising $1.5M at a $7.7M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Camera lets riders see blind spots without breaking their forward line of sight; 'For riders, awareness is crucial'",
+          "date": "2013-10",
+          "published": "2013-10",
+          "url": "https://finance.yahoo.com/news/skully-turns-heads-launch-intelligent-120000482.html"
+        },
+        {
+          "field": "product",
+          "claim": "Helmet with HUD showing turn-by-turn navigation and live rear-view feed; 180-degree rear camera; voice control for calls, navigation and music, iPhone and Android",
+          "date": "2013-10",
+          "published": "2013-10",
+          "url": "https://finance.yahoo.com/news/skully-turns-heads-launch-intelligent-120000482.html"
+        },
+        {
+          "field": "team",
+          "claim": "Founder Marcus Weller, Ph.D.; researched intelligent transportation systems at a university; co-created the helmet with his brother Mitch",
+          "date": "2013",
+          "published": "2015-01",
+          "url": "https://techcrunch.com/2015/01/14/smart-helmet-maker-skully-has-raised-another-1-5-million/"
+        },
+        {
+          "field": "team",
+          "claim": "Founder background in human factors engineering and intelligent transportation systems",
+          "date": "2013",
+          "published": "2016-10",
+          "url": "https://www.huffpost.com/entry/skully-ar-1-the-smart-helmet-that-is-changing-the_b_57f5b966e4b087a29a548652"
+        },
+        {
+          "field": "team",
+          "claim": "Form D lists both brothers as directors; first sale 2013-05-24, convertible securities",
+          "date": "2013-05",
+          "published": "2015-01",
+          "url": "https://www.sec.gov/Archives/edgar/data/1574404/000157440415000001/primary_doc.xml"
+        },
+        {
+          "field": "traction",
+          "claim": "First public prototype shown at a tech conference in October 2013 (so no product or sales at the May 2013 round)",
+          "date": "2013-10",
+          "published": "2013-10",
+          "url": "https://en.wikipedia.org/wiki/Skully_(helmet)"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
@@ -811,13 +857,11 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Consumer",
+      "hook": "A smartwatch that shows phone notifications and runs third-party apps.",
       "problem": "People pull out their phones many times a day just to check messages and alerts.",
-      "product": "A smartwatch that shows phone notifications, works with both major phone platforms, and runs third-party apps.",
-      "business_model": "Sells watches online, with retail planned within months. Outside apps add value to the hardware.",
-      "traction": "Strong pre-orders through crowdfunding, most now delivered, with more orders since. Thousands of developers have downloaded its new toolkit and built thousands of apps.",
-      "team": "A hardware startup team, now hiring more software engineers.",
+      "product": "Works with both major phone platforms. Sold online, with retail planned within months.",
+      "traction": "Strong crowdfunded pre-orders, most now delivered. Thousands of developers have downloaded its new toolkit and built thousands of apps.",
       "terms": "Raising $15M at a $68.2M post-money valuation",
-      "risk": "Large tech companies are expected to launch watches, and it is still clearing its order backlog.",
       "sources": [
         {
           "field": "traction",
@@ -975,13 +1019,11 @@
       "stage": "Series A",
       "region": "Southern California",
       "sector": "Consumer",
+      "hook": "A low-cost game device for the TV, open to independent developers.",
       "problem": "Console games are expensive, and console platforms are hard for small developers to get onto.",
-      "product": "A low-cost game device that connects to a TV, with games from independent developers and larger studios.",
-      "business_model": "Hardware sold near cost. Developers keep most of the revenue from their games, and the company takes a share.",
-      "traction": "Pre-orders came in far above the initial goal. Thousands of developers have signed up, and retailers have shown interest.",
-      "team": "Led by a games-industry executive with experience running digital businesses.",
+      "product": "Hardware sold near cost, with games from indie and larger studios. Developers keep most revenue; the company takes a share.",
+      "traction": "Pre-orders far above the initial goal. Thousands of developers signed up; retailers are interested.",
       "terms": "Raising $15M at a $68.2M post-money valuation",
-      "risk": "It must compete with established consoles as well as phones and tablets, and it is unclear how much players will spend on its games.",
       "sources": [
         {
           "field": "product",
@@ -1273,13 +1315,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Consumer",
-      "problem": "Many local restaurants offer no delivery because they have no drivers of their own.",
-      "product": "A local delivery service with its own drivers, starting with restaurants. Customers order online, and a mobile app is coming.",
-      "business_model": "A flat delivery fee per order, plus a cut from restaurants.",
-      "traction": "Live in a few local markets. Partner restaurants grew by about 40% in two months, and deliveries doubled in two weeks this summer.",
+      "hook": "Delivery for the local restaurants that have no drivers of their own.",
+      "product": "Local delivery with its own drivers, ordered online; app coming. Flat fee per order plus a cut from restaurants.",
       "team": "A young founding team with startup and tech-company experience.",
+      "traction": "Live in a few markets. Partner restaurants up about 40% in two months; deliveries doubled in two weeks this summer.",
       "terms": "Raising $2.4M at a $12M post-money valuation",
-      "risk": "Food delivery is crowded, and better-funded rivals cover more restaurants. Running its own drivers is costly.",
       "sources": [
         {
           "field": "problem",
@@ -1556,13 +1596,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Fintech",
-      "problem": "Online brokers charge a fee on every trade, a large cost on a small investor's purchase.",
-      "product": "A mobile-first stock brokerage with lower trading costs than traditional brokers. Trading launches early next year.",
-      "business_model": "Plans to earn interest on margin loans and customer cash, plus payments tied to customers' trading activity.",
-      "traction": "Has the regulatory approval it needs to offer trading. A waitlist has formed ahead of launch.",
-      "team": "Two technical founders with finance-software experience.",
+      "hook": "A mobile-first stock brokerage with lower trading costs than traditional brokers.",
+      "problem": "Online brokers charge a fee on every trade, a big cost on small purchases.",
+      "product": "Trading launches early next year. Plans to earn interest on margin loans and customer cash, plus payments tied to trading activity.",
+      "traction": "Has the regulatory approval it needs; a waitlist has formed ahead of launch.",
       "terms": "Raising $3M at a $15M post-money valuation",
-      "risk": "Large brokers have big marketing budgets and could match on price. The revenue model is unproven.",
       "sources": [
         {
           "field": "traction",
@@ -1716,13 +1754,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
+      "hook": "Startup engineering hires based on tested skill, not resumes.",
       "problem": "Startups struggle to hire engineers, and resumes are a poor signal of real skill.",
-      "product": "A technical recruiting service that pre-screens engineering candidates with its own assessment and interviews, then introduces those who pass to startups that are hiring.",
-      "business_model": "Charges employers a placement fee based on the hire's salary, with a refund if the hire leaves early.",
-      "traction": "Already profitable each month. Placement numbers are not disclosed.",
-      "team": "Three co-founders with engineering and startup backgrounds.",
+      "product": "Pre-screens candidates with its own assessment and interviews, then introduces those who pass to hiring startups. Placement fee based on salary, refunded if the hire leaves early.",
+      "traction": "Already profitable each month.",
       "terms": "Raising $3M at a $15M post-money valuation",
-      "risk": "Revenue depends on startup hiring staying strong, and refunds rise if placements don't work out.",
       "sources": [
         {
           "field": "problem",
@@ -1846,13 +1882,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "problem": "Companies tune ads and products by trial and error, and A/B testing explores only a few options at a time.",
-      "product": "Software that speeds up tuning of anything with adjustable parameters, from ad campaigns to product formulas.",
-      "business_model": "Paid products and services built around free open-source software.",
-      "traction": "Has early customers, but no customer counts or revenue are public.",
-      "team": "Two technical co-founders. The CEO holds a quantitative PhD. Accelerator alumni.",
+      "hook": "A/B testing explores a few options at a time. This speeds up tuning anything adjustable.",
+      "problem": "Companies tune ads and products by trial and error.",
+      "product": "Software for tuning anything with adjustable parameters, from ad campaigns to product formulas. Paid products and services around free open-source software.",
+      "team": "Two technical co-founders, accelerator alumni. The CEO holds a quantitative PhD.",
       "terms": "Raising $2M at a $10M post-money valuation",
-      "risk": "Setup needs technical skill, demand for paid optimization tools is unproven, and users can run the free engine themselves.",
       "sources": [
         {
           "field": "traction",
@@ -1988,13 +2022,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "problem": "Big data tools are complex and need specialized skills, which keeps many developers from using them.",
-      "product": "Open-source data infrastructure software built on newer infrastructure technology. It aims to make large-scale data processing simpler. A shared web interface for analysis jobs is planned.",
-      "business_model": "The software is free and open source. No pricing has been announced.",
-      "traction": "Early adopters are companies already invested in that newer technology. The founders report growing interest from companies and universities but share no user numbers.",
+      "hook": "Big data tools are too complex for most developers. This open-source software aims to simplify them.",
+      "product": "Free, open-source data infrastructure built on newer infrastructure technology. A shared web interface for analysis jobs is planned.",
       "team": "Two co-founders, both infrastructure software engineers.",
+      "traction": "Early adopters already use that newer technology; founders report growing interest from companies and universities.",
       "terms": "Raising $2M at a $10M post-money valuation",
-      "risk": "It aims to replace an entrenched ecosystem, and it depends on newer technology catching on.",
       "sources": [
         {
           "field": "product",
@@ -2202,13 +2234,11 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "problem": "Corporate data backup relies on a patchwork of separate software and storage products that are complex and costly to manage.",
-      "product": "An integrated system that combines backup, recovery and data management in one box, and can move data to public clouds.",
-      "business_model": "Sells integrated hardware and software to enterprise IT departments. Pricing is not disclosed.",
-      "traction": "Just out of stealth, with the first product in an early-access program and at least one named customer. Revenue is not disclosed.",
-      "team": "Four co-founders with long experience building enterprise infrastructure, mostly senior engineers.",
+      "hook": "Enterprise backup is a costly patchwork. This puts backup, recovery and data management in one box.",
+      "product": "Integrated hardware and software for enterprise IT departments, able to move data to public clouds.",
+      "team": "Four co-founders, mostly senior engineers with long enterprise infrastructure experience.",
+      "traction": "Just out of stealth; first product in early access, with at least one named customer.",
       "terms": "Raising $10.3M at a $46.6M post-money valuation",
-      "risk": "Incumbent backup vendors are large and entrenched, and enterprise sales cycles are long.",
       "sources": [
         {
           "field": "traction",
@@ -2438,13 +2468,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "problem": "Software teams need shared tools to manage their work, and many large companies want to run those tools on their own servers rather than in someone else's cloud.",
-      "product": "Developer collaboration software sold on an open-core model. Companies can run it on their own servers or use a hosted version.",
-      "business_model": "The core product is free and open source. Revenue comes from support contracts and a paid enterprise edition with extra features.",
-      "traction": "A large free user base that includes many big organizations. Hundreds of paying customers.",
+      "hook": "Developer collaboration software that large companies can run on their own servers.",
+      "product": "Open core: the free, open-source core runs self-hosted or hosted. Revenue from support contracts and a paid enterprise edition with extra features.",
       "team": "Two co-founders, one technical and one business-focused. About ten staff.",
+      "traction": "A large free user base that includes many big organizations. Hundreds of paying customers.",
       "terms": "Raising $1.5M at a $7.5M post-money valuation",
-      "risk": "Competitors with more funding exist, and most users pay nothing.",
       "sources": [
         {
           "field": "product",

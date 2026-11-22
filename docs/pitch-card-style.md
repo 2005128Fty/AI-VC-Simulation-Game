@@ -1,6 +1,6 @@
 # Pitch card style guide
 
-**Status:** draft from the first 10 cards (2026-11-22). Waiting for Tianyun's style approval (CLAUDE.md checkpoint 4) before the other 90 are written.
+**Status:** the format changed on 2026-11-22: Tianyun approved short flip cards (a one-line hook plus 2–3 lines, 40–60 words; see CLAUDE.md section 4). The rules below about generalizing still apply; the word counts and field list in the next section describe the earlier long format.
 
 The base rules are in CLAUDE.md section 4. This page adds what the first leak tests taught.
 

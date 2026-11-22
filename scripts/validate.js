@@ -28,7 +28,10 @@ const SECONDARY_ONLY_DOMAINS = ['crunchbase.com'];
 const NORMAL_SUBDOMAINS = ['news.crunchbase.com'];
 const MIN_CHECK = 250000;
 const ENTRY_YEARS = [2012, 2016];
-const PITCH_FIELDS = ['problem', 'product', 'business_model', 'traction', 'team', 'terms', 'risk'];
+// Pitch card format (approved by Tianyun 2026-11-22): a one-line hook, then 2–3 short lines from
+// these fields, plus the terms line. Hook + lines: 40–60 words (terms not counted).
+const PITCH_LINES = ['problem', 'product', 'team', 'traction'];
+const PITCH_WORDS = [40, 60];
 
 // ---------- helpers ----------
 
@@ -216,13 +219,17 @@ function checkOutcome(rec, err, warn) {
 function checkPitchCard(rec, entryYear, err, warn) {
   const c = rec.pitch_card;
   if (c === null || c === undefined) { warn('pitch_card not written yet'); return; }
-  for (const f of ['codename', 'year', 'stage', 'region', 'sector', ...PITCH_FIELDS]) {
+  for (const f of ['codename', 'year', 'stage', 'region', 'sector', 'hook', 'terms']) {
     if (c[f] === undefined || c[f] === null || c[f] === '') err(`pitch_card.${f} is missing`);
   }
   if (isNum(entryYear) && c.year !== entryYear) err(`pitch_card.year should be the entry year ${entryYear}`);
-  const text = PITCH_FIELDS.map((f) => c[f] || '').join(' ');
+  const lines = PITCH_LINES.filter((f) => typeof c[f] === 'string' && c[f].trim());
+  if (lines.length < 2 || lines.length > 3) err(`pitch_card needs 2–3 lines from ${PITCH_LINES.join(', ')} (has ${lines.length})`);
+  for (const f of ['business_model', 'risk']) if (c[f] !== undefined) err(`pitch_card.${f} is not part of the short format`);
+  const text = [c.hook || '', ...lines.map((f) => c[f])].join(' ');
   const words = text.split(/\s+/).filter(Boolean).length;
-  if (words < 80 || words > 120) warn(`pitch_card has ${words} words (target 80–120)`);
+  if (words < PITCH_WORDS[0] || words > PITCH_WORDS[1]) err(`pitch_card has ${words} words in hook + lines (must be ${PITCH_WORDS[0]}–${PITCH_WORDS[1]})`);
+  if (c.hook && c.hook.split(/\s+/).filter(Boolean).length > 20) warn('pitch_card.hook is longer than 20 words (aim for one line)');
   // Name check: the full name and each distinctive word of it.
   const all = Object.values(c).filter((v) => typeof v === 'string').join(' ').toLowerCase();
   const name = String(rec.real_name || '').toLowerCase();

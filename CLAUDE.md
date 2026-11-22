@@ -163,26 +163,36 @@ Rounds after 2020, including the IPO raise, are applied automatically with amoun
 
 ## 4. Pitch Cards
 
-**Template (80–120 words):**
+**Format (approved by Tianyun 2026-11-22): short and flippable.**
 ```json
 "pitch_card": {
   "codename": "Project Falcon",
   "year": 2013, "stage": "Series A", "region": "SF Bay Area", "sector": "…",
-  "problem": "…", "product": "…", "business_model": "…",
-  "traction": "…",        // only facts from before the round date
-  "team": "…",            // generic, e.g. "two former Google engineers"
+  "hook": "…",            // one line (≤ 15 words) that makes an investor want to read on
+  "problem": "…",         // then 2–3 short lines chosen from problem, product, team, traction
+  "product": "…",
+  "traction": "…",        // only facts from on or before the round date
   "terms": "Raising $8M at a $40M post-money valuation",
-  "risk": "…"
+  "sources": [{"field": "traction", "claim": "…", "date": "YYYY-MM", "url": "https://…"}]
 }
 ```
+- Hook + lines: **40–60 words** (terms not counted). `validate.js` checks the fields and the length.
+- No risk line and no separate business-model line; fold the business model into `product` when it matters.
+- It should read like a pitch someone wants to read: plain, short sentences.
+
+**Flip design (in the game):**
+- **Front:** the round size ("Raising $X at a $Y post-money valuation", with *est.* when estimated), the hook, and the check-size buttons.
+- A **"See pitch"** button flips the card to the **back:** stage, sector, region and founded year, the hook, and the 2–3 lines, with a **"Back to terms"** button.
+- The player can flip back and forth before investing. It works with a tap, a click, or the keyboard (Tab to the button, then Enter or Space); focus moves to the button on the other side, and the hidden side can't be tabbed into. Reduced-motion users get an instant swap.
 
 **No-hindsight rules:**
-- No company, product, or founder names
-- No facts from after the round date
-- No famous slogans or other unique identifying details
-- Failed companies get the same template and the same tone as successes. A card should not make a failure look obviously weak.
+- No company, product, founder, investor or accelerator names. Describe the team by roles and skills, never by a decodable famous earlier company.
+- No facts from after the round date.
+- **Companies in stealth or pre-launch at the round** (decided 2026-11-22): write the card as the pitch investors would have heard then. Sources published after the round may describe only the idea and plan; no traction, revenue, launch results or later funding. These cards carry `"pitch_time": true` (and `"later_sources": true` when they use later sources) and are marked in the review file.
+- No famous slogans or other unique identifying details. Generalize famous numbers (prices, backer counts, founder quotes).
+- Failures get the same template and tone as successes. A card should not make a failure look obviously weak.
 
-**Leak test:** A separate session reads each card and tries to guess the company. If it guesses correctly with high confidence, rewrite the card with more generic details.
+**Leak test:** a separate session reads each card (only what the player sees) and tries to guess the company. Rewrite cards it guesses with high confidence through wording that can be generalized. Cards that stay recognizable because of their concept or famous round size are kept (Tianyun's decision, 2026-11-22: human players will recognize far fewer than an AI tester). Style guide and lessons: `docs/pitch-card-style.md`.
 
 ## 5. Technical Setup
 

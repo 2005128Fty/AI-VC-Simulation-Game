@@ -182,13 +182,11 @@
       "stage": "Series A",
       "region": "Southern California",
       "sector": "Consumer",
+      "hook": "A fast-growing photo messaging app for young people sharing casually with friends.",
       "problem": "Young people want a quick, casual way to message friends with photos from their phones.",
-      "product": "A fast-growing mobile messaging app for young people, centered on photos and private, casual sharing between friends.",
-      "business_model": "No revenue yet, and no announced plan for making money.",
+      "product": "Mobile app centered on photos and private sharing between friends. No revenue model yet.",
       "traction": "Usage has grown very fast since launch, with very high daily message volume.",
-      "team": "Two co-founders who lead the company and sit on its board. About ten staff after recent hires.",
       "terms": "Raising $13.5M at a $65M post-money valuation",
-      "risk": "Larger social networks could add similar features, and there is no revenue model yet.",
       "sources": [
         {
           "field": "traction",
@@ -424,13 +422,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Fintech",
-      "problem": "Small businesses often handle paying employees and the related paperwork by hand or on spreadsheets. The big providers are built for larger companies.",
-      "product": "Online back-office software that helps small businesses pay their staff and keep up with the paperwork that comes with it. Setup takes minutes.",
-      "business_model": "Monthly subscription: a base fee plus a fee per employee.",
-      "traction": "Recently launched to its first customers. About 50 customers so far, with several million dollars processed.",
-      "team": "A team of engineers plus payroll-industry veterans.",
+      "hook": "Payroll and its paperwork, handled online for small businesses, with setup in minutes.",
+      "problem": "Small businesses often run payroll by hand or on spreadsheets. The big providers are built for larger companies.",
+      "product": "Online back-office software for paying staff and the paperwork that follows. Monthly base fee plus a per-employee fee.",
+      "traction": "Recently launched: about 50 customers and several million dollars processed.",
       "terms": "Raising $6.1M at a $30.5M post-money valuation",
-      "risk": "Large incumbents dominate this market, and small businesses rarely switch providers. Errors would be costly for customers.",
       "sources": [
         {
           "field": "traction",
@@ -559,13 +555,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Consumer",
-      "problem": "Booking a home cleaner is slow and costly, and quality is hard to predict.",
-      "product": "A website for booking home cleanings in a few clicks. Cleaners are background-checked, rated by customers and have public profiles.",
-      "business_model": "Customers pay a low hourly rate set by the company, below most cleaning services.",
-      "traction": "Live in several cities and expanding. Growth comes mostly from word of mouth.",
-      "team": "Two co-founders, led by a technical founder.",
+      "hook": "Book a vetted home cleaner in a few clicks, for less than most services charge.",
+      "problem": "Booking a cleaner is slow and costly, and quality is hard to predict.",
+      "product": "Website for booking background-checked, customer-rated cleaners with public profiles. Customers pay a low hourly rate set by the company.",
+      "traction": "Live in several cities and expanding, mostly through word of mouth.",
       "terms": "Raising $1.7M at a $8.5M post-money valuation",
-      "risk": "Cleaning is low-margin and fragmented. Customers may book cleaners directly, and funded errand services are adding cleaning.",
       "sources": [
         {
           "field": "traction",
@@ -765,7 +759,92 @@
       "Stripes Group",
       "Fidelity"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Tucana",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Consumer",
+      "hook": "A crowdfunding website where anyone can fund scientific research projects directly.",
+      "problem": "Science is often underfunded, and grant money is limited.",
+      "product": "Scientists post projects with funding goals; backers get updates and credit, not equity. The site keeps a small cut of money raised.",
+      "team": "Two co-founders: a former venture capital investor and a software engineer from tech consulting.",
+      "terms": "Raising $800K at a $4M post-money valuation",
+      "sources": [
+        {
+          "field": "evidence (what the seed funded)",
+          "claim": "Founders raised $800,000 seed for Petridish, a crowdfunding platform for research scientists; soon concluded it would not work and, still holding most of the capital, looked for other ideas, which led to meal kits",
+          "date": "2011-12 to 2012 (founding and seed)",
+          "published": "2015-10-14",
+          "url": "https://web.archive.org/web/20151015223957/http://www.forbes.com/sites/alexkonrad/2015/10/14/inside-blue-apron-and-the-meal-kit-rush/"
+        },
+        {
+          "field": "evidence (what the seed funded)",
+          "claim": "Founders first raised seed funding for a crowdfunding platform for scientists, then pivoted",
+          "date": "2012",
+          "published": "2019-09-10",
+          "url": "https://finance.yahoo.com/news/recipe-disaster-meteoric-rise-ongoing-050000811.html"
+        },
+        {
+          "field": "evidence (entity)",
+          "claim": "Blue Apron, Inc. incorporated in Delaware Dec 5, 2011 as Petridish Media, Inc.; renamed Aug 29, 2012",
+          "date": "2011-12 to 2012-08",
+          "published": "2017-06-29",
+          "url": "https://www.sec.gov/Archives/edgar/data/1701114/000104746917004316/a2232581z424b4.htm"
+        },
+        {
+          "field": "hook, product",
+          "claim": "Crowdfunding platform for science connecting the public with researchers; backers get research updates, naming rights, acknowledgment and souvenirs, not equity; site takes 5% of each donation; a project is funded only if it reaches its goal by the deadline",
+          "date": "2012-03",
+          "published": "2012-03-08",
+          "url": "https://techcrunch.com/2012/03/08/petridish-aims-to-crowdfund-science-and-research-projects"
+        },
+        {
+          "field": "problem, product",
+          "claim": "CEO: science is 'oftentimes dramatically underfunded' and there is 'only a limited amount of money to go around'; funding structured as a gift, not a grant; acknowledgment in scientific publications is the most valued reward",
+          "date": "2012-03",
+          "published": "2012-03-31",
+          "url": "https://singularityhub.com/2012/03/31/can-petridish-become-the-kickstarter-of-science-we-ask-the-ceo/"
+        },
+        {
+          "field": "team",
+          "claim": "Salzberg previously a senior associate at a venture capital firm (Bessemer); Papas a technical consultant in Boston",
+          "date": "2011",
+          "published": "2015-10-14",
+          "url": "https://web.archive.org/web/20151015223957/http://www.forbes.com/sites/alexkonrad/2015/10/14/inside-blue-apron-and-the-meal-kit-rush/"
+        },
+        {
+          "field": "team",
+          "claim": "Salzberg was a senior associate at Bessemer Venture Partners before founding Petridish",
+          "date": "2012-03",
+          "published": "2012-03-08",
+          "url": "https://techcrunch.com/2012/03/08/petridish-aims-to-crowdfund-science-and-research-projects"
+        },
+        {
+          "field": "team",
+          "claim": "Papas an engineer who had previously worked as a consultant",
+          "date": "2012",
+          "published": "2016-09-11",
+          "url": "https://fortune.com/2016/09/11/blue-apron-meal-delivery/"
+        },
+        {
+          "field": "evidence (round report)",
+          "claim": "Meal-kit service launched in the Northeast; 'has raised $800,000' from angels and Graph Investments; no date given for when the money came in; no mention of Petridish",
+          "date": "2012-09",
+          "published": "2012-09-18",
+          "url": "https://techcrunch.com/2012/09/18/blue-apron-delivers-all-the-ingredients-you-need-to-cook-fresh-meals-every-week/"
+        },
+        {
+          "field": "evidence (pivot timing)",
+          "claim": "By Aug 2012 the founders began shipping the first meal kits to early testers; founders had tried a few startup ideas first and raised a small friends-and-family round",
+          "date": "2011-2012",
+          "published": "2015-10-26",
+          "url": "https://www.thejournal.ie/blue-apron-2406044-Oct2015/"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-26: lock-up end per the 424B4 (fresh subagent); price = actual Feb 20, 2018 close found by the verifier, chosen by Tianyun. Entry round corrected 2026-11-22 (decision of Tianyun to fix data; verified by a fresh agent)."
@@ -865,13 +944,11 @@
       "stage": "Seed",
       "region": "Elsewhere in the US",
       "sector": "Consumer",
-      "problem": "Students want a casual place to share what is going on around them without a public profile.",
-      "product": "A free anonymous social app popular with students. Users post short text messages, and they vote on and report posts.",
-      "business_model": "No revenue model has been announced. Advertising is the likely long-term option.",
-      "traction": "Launched within the past year. Used at more than 100 universities, with over 10,000 users on several large campuses. Ranks well in its app store, and the company says most active users engage daily.",
-      "team": "Two co-founders who started it while in college.",
+      "hook": "A free anonymous app where students share what's happening around them.",
+      "problem": "Students want a casual place to share what's going on nearby, without a public profile.",
+      "product": "Short anonymous text posts that users vote on and report. Ads are the likely long-term revenue.",
+      "traction": "Launched within the past year; used at 100+ universities. The company says most active users engage daily.",
       "terms": "Raising $1.5M at a $10M post-money valuation",
-      "risk": "Content moderation is hard, because anonymous posts can turn abusive. Better-funded anonymous apps compete.",
       "sources": [
         {
           "field": "traction",
@@ -1040,7 +1117,57 @@
       "Ceyuan Ventures",
       "Matrix Partners"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Thrush",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "hook": "A social app where friends say what they really think, without their names attached.",
+      "problem": "On mainstream social networks every post carries your name, so people hold back.",
+      "product": "An unlaunched mobile app sharing anonymous posts with the user's phone contacts and their friends.",
+      "team": "Two tech veterans: an engineer and a consumer product manager from large tech companies.",
+      "terms": "Raising $1.4M at a $7.2M post-money valuation",
+      "sources": [
+        {
+          "field": "team",
+          "claim": "Co-founders: former technical lead on a mobile wallet at a payments company (earlier tech lead at a large tech company) and a former product manager at a large tech company; company in stealth, declined to describe the product",
+          "date": "2013-12",
+          "published": "2013-12",
+          "url": "https://www.vcpost.com/articles/19378/20131206/former-square-wallet-lead-googe-pm-raise-usd1-2-million.htm"
+        },
+        {
+          "field": "product",
+          "claim": "App for sharing thoughts with friends without revealing who you are; posts go to people you know; can spread to friends of friends",
+          "date": "2014-01",
+          "published": "2014-02",
+          "url": "https://techcrunch.com/2014/02/03/anonymitys-moment-secret-is-like-facebook-for-what-youre-really-thinking"
+        },
+        {
+          "field": "problem",
+          "claim": "Goal: let people share things they wouldn't otherwise attach to their name, in contrast to real-identity social networks",
+          "date": "2014-01",
+          "published": "2014-02",
+          "url": "https://techcrunch.com/2014/02/03/anonymitys-moment-secret-is-like-facebook-for-what-youre-really-thinking"
+        },
+        {
+          "field": "product",
+          "claim": "After investors turned down a one-to-one anonymous messaging prototype, founders conceived a broadcast network sending anonymous posts to the user's phonebook contacts and their friends (pre-launch, 2013, undated)",
+          "date": "2013",
+          "published": "2014-07",
+          "url": "https://www.iconcorpfin.com/how-two-ex-google-guys-turned-a-crappy-messaging-service-into-a-100-million-app/"
+        },
+        {
+          "field": "traction",
+          "claim": "None public: in stealth at the round; app released privately and launched around Jan 30, 2014",
+          "date": "2013-12",
+          "published": "2013-12",
+          "url": "https://en.wikipedia.org/wiki/Secret_(app)"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.date: confirmed; extra:seriesB_post_money: confirmed."
@@ -1122,13 +1249,11 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "problem": "Office documents were built for desktop computers, and teams still trade files by email.",
-      "product": "Mobile-friendly team productivity software for creating and sharing documents, available on mobile devices and the web.",
-      "business_model": "Free for personal use. Businesses pay a monthly subscription per user.",
-      "traction": "Launching now on one mobile platform and the web, with a second mobile platform in development. No user numbers yet.",
-      "team": "Two experienced software engineers who have held senior technical roles. About a dozen staff.",
+      "hook": "Office documents were built for desktops. This brings team documents to mobile.",
+      "product": "Software for creating and sharing documents on mobile and the web, so teams stop emailing files. Free for personal use; businesses pay monthly per user.",
+      "team": "Two experienced software engineers who have held senior technical roles.",
+      "traction": "Launching on one mobile platform and the web; no user numbers yet.",
       "terms": "Raising $15M at a $68.2M post-money valuation",
-      "risk": "Office software incumbents are entrenched, and people rarely switch document tools.",
       "sources": [
         {
           "field": "product",
@@ -1338,13 +1463,11 @@
       "stage": "Seed",
       "region": "New York area",
       "sector": "Consumer",
+      "hook": "A premium home-goods brand sold online, skipping the confusing showroom.",
       "problem": "Big-ticket home goods are usually bought in showrooms, where choices are confusing and many products are much alike.",
-      "product": "An online home-goods brand selling a premium product direct to consumers and shipping it to the buyer's home. Launch is a few months away.",
-      "business_model": "Direct-to-consumer online sales at a price aimed below traditional premium brands, with an easy return policy.",
-      "traction": "Pre-launch. Early versions are with beta testers. No sales yet.",
-      "team": "A founding team with e-commerce and product design experience.",
+      "product": "Direct-to-consumer brand shipping a premium product to buyers' homes, priced below traditional premium brands, with easy returns.",
+      "traction": "Pre-launch. Early versions are with beta testers; launch is a few months away.",
       "terms": "Raising $1.8M at a $9.2M post-money valuation",
-      "risk": "Consumers may hesitate to buy a big-ticket item they have not tried in person. Free shipping and returns could eat into margins.",
       "sources": [
         {
           "field": "traction",
@@ -1460,7 +1583,64 @@
       "SV Angel",
       "Qualcomm Ventures"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Garnet",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Transportation",
+      "hook": "A kit that lets cars already on the road steer themselves on highways.",
+      "problem": "Self-driving efforts build new robotic cars, leaving today's cars out.",
+      "product": "Planned add-on: roof sensors and a trunk computer steer, brake and hold the lane on highways; the driver stays alert.",
+      "team": "A technical repeat founder, plus a co-founder.",
+      "terms": "Raising $4.3M at a $21.5M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Initial plan was a retrofit: 'Put cameras and a radar on the roof, and a computer in the trunk' to make existing cars self-driving; minimum product people would pay for",
+          "date": "2013-2014",
+          "published": "unknown (page shows (c) 2024)",
+          "url": "https://www.sparkcapital.com/the-creators-story/a-driverless-car-and-a-world-changing-idea-cruise-is-on-a-mission"
+        },
+        {
+          "field": "product",
+          "claim": "System mounts on an existing car; sensors on roof, actuators, trunk computer; on the highway it controls steering, braking and acceleration to stay in lane; driver must stay alert",
+          "date": "2014-06",
+          "published": "2014-06",
+          "url": "https://techcrunch.com/2014/06/23/cruise"
+        },
+        {
+          "field": "problem",
+          "claim": "Sells a system for existing cars rather than building its own robotic car as a large tech company does",
+          "date": "2014-06",
+          "published": "2014-06",
+          "url": "https://techcrunch.com/2014/06/23/cruise"
+        },
+        {
+          "field": "team",
+          "claim": "Founder previously co-founded startups, one sold in 2012; founded the company in Oct 2013",
+          "date": "2012-2013",
+          "published": "undated (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Kyle_Vogt"
+        },
+        {
+          "field": "team",
+          "claim": "Founder competed in a self-driving vehicle competition in college; a co-founder launched the company with him",
+          "date": "2004 / 2013",
+          "published": "unknown",
+          "url": "https://www.sparkcapital.com/the-creators-story/a-driverless-car-and-a-world-changing-idea-cruise-is-on-a-mission"
+        },
+        {
+          "field": "traction",
+          "claim": "None public: nothing shipped; pre-orders opened only in June 2014 for delivery the next year",
+          "date": "2014-06",
+          "published": "2014-06",
+          "url": "https://techcrunch.com/2014/06/23/cruise"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Entry month (2014-03) is not sourced; only the year 2014 is. The game uses the year only, so the record counts as verified. Checks: entry.date: unsupported; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.value: confirmed; outcome.date: confirmed; extra:seed_lead_and_openness: confirmed."
@@ -1554,13 +1734,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Consumer",
-      "problem": "Shipping a package means finding a box, packing it, and waiting in line at a carrier's store.",
-      "product": "An on-demand pickup and shipping service. Users request a pickup in an app, and the company handles the rest through major carriers.",
-      "business_model": "Customers pay the carrier's retail rate plus a small pickup fee. The company buys postage at volume discounts and keeps the difference.",
-      "traction": "In private beta in one city with about ten couriers. A second city is planned soon.",
-      "team": "Three co-founders. The CEO is a software engineer with e-commerce experience.",
+      "hook": "Skip the packing and the line: a courier picks it up and ships it.",
+      "problem": "Shipping means finding a box, packing it and waiting in line at a carrier's store.",
+      "product": "Request a pickup in an app; the company ships via major carriers for retail postage plus a small fee.",
+      "traction": "Private beta in one city with about ten couriers; second city planned.",
       "terms": "Raising $2.1M at a $6M post-money valuation",
-      "risk": "Margins are thin: the postage discount must cover packing and courier pay, so volume must be high.",
       "sources": [
         {
           "field": "traction",
@@ -1716,13 +1894,11 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Healthcare",
-      "problem": "New research links the body's biology to health, but consumers rarely get access to the kind of testing used in research studies.",
-      "product": "An at-home biological testing kit. Customers mail in samples, the company sequences them and returns results online, and users can share anonymized data for research.",
-      "business_model": "Kits sold directly to consumers, in several price tiers.",
-      "traction": "A crowdfunding pre-sale raised several times its goal. About $500K in revenue last year from several thousand kits mailed.",
+      "hook": "Research-grade biological testing, mailed straight to consumers' homes.",
+      "product": "At-home kit: customers mail in samples, get sequenced results online, and can share anonymized data for research. Sold direct in several price tiers.",
       "team": "University biosciences researchers plus a co-founder with an entrepreneurship background.",
+      "traction": "Crowdfunding pre-sale raised several times its goal. About $500K revenue last year from several thousand kits.",
       "terms": "Raising $1.5M at a $7M post-money valuation",
-      "risk": "Consumer health testing faces ethical scrutiny, and the health value of results is still unclear.",
       "sources": [
         {
           "field": "traction",
@@ -1936,13 +2112,11 @@
       "stage": "Seed",
       "region": "New York area",
       "sector": "Fintech",
-      "problem": "Insurance is one of the most disliked consumer industries, and many customers distrust their insurers.",
-      "product": "A new consumer property and casualty insurer built around self-serve online software. Products are not yet public.",
-      "business_model": "Revenue from insurance premiums. Details of the model will come at launch.",
-      "traction": "Pre-launch. Working with one state's regulators on a license, with launch planned for early next year. About 15 staff, including insurance-industry hires.",
+      "hook": "Customers distrust their insurers. This is a new insurer built around self-serve software.",
+      "problem": "Insurance is one of the most disliked consumer industries.",
       "team": "Two experienced tech entrepreneurs.",
+      "traction": "Pre-launch. Seeking a license in one state, with launch planned for early next year. About 15 staff, including insurance-industry hires.",
       "terms": "Raising $13M at a $65M post-money valuation",
-      "risk": "Insurance needs capital, reinsurance and slow licensing. Experts say the seed may fund only a very small operation against large incumbents.",
       "sources": [
         {
           "field": "product",
@@ -2136,13 +2310,11 @@
       "stage": "Seed",
       "region": "New York area",
       "sector": "Consumer",
-      "problem": "Premium suitcases cost several times what they cost to make because of brand and retail markups. Cheaper bags often don't last.",
-      "product": "Durable hard-shell suitcases in several sizes, made with premium components. Extra travel features are planned.",
-      "business_model": "Sells online only, directly to customers, at a fraction of premium brands' prices, using a contract manufacturer abroad.",
-      "traction": "Pre-launch. Products are in development, with an official launch planned for later this year.",
+      "hook": "Premium-quality suitcases without the brand and retail markups.",
+      "problem": "Premium suitcases cost several times what they cost to make. Cheaper bags often don't last.",
+      "product": "Durable hard-shell suitcases in several sizes with premium components, sold online only at a fraction of premium brands' prices.",
       "team": "Two co-founders with retail operations and marketing experience.",
       "terms": "Raising $2.5M at a $7.2M post-money valuation",
-      "risk": "Luggage is crowded with established brands. A new brand must win trust quickly, and inventory has to be paid for upfront.",
       "sources": [
         {
           "field": "problem",
@@ -2328,13 +2500,11 @@
       "stage": "Seed",
       "region": "Southern California",
       "sector": "Transportation",
-      "problem": "Travel between cities is slow, and faster rail is costly and takes years to build.",
-      "product": "A new high-speed ground transport technology at the research stage. Freight comes first, with passengers later.",
-      "business_model": "No revenue for years. Building test tracks and routes will need large amounts of capital, and a much larger round is planned soon.",
-      "traction": "Pre-product. The company just came out of stealth with a well-connected group of backers and advisors.",
+      "hook": "Intercity travel is slow. This team is building a new high-speed ground transport technology.",
+      "product": "Research-stage technology, freight first and passengers later. No revenue for years; test tracks and routes need heavy capital.",
       "team": "Led by an experienced aerospace engineer, with advisors from tech and politics.",
+      "traction": "Pre-product, just out of stealth with well-connected backers and advisors.",
       "terms": "Raising $8.5M at a $42.5M post-money valuation",
-      "risk": "The technology is unproven at full scale. Every route needs government approval and heavy capital.",
       "sources": [
         {
           "field": "product",
@@ -2464,7 +2634,57 @@
       "StartX Fund",
       "Shana Fisher"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Sirocco",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Hardware",
+      "hook": "The person filming is never in the shot. This camera flies itself.",
+      "problem": "At trips, sports and family events, whoever holds the camera is left out.",
+      "product": "An autonomous flying camera, at prototype stage, that follows its user and films with no one piloting it.",
+      "team": "Two recent graduates who built hardware projects together: a business-trained CEO and an engineer.",
+      "terms": "Raising $1M at a $5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "In 2013, after a family vacation, the co-founder noticed the family member holding the camera was missing from all the photos and thought a robot could solve it",
+          "date": "2013",
+          "published": "2015-05",
+          "url": "https://spectrum.ieee.org/is-lily-a-drone-with-a-camera"
+        },
+        {
+          "field": "product",
+          "claim": "Company set out to design and manufacture a quadcopter camera drone; autonomous flying camera that follows and films a user",
+          "date": "2013",
+          "published": "undated (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Lily_Robotics"
+        },
+        {
+          "field": "product",
+          "claim": "Spun out of a university robotics lab; developed a flying camera that follows a user automatically while filming; raised $1M seed in April 2014",
+          "date": "2014-04",
+          "published": "2015-12",
+          "url": "https://globalventuring.com/lily-leaps-along-with-funding"
+        },
+        {
+          "field": "team",
+          "claim": "CEO studied business but worked on college robotics projects; CTO worked with him on those projects; both recent graduates",
+          "date": "2013",
+          "published": "2015-05",
+          "url": "https://spectrum.ieee.org/is-lily-a-drone-with-a-camera"
+        },
+        {
+          "field": "traction",
+          "claim": "None public: product first announced and pre-orders opened May 2015",
+          "date": "2015-05",
+          "published": "undated (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Lily_Robotics"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.date: confirmed; outcome.value: confirmed."
@@ -2579,7 +2799,64 @@
       "Goldman Sachs",
       "Liberty Global"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Warbler",
+      "year": 2016,
+      "stage": "Series A",
+      "region": "New York area",
+      "sector": "Media",
+      "hook": "A live business-news video network built for young viewers and streaming platforms.",
+      "problem": "Business news on TV is made for older audiences; younger viewers are a niche nobody covers.",
+      "product": "Daily live shows recapping the big business stories, with casual, young hosts, offered to streaming services instead of cable.",
+      "team": "An experienced media executive.",
+      "terms": "Raising $3M at a $13.6M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Launched with about $3M as a business news network aimed at millennials (Business Insider 2016-02-19, cited by Wikipedia)",
+          "date": "2016-02",
+          "published": "2016-02",
+          "url": "https://en.wikipedia.org/wiki/Cheddar_(TV_channel)"
+        },
+        {
+          "field": "product",
+          "claim": "Upcoming network with daily live broadcasts recapping big business and finance stories; youthful casual tone; no host over 40; pitching to streaming services rather than building its own platform",
+          "date": "2016-03",
+          "published": "2016-03",
+          "url": "https://tubefilter.com/2016/03/17/cheddar-finance-network-jon-steinberg/"
+        },
+        {
+          "field": "problem",
+          "claim": "Targets millennials, a niche business news hasn't covered yet",
+          "date": "2016-03",
+          "published": "2016-03",
+          "url": "https://tubefilter.com/2016/03/17/cheddar-finance-network-jon-steinberg/"
+        },
+        {
+          "field": "team",
+          "claim": "Founder was president/COO of a large digital publisher (2010-2014), then CEO of a news site's North American business until late 2015",
+          "date": "2015-10",
+          "published": "2015-10",
+          "url": "https://pressgazette.co.uk/publishers/digital-journalism/mail-online-north-america-chief-exec-jon-steinberg-exits-very-amicably-after-18-months/"
+        },
+        {
+          "field": "traction",
+          "claim": "Had not released a video and had no launch date as of March 2016",
+          "date": "2016-03",
+          "published": "2016-03",
+          "url": "https://tubefilter.com/2016/03/17/cheddar-finance-network-jon-steinberg/"
+        },
+        {
+          "field": "traction",
+          "claim": "Form D: first sale 2016-02-04, $2,999,995 equity",
+          "date": "2016-02",
+          "published": "2016-02",
+          "url": "https://www.sec.gov/Archives/edgar/data/1667357/000166735716000001/primary_doc.xml"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.value: confirmed; outcome.date: confirmed. Entry round corrected 2026-11-22 (decision of Tianyun to fix data; verified by a fresh agent)."
@@ -2672,13 +2949,11 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Consumer",
+      "hook": "Kitchen automation to make delivered food cheaper and better.",
       "problem": "Delivered food often arrives in poor shape, and labor is one of a restaurant's biggest costs.",
-      "product": "A food delivery company that uses kitchen automation to lower costs and improve quality.",
-      "business_model": "Sells meals directly to customers through its app. Automation is meant to cut labor costs so more can go into ingredients.",
-      "traction": "Delivering in one city since spring. It launched a new delivery format this fall after regulator approval. About 50 employees.",
-      "team": "Co-founders include a former senior executive at large technology companies.",
+      "product": "Sells meals through its own app. Automation cuts labor so more can go into ingredients.",
+      "traction": "Delivering in one city since spring; launched a new delivery format this fall after regulator approval.",
       "terms": "Raising $22.7M at a $50M post-money valuation",
-      "risk": "The model is capital-intensive and unproven beyond one city. Large chains are testing similar technology.",
       "sources": [
         {
           "field": "traction",
@@ -2846,13 +3121,11 @@
       "stage": "Seed",
       "region": "New York area",
       "sector": "Media",
-      "problem": "Most audio is one-way. Listeners can't easily respond, and ordinary people have no simple way to share their voice with an audience.",
-      "product": "A free mobile app for social audio sharing. Users record short clips that others can listen to and share on other sites.",
-      "business_model": "Free app. No revenue model announced yet.",
-      "traction": "Launching publicly now on one mobile platform. User numbers have not been disclosed.",
+      "hook": "Most audio is one-way. This app lets ordinary people share their voice with an audience.",
+      "product": "Free mobile app for recording short clips that others can listen to and share on other sites. No revenue model yet.",
       "team": "Two technical co-founders with consumer-app experience.",
+      "traction": "Launching publicly now on one mobile platform; user numbers not disclosed.",
       "terms": "Raising $1.6M at a $8M post-money valuation",
-      "risk": "Earlier voice-based social apps have struggled to keep users, and it is unclear how the company will make money.",
       "sources": [
         {
           "field": "traction",
@@ -2993,7 +3266,64 @@
       "Slow Ventures",
       "Sherpa Capital"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Acacia",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "hook": "Everyday groceries and household basics, without paying extra for famous brand names.",
+      "problem": "Shoppers pay a markup for national brand names on everyday food, personal-care and household staples.",
+      "product": "A planned online store selling its own natural and organic basics under one house label: few choices, low prices.",
+      "team": "Two experienced consumer founders.",
+      "terms": "Raising $1.5M at a $7.5M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Company owns, creates and sells all its own natural and/or organic everyday goods; fewer choices (one olive oil instead of five); products labeled by what they are; every item the same low single-digit price; planned spring 2017 launch",
+          "date": "2016-12",
+          "published": "2016-12",
+          "url": "https://fortune.com/2016/12/07/brandless-procter-gamble"
+        },
+        {
+          "field": "problem",
+          "claim": "Founders say they don't add a markup for brand to their products and aim for a fairer price",
+          "date": "2016-12",
+          "published": "2016-12",
+          "url": "https://fortune.com/2016/12/07/brandless-procter-gamble"
+        },
+        {
+          "field": "team",
+          "claim": "One co-founder founded a large online community company and ran a large parenting site, then became a venture investor; the other is a serial founder of consumer-products companies",
+          "date": "before 2016",
+          "published": "undated (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Brandless"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founder was an investor at a venture firm and a serial entrepreneur co-founder",
+          "date": "2016-12",
+          "published": "2016-12",
+          "url": "https://fortune.com/2016/12/07/brandless-procter-gamble"
+        },
+        {
+          "field": "traction",
+          "claim": "None public: nothing announced until a Medium post in early December 2016; launch July 2017",
+          "date": "2016-12",
+          "published": "2017",
+          "url": "https://digiday.com/marketing/brand-lie-tina-sharkey-wants-shake-cpg"
+        },
+        {
+          "field": "traction",
+          "claim": "Seed: Form D, equity, first sale 2016-03-01; no press at the time",
+          "date": "2016-03",
+          "published": "2016-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1668747/000166874716000001/primary_doc.xml"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Series C amount and total_funding corrected to money actually received (rules v1.4). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.date: confirmed; outcome.value: confirmed; total_funding: corrected; extra:softbank_actual: corrected."

@@ -39,7 +39,7 @@ A batch file is a JSON array of company records.
 | `rounds` | Every priced round from the entry round onward, oldest first. Rounds before the entry round may be included for context, but they don't affect the game. **(checked)** |
 | `real_investors` | Notable investors across all rounds, for the reveal screen |
 | `pitch_facts` | Optional list of business numbers from **before** the entry round (users, revenue, growth, GMV, customers), for the pitch card: `{"date": "YYYY-MM", "metric", "value", "quote", "sources": [...]}`. **(checked: each date is on or before the entry round's date, and each has a source)** |
-| `pitch_card` | `null` until cards are written (CLAUDE.md section 4) **(checked when present)** |
+| `pitch_card` | The short flip card (CLAUDE.md section 4): `codename`, `year` (= entry year), `stage`, `region`, `sector`, a one-line `hook`, 2–3 lines from `problem`, `product`, `team`, `traction`, `terms`, `sources`; optional `pitch_time` / `later_sources` for companies in stealth at the round. Hook + lines must be 40–60 words; `business_model` and `risk` are no longer allowed. **(checked when present)** |
 | `verification.status` | `unverified`, `verified`, `mismatch`, or `unsupported` **(checked)** |
 
 ---

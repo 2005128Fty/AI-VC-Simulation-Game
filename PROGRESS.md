@@ -74,7 +74,8 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
   - **c0098 SpoonRocket:** date stays 2013-01 (estimated, year only: no Form D, and no allowed source gives the month). Amount $2.5M now sourced directly, no longer estimated (https://techcrunch.com/2014/04/09/spoonrocket-10m/).
   - **c0027 Compass:** no change. Form D first sale 2012-11-28 and first press report The Verge, Nov 27, 2012 confirm 2012-11. No openable source gives a seed valuation; the $40M estimate stays. (A Bloomberg article that implies about $30M is paywalled.)
   - Validation: 0 errors, mix rule ok. Tests: 32 pass (the "20 per year" test now checks about 20, and a total of 100). Balance rerun: effect is small (current rules, random player median net 7.2x → 7.0x; C3 1.7x → 1.7x). Full output `logs/balance-sim-output.txt`.
-- [ ] **(Tianyun)** Decide on the 16 held cards (policy for companies in stealth at their round) and the 5 possible data fixes they revealed (Blue Apron entry round, SpoonRocket / Tally / Cheddar / Compass dates, Compass post-money)
+- [x] **Held cards (Tianyun's decision 1):** all 16 written as the pitch investors heard at the round (`pitch_time: true`), marked in `data/raw/pitch-cards-03-review.md`. Blue Apron pitches the science-crowdfunding idea its seed was raised for.
+- [x] **Short flip cards (Tianyun's decisions 4–5, format approved 2026-11-22):** all 100 cards cut to a hook plus 2–3 lines (40–60 words); `validate.js` enforces it; the game shows flip cards (front: round size, hook, check sizes; back: full pitch); CLAUDE.md section 4 updated. Recognizable cards kept (decision 3).
 - [x] Add the name check for pitch card fields to `validate.js` (already there; export test also checks names, cities, investors and URLs)
 
 ## Weeks 5–7 — v1 features
