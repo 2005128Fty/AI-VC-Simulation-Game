@@ -57,7 +57,7 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 ## Weeks 3–4 — Engine and first playable version
 - [x] `game/engine.js`: pure functions, seeded RNG; follow-ons, lock-up timing, TVPI/DPI/IRR/net TVPI, quartile lookup, random-fund benchmark, and an exact hindsight fund (2026-11-22)
 - [x] `tests/engine.test.js`: all CLAUDE.md section 6 tests plus real-data checks (25 tests pass; run `node --test tests/`)
-- [ ] **Decision 16 (Tianyun): game balance.** On the real data, a diversified player almost always lands far above real VC returns (median gross TVPI 4.6x–18.2x depending on style; 96–100% of active funds reach ≥ 3x net). 21 of 100 companies return ≥ 50x on an entry check. Options and simulated effects: `docs/decision-16-balance.md` (recommended: cap big winners shown per game, C2 or C3, plus framing; final cap set after benchmark cutoffs are collected).
+- [ ] **Decision 16 (Tianyun): game balance.** On the real data, a diversified player almost always lands far above real VC returns (median gross TVPI 4.6x–18.2x depending on style; 96–100% of active funds reach ≥ 3x net). 21 of 100 companies return ≥ 50x on an entry check. Options and simulated effects: `docs/decision-16-balance.md` Follow-up (realistic constraints) done 2026-11-22: only the deal cap matters; the reserve and LPAC rule don't change balance; new problem found: "back the biggest rounds" wins without skill (4.8–5.2x median). Waiting for Tianyun.
 - [ ] Simplest playable version: 100 companies, invest and reveal
 - [ ] **(Tianyun)** Playtest
 

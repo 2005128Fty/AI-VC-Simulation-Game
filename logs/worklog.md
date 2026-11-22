@@ -295,3 +295,19 @@
 - **What went wrong:** (1) A shell heredoc that wrote the script was blocked by a safety check, even though it deleted nothing. (2) The first draft of the write-up said a game shows about 21 big winners; it's about 10 (21 is the dataset total).
 - **How it was fixed:** (1) Wrote the script with the file tool instead. (2) Corrected before committing.
 - **Tianyun's time:** 
+
+## 2026-11-22 — Decision 16 follow-up: realistic constraints
+- **What I did:** Added three constraints to `scripts/balance-sim.js`, enforced by the simulated player only (the engine, rules, and CLAUDE.md are unchanged):
+  - a new-deal cap of 4 or 6 a year
+  - a 50% follow-on reserve
+  - a $10M single-company cap with LPAC approval that uses up a new-deal slot
+
+  Ran 1,000 games per style for C2 and C3 with all three constraints, and C3 with each constraint on its own. Styles: random, spray, concentrated, and a concentrated-random diagnostic. Also measured when "invest in every deal" runs out of cash under the current rules, and timed the hindsight fund. Updated `docs/decision-16-balance.md` and saved the raw output to `logs/balance-sim-output.txt`.
+- **Findings:**
+  - Only the deal cap matters (C3 random: 2.2x → 1.4x with cap 4, 1.9x with cap 6).
+  - The reserve never binds, because the 50% round limit keeps checks small (average allowed check $0.87M).
+  - LPAC is almost always available, so the company cap barely bites.
+  - New problem: a no-skill "back the biggest rounds" player gets 4.8–5.2x median under every constraint. Big entry rounds fail less in this data, and their successes are often 10x+.
+- **What went wrong:** (1) A simulation bug: the C1–C3 deal draw always put the allowed big winner in 2012, near the top of the list (logged in errors.md). (2) Shell heredocs were blocked by a safety check twice.
+- **How it was fixed:** (1) The draw is now random in year, company, and position; all C numbers rerun and corrected in the doc. (2) Wrote the files with the file tool instead.
+- **Tianyun's time:** 
