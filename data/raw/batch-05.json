@@ -420,9 +420,84 @@
         "sources": [
           "https://techcrunch.com/2014/03/18/zesty-catering/"
         ]
+      },
+      {
+        "date": "2014-03",
+        "metric": "revenue run rate",
+        "value": "About $2.5M a year, up 25x 'this year'",
+        "quote": "revenue grew 25X this year to a $2.5 million a year run rate",
+        "sources": [
+          "https://techcrunch.com/2014/03/25/y-combinator-demo-day-winter-2014-batch-2-the-dating-ring-unbabel-pushbullet-airhelp-and-more/"
+        ]
+      },
+      {
+        "date": "2014-03",
+        "metric": "revenue growth",
+        "value": "35% week over week since the catering program launched",
+        "quote": "increasing 35 percent week over week",
+        "sources": [
+          "https://techcrunch.com/2014/03/18/zesty-catering/"
+        ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Onyx",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "problem": "Office workers who get catered lunches often have few healthy options, and office managers spend time arranging food.",
+      "product": "A meal ordering and office catering service focused on healthier dishes from local restaurants, with catering planned around each office's budget.",
+      "business_model": "Offices pay for catered meals. Individuals pay per order.",
+      "traction": "Launched a few months ago. A multi-million-dollar annual revenue run rate, growing quickly since catering began.",
+      "team": "Two co-founders, one an experienced founder.",
+      "terms": "Raising $3.7M at a $18.5M post-money valuation",
+      "risk": "Catering is low-margin and operations-heavy, and quality depends on outside restaurants.",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Tech company free lunches often lack healthy options",
+          "date": "2014-03",
+          "url": "https://techcrunch.com/2014/03/18/zesty-catering/"
+        },
+        {
+          "field": "product",
+          "claim": "Curated ~35 restaurants with 3.5+ Yelp ratings; staff nutritionist adjusts dishes; calorie counts",
+          "date": "2013-11",
+          "url": "https://techcrunch.com/2013/11/04/zesty/"
+        },
+        {
+          "field": "product",
+          "claim": "Office catering with nutritionist consultation on headcount and budget per employee",
+          "date": "2014-03",
+          "url": "https://techcrunch.com/2014/03/18/zesty-catering/"
+        },
+        {
+          "field": "traction",
+          "claim": "About 35 restaurants at launch in November 2013",
+          "date": "2013-11",
+          "url": "https://techcrunch.com/2013/11/04/zesty/"
+        },
+        {
+          "field": "traction",
+          "claim": "Revenue up 35% week over week since catering program launched",
+          "date": "2014-03",
+          "url": "https://techcrunch.com/2014/03/18/zesty-catering/"
+        },
+        {
+          "field": "traction",
+          "claim": "Revenue grew 25X this year to a $2.5M annual run rate",
+          "date": "2014-03",
+          "url": "https://techcrunch.com/2014/03/25/y-combinator-demo-day-winter-2014-batch-2-the-dating-ring-unbabel-pushbullet-airhelp-and-more/"
+        },
+        {
+          "field": "team",
+          "claim": "Founders are Oxford graduates; CEO previously founded GroupSpaces, backed by Index Ventures",
+          "date": "2013-11",
+          "url": "https://techcrunch.com/2013/11/04/zesty/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27. Decision 14 (earliest date a source supports): a 2015 retrospective dates the seed to spring 2014, so it stays 2014-04 with date_estimated."
@@ -1014,9 +1089,90 @@
         "sources": [
           "https://techcrunch.com/2012/05/25/exec-the-yc-backed-mobile-app-for-instantly-doing-your-errands-raises-3-3m/"
         ]
+      },
+      {
+        "date": "2012-03",
+        "metric": "App review ratings",
+        "value": "91% five-star, 98% four or five stars",
+        "quote": "91 percent of the app's reviews are five-star ratings",
+        "sources": [
+          "https://techcrunch.com/2012/03/26/exec-justin-kan-corporate-accounts/"
+        ]
+      },
+      {
+        "date": "2012-02",
+        "metric": "Public launch",
+        "value": "launched February 29, 2012, beta in San Francisco",
+        "quote": "Exec makes its public debut via the Exec iPhone app",
+        "sources": [
+          "https://thenextweb.com/news/giving-a-nod-to-uber-exec-aims-to-be-the-outsourcing-app-for-busy-professionals"
+        ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Oriole",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "problem": "Busy professionals lose time on errands, and existing ways to hire help are slow and inconsistent.",
+      "product": "An app that sends a background-checked worker to handle errands and odd jobs on demand. Companies can set up accounts for their staff.",
+      "business_model": "Simple hourly pricing for customers. The company keeps a share.",
+      "traction": "Live in one city for a few months. About 100 active workers and a couple thousand jobs done. Most app reviews give five stars.",
+      "team": "An experienced founding team.",
+      "terms": "Raising $3.3M at a $16.5M post-money valuation",
+      "risk": "Barriers to entry are low and funded rivals exist. Margins depend on keeping workers busy at one fixed price.",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "background checks; worker accepts job within ten minutes",
+          "date": "2012-02",
+          "url": "https://thenextweb.com/news/giving-a-nod-to-uber-exec-aims-to-be-the-outsourcing-app-for-busy-professionals"
+        },
+        {
+          "field": "product",
+          "claim": "company accounts with monthly budget launched",
+          "date": "2012-03",
+          "url": "https://techcrunch.com/2012/03/26/exec-justin-kan-corporate-accounts/"
+        },
+        {
+          "field": "business_model",
+          "claim": "flat $25 an hour; charged by card on completion; company takes undisclosed cut",
+          "date": "2012-02",
+          "url": "https://thenextweb.com/news/giving-a-nod-to-uber-exec-aims-to-be-the-outsourcing-app-for-busy-professionals"
+        },
+        {
+          "field": "business_model",
+          "claim": "flat rate of $25 an hour",
+          "date": "2012-05",
+          "url": "https://techcrunch.com/2012/05/25/exec-the-yc-backed-mobile-app-for-instantly-doing-your-errands-raises-3-3m/"
+        },
+        {
+          "field": "traction",
+          "claim": "public launch Feb 29, 2012, beta in one city",
+          "date": "2012-02",
+          "url": "https://thenextweb.com/news/giving-a-nod-to-uber-exec-aims-to-be-the-outsourcing-app-for-busy-professionals"
+        },
+        {
+          "field": "traction",
+          "claim": "about 100 workers; a couple thousand jobs",
+          "date": "2012-05",
+          "url": "https://techcrunch.com/2012/05/31/exec-the-mobile-app-for-errands-adds-messaging-oh-and-sam-altman-led-their-round/"
+        },
+        {
+          "field": "traction",
+          "claim": "91% of app reviews five-star",
+          "date": "2012-03",
+          "url": "https://techcrunch.com/2012/03/26/exec-justin-kan-corporate-accounts/"
+        },
+        {
+          "field": "team",
+          "claim": "co-founder previously co-founded a live-video site and a mobile video app",
+          "date": "2012-05",
+          "url": "https://techcrunch.com/2012/05/31/exec-the-mobile-app-for-errands-adds-messaging-oh-and-sam-altman-led-their-round/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
@@ -1085,9 +1241,90 @@
         "sources": [
           "https://techcrunch.com/2012/12/05/leaky-national-launch-seed-funding/"
         ]
+      },
+      {
+        "date": "2012-03",
+        "metric": "Relaunch",
+        "value": "relaunched March 2012 using insurers' regulatory filings after the first site was taken down",
+        "quote": "based on the regulatory filings that car insurance companies have to file",
+        "sources": [
+          "https://techcrunch.com/2012/03/26/leaky-relaunch/"
+        ]
+      },
+      {
+        "date": "2011-08",
+        "metric": "Business model",
+        "value": "free to users; affiliate fee per customer referred to an insurer",
+        "quote": "",
+        "sources": [
+          "https://techcrunch.com/2011/08/08/yc-backed-leaky-is-hipmunk-for-car-insurance/"
+        ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Glacier",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Fintech",
+      "problem": "Car insurance prices vary widely by insurer and state. Most comparison sites show only a few partners or lead to sales calls.",
+      "product": "A website that estimates what each insurer would charge a given driver, using public rate filings. It alerts users to possible savings.",
+      "business_model": "Free for consumers. Plans to earn referral fees from insurers.",
+      "traction": "Now covers more than 100 insurers and is expanding from one state to nationwide.",
+      "team": "Two co-founders who are alumni of a well-known accelerator.",
+      "terms": "Raising $675K at a $3.4M post-money valuation",
+      "risk": "Insurers may resist price comparison. Estimates come from a model, not live quotes. Insurance lead generation is crowded.",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "no US service aggregated real-time quotes; others show few partners or lead to sales calls",
+          "date": "2011-08",
+          "url": "https://techcrunch.com/2011/08/08/yc-backed-leaky-is-hipmunk-for-car-insurance/"
+        },
+        {
+          "field": "product",
+          "claim": "model built from regulatory filings; updates in real time",
+          "date": "2012-03",
+          "url": "https://techcrunch.com/2012/03/26/leaky-relaunch/"
+        },
+        {
+          "field": "product",
+          "claim": "monitoring feature alerts users to discounts",
+          "date": "2012-12",
+          "url": "https://techcrunch.com/2012/12/05/leaky-national-launch-seed-funding/"
+        },
+        {
+          "field": "business_model",
+          "claim": "free to users; affiliate fees per customer sent to insurer",
+          "date": "2011-08",
+          "url": "https://techcrunch.com/2011/08/08/yc-backed-leaky-is-hipmunk-for-car-insurance/"
+        },
+        {
+          "field": "traction",
+          "claim": "relaunched March 2012 using regulatory filings",
+          "date": "2012-03",
+          "url": "https://techcrunch.com/2012/03/26/leaky-relaunch/"
+        },
+        {
+          "field": "traction",
+          "claim": "grew from 7 to more than 100 insurers; California-only before nationwide launch",
+          "date": "2012-12",
+          "url": "https://techcrunch.com/2012/12/05/leaky-national-launch-seed-funding/"
+        },
+        {
+          "field": "team",
+          "claim": "two co-founders; accelerator-backed in 2011",
+          "date": "2011-08",
+          "url": "https://techcrunch.com/2011/08/08/yc-backed-leaky-is-hipmunk-for-car-insurance/"
+        },
+        {
+          "field": "risk",
+          "claim": "cease-and-desist letters; original site taken down",
+          "date": "2012-03",
+          "url": "https://techcrunch.com/2012/03/26/leaky-relaunch/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
@@ -1512,9 +1749,105 @@
         "sources": [
           "https://techcrunch.com/2012/05/29/plangrid-ipad-construction-seed-funding-bo/"
         ]
+      },
+      {
+        "date": "2012-03",
+        "metric": "Pricing",
+        "value": "free tier; $19.99/month (550 sheets) or $49.99/month (5,000 sheets)",
+        "quote": "",
+        "sources": [
+          "https://techcrunch.com/2012/03/02/plangrid-builds-a-new-market-for-the-ipad-the-construction-industry/"
+        ]
+      },
+      {
+        "date": "2012-05",
+        "metric": "User growth since launch",
+        "value": "25x since early March 2012",
+        "quote": "",
+        "sources": [
+          "https://venturebeat.com/2012/05/29/plangrid-grabs-seed-round-to-make-blueprints-mobile"
+        ]
+      },
+      {
+        "date": "2012-05",
+        "metric": "Printing cost",
+        "value": "$3,500 per $1,000,000 in building costs (co-founder estimate)",
+        "quote": "for every $1,000,000 in building costs, there are $3,500 of printing costs",
+        "sources": [
+          "https://techcrunch.com/2012/05/29/plangrid-ipad-construction-seed-funding-bo/"
+        ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Rowan",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "problem": "Construction crews rely on paper blueprints, which are costly to print and quickly go out of date as designs change.",
+      "product": "Mobile software that keeps construction drawings in the cloud, so field teams always work from the latest version and can add notes and photos.",
+      "business_model": "Tiered monthly subscription, with a free starter tier.",
+      "traction": "Launched a few months ago. Used on thousands of projects, with fast user growth and paying customers.",
+      "team": "Founders with construction-industry and software backgrounds.",
+      "terms": "Raising $1.1M at a $5.5M post-money valuation",
+      "risk": "Construction adopts technology slowly, and many field workers do not own tablets.",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "$3,500 printing per $1,000,000 building cost",
+          "date": "2012-05",
+          "url": "https://techcrunch.com/2012/05/29/plangrid-ipad-construction-seed-funding-bo/"
+        },
+        {
+          "field": "product",
+          "claim": "cloud iPad app, fast rendering, markups saved as versions",
+          "date": "2012-03",
+          "url": "https://techcrunch.com/2012/03/02/plangrid-builds-a-new-market-for-the-ipad-the-construction-industry/"
+        },
+        {
+          "field": "product",
+          "claim": "pin photos to blueprints",
+          "date": "2012-05",
+          "url": "https://techcrunch.com/2012/05/29/plangrid-ipad-construction-seed-funding-bo/"
+        },
+        {
+          "field": "business_model",
+          "claim": "free tier; $19.99 or $49.99 per month for 550 or 5,000 sheets",
+          "date": "2012-03",
+          "url": "https://techcrunch.com/2012/03/02/plangrid-builds-a-new-market-for-the-ipad-the-construction-industry/"
+        },
+        {
+          "field": "traction",
+          "claim": "launched early March 2012; over 2,900 projects",
+          "date": "2012-05",
+          "url": "https://techcrunch.com/2012/05/29/plangrid-ipad-construction-seed-funding-bo/"
+        },
+        {
+          "field": "traction",
+          "claim": "user base up 25x since launch",
+          "date": "2012-05",
+          "url": "https://venturebeat.com/2012/05/29/plangrid-grabs-seed-round-to-make-blueprints-mobile"
+        },
+        {
+          "field": "traction",
+          "claim": "paying users in other states and in Australia, Mexico, Canada",
+          "date": "2012-05",
+          "url": "https://techcrunch.com/2012/05/29/plangrid-ipad-construction-seed-funding-bo/"
+        },
+        {
+          "field": "team",
+          "claim": "founded by two construction engineers and two software engineers",
+          "date": "2012-05",
+          "url": "https://venturebeat.com/2012/05/29/plangrid-grabs-seed-round-to-make-blueprints-mobile"
+        },
+        {
+          "field": "risk",
+          "claim": "construction workers don't typically own tablets",
+          "date": "2012-03",
+          "url": "https://techcrunch.com/2012/03/02/plangrid-builds-a-new-market-for-the-ipad-the-construction-industry/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks). Value corrected to $777.6M; Sept 2017 Series B extension added from Form D."

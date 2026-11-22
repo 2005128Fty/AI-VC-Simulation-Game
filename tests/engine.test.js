@@ -136,9 +136,10 @@ test('IRR ignores the $80M floor; TVPI uses it', () => {
 });
 
 test('TVPI, DPI and net TVPI use max(invested, $80M): $50M invested, $120M value → 1.50x, 1.16x net', () => {
-  const ids = Array.from({ length: 10 }, (_, k) => `F${k}`);
-  const cos = ids.map((id) => co(id, [['2012-03', 'Seed', 10 * M, 50 * M]], acquired(2015, 120 * M)));
-  const { m } = play(cos, { 2012: ids }, { 2012: { invest: ids.map((id) => [id, 5 * M]) } });
+  const ids = Array.from({ length: 10 }, (_, k) => `F${k}`);  // 5 a year (deal cap)
+  const cos = ids.map((id, k) => co(id, [[k < 5 ? '2012-03' : '2013-03', 'Seed', 10 * M, 50 * M]], acquired(2015, 120 * M)));
+  const { m } = play(cos, { 2012: ids.slice(0, 5), 2013: ids.slice(5) },
+    { 2012: { invest: ids.slice(0, 5).map((id) => [id, 5 * M]) }, 2013: { invest: ids.slice(5).map((id) => [id, 5 * M]) } });
   close(m.invested, 50 * M);
   close(m.totalValue, 120 * M);
   close(m.tvpi, 1.5);
@@ -169,19 +170,20 @@ test('exit proceeds do not add to cash (no recycling)', () => {
 
 test('the 2016 warning shows when invested < $40M and never blocks a choice', () => {
   const ids = Array.from({ length: 10 }, (_, k) => `W${k}`);
-  const cos = ids.map((id, k) => co(id, [[k < 8 ? '2012-03' : '2016-03', 'Seed', 10 * M, 50 * M]], shutdown(2018)));
-  const low = play(cos, { 2012: ids.slice(0, 8), 2016: ids.slice(8) }, { 2016: { invest: [['W8', 1 * M]] } });
+  const cos = ids.map((id, k) => co(id, [[k < 4 ? '2012-03' : k < 8 ? '2013-03' : '2016-03', 'Seed', 10 * M, 50 * M]], shutdown(2018)));
+  const shown = { 2012: ids.slice(0, 4), 2013: ids.slice(4, 8), 2016: ids.slice(8) };
+  const low = play(cos, shown, { 2016: { invest: [['W8', 1 * M]] } });
   assert.equal(low.turns[2016].warning, true);
   assert.equal(low.turns[2015].warning, false);
   close(low.s.invested, 1 * M);  // investing after the warning still works
-  const high = play(cos, { 2012: ids.slice(0, 8), 2016: ids.slice(8) }, { 2012: { invest: ids.slice(0, 8).map((id) => [id, 5 * M]) } });
+  const high = play(cos, shown, { 2012: { invest: ids.slice(0, 4).map((id) => [id, 5 * M]) }, 2013: { invest: ids.slice(4, 8).map((id) => [id, 5 * M]) } });
   assert.equal(high.turns[2016].warning, false);
   assert.deepEqual(high.turns[2014].tracker, { invested: 40 * M, target: 80 * M });
 });
 
 test('follow-on options need enough cash, and cash never goes negative', () => {
-  const ids = Array.from({ length: 10 }, (_, k) => `R${k}`);
-  // 2012: ten $5M checks would use $50M; the 2013 round's full pro rata needs more cash than is left
+  const ids = Array.from({ length: 5 }, (_, k) => `R${k}`);
+  // 2012: five $5M checks use $25M; in 2013 each full pro rata is $25M, so only three fit in the $75M left
   const cos = ids.map((id) => co(id, [['2012-03', 'Seed', 10 * M, 20 * M], ['2013-06', 'Series A', 100 * M, 200 * M]], shutdown(2015)));
   const db = E.buildDb(cos);
   const s = E.newGame(db, 1, { shown: { 2012: ids } });
@@ -189,7 +191,7 @@ test('follow-on options need enough cash, and cash never goes negative', () => {
   for (const id of ids) E.invest(s, db, id, 5 * M);
   E.endTurn(s, db);
   E.startTurn(s, db);
-  // each full pro rata = 25% × $100M = $25M; half = $12.5M; cash = $50M
+  // each full pro rata = 25% × $100M = $25M; half = $12.5M; cash = $75M
   let fulls = 0;
   for (let offers = E.pendingOffers(s, db); offers.length; offers = E.pendingOffers(s, db)) {
     const full = offers[0].options.find((o) => o.choice === 'full');
@@ -200,8 +202,62 @@ test('follow-on options need enough cash, and cash never goes negative', () => {
     }
     assert.ok(s.cash >= 0);
   }
-  assert.equal(fulls, 2);
+  assert.equal(fulls, 3);
   close(s.cash, 0);
+});
+
+test('at most 5 new companies a year; follow-ons do not count toward the 5', () => {
+  const ids = Array.from({ length: 7 }, (_, k) => `K${k}`);
+  const cos = ids.map((id, k) => co(id, [[k < 6 ? '2012-03' : '2013-03', 'Seed', 10 * M, 40 * M], ['2013-06', 'Series A', 20 * M, 100 * M]], shutdown(2016)));
+  const db = E.buildDb(cos);
+  const s = E.newGame(db, 1, { shown: { 2012: ids.slice(0, 6), 2013: ['K6'] } });
+  const t = E.startTurn(s, db);
+  assert.equal(t.dealCap, 5);
+  assert.equal(t.dealsLeft, 5);
+  for (const id of ids.slice(0, 5)) E.invest(s, db, id, 1 * M);
+  assert.deepEqual(E.allowedChecks(s, db, 'K5'), []);
+  assert.throws(() => E.invest(s, db, 'K5', 1 * M), /At most 5 new companies a year/);
+  E.endTurn(s, db);
+  const t2 = E.startTurn(s, db);
+  assert.equal(t2.dealsLeft, 5);
+  for (const o of E.pendingOffers(s, db)) E.followOn(s, db, o.id, 'full');  // five follow-ons
+  assert.equal(E.allowedChecks(s, db, 'K6').length > 0, true);
+  E.invest(s, db, 'K6', 1 * M);
+  assert.equal(s.holdings.length, 6);
+});
+
+test('the hindsight fund matches brute force when the 5-deal cap binds', () => {
+  // 7 good companies in one year: the best fund can only back 5 of them
+  const cos = [
+    co('B1', [['2012-02', 'Seed', 10 * M, 40 * M], ['2013-05', 'Series A', 20 * M, 100 * M]], acquired(2016, 900 * M)),
+    co('B2', [['2012-03', 'Seed', 10 * M, 50 * M]], acquired(2015, 400 * M)),
+    co('B3', [['2012-04', 'Seed', 2 * M, 10 * M]], acquired(2015, 60 * M)),
+    co('B4', [['2012-05', 'Seed', 10 * M, 60 * M]], acquired(2016, 300 * M)),
+    co('B5', [['2012-06', 'Seed', 6 * M, 30 * M]], acquired(2016, 150 * M)),
+    co('B6', [['2012-07', 'Seed', 10 * M, 80 * M]], acquired(2017, 320 * M)),
+    co('B7', [['2012-08', 'Seed', 1 * M, 5 * M]], acquired(2014, 40 * M)),
+  ];
+  const { db, s } = play(cos, { 2012: cos.map((c) => c.id) });
+  const h = E.hindsight(s, db);
+  assert.ok(h.plan.length <= 5);
+  // brute force over every check (or none) per company, every choice on B1's Series A, ≤ 5 companies
+  const options = cos.map((c) => {
+    const opts = [{ n: 0, cost: 0, value: 0 }];
+    for (const x of E.CHECK_SIZES.filter((v) => v <= E.maxCheck(c))) {
+      for (const ch of E.offeredRounds(c).length ? ['full', 'half', 'skip'] : ['skip']) {
+        const sim = E.simulateHolding(c, x, E.offeredRounds(c).length ? { [E.offeredRounds(c)[0]]: ch } : {});
+        opts.push({ n: 1, cost: sim.invested, value: sim.proceeds });
+      }
+    }
+    return opts;
+  });
+  let best = 0;
+  (function walk(k, n, cost, value) {
+    if (n > 5 || cost > E.FUND_SIZE + 1e-6) return;
+    if (k === options.length) { best = Math.max(best, value / Math.max(cost, E.FLOOR)); return; }
+    for (const o of options[k]) walk(k + 1, n + o.n, cost + o.cost, value + o.value);
+  })(0, 0, 0, 0);
+  close(h.metrics.tvpi, best, 1e-9);
 });
 
 test('two rounds in the same year are offered one after the other', () => {

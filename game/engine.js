@@ -22,6 +22,7 @@
   const LAST_FOLLOW_ON_YEAR = 2020;
   const VALUATION_YEAR = 2026;
   const DEALS_PER_YEAR = 10;
+  const DEAL_CAP = 5;                       // at most 5 new companies a year (rules v2.0, decision 16a)
   const WARNING_YEAR = 2016;
   const WARNING_LEVEL = 40e6;
   const FEES = 20e6;                        // 2% × $100M × 10 years
@@ -254,8 +255,11 @@
     return offers;
   }
 
+  const newDealsThisYear = (state) => state.holdings.filter((h) => h.entryYear === state.year).length;
+
   function allowedChecks(state, db, id) {
     const c = company(db, id);
+    if (newDealsThisYear(state) >= DEAL_CAP) return [];
     return CHECK_SIZES.filter((x) => x <= maxCheck(c) + EPS && x <= state.cash + EPS);
   }
 
@@ -276,6 +280,8 @@
       cash: state.cash,
       tracker: { invested: state.invested, target: FLOOR },  // "Invested so far: $X of $80M"
       warning: state.year === WARNING_YEAR && state.invested < WARNING_LEVEL,  // never blocks
+      dealCap: DEAL_CAP,
+      dealsLeft: state.year <= LAST_NEW_DEAL_YEAR ? DEAL_CAP - newDealsThisYear(state) : 0,
       hasDecisions: offers.length > 0 || deals.length > 0,
     };
   }
@@ -303,6 +309,7 @@
     if (state.finished || state.year > LAST_NEW_DEAL_YEAR) throw new Error('No new investments after 2016');
     if (!(state.shown[state.year] || []).includes(id)) throw new Error(`${id} isn't one of this year's deals`);
     if (holding(state, id)) throw new Error(`Already invested in ${id}`);
+    if (newDealsThisYear(state) >= DEAL_CAP) throw new Error(`At most ${DEAL_CAP} new companies a year`);
     if (pendingOffers(state, db).length) throw new Error("Answer this year's follow-on offers first");
     if (!CHECK_SIZES.includes(check)) throw new Error(`Check size ${check} isn't allowed`);
     const c = company(db, id);
@@ -469,8 +476,9 @@
   // Companies are independent and cash only goes down (no recycling), so "cash never negative"
   // is the same as total spending ≤ $100M. For each shown company we list every plan (check size ×
   // full/half/skip on each offer), keep the plans that aren't beaten on both cost and value, and
-  // pick one plan per company with a knapsack over cost in $10K steps (plan costs are rounded up,
-  // so the result is always affordable). The score is value ÷ max(cost, $80M).
+  // pick at most 5 companies a year (rules v2.0) and one plan for each with a knapsack over cost in
+  // $10K steps (plan costs are rounded up, so the result is always affordable). The score is
+  // value ÷ max(cost, $80M).
   function companyPlans(c) {
     const plans = [{ check: 0, choices: {}, cost: 0, value: 0 }];
     const offered = offeredRounds(c);
@@ -495,57 +503,75 @@
   }
 
   function hindsight(state, db, unit = 10e3) {
-    const ids = [];
-    for (let y = FIRST_YEAR; y <= LAST_NEW_DEAL_YEAR; y++) ids.push(...(state.shown[y] || []));
     const B = Math.floor(FUND_SIZE / unit + EPS);
-    let value = new Float64Array(B + 1);  // best value with rounded cost ≤ b
+    let value = new Float64Array(B + 1);  // best value with rounded cost ≤ b, over the years done so far
     let cost = new Float64Array(B + 1);   // exact cost of that portfolio
-    const allPlans = [];
-    const picks = [];
-    for (const id of ids) {
-      const plans = companyPlans(company(db, id));
-      const weights = plans.map((p) => Math.ceil(p.cost / unit - EPS));
-      const nextValue = new Float64Array(B + 1);
-      const nextCost = new Float64Array(B + 1);
-      const pick = new Uint16Array(B + 1);
-      for (let b = 0; b <= B; b++) {
-        let bestV = -1;
-        let bestC = 0;
-        let bestP = 0;
-        for (let p = 0; p < plans.length; p++) {
-          if (weights[p] > b) break;  // plans are sorted by cost
-          const v = value[b - weights[p]] + plans[p].value;
-          const cc = cost[b - weights[p]] + plans[p].cost;
-          if (v > bestV + EPS || (Math.abs(v - bestV) <= EPS && cc < bestC)) {
-            bestV = v;
-            bestC = cc;
-            bestP = p;
+    const years = [];                     // per year: companies, picks, and how many companies were used
+    for (let y = FIRST_YEAR; y <= LAST_NEW_DEAL_YEAR; y++) {
+      const ids = state.shown[y] || [];
+      // dp[c]: best portfolio using exactly c of this year's companies (on top of the earlier years)
+      const dpV = [value.slice()], dpC = [cost.slice()];
+      for (let c = 1; c <= DEAL_CAP; c++) { dpV.push(new Float64Array(B + 1).fill(-Infinity)); dpC.push(new Float64Array(B + 1)); }
+      const companies = [];
+      ids.forEach((id, j) => {
+        const plans = companyPlans(company(db, id)).filter((p) => p.check > 0);
+        const weights = plans.map((p) => Math.ceil(p.cost / unit - EPS));
+        const pick = [];
+        for (let c = Math.min(DEAL_CAP, j + 1); c >= 1; c--) {
+          const row = new Uint16Array(B + 1);  // 0 = company not used at this count, p + 1 = plan p
+          const fromV = dpV[c - 1], fromC = dpC[c - 1], toV = dpV[c], toC = dpC[c];
+          for (let b = 0; b <= B; b++) {
+            let bestV = toV[b], bestC = toC[b], bestP = 0;
+            for (let p = 0; p < plans.length; p++) {
+              if (weights[p] > b) break;  // plans are sorted by cost
+              const prevV = fromV[b - weights[p]];
+              if (prevV === -Infinity) continue;
+              const v = prevV + plans[p].value;
+              const cc = fromC[b - weights[p]] + plans[p].cost;
+              if (v > bestV + EPS || (Math.abs(v - bestV) <= EPS && cc < bestC)) { bestV = v; bestC = cc; bestP = p + 1; }
+            }
+            toV[b] = bestV; toC[b] = bestC; row[b] = bestP;
           }
+          pick[c] = row;
         }
-        nextValue[b] = bestV;
-        nextCost[b] = bestC;
-        pick[b] = bestP;
+        companies.push({ id, plans, weights, pick });
+      });
+      // Best over "used 0…5 companies this year" for each budget.
+      const used = new Uint8Array(B + 1);
+      const nextV = new Float64Array(B + 1), nextC = new Float64Array(B + 1);
+      for (let b = 0; b <= B; b++) {
+        let bv = -Infinity, bc = 0, bu = 0;
+        for (let c = 0; c <= DEAL_CAP; c++) {
+          const v = dpV[c][b];
+          if (v > bv + EPS || (Math.abs(v - bv) <= EPS && dpC[c][b] < bc)) { bv = v; bc = dpC[c][b]; bu = c; }
+        }
+        nextV[b] = bv; nextC[b] = bc; used[b] = bu;
       }
-      value = nextValue;
-      cost = nextCost;
-      allPlans.push({ id, plans, weights });
-      picks.push(pick);
+      value = nextV;
+      cost = nextC;
+      years.push({ companies, used });
     }
     let bestB = 0;
     let bestScore = -1;
     for (let b = 0; b <= B; b++) {
       const score = value[b] / Math.max(cost[b], FLOOR);
-      if (score > bestScore + 1e-12) {
-        bestScore = score;
-        bestB = b;
-      }
+      if (score > bestScore + 1e-12) { bestScore = score; bestB = b; }
     }
-    // Walk back to recover each company's plan.
+    // Walk back, year by year and company by company, to recover each plan.
     const plan = [];
-    for (let k = allPlans.length - 1, b = bestB; k >= 0; k--) {
-      const p = allPlans[k].plans[picks[k][b]];
-      if (p.check) plan.push({ id: allPlans[k].id, check: p.check, choices: p.choices, cost: p.cost, value: p.value });
-      b -= allPlans[k].weights[picks[k][b]];
+    let b = bestB;
+    for (let k = years.length - 1; k >= 0; k--) {
+      const { companies, used } = years[k];
+      let c = used[b];
+      for (let j = companies.length - 1; j >= 0 && c > 0; j--) {
+        const co = companies[j];
+        const p = co.pick[c] ? co.pick[c][b] : 0;
+        if (!p) continue;
+        const chosen = co.plans[p - 1];
+        plan.push({ id: co.id, check: chosen.check, choices: chosen.choices, cost: chosen.cost, value: chosen.value });
+        b -= co.weights[p - 1];
+        c -= 1;
+      }
     }
     plan.reverse();
     const replay = replayPlan(state, db, plan);
@@ -572,7 +598,7 @@
   return {
     // constants
     FUND_SIZE, FLOOR, CHECK_SIZES, FIRST_YEAR, LAST_NEW_DEAL_YEAR, LAST_FOLLOW_ON_YEAR, VALUATION_YEAR,
-    DEALS_PER_YEAR, WARNING_YEAR, WARNING_LEVEL, FUND_RETURNER,
+    DEALS_PER_YEAR, DEAL_CAP, WARNING_YEAR, WARNING_LEVEL, FUND_RETURNER,
     // data
     buildDb, entryRound, entryYear, maxCheck, applyYear, isOffered, offeredRounds, outcomeValue, estimateFlags,
     // game

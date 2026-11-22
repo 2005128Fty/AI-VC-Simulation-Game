@@ -338,3 +338,42 @@
   - Decision 16 (balance) isn't applied, so the game is still too easy.
   - Real pitch cards (milestone 4–5) and the benchmark data are still to do.
 - **Tianyun's time:** 
+
+## 2026-11-22 — Deal cap 5, first 10 pitch cards, QR code
+- **What I did:**
+  - **Deal cap (Tianyun's decision 16a):** at most 5 new companies a year, so the player can back up to 5 of the 10 deals shown. Follow-ons don't count toward the 5.
+    - **Docs:** rules v2.0 and CLAUDE.md sections 2, 6 and 11 updated.
+    - **Engine:** a 6th new company is refused, and `startTurn` reports how many deals are left.
+    - **Hindsight fund:** rebuilt as a search that runs year by year and counts new companies within each year. It checks out against a new brute-force test where the cap binds, and takes about 0.3 s (max 0.4 s).
+    - **Tests:** three engine tests were rewritten to spread investments over two years, and two new tests were added. All 32 pass.
+    - **UI:** shows "X of 5 picked" and locks the other deals at 5.
+    - **Effect:** the cap alone leaves a random player at 7.2x median net; with C3 as well, 1.7x (`docs/decision-16-balance.md`).
+  - **First 10 pitch cards:**
+    - **Companies:** Exec, Leaky, PlanGrid, SmartThings, Ouya, DoorDash, Zesty, Triplebyte, GitLab, Lattice. That is 5 failures and 5 successes, covering all five years.
+    - **Research:** two agents researched pre-round facts and drafted the cards, with sources in `pitch_card.sources`. New business numbers went into `pitch_facts` (the validator checks that their dates predate the round).
+    - **Leak tests:** three rounds, each with a new agent that saw only what the player sees.
+      - Round 1 identified 10 of 10.
+      - Round 2 identified 7 at high confidence.
+      - Round 3 identified 7 at high confidence, but without the round-size line Exec and DoorDash drop to medium. Leaky has never been identified.
+      - What's left is structural: the exact round amount fingerprints famous seeds, and some concepts name their company (PlanGrid, Ouya, GitLab). That's Tianyun's call.
+    - **Rewrites:** the cards were rewritten with general wording (style guide `docs/pitch-card-style.md`).
+    - **Export:** regions with fewer than 3 companies merged into "Elsewhere in the US", because "Mid-Atlantic" was SmartThings alone. Card source URLs moved to the reveal.
+    - **Review sheet:** `data/raw/pitch-cards-01-review.md`.
+  - **QR code:**
+    - A Share button in the game shows a QR code and link, optionally with `?seed=` so the scanner gets the same deals. A link with a seed fills in the start screen.
+    - Printable poster `game/qr.html`, with SVG/PNG download.
+    - The QR is computed in the browser with qrcode-generator (cdnjs), so no QR web service sees the link. The styling (rounded corner markers, logo, error correction level H) is in `game/qr.js`.
+    - Tested with two decoders (Chrome's BarcodeDetector and jsQR): square modules decoded in 110 of 120 renders, and every miss was tiny (150 px) or blurred. A dotted style failed more often, so it's off by default.
+- **What went wrong:**
+  1. The first card drafts leaked their companies (logged in errors.md).
+  2. The browser served a cached `data.js` during testing.
+  3. A review note I drafted contained an unsourced price for Lattice. I caught it before it went into any file.
+- **How it was fixed:**
+  1. Rewrites and a style guide.
+  2. A forced reload.
+  3. Deleted the price.
+- **Not done / for Tianyun:**
+  - Approve the card style before the other 90 are written.
+  - Decide whether to keep Ouya or swap it out (its concept alone gives it away).
+  - Deploying the game needs a GitHub repo, so the QR code can point to a public link.
+- **Tianyun's time:** 

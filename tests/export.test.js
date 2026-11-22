@@ -35,7 +35,7 @@ test('codenames are unique and no codename word appears in any real company name
   for (const n of names) assert.ok(!new RegExp(`\\b${n.replace('Project ', '').toLowerCase()}\\b`).test(realNames), n);
 });
 
-test('placeholder cards show no real names, cities, investors, or detailed sectors', () => {
+test('cards show no real names, cities or investors; placeholder cards also hide the detailed sector', () => {
   const { companies } = X.build(source, []);
   for (const c of companies) {
     const src = source.find((s) => s.id === c.id);
@@ -46,7 +46,8 @@ test('placeholder cards show no real names, cities, investors, or detailed secto
     const city = src.hq.split(',')[0];
     assert.ok(c.card.region.includes(city) || !word(city), `${src.real_name}: city on card`);  // metro regions like "Seattle area" are fine
     for (const inv of src.real_investors || []) assert.ok(!word(inv), `${src.real_name}: investor ${inv} on card`);
-    if (src.sector.includes('/')) assert.ok(!word(src.sector.split('/')[1].trim()), `${src.real_name}: detailed sector on card`);
+    if (c.card.placeholder && src.sector.includes('/')) assert.ok(!word(src.sector.split('/')[1].trim()), `${src.real_name}: detailed sector on card`);
+    assert.ok(!/https?:\/\//.test(text), `${src.real_name}: a URL on the card`);
     for (const k of ['codename', 'year', 'stage', 'region', 'sector', 'terms']) assert.ok(c.card[k] != null, `${c.id} card.${k}`);
   }
 });

@@ -51,6 +51,7 @@ const REGIONS = [
   [/, (TX|OK)$/, 'Texas'],
   [/Washington, DC|, (VA|MD|PA|DE)$/, 'Mid-Atlantic'],
 ];
+const MIN_REGION = 3;
 function region(hq) {
   for (const [re, name] of REGIONS) if (re.test(hq || '')) return name;
   return 'United States';
@@ -97,14 +98,21 @@ function build(companies, benchmarks) {
   const ids = verified.map((c) => c.id).sort();
   const codename = Object.fromEntries(ids.map((id, i) => [id, `Project ${names[i]}`]));
 
+  // A region with only one or two companies would point to them, so small regions are merged.
+  const regionCount = {};
+  for (const c of verified) regionCount[region(c.hq)] = (regionCount[region(c.hq)] || 0) + 1;
+  const regionFor = (c) => (regionCount[region(c.hq)] >= MIN_REGION ? region(c.hq) : 'Elsewhere in the US');
+
   const out = verified.map((c) => {
     const entry = c.rounds[c.entry_round_index];
     const pc = c.pitch_card || null;
-    const card = pc ? { ...pc, codename: pc.codename || codename[c.id] } : {
+    // A card's source URLs often contain the company name, so they go to the reveal, not the card.
+    const { sources: pitchSources, ...pcText } = pc || {};
+    const card = pc ? { ...pcText, codename: pcText.codename || codename[c.id], region: regionFor(c), founded: c.founded || null } : {
       codename: codename[c.id],
       year: parseInt(entry.date.slice(0, 4), 10),
       stage: /seed/i.test(entry.type) ? 'Seed' : entry.type,
-      region: region(c.hq),
+      region: regionFor(c),
       sector: broadSector(c.sector),
       founded: c.founded || null,
       terms: `Raising ${money(entry.amount)} at a ${money(entry.post_money)} post-money valuation`,
@@ -137,6 +145,7 @@ function build(companies, benchmarks) {
         investors: c.real_investors || [],
         outcome_sources: (o.sources || []).slice(0, 3),
         entry_sources: (entry.sources || []).slice(0, 2),
+        pitch_sources: (pitchSources || []).map((s) => s.url).filter((u, i, a) => u && a.indexOf(u) === i),
       },
     };
   });

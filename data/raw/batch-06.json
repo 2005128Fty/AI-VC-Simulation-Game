@@ -1075,9 +1075,84 @@
         "sources": [
           "https://techcrunch.com/2012/12/04/smartthings-closes-3m-seed-round-led-by-first-round-capital-launches-competition-to-grow-community-of-smart-object-developers/"
         ]
+      },
+      {
+        "date": "2012-12",
+        "metric": "Crowdfunding backers",
+        "value": "about 6,000, receiving hub and devices in January 2013",
+        "quote": "",
+        "sources": [
+          "https://venturebeat.com/business/smartthings-controls-eal-world"
+        ]
+      },
+      {
+        "date": "2012-12",
+        "metric": "Staff",
+        "value": "25",
+        "quote": "",
+        "sources": [
+          "https://venturebeat.com/business/smartthings-controls-eal-world"
+        ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Pyrite",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "Mid-Atlantic",
+      "sector": "Hardware",
+      "problem": "Connected home devices come with separate, closed systems that rarely work together, so homes end up with a pile of apps.",
+      "product": "Sensors and a small hub that connect everyday household devices to one phone app. The company is opening the platform to outside developers.",
+      "business_model": "Sells hardware kits. The longer-term revenue model is still open.",
+      "traction": "Strong pre-orders through a crowdfunding campaign and an active early community of developers and hobbyists.",
+      "team": "Software founders without a hardware background.",
+      "terms": "Raising $3M at a $15M post-money valuation",
+      "risk": "Demand for smart home products is unproven, and hardware is costly to build. The platform needs many device makers and developers to join.",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "hub bridges internet and Zigbee/Z-Wave devices; motion, contact sensors, presence tag; third-party devices",
+          "date": "2012-12",
+          "url": "https://venturebeat.com/business/smartthings-controls-eal-world"
+        },
+        {
+          "field": "product",
+          "claim": "developer SmartApps; open ecosystem",
+          "date": "2012-12",
+          "url": "https://techcrunch.com/2012/12/04/smartthings-closes-3m-seed-round-led-by-first-round-capital-launches-competition-to-grow-community-of-smart-object-developers/"
+        },
+        {
+          "field": "traction",
+          "claim": "$1.2 million crowdfunding campaign",
+          "date": "2012-10",
+          "url": "https://techcrunch.com/2012/10/20/dublin-web-summit-picks-smartthings-out-of-100-strong-startup-competition/"
+        },
+        {
+          "field": "traction",
+          "claim": "about 6,000 backers receiving hub and devices in January",
+          "date": "2012-12",
+          "url": "https://venturebeat.com/business/smartthings-controls-eal-world"
+        },
+        {
+          "field": "traction",
+          "claim": "more than 1,000 developers and makers signed up",
+          "date": "2012-12",
+          "url": "https://techcrunch.com/2012/12/04/smartthings-closes-3m-seed-round-led-by-first-round-capital-launches-competition-to-grow-community-of-smart-object-developers/"
+        },
+        {
+          "field": "team",
+          "claim": "'a bunch of cloud software guys'; staff of 25",
+          "date": "2012-12",
+          "url": "https://venturebeat.com/business/smartthings-controls-eal-world"
+        },
+        {
+          "field": "business_model",
+          "claim": "business model not yet decided",
+          "date": "2012-12",
+          "url": "https://venturebeat.com/business/smartthings-controls-eal-world"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
@@ -1572,9 +1647,81 @@
         "sources": [
           "https://techcrunch.com/2016/05/12/lattice-be-productive/"
         ]
+      },
+      {
+        "date": "2016-05",
+        "metric": "pricing",
+        "value": "Free to start; plans to charge $3 to $5 per team member",
+        "quote": "eventually charge $3 to $5 per team member",
+        "sources": [
+          "https://techcrunch.com/2016/05/12/lattice-be-productive/"
+        ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Mira",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "problem": "Companies set goals in emails, spreadsheets and slide decks, and teams quickly lose track of them as the company grows.",
+      "product": "Web software for setting company, team and individual goals, with regular progress updates that managers and employees can see.",
+      "business_model": "Free to start, with per-seat pricing planned.",
+      "traction": "Several dozen companies are piloting it.",
+      "team": "Two co-founders with startup operating experience.",
+      "terms": "Raising $3.7M at a $18.5M post-money valuation",
+      "risk": "Large HR suites and task tools could add goal tracking, and buyers may not pay per seat for it.",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Teams use emails, spreadsheets, PowerPoints and meetings to stay on track",
+          "date": "2016-05",
+          "url": "https://techcrunch.com/2016/05/12/lattice-be-productive/"
+        },
+        {
+          "field": "product",
+          "claim": "Web app: org chart, team and company goals, progress logging, weekly digests, activity feed",
+          "date": "2016-05",
+          "url": "https://techcrunch.com/2016/05/12/lattice-be-productive/"
+        },
+        {
+          "field": "business_model",
+          "claim": "Get started for free",
+          "date": "2016-05",
+          "url": "https://lattice.com/blog/launching-lattice"
+        },
+        {
+          "field": "business_model",
+          "claim": "Will eventually charge $3 to $5 per team member",
+          "date": "2016-05",
+          "url": "https://techcrunch.com/2016/05/12/lattice-be-productive/"
+        },
+        {
+          "field": "traction",
+          "claim": "Several dozen companies piloting, including Reddit, Teespring and WePay",
+          "date": "2016-05",
+          "url": "https://techcrunch.com/2016/05/12/lattice-be-productive/"
+        },
+        {
+          "field": "team",
+          "claim": "Founder scaled with prior company from a dozen to hundreds of employees and met co-founder there",
+          "date": "2016-05",
+          "url": "https://lattice.com/blog/launching-lattice"
+        },
+        {
+          "field": "team",
+          "claim": "Jack Altman was VP of business development at Teespring",
+          "date": "2016-05",
+          "url": "https://techcrunch.com/2016/05/12/lattice-be-productive/"
+        },
+        {
+          "field": "risk",
+          "claim": "HR systems and task tools could add goal tracking; uncertain willingness to pay ~$5 per seat",
+          "date": "2016-05",
+          "url": "https://techcrunch.com/2016/05/12/lattice-be-productive/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."

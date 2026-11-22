@@ -1,6 +1,11 @@
 # Decision 16: Game balance
 
-**Status:** waiting for Tianyun's choice. First write-up 2026-11-22; follow-up on realistic constraints the same day.
+**Status:** partly decided. **16a (2026-11-22): at most 5 new companies a year**, now in rules v2.0, the engine, the hindsight fund and the game. Still open: a cap on big winners (C2/C3), and the round-size signal (section 4, point 4).
+
+> **Effect of the 5-deal cap alone** (engine-enforced, 1,000 games per style, net TVPI p10 / median / p90; the 10 deals are drawn the normal way):
+> random 3.1 / **7.2** / 14.4 (91% of funds ≥ 3x); spray 3.5 / **7.7** / 15.2 (94%); concentrated (biggest rounds) 5.1 / **9.7** / 14.0 (99%).
+> With C3 on top: random 0.5 / **1.7** / 4.1 (21% ≥ 3x, 24% < 1x); spray 0.8 / **1.9** / 4.7; concentrated still 2.9 / **4.8** / 7.3 (89%).
+> So the cap alone leaves the game far easier than real funds. The big-winner cap and the round-size signal are what move the numbers. The hindsight fund now respects the cap (at most 5 a year) and takes about 0.3 seconds (max 0.4).
 **Rerun the numbers:** `node scripts/balance-sim.js` (about 30 seconds). Full raw output: `logs/balance-sim-output.txt`.
 **Nothing has changed** in the engine, `docs/rules.md`, or CLAUDE.md. All constraints below exist only in the simulation script.
 

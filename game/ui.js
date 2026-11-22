@@ -73,10 +73,12 @@
   function freeCash(offers, exceptId) {
     return G.state.cash - pendingOfferTotal(offers, exceptId) - pendingDealTotal(exceptId);
   }
+  const pickedCount = () => Object.keys(G.pendingDeals).length;
   function dealChecks(id, offers) {
     const c = company(id);
     const room = freeCash(offers, id);
-    return E.CHECK_SIZES.map((x) => ({ check: x, fits: x <= E.maxCheck(c) + 1e-6, affordable: x <= room + 1e-6 }));
+    const capFull = pickedCount() >= E.DEAL_CAP && !G.pendingDeals[id];
+    return E.CHECK_SIZES.map((x) => ({ check: x, fits: x <= E.maxCheck(c) + 1e-6, affordable: x <= room + 1e-6, capFull }));
   }
 
   // ---------- game flow ----------
@@ -142,6 +144,8 @@
   }
 
   // ---------- start screen ----------
+  const linkSeed = (() => { try { return (new URLSearchParams(window.location.search).get('seed') || '').slice(0, 40); } catch (e) { return ''; } })();
+
   function renderStart() {
     destroyCharts();
     const saved = loadSave();
@@ -157,15 +161,17 @@
           <form class="start-form" data-form="start">
             <label for="seed">Game seed <span class="muted">(optional; the same seed shows the same deals)</span></label>
             <div class="row">
-              <input id="seed" name="seed" type="text" autocomplete="off" placeholder="random" maxlength="40">
+              <input id="seed" name="seed" type="text" autocomplete="off" placeholder="random" maxlength="40" value="${esc(linkSeed)}">
               <button class="btn primary" type="submit">Start a new fund</button>
             </div>
           </form>
           ${resumable ? `<button class="btn" data-action="resume">Resume your ${saved.state.year} fund (seed ${esc(saved.seed)})</button>` : ''}
           ${saved && saved.state.finished ? `<button class="btn ghost" data-action="resume">See your last fund's results</button>` : ''}
+          ${linkSeed ? `<p class="muted small">The seed <strong>${esc(linkSeed)}</strong> came from your link: you'll see the same deals as the person who shared it.</p>` : ''}
+          <p class="share-line"><button class="linklike" data-action="share">Share the game (QR code)</button></p>
         </div>
         <section class="rules-grid">
-          ${ruleCard('2012–2016', 'Invest', 'Each year, 10 companies raising their first round. Checks of $250K–$5M, at most 50% of the round. You buy in at the real post-money valuation.')}
+          ${ruleCard('2012–2016', 'Invest', 'Each year, 10 companies raising their first round. Back up to 5 of them with checks of $250K–$5M (at most 50% of the round), at the real post-money valuation.')}
           ${ruleCard('2013–2020', 'Follow on', 'When a portfolio company raises again: full pro rata (keep your %), half, or skip and get diluted. Keep cash in reserve.')}
           ${ruleCard('2026', 'Reveal', 'Real outcomes: IPOs (valued when the lock-up ends), acquisitions, shutdowns, still private. Exit cash is not reinvested.')}
           ${ruleCard('Score', 'TVPI, DPI, IRR', 'TVPI and DPI divide by at least $80M, so unused cash counts against you. Compare yourself with 1,000 random funds and the best fund hindsight allows.')}
@@ -233,6 +239,7 @@
         ${YEARS.map((yr) => `<li class="${yr === y ? 'now' : yr < y ? 'past' : ''} ${yr === 2026 ? 'yr-reveal' : ''} ${yr <= 2016 ? 'yr-invest' : ''}"><span>${yr === 2026 ? '→ 2026' : yr}</span></li>`).join('')}
       </ol>
       <span class="seed" title="Share this seed to replay the same deals">seed ${esc(G.seed)}</span>
+      <button class="btn small-btn" data-action="share" title="QR code and link to this game">Share</button>
     </header>`;
   }
   // On narrow screens the timeline scrolls sideways; keep the current year in view.
@@ -294,8 +301,8 @@
     const placeholder = deals.some((id) => card(id).placeholder);
     return `<section class="panel deals ${locked ? 'locked' : ''}">
       <div class="panel-head">
-        <h2>New deals for ${G.state.year} <span class="count">${deals.length}</span></h2>
-        <p class="muted">Pick a check size to invest; click it again to undo. Checks can be at most 50% of the round.${placeholder ? ' <em>Placeholder cards: the full pitch (problem, product, traction, team) comes in a later milestone.</em>' : ''}</p>
+        <h2>New deals for ${G.state.year} <span class="count">${deals.length}</span> <span class="picked ${pickedCount() >= E.DEAL_CAP ? 'full' : ''}">${pickedCount()} of ${E.DEAL_CAP} picked</span></h2>
+        <p class="muted">Back up to ${E.DEAL_CAP} companies a year. Pick a check size to invest; click it again to undo. Checks can be at most 50% of the round.${placeholder ? ' <em>Placeholder cards: the full pitch (problem, product, traction, team) comes in a later milestone.</em>' : ''}</p>
       </div>
       ${locked ? '<div class="lock-note">Answer this year\'s follow-on offers first.</div>' : ''}
       <div class="deal-grid">${deals.map((id) => dealCard(id, offers, locked)).join('')}</div>
@@ -318,13 +325,13 @@
       ${facts.length ? `<dl class="pitch">${facts.map(([t, v]) => `<div><dt>${t}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}
       <p class="terms">${esc(k.terms)}${entry.post_money_estimated ? ' <span class="est" title="Post-money estimated by the rules in docs/rules.md (the real number isn\'t public)">est.</span>' : ''}</p>
       <div class="checks" role="group" aria-label="Check size for ${esc(k.codename)}">
-        ${checks.map(({ check, fits, affordable }) => {
-          const ok = fits && affordable && !locked;
-          const why = !fits ? 'More than 50% of the round' : !affordable ? 'Not enough cash' : `${pct(check / entry.post_money)} ownership`;
+        ${checks.map(({ check, fits, affordable, capFull }) => {
+          const ok = fits && affordable && !locked && !capFull;
+          const why = !fits ? 'More than 50% of the round' : capFull ? `You can back at most ${E.DEAL_CAP} companies a year` : !affordable ? 'Not enough cash' : `${pct(check / entry.post_money)} ownership`;
           return `<button class="check ${chosen === check ? 'on' : ''}" data-action="deal" data-id="${id}" data-check="${check}" ${ok || chosen === check ? '' : 'disabled'} title="${why}">${money(check)}</button>`;
         }).join('')}
       </div>
-      <p class="own-preview">${chosen ? `You'd own <strong>${pct(chosen / entry.post_money)}</strong>` : '&nbsp;'}</p>
+      <p class="own-preview">${chosen ? `You'd own <strong>${pct(chosen / entry.post_money)}</strong>` : checks[0].capFull && !locked ? '<span class="muted">5 companies picked this year</span>' : '&nbsp;'}</p>
     </article>`;
   }
 
@@ -462,7 +469,8 @@
       <thead><tr><th>Company</th><th>Entry</th><th class="num">Invested</th><th class="num">Final stake</th><th>Outcome</th><th class="num">Proceeds</th><th class="num">Multiple</th><th>Real investors</th></tr></thead>
       <tbody>${rs.map((r) => {
         const c = company(r.id);
-        const srcs = c.reveal.outcome_sources.map((u, i) => `<a href="${esc(u)}" target="_blank" rel="noopener" title="${esc(u)}">[${i + 1}]</a>`).join(' ');
+        const srcs = c.reveal.outcome_sources.map((u, i) => `<a href="${esc(u)}" target="_blank" rel="noopener" title="${esc(u)}">[${i + 1}]</a>`).join(' ')
+          + ((c.reveal.pitch_sources || []).length ? ` · card ${c.reveal.pitch_sources.slice(0, 4).map((u, i) => `<a href="${esc(u)}" target="_blank" rel="noopener" title="${esc(u)}">[${i + 1}]</a>`).join(' ')}` : '');
         const est = r.estimated ? ` <span class="est" title="${esc('Based on estimates: ' + r.estimateFlags.join('; '))}">est.</span>` : '';
         return `<tr>
           <td><strong>${esc(c.reveal.name)}</strong><br><span class="muted small">${esc(c.card.codename)} · ${esc(c.reveal.sector)}</span></td>
@@ -615,6 +623,41 @@
     }));
   }
 
+  // ---------- share (QR code) ----------
+  function openShare(withSeed) {
+    closeShare();
+    const Q = window.PowerLawQR;
+    const seed = withSeed && G ? G.seed : '';
+    let qr = '<p class="muted">The QR library didn\'t load (it comes from a CDN). The link below still works.</p>';
+    let url = window.location.href.split(/[?#]/)[0];
+    if (Q) {
+      url = Q.gameUrl(seed);
+      try { qr = Q.svg(url, { size: 240, title: 'QR code: scan to play Power Law' }); } catch (e) { /* keep the message */ }
+    }
+    const local = Q ? Q.isLocal() : true;
+    const wrap = document.createElement('div');
+    wrap.className = 'modal-backdrop';
+    wrap.innerHTML = `<div class="modal" role="dialog" aria-modal="true" aria-labelledby="share-title">
+      <button class="modal-x" data-action="close-share" aria-label="Close">×</button>
+      <h2 id="share-title">Scan to play</h2>
+      <p class="muted small">Point a phone camera at the code to open Power Law.</p>
+      <div class="qr-box">${qr}</div>
+      <p class="share-url"><code>${esc(url)}</code></p>
+      ${local ? '<p class="banner warn small">This copy is running on this computer, so the code points to a local address that phones can\'t open. Once the game is published online, the same button shows the public link.</p>' : ''}
+      <div class="modal-actions">
+        <button class="btn" data-action="copy-link" data-url="${esc(url)}">Copy link</button>
+        ${G ? `<button class="btn ghost" data-action="share-seed">${withSeed ? 'Link without seed' : `Same deals (seed ${esc(G.seed)})`}</button>` : ''}
+        <a class="btn ghost" href="qr.html${seed ? '?seed=' + encodeURIComponent(seed) : ''}" target="_blank" rel="noopener">Printable poster</a>
+      </div>
+    </div>`;
+    document.body.appendChild(wrap);
+    wrap.addEventListener('click', (e) => { if (e.target === wrap) closeShare(); });
+    const x = wrap.querySelector('.modal-x');
+    if (x) x.focus();
+  }
+  function closeShare() { document.querySelectorAll('.modal-backdrop').forEach((m) => m.remove()); }
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeShare(); });
+
   // ---------- events ----------
   document.addEventListener('submit', (e) => {
     if (e.target.matches('[data-form="start"]')) {
@@ -661,6 +704,15 @@
       renderTurn();
     } else if (a === 'end-year') {
       endYear();
+    } else if (a === 'share') {
+      openShare(false);
+    } else if (a === 'share-seed') {
+      openShare(!/without/.test(el.textContent));
+    } else if (a === 'close-share') {
+      closeShare();
+    } else if (a === 'copy-link') {
+      const done = () => { el.textContent = 'Copied'; setTimeout(() => { el.textContent = 'Copy link'; }, 1500); };
+      try { navigator.clipboard.writeText(el.dataset.url).then(done, () => { el.textContent = 'Copy failed'; }); } catch (err) { el.textContent = 'Copy failed'; }
     }
     if (['offer', 'skip-all', 'deal'].includes(a)) restoreFocus(el);
   });

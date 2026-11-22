@@ -57,17 +57,17 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 ## Weeks 3–4 — Engine and first playable version
 - [x] `game/engine.js`: pure functions, seeded RNG; follow-ons, lock-up timing, TVPI/DPI/IRR/net TVPI, quartile lookup, random-fund benchmark, and an exact hindsight fund (2026-11-22)
 - [x] `tests/engine.test.js`: all CLAUDE.md section 6 tests plus real-data checks (25 tests pass; run `node --test tests/`)
-- [ ] **Decision 16 (Tianyun): game balance.** On the real data, a diversified player almost always lands far above real VC returns (median gross TVPI 4.6x–18.2x depending on style; 96–100% of active funds reach ≥ 3x net). 21 of 100 companies return ≥ 50x on an entry check. Options and simulated effects: `docs/decision-16-balance.md` Follow-up (realistic constraints) done 2026-11-22: only the deal cap matters; the reserve and LPAC rule don't change balance; new problem found: "back the biggest rounds" wins without skill (4.8–5.2x median). Waiting for Tianyun.
+- [ ] **Decision 16 (Tianyun): game balance.** On the real data, a diversified player almost always lands far above real VC returns (median gross TVPI 4.6x–18.2x depending on style; 96–100% of active funds reach ≥ 3x net). 21 of 100 companies return ≥ 50x on an entry check. Options and simulated effects: `docs/decision-16-balance.md` Follow-up (realistic constraints) done 2026-11-22: only the deal cap matters; the reserve and LPAC rule don't change balance; new problem found: "back the biggest rounds" wins without skill (4.8–5.2x median). **16a decided 2026-11-22: at most 5 new companies a year** (rules v2.0; engine, hindsight, tests and UI updated). The cap alone still leaves a random player at 7.2x median net; the rest of decision 16 (big-winner cap, round-size signal) is still open.
 - [x] Playable version (2026-11-22): `game/index.html` + `ui.js` + `style.css`, current rules v1.9 (no decision-16 changes yet). Open `game/index.html` directly.
 - [ ] **(Tianyun)** Playtest the first playable version
 - [ ] **(Tianyun)** Playtest
 
 ## Weeks 4–5 — Pitch cards
-- [ ] Write the first 10 pitch cards
+- [x] Write the first 10 pitch cards (2026-11-22): 5 failures, 5 successes, all five years; researched by two agents, rewritten after the first leak test; review sheet `data/raw/pitch-cards-01-review.md`, style guide `docs/pitch-card-style.md`
 - [ ] **(Tianyun)** Approve the card style (no more cards until this is done)
 - [ ] Write the remaining cards
 - [ ] Leak test for every card (separate session) and rewrite the cards that fail
-- [ ] Add the name check for pitch card fields to `validate.js`
+- [x] Add the name check for pitch card fields to `validate.js` (already there; export test also checks names, cities, investors and URLs)
 
 ## Weeks 5–7 — v1 features
 - [x] Follow-on offers (full / half / skip) (in the playable version)
@@ -83,7 +83,8 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 ## Weeks 8–9 — Playtest, check, deploy
 - [ ] Playtests with at least 2 players and fixes
 - [ ] Spreadsheet math check (separate session, built from `docs/rules.md`) → `checks/math-check.xlsx`
-- [ ] Deploy to GitHub Pages
+- [ ] Deploy to GitHub Pages (needs a GitHub repo; the share QR code and poster `game/qr.html` are ready and use whatever address the game is served from)
+- [x] QR code: in-game Share button (QR + link, optional seed) and printable poster `game/qr.html` with SVG/PNG download (2026-11-22)
 
 ## Week 10 — Presentation
 - [ ] **(Tianyun)** Prepare the presentation from the logs

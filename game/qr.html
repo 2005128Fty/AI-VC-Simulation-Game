@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Power Law QR Poster</title>
+  <meta name="description" content="A printable poster with a QR code that opens the Power Law game.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232a78d6'/%3E%3Cpath d='M6 25h3V21H6zm5 0h3v-7h-3zm5 0h3V13h-3zm5 0h3V6h-3z' fill='white'/%3E%3C/svg%3E">
+  <style>
+    /* The poster itself is always light (it's meant for print and for phone cameras). */
+    :root { --ink: #0b0b0b; --muted: #52514e; --accent: #2a78d6; --paper: #fcfcfb; --bg: #f0efea; --line: #e2e0d8;
+      --font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #121211; } }
+    :root[data-theme="dark"] { --bg: #121211; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); font: 15px/1.5 var(--font); color: var(--ink); }
+    .controls { max-width: 760px; margin: 0 auto; padding: 16px; display: flex; flex-wrap: wrap; gap: 8px; align-items: end; }
+    .controls label { display: flex; flex-direction: column; gap: 4px; font-size: 0.8rem; font-weight: 600; color: #8f8e86; flex: 1 1 260px; }
+    .controls input { padding: 8px 10px; border-radius: 8px; border: 1px solid #c9c6bb; font: inherit; min-width: 0; }
+    .controls .small { flex: 0 1 140px; }
+    button { font: inherit; padding: 8px 14px; border-radius: 8px; border: 1px solid #c9c6bb; background: #fff; cursor: pointer; font-weight: 600; }
+    button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .note { max-width: 760px; margin: 0 auto 8px; padding: 0 16px; font-size: 0.85rem; color: #b07a00; }
+    .poster { width: min(760px, calc(100% - 32px)); margin: 8px auto 40px; background: var(--paper); border-radius: 18px; padding: 48px 40px 36px;
+      text-align: center; box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08); border: 1px solid var(--line); }
+    .eyebrow { text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.8rem; font-weight: 700; color: var(--accent); margin: 0; }
+    h1 { font-size: clamp(2.6rem, 9vw, 4.6rem); letter-spacing: -0.035em; margin: 6px 0 4px; line-height: 1; font-weight: 800; }
+    .lede { font-size: clamp(1.05rem, 3vw, 1.3rem); color: var(--muted); margin: 10px auto 26px; max-width: 30ch; }
+    .qr { display: inline-block; padding: 14px; border-radius: 22px; border: 3px solid var(--ink); line-height: 0; background: #fff; }
+    .qr svg { width: min(380px, 70vw); height: auto; }
+    .cta { font-size: 1.35rem; font-weight: 800; margin: 18px 0 2px; }
+    .url { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.85rem; color: var(--muted); word-break: break-all; margin: 4px 0 22px; }
+    .facts { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 22px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.92rem; }
+    .facts strong { color: var(--ink); }
+    @media print {
+      body { background: #fff; }
+      .controls, .note { display: none; }
+      .poster { box-shadow: none; border: 0; margin: 0 auto; width: 100%; padding-top: 24px; }
+      @page { margin: 14mm; }
+    }
+    @media (max-width: 520px) { .poster { padding: 32px 18px 26px; } }
+  </style>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js" defer></script>
+  <script src="qr.js" defer></script>
+</head>
+<body>
+  <form class="controls" id="controls">
+    <label>Link in the QR code <input id="url" type="url" required spellcheck="false"></label>
+    <label class="small">Seed (optional) <input id="seed" type="text" maxlength="40" placeholder="none"></label>
+    <button class="primary" type="submit">Update</button>
+    <button type="button" id="dl-svg">Download SVG</button>
+    <button type="button" id="dl-png">Download PNG</button>
+    <button type="button" onclick="window.print()">Print</button>
+  </form>
+  <p class="note" id="note" hidden></p>
+  <main class="poster" id="poster">
+    <p class="eyebrow">A venture capital game with real startup data</p>
+    <h1>Power Law</h1>
+    <p class="lede">You have $100M. Real startups from 2012–2016, names hidden. Who do you back?</p>
+    <div class="qr" id="qr" aria-live="polite"></div>
+    <p class="cta">Scan to play</p>
+    <p class="url" id="url-text"></p>
+    <div class="facts">
+      <span><strong>100</strong> real companies</span>
+      <span><strong>15–20</strong> minutes</span>
+      <span>Outcomes revealed in <strong>2026</strong></span>
+    </div>
+  </main>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      var Q = window.PowerLawQR;
+      var params = new URLSearchParams(location.search);
+      var urlIn = document.getElementById('url'), seedIn = document.getElementById('seed');
+      var note = document.getElementById('note');
+      urlIn.value = params.get('url') || (Q ? Q.gameUrl('') : location.href.replace(/qr\.html.*$/, ''));
+      seedIn.value = params.get('seed') || '';
+      var current = '';
+
+      function draw() {
+        var u;
+        try { u = new URL(urlIn.value.trim()); } catch (e) { note.hidden = false; note.textContent = 'That link isn’t a valid web address.'; return; }
+        if (seedIn.value.trim()) u.searchParams.set('seed', seedIn.value.trim()); else u.searchParams.delete('seed');
+        current = u.toString();
+        document.getElementById('url-text').textContent = current.replace(/^https?:\/\//, '');
+        var local = u.protocol === 'file:' || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(u.hostname);
+        note.hidden = !local;
+        note.textContent = local ? 'This link points to this computer, so phones can’t open it. Publish the game first, then put its public link above.' : '';
+        if (!Q) { document.getElementById('qr').textContent = 'The QR library didn’t load (it comes from a CDN).'; return; }
+        document.getElementById('qr').innerHTML = Q.svg(current, { size: 380, title: 'QR code: scan to play Power Law' });
+      }
+      document.getElementById('controls').addEventListener('submit', function (e) { e.preventDefault(); draw(); });
+
+      function save(blob, name) {
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = name;
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+      }
+      document.getElementById('dl-svg').addEventListener('click', function () {
+        if (!Q || !current) return;
+        save(new Blob([Q.svg(current, { size: 1024, title: 'Power Law QR code' })], { type: 'image/svg+xml' }), 'power-law-qr.svg');
+      });
+      document.getElementById('dl-png').addEventListener('click', function () {
+        if (!Q || !current) return;
+        var img = new Image(), px = 1200;
+        img.onload = function () {
+          var cv = document.createElement('canvas'); cv.width = cv.height = px;
+          var ctx = cv.getContext('2d'); ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, px, px); ctx.drawImage(img, 0, 0, px, px);
+          cv.toBlob(function (b) { save(b, 'power-law-qr.png'); }, 'image/png');
+        };
+        img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(Q.svg(current, { size: px }));
+      });
+      draw();
+    });
+  </script>
+</body>
+</html>

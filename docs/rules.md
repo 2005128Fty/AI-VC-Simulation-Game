@@ -1,6 +1,6 @@
 # Power Law — Game Rules
 
-> **Status: v1.9 — APPROVED by Tianyun on 2026-10-27.**
+> **Status: v2.0 — APPROVED by Tianyun on 2026-11-22** (v2.0 adds the 5-new-deals-a-year cap, decision 16a; v1.9 approved 2026-10-27).
 > Every rule here comes from CLAUDE.md or from Tianyun's answers (see section 9). Any change needs her approval and a new version number.
 > Tianyun owns this file. Claude may not change it after approval without asking.
 
@@ -26,7 +26,7 @@
 Each turn has two steps, in this order:
 
 1. **Follow-on offers** (2013–2020). For every portfolio company that raises a new round this year, the player chooses full pro rata, half pro rata, or skip (section 4).
-2. **New deals** (2012–2016 only). The game shows 10 companies picked at random from that year's pool. A company's pool year is the year of its entry round. The target is about 20 companies per pool (100 in total), so every game is different. 300 companies (about 60 per pool) is a stretch goal. Every pool follows the mix rule: at least half its companies shut down or exited for less than their total funding. The player can invest in any number of the 10, or none.
+2. **New deals** (2012–2016 only). The game shows 10 companies picked at random from that year's pool. A company's pool year is the year of its entry round. The target is about 20 companies per pool (100 in total), so every game is different. 300 companies (about 60 per pool) is a stretch goal. Every pool follows the mix rule: at least half its companies shut down or exited for less than their total funding. The player can invest in **at most 5** of the 10, or none (v2.0, decision 16a). Follow-ons don't count toward the 5.
 
 From 2017 to 2020 there are no new deals. A year with no follow-on offers is skipped automatically.
 
@@ -237,7 +237,7 @@ How a random fund plays:
 
 ### 7c. Hindsight fund
 
-The best possible result from the same deals the player was shown, under the same rules (check sizes, 50% limit, cash, follow-ons, $80M floor). It's shown next to the player's result for comparison.
+The best possible result from the same deals the player was shown, under the same rules (check sizes, 50% limit, at most 5 new companies a year, cash, follow-ons, $80M floor). It's shown next to the player's result for comparison.
 
 ---
 
@@ -249,7 +249,13 @@ For each portfolio company, the reveal shows the real name, the outcome, the fun
 
 ## 9. Decisions log
 
-There are no open questions. Tianyun's answers are listed below.
+Tianyun's answers are listed below. Open: the rest of decision 16 (game balance, see `docs/decision-16-balance.md`).
+
+### Changed in v1.9 → v2.0
+
+| # | Topic | Decision |
+|---|---|---|
+| 16a | New deals per year | At most **5** new companies a year (2012–2016). Follow-ons don't count. Random funds follow it automatically (they copy the player's number of deals); the hindsight fund follows it too. Decided 2026-11-22. The other balance options (big-winner cap, reserve, single-company cap with LPAC) are not adopted. |
 
 ### Changed in v1.8 → v1.9 (decisions 5–14)
 

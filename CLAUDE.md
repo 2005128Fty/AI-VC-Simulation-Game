@@ -42,7 +42,7 @@ You are helping Tianyun build **Power Law**, a VC fund simulation game. This is 
 - All companies are valued as of 2026.
 
 **Each turn (one year)**
-- Show 10 random companies whose entry round happened that year. Each year has a pool of about 20 companies (about 60 if the 300-company stretch goal is reached), so every game is different.
+- Show 10 random companies whose entry round happened that year. Each year has a pool of about 20 companies (about 60 if the 300-company stretch goal is reached), so every game is different. The player can back at most 5 new companies a year (follow-ons don't count).
 - Check sizes are $250K, $500K, $1M, $2M, $3M, or $5M. A check can't be more than 50% of the round or more than the cash left. Small rounds stay in the pools (removing them would break the mix rule).
 - The entry round is the company's first institutional round. If no check size fits it (the round is under $500K), use the next round as the entry round, and the company goes in that round's year pool.
 - Entry price is the real round's post-money valuation, so ownership = check ÷ post-money.
@@ -241,7 +241,8 @@ startTurn(state):
   return {offers, deals, tracker, warning}
 
 invest(state, company, check):
-  require check in CHECK_SIZES, check ≤ state.cash, check ≤ 0.5 × entry.amount
+  require check in CHECK_SIZES, check ≤ state.cash, check ≤ 0.5 × entry.amount,
+          fewer than 5 new companies already this year
   holdings.add({id, entry_year, own: check / entry.post_money, invested: check})
   cash −= check; invested += check; cashflows[year] −= check
 
@@ -293,7 +294,7 @@ randomBenchmark(state, n = 1000):
 
 hindsight(state):
   best possible TVPI (with the floor) from the deals in state.shown,
-  under the same rules (check sizes, 50% limit, cash, follow-ons)
+  under the same rules (check sizes, 50% limit, 5 new companies a year, cash, follow-ons)
 ```
 
 **Tests:**
@@ -404,3 +405,4 @@ Do not change these without Tianyun's approval:
 - IPO with lock-up not ended when the data is collected: latest closing price on that date, unrealized in 2026, flagged as an estimate
 - Random funds: same deals, same number of new investments per year, same check sizes as the player; only the companies are random. Never the same company twice in a year. A check that no company left can take is skipped.
 - Hindsight fund: best possible result from the deals the player was shown
+- New deals: at most 5 new companies a year (decision 16a, 2026-11-22)

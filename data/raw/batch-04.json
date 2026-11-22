@@ -537,9 +537,90 @@
         "sources": [
           "https://techcrunch.com/2013/05/09/ouya-closes-15-million-in-funding-led-by-kleiner-perkins-boasts-12000-game-developer-sign-ups/"
         ]
+      },
+      {
+        "date": "2012-08",
+        "metric": "Crowdfunding backers",
+        "value": "63,416 backers, $8,596,475 raised",
+        "quote": "63,416 backers helped to raise a final sum of $8,596,475",
+        "sources": [
+          "https://www.engadget.com/2012/08/09/ouyas-kickstarter-funding-is-complete-over-8-5-million-raised/"
+        ]
+      },
+      {
+        "date": "2012-07",
+        "metric": "Developer revenue share",
+        "value": "developers keep 70%",
+        "quote": "Developers would receive 70 percent of the revenue for anything they sell on the platform",
+        "sources": [
+          "https://phys.org/news/2012-07-ouya-sub-game-console-giants.html"
+        ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Wren",
+      "year": 2013,
+      "stage": "Series A",
+      "region": "Southern California",
+      "sector": "Consumer",
+      "problem": "Console games are expensive, and console platforms are hard for small developers to get onto.",
+      "product": "A low-cost game device that connects to a TV, with games from independent developers and larger studios.",
+      "business_model": "Hardware sold near cost. Developers keep most of the revenue from their games, and the company takes a share.",
+      "traction": "Pre-orders came in far above the initial goal. Thousands of developers have signed up, and retailers have shown interest.",
+      "team": "Led by a games-industry executive with experience running digital businesses.",
+      "terms": "Raising $15M at a $68.2M post-money valuation",
+      "risk": "It must compete with established consoles as well as phones and tablets, and it is unclear how much players will spend on its games.",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "$99 Android console; retail launch June 25 in US, UK, Canada",
+          "date": "2013-05",
+          "url": "https://techcrunch.com/2013/05/09/ouya-closes-15-million-in-funding-led-by-kleiner-perkins-boasts-12000-game-developer-sign-ups/"
+        },
+        {
+          "field": "product",
+          "claim": "games must have a free trial portion",
+          "date": "2012-07",
+          "url": "https://phys.org/news/2012-07-ouya-sub-game-console-giants.html"
+        },
+        {
+          "field": "business_model",
+          "claim": "roughly break-even on hardware",
+          "date": "2013-05",
+          "url": "https://techcrunch.com/2013/05/09/ouya-closes-15-million-in-funding-led-by-kleiner-perkins-boasts-12000-game-developer-sign-ups/"
+        },
+        {
+          "field": "business_model",
+          "claim": "developers receive 70 percent of revenue",
+          "date": "2012-07",
+          "url": "https://phys.org/news/2012-07-ouya-sub-game-console-giants.html"
+        },
+        {
+          "field": "traction",
+          "claim": "63,416 backers, $8,596,475",
+          "date": "2012-08",
+          "url": "https://www.engadget.com/2012/08/09/ouyas-kickstarter-funding-is-complete-over-8-5-million-raised/"
+        },
+        {
+          "field": "traction",
+          "claim": "$8.6M, about 9x goal; 12,000 developers up from 8,000 in March; GameStop, Best Buy, Amazon",
+          "date": "2013-05",
+          "url": "https://techcrunch.com/2013/05/09/ouya-closes-15-million-in-funding-led-by-kleiner-perkins-boasts-12000-game-developer-sign-ups/"
+        },
+        {
+          "field": "team",
+          "claim": "CEO formerly VP digital at GameFly and VP digital distribution at IGN",
+          "date": "2012-08",
+          "url": "https://ibtimes.com/ouya-closes-kickstarter-begins-pre-orders-release-date-scheduled-early-april-2013-742622"
+        },
+        {
+          "field": "risk",
+          "claim": "analysts call it an uphill battle; need strong titles to attract paying players",
+          "date": "2012-08",
+          "url": "https://fortune.com/2012/08/14/the-99-box-that-wants-to-crush-the-xbox/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
@@ -754,9 +835,84 @@
         "sources": [
           "https://techcrunch.com/2013/09/30/door-dash-raises-2-4m/"
         ]
+      },
+      {
+        "date": "2013-07",
+        "metric": "restaurant partners and delivery growth",
+        "value": "About 50 partner restaurants; total deliveries doubled in the two weeks before the article; founders made the first 200 deliveries themselves",
+        "quote": "they doubled total deliveries in the past two weeks",
+        "sources": [
+          "https://techcrunch.com/2013/07/26/y-combinator-backed-doordash-delivers-food-quickly-in-south-bay-hopes-to-expand-beyond-food/"
+        ]
+      },
+      {
+        "date": "2013-07",
+        "metric": "pricing",
+        "value": "$6 per delivery, no minimum order; restaurants pay the company a cut",
+        "quote": "DoorDash charges $6 per delivery with no minimum order size",
+        "sources": [
+          "https://techcrunch.com/2013/07/26/y-combinator-backed-doordash-delivers-food-quickly-in-south-bay-hopes-to-expand-beyond-food/"
+        ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Gypsum",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "problem": "Many local restaurants offer no delivery because they have no drivers of their own.",
+      "product": "A local delivery service with its own drivers, starting with restaurants. Customers order online, and a mobile app is coming.",
+      "business_model": "A flat delivery fee per order, plus a cut from restaurants.",
+      "traction": "Live in a few local markets. Partner restaurants grew by about 40% in two months, and deliveries doubled in two weeks this summer.",
+      "team": "A young founding team with startup and tech-company experience.",
+      "terms": "Raising $2.4M at a $12M post-money valuation",
+      "risk": "Food delivery is crowded, and better-funded rivals cover more restaurants. Running its own drivers is costly.",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Hires its own drivers so it can deliver from restaurants without drivers",
+          "date": "2013-07",
+          "url": "https://techcrunch.com/2013/07/26/y-combinator-backed-doordash-delivers-food-quickly-in-south-bay-hopes-to-expand-beyond-food/"
+        },
+        {
+          "field": "product",
+          "claim": "iOS app planned soon",
+          "date": "2013-09",
+          "url": "https://techcrunch.com/2013/09/30/door-dash-raises-2-4m/"
+        },
+        {
+          "field": "business_model",
+          "claim": "$6 per delivery, no minimum; takes a cut from restaurants",
+          "date": "2013-07",
+          "url": "https://techcrunch.com/2013/07/26/y-combinator-backed-doordash-delivers-food-quickly-in-south-bay-hopes-to-expand-beyond-food/"
+        },
+        {
+          "field": "traction",
+          "claim": "About 50 restaurants; total deliveries doubled in the past two weeks",
+          "date": "2013-07",
+          "url": "https://techcrunch.com/2013/07/26/y-combinator-backed-doordash-delivers-food-quickly-in-south-bay-hopes-to-expand-beyond-food/"
+        },
+        {
+          "field": "traction",
+          "claim": "About 70 restaurants in Palo Alto and Mountain View, delivering to nearby towns",
+          "date": "2013-09",
+          "url": "https://techcrunch.com/2013/09/30/door-dash-raises-2-4m/"
+        },
+        {
+          "field": "team",
+          "claim": "Two business-school students (ex-Square/eBay, ex-Vevo founding team) and two undergraduates who spent a summer at Facebook",
+          "date": "2013-07",
+          "url": "https://techcrunch.com/2013/07/26/y-combinator-backed-doordash-delivers-food-quickly-in-south-bay-hopes-to-expand-beyond-food/"
+        },
+        {
+          "field": "risk",
+          "claim": "Space very crowded; rival Fluc ($6 fee) expanded to 140 restaurants",
+          "date": "2013-09",
+          "url": "https://techcrunch.com/2013/09/30/door-dash-raises-2-4m/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
@@ -1082,7 +1238,64 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Tern",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "problem": "Startups struggle to hire engineers, and resumes are a poor signal of real skill.",
+      "product": "A technical recruiting service that pre-screens engineering candidates with its own assessment and interviews, then introduces those who pass to startups that are hiring.",
+      "business_model": "Charges employers a placement fee based on the hire's salary, with a refund if the hire leaves early.",
+      "traction": "Already profitable each month. Placement numbers are not disclosed.",
+      "team": "Three co-founders with engineering and startup backgrounds.",
+      "terms": "Raising $3M at a $15M post-money valuation",
+      "risk": "Revenue depends on startup hiring staying strong, and refunds rise if placements don't work out.",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Hiring engineers is 'the most talked about problem' among Bay Area startups",
+          "date": "2015-09",
+          "url": "https://techcrunch.com/2015/09/28/triplebyte-3m/"
+        },
+        {
+          "field": "problem",
+          "claim": "No resumes in first pass to reduce bias against people without brand-name schools",
+          "date": "2015-05",
+          "url": "https://techcrunch.com/2015/05/07/triplebyte/"
+        },
+        {
+          "field": "product",
+          "claim": "Programming questions, phone screen, 45-minute remote interview; passing candidates pick startups",
+          "date": "2015-05",
+          "url": "https://techcrunch.com/2015/05/07/triplebyte/"
+        },
+        {
+          "field": "business_model",
+          "claim": "25% of first-year salary; six-month full refund guarantee",
+          "date": "2015-05",
+          "url": "https://techcrunch.com/2015/05/07/triplebyte/"
+        },
+        {
+          "field": "traction",
+          "claim": "Profitable on a monthly basis; number of hires not disclosed",
+          "date": "2015-09",
+          "url": "https://techcrunch.com/2015/09/28/triplebyte-3m/"
+        },
+        {
+          "field": "team",
+          "claim": "Harj Taggar was one of YC's earliest partners and built its hiring systems",
+          "date": "2015-05",
+          "url": "https://techcrunch.com/2015/05/07/triplebyte/"
+        },
+        {
+          "field": "team",
+          "claim": "Guillaume Luccisano is a co-founder from SocialCam",
+          "date": "2015-05",
+          "url": "https://techcrunch.com/2015/05/07/triplebyte/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
@@ -1579,9 +1792,90 @@
         "sources": [
           "https://tech.co/news/github-competitor-gitlab-raise-khosla-ventures-500-startups-2015-07"
         ]
+      },
+      {
+        "date": "2015-03",
+        "metric": "employees and paying customers",
+        "value": "10 employees and hundreds of paying clients on joining the accelerator",
+        "quote": "we already have 10 employees and hundreds of paying clients",
+        "sources": [
+          "https://about.gitlab.com/blog/gitlab-is-part-of-the-y-combinator-family/"
+        ]
+      },
+      {
+        "date": "2015-07",
+        "metric": "business model",
+        "value": "Revenue first from selling support, then from the paid Enterprise Edition; hosted version free",
+        "quote": "started as a on-premises software",
+        "sources": [
+          "https://about.gitlab.com/blog/1-5m-raised-in-seed-funding-for-gitlab-to-accelerate-growth-and-expand-operations"
+        ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Fjord",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "problem": "Software teams need shared tools to manage their work, and many large companies want to run those tools on their own servers rather than in someone else's cloud.",
+      "product": "Developer collaboration software sold on an open-core model. Companies can run it on their own servers or use a hosted version.",
+      "business_model": "The core product is free and open source. Revenue comes from support contracts and a paid enterprise edition with extra features.",
+      "traction": "A large free user base that includes many big organizations. Hundreds of paying customers.",
+      "team": "Two co-founders, one technical and one business-focused. About ten staff.",
+      "terms": "Raising $1.5M at a $7.5M post-money valuation",
+      "risk": "Competitors with more funding exist, and most users pay nothing.",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Started as on-premises software; Community Edition, Enterprise Edition, free GitLab.com",
+          "date": "2015-07",
+          "url": "https://about.gitlab.com/blog/1-5m-raised-in-seed-funding-for-gitlab-to-accelerate-growth-and-expand-operations"
+        },
+        {
+          "field": "business_model",
+          "claim": "Revenue first from support, then from Enterprise Edition",
+          "date": "2015-07",
+          "url": "https://about.gitlab.com/blog/1-5m-raised-in-seed-funding-for-gitlab-to-accelerate-growth-and-expand-operations"
+        },
+        {
+          "field": "traction",
+          "claim": "Over 100,000 organizations use the product",
+          "date": "2015-07",
+          "url": "https://about.gitlab.com/blog/1-5m-raised-in-seed-funding-for-gitlab-to-accelerate-growth-and-expand-operations"
+        },
+        {
+          "field": "traction",
+          "claim": "Hundreds of paying clients",
+          "date": "2015-03",
+          "url": "https://about.gitlab.com/blog/gitlab-is-part-of-the-y-combinator-family/"
+        },
+        {
+          "field": "traction",
+          "claim": "Profitable before entering the accelerator",
+          "date": "2015-07",
+          "url": "https://tech.co/news/github-competitor-gitlab-raise-khosla-ventures-500-startups-2015-07"
+        },
+        {
+          "field": "team",
+          "claim": "Dmitriy started the project; Sytse Sijbrandij is CEO; highly distributed international team",
+          "date": "2015-07",
+          "url": "https://about.gitlab.com/blog/1-5m-raised-in-seed-funding-for-gitlab-to-accelerate-growth-and-expand-operations"
+        },
+        {
+          "field": "team",
+          "claim": "10 employees; most people working remotely",
+          "date": "2015-03",
+          "url": "https://about.gitlab.com/blog/gitlab-is-part-of-the-y-combinator-family/"
+        },
+        {
+          "field": "risk",
+          "claim": "Main competitor GitHub; operates very similarly",
+          "date": "2015-07",
+          "url": "https://tech.co/news/github-competitor-gitlab-raise-khosla-ventures-500-startups-2015-07"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
