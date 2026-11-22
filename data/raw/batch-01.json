@@ -176,12 +176,80 @@
       "Sequoia Capital",
       "T. Rowe Price"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Beryl",
+      "year": 2013,
+      "stage": "Series A",
+      "region": "Southern California",
+      "sector": "Consumer",
+      "problem": "Young people want a quick, casual way to message friends with photos from their phones.",
+      "product": "A fast-growing mobile messaging app for young people, centered on photos and private, casual sharing between friends.",
+      "business_model": "No revenue yet, and no announced plan for making money.",
+      "traction": "Usage has grown very fast since launch, with very high daily message volume.",
+      "team": "Two co-founders who lead the company and sit on its board. About ten staff after recent hires.",
+      "terms": "Raising $13.5M at a $65M post-money valuation",
+      "risk": "Larger social networks could add similar features, and there is no revenue model yet.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "60 million snaps sent per day; over 5 billion snaps sent in total",
+          "date": "2013-02",
+          "url": "https://techcrunch.com/2013/02/08/snapchat-raises-13-5m-series-a-led-by-benchmark-now-sees-60m-snaps-sent-per-day"
+        },
+        {
+          "field": "team",
+          "claim": "team of 10 after five recent hires",
+          "date": "2013-02",
+          "url": "https://techcrunch.com/2013/02/08/snapchat-raises-13-5m-series-a-led-by-benchmark-now-sees-60m-snaps-sent-per-day"
+        },
+        {
+          "field": "team",
+          "claim": "two co-founders, who met and started the company at Stanford",
+          "date": "2011-07",
+          "url": "https://en.wikipedia.org/wiki/Snap_Inc."
+        },
+        {
+          "field": "risk",
+          "claim": "Facebook launched Poke, described as a near copy, in December 2012",
+          "date": "2013-02",
+          "url": "https://techcrunch.com/2013/02/08/snapchat-raises-13-5m-series-a-led-by-benchmark-now-sees-60m-snaps-sent-per-day"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-26 by a fresh subagent: lock-up end per the 424B4 (and the 10-Q for stepped or early releases), price on the first trading day on or after it (Yahoo), and shares outstanding from the nearest 10-Q cover all confirmed."
     },
-    "research_notes": "HQ: Venice (a Los Angeles neighborhood) at IPO, later Santa Monica; recorded as Los Angeles, CA. total_funding = sum of Fortune's S-1-based table (485,000 + 14.7M + 80M + 54.5M + 51.7M + 433.9M + 1.9B); other reports give $2.4B–$2.65B. The round amounts listed for Series A–C come from press reports (matching their valuation source) and are below the S-1 totals, which included extensions. Later-round press labels and S-1 labels differ, so dates and amounts for D–F are approximate groupings. Post-money values are all press-reported, never confirmed by the company. Entry round is the Feb 2013 Series A under rules v1.3: the May 2012 seed ($485K) is too small for any check under the 50% limit, so Snap is in the 2013 pool."
+    "research_notes": "HQ: Venice (a Los Angeles neighborhood) at IPO, later Santa Monica; recorded as Los Angeles, CA. total_funding = sum of Fortune's S-1-based table (485,000 + 14.7M + 80M + 54.5M + 51.7M + 433.9M + 1.9B); other reports give $2.4B–$2.65B. The round amounts listed for Series A–C come from press reports (matching their valuation source) and are below the S-1 totals, which included extensions. Later-round press labels and S-1 labels differ, so dates and amounts for D–F are approximate groupings. Post-money values are all press-reported, never confirmed by the company. Entry round is the Feb 2013 Series A under rules v1.3: the May 2012 seed ($485K) is too small for any check under the 50% limit, so Snap is in the 2013 pool.",
+    "pitch_facts": [
+      {
+        "date": "2013-02",
+        "metric": "photo messages sent per day",
+        "value": "60 million",
+        "quote": "now sees 60M snaps sent per day",
+        "sources": [
+          "https://techcrunch.com/2013/02/08/snapchat-raises-13-5m-series-a-led-by-benchmark-now-sees-60m-snaps-sent-per-day"
+        ]
+      },
+      {
+        "date": "2013-02",
+        "metric": "total photo messages sent",
+        "value": "over 5 billion",
+        "quote": "over 5 billion snaps in total",
+        "sources": [
+          "https://techcrunch.com/2013/02/08/snapchat-raises-13-5m-series-a-led-by-benchmark-now-sees-60m-snaps-sent-per-day"
+        ]
+      },
+      {
+        "date": "2013-02",
+        "metric": "employees",
+        "value": "10",
+        "quote": "the team had grown to 10 after hiring five people (paraphrase)",
+        "sources": [
+          "https://techcrunch.com/2013/02/08/snapchat-raises-13-5m-series-a-led-by-benchmark-now-sees-60m-snaps-sent-per-day"
+        ]
+      }
+    ]
   },
   {
     "id": "c0002",
@@ -350,12 +418,77 @@
       "Fidelity",
       "Generation Investment Management"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Sirius",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Fintech",
+      "problem": "Small businesses often handle paying employees and the related paperwork by hand or on spreadsheets. The big providers are built for larger companies.",
+      "product": "Online back-office software that helps small businesses pay their staff and keep up with the paperwork that comes with it. Setup takes minutes.",
+      "business_model": "Monthly subscription: a base fee plus a fee per employee.",
+      "traction": "Recently launched to its first customers. About 50 customers so far, with several million dollars processed.",
+      "team": "A team of engineers plus payroll-industry veterans.",
+      "terms": "Raising $6.1M at a $30.5M post-money valuation",
+      "risk": "Large incumbents dominate this market, and small businesses rarely switch providers. Errors would be costly for customers.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "About 50 customers; several million dollars in payroll processed",
+          "date": "2012-12",
+          "url": "https://techcrunch.com/2012/12/11/zenpayroll-launches-cloud-based-payroll-service-with-6-1m-in-seed-funding-from-the-ceos-at-yammer-box-yelp-and-dropbox"
+        },
+        {
+          "field": "traction",
+          "claim": "Public launch on December 11, 2012 in California (one state)",
+          "date": "2012-12",
+          "url": "https://en.wikipedia.org/wiki/Gusto,_Inc."
+        },
+        {
+          "field": "team",
+          "claim": "Engineers from a top university and veterans of the payroll industry",
+          "date": "2012-12",
+          "url": "https://techcrunch.com/2012/12/11/zenpayroll-launches-cloud-based-payroll-service-with-6-1m-in-seed-funding-from-the-ceos-at-yammer-box-yelp-and-dropbox"
+        },
+        {
+          "field": "problem",
+          "claim": "About 6M businesses do their own payroll, half on paper and spreadsheets; incumbents serve large companies",
+          "date": "2012-12",
+          "url": "https://techcrunch.com/2012/12/11/zenpayroll-launches-cloud-based-payroll-service-with-6-1m-in-seed-funding-from-the-ceos-at-yammer-box-yelp-and-dropbox"
+        },
+        {
+          "field": "business_model",
+          "claim": "Monthly base fee plus per-employee fee",
+          "date": "2012-12",
+          "url": "https://techcrunch.com/2012/12/11/zenpayroll-launches-cloud-based-payroll-service-with-6-1m-in-seed-funding-from-the-ceos-at-yammer-box-yelp-and-dropbox"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.value: confirmed; outcome.date: confirmed; extra:last_priced_round: confirmed; extra:seed_open_to_outsiders: confirmed."
     },
-    "research_notes": "Founded November 2011 as ZenPayroll (Y Combinator Winter 2012); renamed Gusto in September 2015. YC's standard deal isn't counted; the April 2012 $6.1M seed (with Google Ventures, Data Collective and others) is the first institutional round. total_funding: Wikipedia says 'raised over $746 million in funding' (as of 2024); the listed rounds add up to about $706M. A May 2022 Series E extension was the last priced round. Gusto agreed in Aug 2025 to buy Guideline for about $600M (Gusto was the buyer, so this isn't an exit)."
+    "research_notes": "Founded November 2011 as ZenPayroll (Y Combinator Winter 2012); renamed Gusto in September 2015. YC's standard deal isn't counted; the April 2012 $6.1M seed (with Google Ventures, Data Collective and others) is the first institutional round. total_funding: Wikipedia says 'raised over $746 million in funding' (as of 2024); the listed rounds add up to about $706M. A May 2022 Series E extension was the last priced round. Gusto agreed in Aug 2025 to buy Guideline for about $600M (Gusto was the buyer, so this isn't an exit).",
+    "pitch_facts": [
+      {
+        "date": "2012-12",
+        "metric": "customers",
+        "value": "about 50",
+        "quote": "about 50 customers (per TechCrunch launch article)",
+        "sources": [
+          "https://techcrunch.com/2012/12/11/zenpayroll-launches-cloud-based-payroll-service-with-6-1m-in-seed-funding-from-the-ceos-at-yammer-box-yelp-and-dropbox"
+        ]
+      },
+      {
+        "date": "2012-12",
+        "metric": "payroll processed",
+        "value": "several million dollars",
+        "quote": "several million dollars in payroll",
+        "sources": [
+          "https://techcrunch.com/2012/12/11/zenpayroll-launches-cloud-based-payroll-service-with-6-1m-in-seed-funding-from-the-ceos-at-yammer-box-yelp-and-dropbox"
+        ]
+      }
+    ]
   },
   {
     "id": "c0003",
@@ -420,12 +553,83 @@
       "Paul Buchheit",
       "Y Combinator"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Pollux",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "problem": "Booking a home cleaner is slow and costly, and quality is hard to predict.",
+      "product": "A website for booking home cleanings in a few clicks. Cleaners are background-checked, rated by customers and have public profiles.",
+      "business_model": "Customers pay a low hourly rate set by the company, below most cleaning services.",
+      "traction": "Live in several cities and expanding. Growth comes mostly from word of mouth.",
+      "team": "Two co-founders, led by a technical founder.",
+      "terms": "Raising $1.7M at a $8.5M post-money valuation",
+      "risk": "Cleaning is low-margin and fragmented. Customers may book cleaners directly, and funded errand services are adding cleaning.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Available in five West Coast cities (SF, San Jose, San Diego, Seattle, LA); launching in New York that week",
+          "date": "2013-03",
+          "url": "https://techcrunch.com/2013/03/05/homejoy-seed-funding"
+        },
+        {
+          "field": "traction",
+          "claim": "Growth spread by word of mouth; no booking numbers given",
+          "date": "2013-03",
+          "url": "https://techcrunch.com/2013/03/05/homejoy-seed-funding"
+        },
+        {
+          "field": "team",
+          "claim": "CEO has a computer science degree and was a group product manager at a social apps company (Slide) before the company",
+          "date": "2013-03",
+          "url": "https://en.wikipedia.org/wiki/Adora_Cheung"
+        },
+        {
+          "field": "product",
+          "claim": "Background-checked, customer-rated cleaners with profiles; booking in a few clicks",
+          "date": "2013-03",
+          "url": "https://techcrunch.com/2013/03/05/homejoy-seed-funding"
+        },
+        {
+          "field": "business_model",
+          "claim": "Hourly price significantly cheaper than most other services",
+          "date": "2013-03",
+          "url": "https://techcrunch.com/2013/03/05/homejoy-seed-funding"
+        },
+        {
+          "field": "risk",
+          "claim": "Competition from a funded errand service building a cleaning offering",
+          "date": "2013-03",
+          "url": "https://techcrunch.com/2013/03/05/homejoy-seed-funding"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.date: confirmed."
     },
-    "research_notes": "The assignment expected a 2012 entry. The company launched in July 2012, and the founders took YC money in 2010 for an earlier idea. Homejoy was bootstrapped until the March 2013 seed, so the entry round is 2013. Founded year: Wikipedia says 2010 (YC), while Fortune and Global Venturing say 2012; used 2012. total_funding: BetaKit says '$40 million in total' (the $1.7M seed plus $38M is $39.7M)."
+    "research_notes": "The assignment expected a 2012 entry. The company launched in July 2012, and the founders took YC money in 2010 for an earlier idea. Homejoy was bootstrapped until the March 2013 seed, so the entry round is 2013. Founded year: Wikipedia says 2010 (YC), while Fortune and Global Venturing say 2012; used 2012. total_funding: BetaKit says '$40 million in total' (the $1.7M seed plus $38M is $39.7M).",
+    "pitch_facts": [
+      {
+        "date": "2013-03",
+        "metric": "markets live",
+        "value": "5 West Coast cities, launching in New York",
+        "quote": "available in every major West Coast city ... launching in New York this week",
+        "sources": [
+          "https://techcrunch.com/2013/03/05/homejoy-seed-funding"
+        ]
+      },
+      {
+        "date": "2013-03",
+        "metric": "price",
+        "value": "$20 per hour",
+        "quote": "$20 per hour",
+        "sources": [
+          "https://techcrunch.com/2013/03/05/homejoy-seed-funding"
+        ]
+      }
+    ]
   },
   {
     "id": "c0005",
@@ -653,12 +857,101 @@
       "Tim Draper",
       "Sequoia Capital"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Capella",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "Elsewhere in the US",
+      "sector": "Consumer",
+      "problem": "Students want a casual place to share what is going on around them without a public profile.",
+      "product": "A free anonymous social app popular with students. Users post short text messages, and they vote on and report posts.",
+      "business_model": "No revenue model has been announced. Advertising is the likely long-term option.",
+      "traction": "Launched within the past year. Used at more than 100 universities, with over 10,000 users on several large campuses. Ranks well in its app store, and the company says most active users engage daily.",
+      "team": "Two co-founders who started it while in college.",
+      "terms": "Raising $1.5M at a $10M post-money valuation",
+      "risk": "Content moderation is hard, because anonymous posts can turn abusive. Better-funded anonymous apps compete.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "In use at over 100 US universities",
+          "date": "2014-04",
+          "url": "https://techcrunch.com/2014/04/22/after-cyberbullying-scandal-anonymous-social-app-yik-yak-raises-1-5-million/"
+        },
+        {
+          "field": "traction",
+          "claim": "Several large campuses have more than 10,000 users each",
+          "date": "2014-04",
+          "url": "https://techcrunch.com/2014/04/22/after-cyberbullying-scandal-anonymous-social-app-yik-yak-raises-1-5-million/"
+        },
+        {
+          "field": "traction",
+          "claim": "App Store ranking generally in the top 20-25",
+          "date": "2014-04",
+          "url": "https://techcrunch.com/2014/04/22/after-cyberbullying-scandal-anonymous-social-app-yik-yak-raises-1-5-million/"
+        },
+        {
+          "field": "traction",
+          "claim": "Over 90% daily engagement among active users (company claim)",
+          "date": "2014-04",
+          "url": "https://techcrunch.com/2014/04/22/after-cyberbullying-scandal-anonymous-social-app-yik-yak-raises-1-5-million/"
+        },
+        {
+          "field": "team",
+          "claim": "Two founders who started the company while students at their university",
+          "date": "2014-04",
+          "url": "https://techcrunch.com/2014/04/22/after-cyberbullying-scandal-anonymous-social-app-yik-yak-raises-1-5-million/"
+        },
+        {
+          "field": "risk",
+          "claim": "Several schools banned the app over cyberbullying; rivals raised $8.6M and $21M",
+          "date": "2014-04",
+          "url": "https://techcrunch.com/2014/04/22/after-cyberbullying-scandal-anonymous-social-app-yik-yak-raises-1-5-million/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.value: confirmed; outcome.date: confirmed."
     },
-    "research_notes": "Entry is a 2014 seed, not 2013 as the assignment guessed (app launched Nov 2013; company incorporated 2014 per Form D). HQ Atlanta per Form D and TechCrunch ('Atlanta-based'); Wikipedia's Nashville HQ refers to the 2021 relaunch under new owners. total_funding = sum of the two Form Ds (11,503,348 + 60,913,363); press figures are $73.4M (TechCrunch citing Crunchbase) and $73.5M (Global Venturing)."
+    "research_notes": "Entry is a 2014 seed, not 2013 as the assignment guessed (app launched Nov 2013; company incorporated 2014 per Form D). HQ Atlanta per Form D and TechCrunch ('Atlanta-based'); Wikipedia's Nashville HQ refers to the 2021 relaunch under new owners. total_funding = sum of the two Form Ds (11,503,348 + 60,913,363); press figures are $73.4M (TechCrunch citing Crunchbase) and $73.5M (Global Venturing).",
+    "pitch_facts": [
+      {
+        "date": "2014-04",
+        "metric": "universities using the app",
+        "value": "over 100",
+        "quote": "presence at over 100 U.S. universities, adding about 100 users per network per day",
+        "sources": [
+          "https://techcrunch.com/2014/04/22/after-cyberbullying-scandal-anonymous-social-app-yik-yak-raises-1-5-million/"
+        ]
+      },
+      {
+        "date": "2014-04",
+        "metric": "users on large campuses",
+        "value": "over 10,000 each on several large campuses",
+        "quote": "several large campuses have more than 10,000 users each",
+        "sources": [
+          "https://techcrunch.com/2014/04/22/after-cyberbullying-scandal-anonymous-social-app-yik-yak-raises-1-5-million/"
+        ]
+      },
+      {
+        "date": "2014-04",
+        "metric": "Android downloads (Google Play range)",
+        "value": "100,000-500,000",
+        "quote": "Google Play showed 100,000 to 500,000 downloads",
+        "sources": [
+          "https://techcrunch.com/2014/04/22/after-cyberbullying-scandal-anonymous-social-app-yik-yak-raises-1-5-million/"
+        ]
+      },
+      {
+        "date": "2014-04",
+        "metric": "daily engagement of active users",
+        "value": "over 90% (company claim)",
+        "quote": "over 90% daily engagement among active users",
+        "sources": [
+          "https://techcrunch.com/2014/04/22/after-cyberbullying-scandal-anonymous-social-app-yik-yak-raises-1-5-million/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0007",
@@ -821,12 +1114,77 @@
       "Yuri Milner",
       "Ron Conway"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Delta",
+      "year": 2013,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "problem": "Office documents were built for desktop computers, and teams still trade files by email.",
+      "product": "Mobile-friendly team productivity software for creating and sharing documents, available on mobile devices and the web.",
+      "business_model": "Free for personal use. Businesses pay a monthly subscription per user.",
+      "traction": "Launching now on one mobile platform and the web, with a second mobile platform in development. No user numbers yet.",
+      "team": "Two experienced software engineers who have held senior technical roles. About a dozen staff.",
+      "terms": "Raising $15M at a $68.2M post-money valuation",
+      "risk": "Office software incumbents are entrenched, and people rarely switch document tools.",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Mobile-first collaborative word processor combining documents and messages, works offline, web and iOS",
+          "date": "2013-07",
+          "url": "https://techcrunch.com/?p=853947"
+        },
+        {
+          "field": "business_model",
+          "claim": "Free for personal use; per-user monthly subscription for businesses",
+          "date": "2013-07",
+          "url": "https://techcrunch.com/?p=853947"
+        },
+        {
+          "field": "traction",
+          "claim": "Launched on iOS and web; Android app in development; no user figures reported",
+          "date": "2013-07",
+          "url": "https://om.co/gigaom/ex-facebook-cto-bret-taylor-co-founder-kevin-gibbs-launch-quip-a-new-collaborative-word-processor/"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founders previously held senior engineering roles at large internet companies; one co-founded an earlier startup",
+          "date": "2013-07",
+          "url": "https://om.co/gigaom/ex-facebook-cto-bret-taylor-co-founder-kevin-gibbs-launch-quip-a-new-collaborative-word-processor/"
+        },
+        {
+          "field": "team",
+          "claim": "12-person team",
+          "date": "2013-07",
+          "url": "https://techcrunch.com/?p=853947"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.value: confirmed; outcome.date: confirmed."
     },
-    "research_notes": "Founded 2012 (Form D year of incorporation 2012). total_funding from Fortune: 'brings the company's total funding to $45 million'. Choice of exit value needs Tianyun's attention: $412M (10-K accounting), $582M (8-K deal value, used), or $750M (press)."
+    "research_notes": "Founded 2012 (Form D year of incorporation 2012). total_funding from Fortune: 'brings the company's total funding to $45 million'. Choice of exit value needs Tianyun's attention: $412M (10-K accounting), $582M (8-K deal value, used), or $750M (press).",
+    "pitch_facts": [
+      {
+        "date": "2013-07",
+        "metric": "team size",
+        "value": "12 people",
+        "quote": "12-person team (as summarized from the launch article)",
+        "sources": [
+          "https://techcrunch.com/?p=853947"
+        ]
+      },
+      {
+        "date": "2013-07",
+        "metric": "pricing",
+        "value": "free for personal use; per-user monthly subscription for businesses",
+        "quote": "Quip is free for personal use and a subscription-based service for businesses",
+        "sources": [
+          "https://om.co/gigaom/ex-facebook-cto-bret-taylor-co-founder-kevin-gibbs-launch-quip-a-new-collaborative-word-processor/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0009",
@@ -972,12 +1330,65 @@
       "SV Angel",
       "A-Grade Investments"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Antares",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Consumer",
+      "problem": "Big-ticket home goods are usually bought in showrooms, where choices are confusing and many products are much alike.",
+      "product": "An online home-goods brand selling a premium product direct to consumers and shipping it to the buyer's home. Launch is a few months away.",
+      "business_model": "Direct-to-consumer online sales at a price aimed below traditional premium brands, with an easy return policy.",
+      "traction": "Pre-launch. Early versions are with beta testers. No sales yet.",
+      "team": "A founding team with e-commerce and product design experience.",
+      "terms": "Raising $1.8M at a $9.2M post-money valuation",
+      "risk": "Consumers may hesitate to buy a big-ticket item they have not tried in person. Free shipping and returns could eat into margins.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Pre-launch; product a few months from availability; beta testers sleeping on early versions",
+          "date": "2014-02",
+          "url": "https://techcrunch.com/2014/02/25/casper-seed-funding/"
+        },
+        {
+          "field": "team",
+          "claim": "Five co-founders; CEO previously sold 40,000 beds through an e-commerce company; product lead spent 10 years at a design firm",
+          "date": "2014-02",
+          "url": "https://techcrunch.com/2014/02/25/casper-seed-funding/"
+        },
+        {
+          "field": "business_model",
+          "claim": "Sold online direct to consumers, shipped to the buyer, 40-day return policy, 'super premium' but affordable",
+          "date": "2014-02",
+          "url": "https://techcrunch.com/2014/02/25/casper-seed-funding/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-26 by Tianyun: lock-up date per the 424B4 (rules v1.7); price from her Robinhood chart lookup, flagged as the nearest available close."
     },
-    "research_notes": "Incorporated 2013 per the Jan 2014 Form D; the product launched April 22, 2014. Round dates are announcement months; Form D first-sale dates are in each round's notes. total_funding: Global Venturing says '$340m in funding' including the April 2019 round (the round amounts also sum to about $340M). It leaves out the ~$13.0M Series D placement at IPO. Taken private by Durational Capital in Jan 2022 at $6.90/share (Fortune), which is after the game's lock-up date and does not affect the outcome."
+    "research_notes": "Incorporated 2013 per the Jan 2014 Form D; the product launched April 22, 2014. Round dates are announcement months; Form D first-sale dates are in each round's notes. total_funding: Global Venturing says '$340m in funding' including the April 2019 round (the round amounts also sum to about $340M). It leaves out the ~$13.0M Series D placement at IPO. Taken private by Durational Capital in Jan 2022 at $6.90/share (Fortune), which is after the game's lock-up date and does not affect the outcome.",
+    "pitch_facts": [
+      {
+        "date": "2014-02",
+        "metric": "launch status",
+        "value": "pre-launch; mattress available in a few months; beta testers",
+        "quote": "won't be available for a few months",
+        "sources": [
+          "https://techcrunch.com/2014/02/25/casper-seed-funding/"
+        ]
+      },
+      {
+        "date": "2014-02",
+        "metric": "return policy",
+        "value": "40-day return policy",
+        "quote": "40-day return policy",
+        "sources": [
+          "https://techcrunch.com/2014/02/25/casper-seed-funding/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0010",
@@ -1135,12 +1546,71 @@
       "Kleiner Perkins",
       "Tim Ferriss"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Altair",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "problem": "Shipping a package means finding a box, packing it, and waiting in line at a carrier's store.",
+      "product": "An on-demand pickup and shipping service. Users request a pickup in an app, and the company handles the rest through major carriers.",
+      "business_model": "Customers pay the carrier's retail rate plus a small pickup fee. The company buys postage at volume discounts and keeps the difference.",
+      "traction": "In private beta in one city with about ten couriers. A second city is planned soon.",
+      "team": "Three co-founders. The CEO is a software engineer with e-commerce experience.",
+      "terms": "Raising $2.1M at a $6M post-money valuation",
+      "risk": "Margins are thin: the postage discount must cover packing and courier pay, so volume must be high.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "small private beta in San Francisco with about 10 couriers; plans to expand to a second city very soon",
+          "date": "2013-09",
+          "url": "https://techcrunch.com/2013/09/27/shyp-raises-2-1m-to-pick-up-and-ship-your-stuff/"
+        },
+        {
+          "field": "team",
+          "claim": "founded by Kevin Gibbon, Joshua Scott and Jack Smith",
+          "date": "2013-09",
+          "url": "https://en.wikipedia.org/wiki/Shyp"
+        },
+        {
+          "field": "team",
+          "claim": "Gibbon: computer science student, eBay power seller, built the ShopAround price-comparison iPhone app, then software engineer (facts from before 2013; article published 2016-03)",
+          "date": "2012-12",
+          "url": "https://www.cnbc.com/2016/03/11/the-tiny-start-up-challenging-the-big-fedex-machine.html"
+        },
+        {
+          "field": "business_model",
+          "claim": "carrier rate plus $5 pickup fee; profit from volume discounts on postage",
+          "date": "2013-09",
+          "url": "https://techcrunch.com/2013/09/27/shyp-raises-2-1m-to-pick-up-and-ship-your-stuff/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.date: confirmed; outcome.value: confirmed; extra:series_b_post_money_floor: confirmed."
     },
-    "research_notes": "Entry = Sept 2013 seed (first institutional round, led by Homebrew and Sherpa Ventures). total_funding = $2.1M + $10M + $50M = $62.1M (Wikipedia: $62.1M; VentureBeat says the Series B 'brings Shyp's total funding to $62.2 million'). No priced rounds after the 2015 Series B were found. Seed and Series A post-money are estimates."
+    "research_notes": "Entry = Sept 2013 seed (first institutional round, led by Homebrew and Sherpa Ventures). total_funding = $2.1M + $10M + $50M = $62.1M (Wikipedia: $62.1M; VentureBeat says the Series B 'brings Shyp's total funding to $62.2 million'). No priced rounds after the 2015 Series B were found. Seed and Series A post-money are estimates.",
+    "pitch_facts": [
+      {
+        "date": "2013-09",
+        "metric": "couriers in private beta",
+        "value": "about 10",
+        "quote": "Small private beta in San Francisco with about 10 'Shyp Heroes' (paraphrase)",
+        "sources": [
+          "https://techcrunch.com/2013/09/27/shyp-raises-2-1m-to-pick-up-and-ship-your-stuff/"
+        ]
+      },
+      {
+        "date": "2013-09",
+        "metric": "cities live",
+        "value": "1 (San Francisco)",
+        "quote": "Pickups limited to SF, with plans to expand to a second city 'very soon' (paraphrase)",
+        "sources": [
+          "https://techcrunch.com/2013/09/27/shyp-raises-2-1m-to-pick-up-and-ship-your-stuff/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0012",
@@ -1238,12 +1708,83 @@
       "StartX",
       "Dentsu Ventures"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Avocet",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Healthcare",
+      "problem": "New research links the body's biology to health, but consumers rarely get access to the kind of testing used in research studies.",
+      "product": "An at-home biological testing kit. Customers mail in samples, the company sequences them and returns results online, and users can share anonymized data for research.",
+      "business_model": "Kits sold directly to consumers, in several price tiers.",
+      "traction": "A crowdfunding pre-sale raised several times its goal. About $500K in revenue last year from several thousand kits mailed.",
+      "team": "University biosciences researchers plus a co-founder with an entrepreneurship background.",
+      "terms": "Raising $1.5M at a $7M post-money valuation",
+      "risk": "Consumer health testing faces ethical scrutiny, and the health value of results is still unclear.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Crowdfunding campaign raised over $350K vs a $100K goal from about 2,500 backers (Nov 2012-Feb 2013)",
+          "date": "2013-02",
+          "url": "https://indiegogo.com/projects/ubiome-sequencing-your-microbiome"
+        },
+        {
+          "field": "traction",
+          "claim": "2013 revenue of $500,000 having mailed 7,000 sample kits",
+          "date": "2014-01",
+          "url": "https://www.crowdfundinsider.com/2014/01/30423-ubiome-crowdfunded-350000-indiegogo-now-raising-capital-angellist/"
+        },
+        {
+          "field": "team",
+          "claim": "Founders are recent biosciences PhDs from a university institute plus an entrepreneurship/network-science specialist",
+          "date": "2013-01",
+          "url": "https://synapse.ucsf.edu/articles/2013/01/17/crowd-sourced-and-crowd-funded-firm-launches-ucsf"
+        },
+        {
+          "field": "product",
+          "claim": "Samples five body sites; opt-in anonymized open dataset",
+          "date": "2013-01",
+          "url": "https://synapse.ucsf.edu/articles/2013/01/17/crowd-sourced-and-crowd-funded-firm-launches-ucsf"
+        },
+        {
+          "field": "risk",
+          "claim": "Bioethicists questioned informed consent and lack of initial IRB approval (approval obtained July 2013)",
+          "date": "2013-07",
+          "url": "http://blogs.scientificamerican.com/molecules-to-medicine/2013/07/25/ubiome-ethical-lapse-or-not/"
+        },
+        {
+          "field": "risk",
+          "claim": "Chronicle of Higher Education on consent concerns",
+          "date": "2013-09",
+          "url": "http://www.chronicle.com/article/Crowdsourced-Research-Delves/141795/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-26. Entry corrected by the verifier: the 'Series A' of $4.5M was a $1.5M Jan 2014 AngelList note seed plus a $3M a16z Series A. Accelerators (500 Startups 2012, YC S14, StartX) don't count. Outcome (shutdown 2019) confirmed."
     },
-    "research_notes": "Founded 2012; Indiegogo crowdfunding (~$350K) and Y Combinator (S14 per YC blog title) came before the entry round and do not count as institutional. Entry = Aug 2014 a16z-backed round. total_funding = $22M (TechCrunch cumulative to Nov 2016, includes crowdfunding/angels) + $83M Series C = $105M; Business Insider (search snippet) also reports $105M raised. BioSpace says 'more than $109 million' as of Jan 2019. Exact entry month uncertain (June vs Aug 2014); Aug 2014 is the public announcement."
+    "research_notes": "Founded 2012; Indiegogo crowdfunding (~$350K) and Y Combinator (S14 per YC blog title) came before the entry round and do not count as institutional. Entry = Aug 2014 a16z-backed round. total_funding = $22M (TechCrunch cumulative to Nov 2016, includes crowdfunding/angels) + $83M Series C = $105M; Business Insider (search snippet) also reports $105M raised. BioSpace says 'more than $109 million' as of Jan 2019. Exact entry month uncertain (June vs Aug 2014); Aug 2014 is the public announcement.",
+    "pitch_facts": [
+      {
+        "date": "2013-02",
+        "metric": "crowdfunding pre-sale",
+        "value": "about $351K raised vs $100K goal from about 2,500 backers",
+        "quote": "$351,193 USD by 2,537 backers (Feb 19, 2013 snapshot, per search summary of the campaign page)",
+        "sources": [
+          "https://indiegogo.com/projects/ubiome-sequencing-your-microbiome"
+        ]
+      },
+      {
+        "date": "2014-01",
+        "metric": "2013 revenue and kits",
+        "value": "$500,000 revenue in 2013; 7,000 sample kits mailed",
+        "quote": "in 2013 the company generated $500,000 in revenue having mailed 7000 sample kits",
+        "sources": [
+          "https://www.crowdfundinsider.com/2014/01/30423-ubiome-crowdfunded-350000-indiegogo-now-raising-capital-angellist/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0013",
@@ -1387,12 +1928,89 @@
       "Sound Ventures",
       "OurCrowd"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Basalt",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Fintech",
+      "problem": "Insurance is one of the most disliked consumer industries, and many customers distrust their insurers.",
+      "product": "A new consumer property and casualty insurer built around self-serve online software. Products are not yet public.",
+      "business_model": "Revenue from insurance premiums. Details of the model will come at launch.",
+      "traction": "Pre-launch. Working with one state's regulators on a license, with launch planned for early next year. About 15 staff, including insurance-industry hires.",
+      "team": "Two experienced tech entrepreneurs.",
+      "terms": "Raising $13M at a $65M post-money valuation",
+      "risk": "Insurance needs capital, reinsurance and slow licensing. Experts say the seed may fund only a very small operation against large incumbents.",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Planned consumer P/C insurer relying on self-serve technology; becoming a fully licensed carrier rather than a broker; products undisclosed",
+          "date": "2015-12",
+          "url": "https://www.carriermanagement.com/news/2015/12/08/148664.htm"
+        },
+        {
+          "field": "business_model",
+          "claim": "Company announced as soon-to-launch peer-to-peer insurer; business model details at launch",
+          "date": "2015-12",
+          "url": "https://www.carriermanagement.com/news/2015/12/08/148664.htm"
+        },
+        {
+          "field": "traction",
+          "claim": "Working with New York regulators toward a license; launch planned for early 2016; website not yet functional",
+          "date": "2015-12",
+          "url": "https://www.carriermanagement.com/news/2015/12/08/148664.htm"
+        },
+        {
+          "field": "traction",
+          "claim": "15 staff in New York including insurance industry figures",
+          "date": "2015-12",
+          "url": "https://techcrunch.com/2015/12/08/sequoia-invests-13-million-in-a-seed-round-for-lemonade-which-is-looking-to-transform-insurance/"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founders: a co-founder of an online freelance marketplace and a former president of a wireless-charging hardware company",
+          "date": "2015-12",
+          "url": "https://techcrunch.com/2015/12/08/sequoia-invests-13-million-in-a-seed-round-for-lemonade-which-is-looking-to-transform-insurance/"
+        },
+        {
+          "field": "risk",
+          "claim": "Insurance Information Institute: $13M may only fund a very small-scale operation; reinsurance likely important",
+          "date": "2015-12",
+          "url": "https://www.carriermanagement.com/news/2015/12/08/148664.htm"
+        },
+        {
+          "field": "problem",
+          "claim": "Article frames insurers as profiting from non-payment of claims",
+          "date": "2015-12",
+          "url": "https://techcrunch.com/2015/12/08/sequoia-invests-13-million-in-a-seed-round-for-lemonade-which-is-looking-to-transform-insurance/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-26 by a fresh subagent: lock-up end per the 424B4 (and the 10-Q for stepped or early releases), price on the first trading day on or after it (Yahoo), and shares outstanding from the nearest 10-Q cover all confirmed."
     },
-    "research_notes": "Entry = Dec 2015 seed led by Sequoia and Aleph (first institutional round; company founded April 2015). total_funding = 424B4 'aggregate liquidation preference of $480.8 million' for Series Seed-D (TechCrunch: total financing $480M). Seed/A/B post-money are estimates; preferred share prices from the 424B4 are in round notes for anyone who wants to cross-check."
+    "research_notes": "Entry = Dec 2015 seed led by Sequoia and Aleph (first institutional round; company founded April 2015). total_funding = 424B4 'aggregate liquidation preference of $480.8 million' for Series Seed-D (TechCrunch: total financing $480M). Seed/A/B post-money are estimates; preferred share prices from the 424B4 are in round notes for anyone who wants to cross-check.",
+    "pitch_facts": [
+      {
+        "date": "2015-12",
+        "metric": "staff",
+        "value": "15",
+        "quote": "15 staff",
+        "sources": [
+          "https://techcrunch.com/2015/12/08/sequoia-invests-13-million-in-a-seed-round-for-lemonade-which-is-looking-to-transform-insurance/"
+        ]
+      },
+      {
+        "date": "2015-12",
+        "metric": "launch status",
+        "value": "Pre-launch; working with New York regulators to become a licensed carrier; launch planned early 2016",
+        "quote": "working with New York regulators to become a fully licensed carrier",
+        "sources": [
+          "https://www.carriermanagement.com/news/2015/12/08/148664.htm"
+        ]
+      }
+    ]
   },
   {
     "id": "c0014",
@@ -1510,12 +2128,83 @@
       "Baillie Gifford",
       "Lone Pine Capital"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Grebe",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Consumer",
+      "problem": "Premium suitcases cost several times what they cost to make because of brand and retail markups. Cheaper bags often don't last.",
+      "product": "Durable hard-shell suitcases in several sizes, made with premium components. Extra travel features are planned.",
+      "business_model": "Sells online only, directly to customers, at a fraction of premium brands' prices, using a contract manufacturer abroad.",
+      "traction": "Pre-launch. Products are in development, with an official launch planned for later this year.",
+      "team": "Two co-founders with retail operations and marketing experience.",
+      "terms": "Raising $2.5M at a $7.2M post-money valuation",
+      "risk": "Luggage is crowded with established brands. A new brand must win trust quickly, and inventory has to be paid for upfront.",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Founders say high-end luggage sells for around 5x the cost of making it due to brand and retailer markups",
+          "date": "2015-08",
+          "url": "https://techcrunch.com/2015/08/17/away-the-direct-to-consumer-luggage-brand-packs-up-2-5-million/"
+        },
+        {
+          "field": "product",
+          "claim": "Several sizes and colors; German polycarbonate and Japanese wheels; extra features (charging, tracking app) planned",
+          "date": "2015-08",
+          "url": "https://techcrunch.com/2015/08/17/away-the-direct-to-consumer-luggage-brand-packs-up-2-5-million/"
+        },
+        {
+          "field": "business_model",
+          "claim": "Direct to consumer; price closer to $200 than $500 vs about $500 for comparable luggage; Chinese manufacturer",
+          "date": "2015-08",
+          "url": "https://techcrunch.com/2015/08/17/away-the-direct-to-consumer-luggage-brand-packs-up-2-5-million/"
+        },
+        {
+          "field": "traction",
+          "claim": "Plans to launch officially in late 2015; no sales figures",
+          "date": "2015-08",
+          "url": "https://techcrunch.com/2015/08/17/away-the-direct-to-consumer-luggage-brand-packs-up-2-5-million/"
+        },
+        {
+          "field": "team",
+          "claim": "Founders met in 2011 on the early executive team at Warby Parker",
+          "date": "2011-01",
+          "url": "https://en.wikipedia.org/wiki/Away_(company)"
+        },
+        {
+          "field": "team",
+          "claim": "Korey had run the supply chain at Warby Parker; Rubio a brand marketer",
+          "date": "2015-01",
+          "url": "https://magazine.columbia.edu/article/bags-riches"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.value: confirmed; outcome.date: confirmed; extra:seed_pre_or_post: unsupported."
     },
-    "research_notes": "Legal name JRSK, Inc.; trades as Away. Entry = Aug 2015 seed co-led by Forerunner and Accel (first institutional round). total_funding = $181M per TechCrunch May 2019 ('a total of $181 million, including the latest investment'), equal to the sum of the five rounds; Global Venturing says $156M equity; Wikipedia says $216M (likely includes the 2020 convertible note). The 2020 note is excluded from total_funding as it is not equity. All pre-Series D valuations come from a free TechCrunch table that credits PitchBook. Under rules v1.2 (2026-10-26), news articles citing PitchBook are normal public sources, so these numbers are used directly."
+    "research_notes": "Legal name JRSK, Inc.; trades as Away. Entry = Aug 2015 seed co-led by Forerunner and Accel (first institutional round). total_funding = $181M per TechCrunch May 2019 ('a total of $181 million, including the latest investment'), equal to the sum of the five rounds; Global Venturing says $156M equity; Wikipedia says $216M (likely includes the 2020 convertible note). The 2020 note is excluded from total_funding as it is not equity. All pre-Series D valuations come from a free TechCrunch table that credits PitchBook. Under rules v1.2 (2026-10-26), news articles citing PitchBook are normal public sources, so these numbers are used directly.",
+    "pitch_facts": [
+      {
+        "date": "2015-08",
+        "metric": "planned price vs premium luggage",
+        "value": "closer to $200 than $500 (comparable high-end luggage about $500)",
+        "quote": "closer to $200 than $500",
+        "sources": [
+          "https://techcrunch.com/2015/08/17/away-the-direct-to-consumer-luggage-brand-packs-up-2-5-million/"
+        ]
+      },
+      {
+        "date": "2015-08",
+        "metric": "premium luggage markup cited by founders",
+        "value": "about 5x manufacturing cost",
+        "quote": "comes out to around 5x the cost of making the product",
+        "sources": [
+          "https://techcrunch.com/2015/08/17/away-the-direct-to-consumer-luggage-brand-packs-up-2-5-million/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0015",
@@ -1631,12 +2320,80 @@
       "Virgin Group",
       "OurCrowd"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Malachite",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "Southern California",
+      "sector": "Transportation",
+      "problem": "Travel between cities is slow, and faster rail is costly and takes years to build.",
+      "product": "A new high-speed ground transport technology at the research stage. Freight comes first, with passengers later.",
+      "business_model": "No revenue for years. Building test tracks and routes will need large amounts of capital, and a much larger round is planned soon.",
+      "traction": "Pre-product. The company just came out of stealth with a well-connected group of backers and advisors.",
+      "team": "Led by an experienced aerospace engineer, with advisors from tech and politics.",
+      "terms": "Raising $8.5M at a $42.5M post-money valuation",
+      "risk": "The technology is unproven at full scale. Every route needs government approval and heavy capital.",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Plans to focus on cargo first before passenger transport",
+          "date": "2015-02",
+          "url": "https://thenextweb.com/news/elon-musks-hyperloop-gets-first-funded-startup-landing-page"
+        },
+        {
+          "field": "business_model",
+          "claim": "Plans a roughly $80M round later in the year",
+          "date": "2015-02",
+          "url": "https://socaltech.com/la_startups_at_forefront_of_hyperloop_efforts/s-0058940.html"
+        },
+        {
+          "field": "traction",
+          "claim": "Emerged from stealth with $8.5M and backers/advisors from tech and a former White House deputy chief of staff",
+          "date": "2015-02",
+          "url": "https://socaltech.com/la_startups_at_forefront_of_hyperloop_efforts/s-0058940.html"
+        },
+        {
+          "field": "team",
+          "claim": "Led by a former SpaceX engineer",
+          "date": "2015-02",
+          "url": "https://socaltech.com/la_startups_at_forefront_of_hyperloop_efforts/s-0058940.html"
+        },
+        {
+          "field": "team",
+          "claim": "Group includes Silicon Valley investors and a former Obama campaign manager",
+          "date": "2015-02",
+          "url": "https://www.marinetechnologynews.com/amp/news/hyperloop-development-underway-forbes-508732"
+        },
+        {
+          "field": "risk",
+          "claim": "Working with local governments is a key challenge; 'It's hard to overstate how early this all is'",
+          "date": "2015-02",
+          "url": "https://www.marinetechnologynews.com/amp/news/hyperloop-development-underway-forbes-508732"
+        },
+        {
+          "field": "risk",
+          "claim": "A second LA hyperloop company is pursuing the same concept",
+          "date": "2015-02",
+          "url": "https://socaltech.com/la_startups_at_forefront_of_hyperloop_efforts/s-0058940.html"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-26. The entry round and outcome are confirmed. The seed is dated by its press announcement (Feb 2015) under rules v1.5; the Form D first sale was 2014-12-23."
     },
-    "research_notes": "Founded June 2014 in Los Angeles as Hyperloop Technologies (co-founded by Shervin Pishevar, whose Sherpa fund co-led the seed, and Brogan BamBrogan). Entry = $8.5M seed announced Feb 2015 (first institutional round). total_funding = $467M as of May 2019 (Global Venturing), which includes the Oct 2016 $50M convertible note. Fortune/Bloomberg (Dec 2023) say 'more than $450 million' citing PitchBook; Wikipedia cites Craft.co '$485M'. No funding rounds 2020-2023 found. All post-money values except Sep 2017 are estimates."
+    "research_notes": "Founded June 2014 in Los Angeles as Hyperloop Technologies (co-founded by Shervin Pishevar, whose Sherpa fund co-led the seed, and Brogan BamBrogan). Entry = $8.5M seed announced Feb 2015 (first institutional round). total_funding = $467M as of May 2019 (Global Venturing), which includes the Oct 2016 $50M convertible note. Fortune/Bloomberg (Dec 2023) say 'more than $450 million' citing PitchBook; Wikipedia cites Craft.co '$485M'. No funding rounds 2020-2023 found. All post-money values except Sep 2017 are estimates.",
+    "pitch_facts": [
+      {
+        "date": "2015-02",
+        "metric": "planned next round",
+        "value": "about $80M",
+        "quote": "plans to raise another $80M in a funding round shortly",
+        "sources": [
+          "https://socaltech.com/la_startups_at_forefront_of_hyperloop_efforts/s-0058940.html"
+        ]
+      }
+    ]
   },
   {
     "id": "c0016",
@@ -1906,12 +2663,92 @@
       "AME Cloud Ventures",
       "Maveron"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Hickory",
+      "year": 2016,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "problem": "Delivered food often arrives in poor shape, and labor is one of a restaurant's biggest costs.",
+      "product": "A food delivery company that uses kitchen automation to lower costs and improve quality.",
+      "business_model": "Sells meals directly to customers through its app. Automation is meant to cut labor costs so more can go into ingredients.",
+      "traction": "Delivering in one city since spring. It launched a new delivery format this fall after regulator approval. About 50 employees.",
+      "team": "Co-founders include a former senior executive at large technology companies.",
+      "terms": "Raising $22.7M at a $50M post-money valuation",
+      "risk": "The model is capital-intensive and unproven beyond one city. Large chains are testing similar technology.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Began deliveries in April 2016",
+          "date": "2016-09",
+          "url": "https://abc13.com/post/hungry-startup-uses-robots-to-grab-slice-of-pizza/1510997/"
+        },
+        {
+          "field": "traction",
+          "claim": "First oven-equipped truck rolled out in Mountain View after county health approval",
+          "date": "2016-09",
+          "url": "https://www.kpbs.org/news/2016/09/29/our-robot-overlords-are-now-delivering-pizza-and"
+        },
+        {
+          "field": "traction",
+          "claim": "Roughly 50 employees",
+          "date": "2016-09",
+          "url": "https://abc13.com/post/hungry-startup-uses-robots-to-grab-slice-of-pizza/1510997/"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founder Alex Garden is a former Microsoft manager and former president of Zynga Studios",
+          "date": "2016-09",
+          "url": "https://abc13.com/post/hungry-startup-uses-robots-to-grab-slice-of-pizza/1510997/"
+        },
+        {
+          "field": "product",
+          "claim": "Robots dispense and spread sauce and move pizzas into ovens; truck with 56 ovens planned",
+          "date": "2016-09",
+          "url": "https://techcrunch.com/2016/09/01/robots-and-on-board-ovens-deliver-on-zumes-promise-of-better-pizza"
+        },
+        {
+          "field": "risk",
+          "claim": "Domino's has equipped cars with ovens and is testing self-driving delivery",
+          "date": "2016-09",
+          "url": "https://www.kpbs.org/news/2016/09/29/our-robot-overlords-are-now-delivering-pizza-and"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.date: confirmed; outcome.value: confirmed; extra:series_a_pre_or_post: confirmed."
     },
-    "research_notes": "Founded 2015 as Zume Pizza by Alex Garden and Julia Collins; HQ Mountain View, CA at entry (Form D, CNBC); later Camarillo, CA (Wikipedia). Pivoted to sustainable packaging in 2020. Wikipedia says Zume took $6M of 'Series A' from Jerry Yang and SignalFire in 2016; CNBC (Feb 2017) says total raised was $23M, so the $6M appears to be part of the $22.69M Series A (only three Form Ds exist: 2016, 2017, 2018). No priced rounds found after 2018. total_funding: Fortune and Restaurant Technology News say $445M (Form D sum: 22.69 + 48.0 + 375.0 = $445.7M); NRN cites Crunchbase at $423M and Bloomberg ~$450M."
+    "research_notes": "Founded 2015 as Zume Pizza by Alex Garden and Julia Collins; HQ Mountain View, CA at entry (Form D, CNBC); later Camarillo, CA (Wikipedia). Pivoted to sustainable packaging in 2020. Wikipedia says Zume took $6M of 'Series A' from Jerry Yang and SignalFire in 2016; CNBC (Feb 2017) says total raised was $23M, so the $6M appears to be part of the $22.69M Series A (only three Form Ds exist: 2016, 2017, 2018). No priced rounds found after 2018. total_funding: Fortune and Restaurant Technology News say $445M (Form D sum: 22.69 + 48.0 + 375.0 = $445.7M); NRN cites Crunchbase at $423M and Bloomberg ~$450M.",
+    "pitch_facts": [
+      {
+        "date": "2016-09",
+        "metric": "employees",
+        "value": "roughly 50",
+        "quote": "Zume has roughly 50 employees",
+        "sources": [
+          "https://abc13.com/post/hungry-startup-uses-robots-to-grab-slice-of-pizza/1510997/"
+        ]
+      },
+      {
+        "date": "2016-09",
+        "metric": "delivery start",
+        "value": "deliveries began April 2016",
+        "quote": "began deliveries in April 2016",
+        "sources": [
+          "https://abc13.com/post/hungry-startup-uses-robots-to-grab-slice-of-pizza/1510997/"
+        ]
+      },
+      {
+        "date": "2016-09",
+        "metric": "average delivery time",
+        "value": "22 minutes",
+        "quote": "22 minutes",
+        "sources": [
+          "https://techcrunch.com/2016/09/01/robots-and-on-board-ovens-deliver-on-zumes-promise-of-better-pizza"
+        ]
+      }
+    ]
   },
   {
     "id": "c0019",
@@ -2000,12 +2837,56 @@
       "The Chernin Group",
       "Omidyar Network"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Nightjar",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Media",
+      "problem": "Most audio is one-way. Listeners can't easily respond, and ordinary people have no simple way to share their voice with an audience.",
+      "product": "A free mobile app for social audio sharing. Users record short clips that others can listen to and share on other sites.",
+      "business_model": "Free app. No revenue model announced yet.",
+      "traction": "Launching publicly now on one mobile platform. User numbers have not been disclosed.",
+      "team": "Two technical co-founders with consumer-app experience.",
+      "terms": "Raising $1.6M at a $8M post-money valuation",
+      "risk": "Earlier voice-based social apps have struggled to keep users, and it is unclear how the company will make money.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "iOS app launched with the round; a public radio station and a public-radio show signed on as initial users",
+          "date": "2016-02",
+          "url": "https://techcrunch.com/2016/02/09/anchor-launches-to-take-radio-to-the-next-level"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founders previously worked together at a photo-editing app developer acquired by a large software company; began building in January 2015 and went full time in July 2015",
+          "date": "2016-02",
+          "url": "https://techcrunch.com/2016/02/09/anchor-launches-to-take-radio-to-the-next-level"
+        },
+        {
+          "field": "risk",
+          "claim": "Earlier voice-recording apps acquired or gone quiet",
+          "date": "2016-02",
+          "url": "https://techcrunch.com/2016/02/09/anchor-launches-to-take-radio-to-the-next-level"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-26 by a fresh subagent (scope: entry round, outcome, weak spots, accelerator rule). Checks: entry.date: confirmed; entry.amount: confirmed; entry.post_money: confirmed; outcome.type: confirmed; outcome.value: confirmed; outcome.date: confirmed."
     },
-    "research_notes": "SWAP: Bowery Farming (original c0019) did not fit. Its $7.5M seed (led by First Round Capital) was announced 2017-02-23 when it came out of stealth; Global Venturing (2017-06-19) says the seed 'closed in February this year' (2017), and Bowery's first SEC Form D is from June 2017. One AgFunderNews sentence says the seed was raised in October 2015, which conflicts with the other sources, so the entry date can't be pinned inside 2012-2016. Replaced with backup Anchor (entry 2016). Anchor: New York-based (TechCrunch 2016), founded 2015 (Global Venturing; Wikipedia on Mignano says 2016). Dealroom lists an Aug 2015 seed from Acequia and betaworks with no amount; both appear as participants in the Feb 2016 $1.6M round, so it is treated as the same first institutional round. total_funding: Global Venturing says 'approximately $15m'; VentureBeat says ~$4.5M before the $10M Series A. Rounds listed sum to $14.4M. Exit $154M >> funding, so not a failure under the mix rule."
+    "research_notes": "SWAP: Bowery Farming (original c0019) did not fit. Its $7.5M seed (led by First Round Capital) was announced 2017-02-23 when it came out of stealth; Global Venturing (2017-06-19) says the seed 'closed in February this year' (2017), and Bowery's first SEC Form D is from June 2017. One AgFunderNews sentence says the seed was raised in October 2015, which conflicts with the other sources, so the entry date can't be pinned inside 2012-2016. Replaced with backup Anchor (entry 2016). Anchor: New York-based (TechCrunch 2016), founded 2015 (Global Venturing; Wikipedia on Mignano says 2016). Dealroom lists an Aug 2015 seed from Acequia and betaworks with no amount; both appear as participants in the Feb 2016 $1.6M round, so it is treated as the same first institutional round. total_funding: Global Venturing says 'approximately $15m'; VentureBeat says ~$4.5M before the $10M Series A. Rounds listed sum to $14.4M. Exit $154M >> funding, so not a failure under the mix rule.",
+    "pitch_facts": [
+      {
+        "date": "2016-02",
+        "metric": "launch partners",
+        "value": "a public radio station and a public-radio show as initial users",
+        "quote": "WNYC and Radiolab signed on as initial users",
+        "sources": [
+          "https://techcrunch.com/2016/02/09/anchor-launches-to-take-radio-to-the-next-level"
+        ]
+      }
+    ]
   },
   {
     "id": "c0020",

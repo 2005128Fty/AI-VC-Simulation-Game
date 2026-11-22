@@ -51,12 +51,77 @@
       "Owen Van Natta",
       "Joshua Schachter"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Gannet",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "problem": "Long-distance travel is costly, while many road-trip drivers have empty seats.",
+      "product": "A website where drivers offer spare seats on long-distance trips and passengers book them. Profiles, reviews, mutual friends and references build trust.",
+      "business_model": "Riders pay in cash or by card. The company takes a small cut of card payments.",
+      "traction": "An early pilot produced several hundred completed rides in three weeks. Hundreds of rides have since been posted on major routes in its home region.",
+      "team": "Three co-founders, including one with sales and marketing experience in online advertising.",
+      "terms": "Raising $1.3M at a $6.5M post-money valuation",
+      "risk": "Competing ridesharing services exist. Each route needs enough drivers and riders, and cash payments earn nothing.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Event pilot: 1,600 sign-ups, 1,150 rides posted, 400 rides completed over three weeks",
+          "date": "2012-02",
+          "url": "https://techcrunch.com/2012/02/06/social-ridesharing-startup-ridejoy-raises-1-3m-from-freestyle-capital-lerer-ventures-and-others"
+        },
+        {
+          "field": "traction",
+          "claim": "By November 2011, hundreds of rides posted along the West Coast; critical mass on major routes",
+          "date": "2011-11",
+          "url": "https://www.shareable.net/the-story-of-a-startup-as-told-in-roadtrips/"
+        },
+        {
+          "field": "team",
+          "claim": "Three roommate co-founders; one previously in sales and marketing at an ad-tech company",
+          "date": "2011-11",
+          "url": "https://www.shareable.net/the-story-of-a-startup-as-told-in-roadtrips/"
+        },
+        {
+          "field": "business_model",
+          "claim": "Cash or card; small cut of card payments",
+          "date": "2012-02",
+          "url": "https://techcrunch.com/2012/02/06/social-ridesharing-startup-ridejoy-raises-1-3m-from-freestyle-capital-lerer-ventures-and-others"
+        },
+        {
+          "field": "risk",
+          "claim": "Named competitor already in ridesharing",
+          "date": "2012-02",
+          "url": "https://techcrunch.com/2012/02/06/social-ridesharing-startup-ridejoy-raises-1-3m-from-freestyle-capital-lerer-ventures-and-others"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
-    "research_notes": "YC S11 long-distance carpooling marketplace. Only one outside round (Feb 2012 seed). Weak spots: (1) shutdown month: YC says early 2013, GigaOM announced the closure Dec 2013; year is 2013 either way. (2) Founders returned ~50% of the seed, but rules value a shutdown at 0. (3) Founded 2011 per YC directory."
+    "research_notes": "YC S11 long-distance carpooling marketplace. Only one outside round (Feb 2012 seed). Weak spots: (1) shutdown month: YC says early 2013, GigaOM announced the closure Dec 2013; year is 2013 either way. (2) Founders returned ~50% of the seed, but rules value a shutdown at 0. (3) Founded 2011 per YC directory.",
+    "pitch_facts": [
+      {
+        "date": "2012-02",
+        "metric": "event pilot",
+        "value": "1,600 sign-ups; 1,150 rides posted; 400 rides completed in three weeks",
+        "quote": "1,600 people signed up, 1,150 rides were posted, 400 rides completed over three weeks (TechCrunch summary)",
+        "sources": [
+          "https://techcrunch.com/2012/02/06/social-ridesharing-startup-ridejoy-raises-1-3m-from-freestyle-capital-lerer-ventures-and-others"
+        ]
+      },
+      {
+        "date": "2011-11",
+        "metric": "rides posted",
+        "value": "hundreds of rides posted along the West Coast",
+        "quote": "hundreds of rides posted along the West Coast (by Nov 2011)",
+        "sources": [
+          "https://www.shareable.net/the-story-of-a-startup-as-told-in-roadtrips/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0022",
@@ -171,12 +236,86 @@
       "DeNA",
       "Y Combinator"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Quartz",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "problem": "Players like sharing their game moments online, but mobile games offer few built-in ways to do it.",
+      "product": "A developer tool that adds social sharing features to mobile games. Developers can integrate it quickly.",
+      "business_model": "Free for developers, and pitched as free marketing for their games. No revenue model yet.",
+      "traction": "Hundreds of developers signed up within two months of launch, and the number of live games using it has more than doubled.",
+      "team": "Three engineering co-founders.",
+      "terms": "Raising $1.5M at a $7.5M post-money valuation",
+      "risk": "There is no revenue yet, and platform owners could build similar features.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "About 800 developers signed up; 22 enabled games live (beta launched June 2012)",
+          "date": "2012-08",
+          "url": "https://techcrunch.com/2012/08/14/yc-backed-kamcord-helps-record-and-share-those-epic-mobile-gaming-moments"
+        },
+        {
+          "field": "traction",
+          "claim": "Games using the SDK more than doubled since launch; videos recorded per second rose from 3 to 7 in about two weeks",
+          "date": "2012-12",
+          "url": "https://techcrunch.com/2012/12/19/mobile-game-recording-yc-alum-kamcord-raises-1-5-million-from-andreessen-horowitz-google-ventures-and-others"
+        },
+        {
+          "field": "team",
+          "claim": "Founders are MIT alumni (three named)",
+          "date": "2012-08",
+          "url": "https://techcrunch.com/2012/08/14/yc-backed-kamcord-helps-record-and-share-those-epic-mobile-gaming-moments"
+        },
+        {
+          "field": "business_model",
+          "claim": "Free SDK; monetization secondary; pitched as a marketing tool for games",
+          "date": "2012-08",
+          "url": "https://techcrunch.com/2012/08/14/yc-backed-kamcord-helps-record-and-share-those-epic-mobile-gaming-moments"
+        },
+        {
+          "field": "product",
+          "claim": "iOS only; Android a priority for the coming year",
+          "date": "2012-12",
+          "url": "https://techcrunch.com/2012/12/19/mobile-game-recording-yc-alum-kamcord-raises-1-5-million-from-andreessen-horowitz-google-ventures-and-others"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
-    "research_notes": "YC S12 mobile gameplay recording SDK, later a live-streaming app. Founded year 2012 from the 2014 Form D (year of incorporation 2012) and Wikipedia ('began as a YC-backed startup in the summer of 2012'). HQ San Francisco from the Form D. Total funding conflicts: Global Venturing 2017 'approximately $35m'; Global Venturing 2016 '$33.7m'; SiliconANGLE 2016 '$37.27 million'; the listed rounds sum to $34.6M. Used $35M (failure either way). Weak spots: Series C $100M valuation wording; 2017 shutdown coded as shutdown although Lyft took the team."
+    "research_notes": "YC S12 mobile gameplay recording SDK, later a live-streaming app. Founded year 2012 from the 2014 Form D (year of incorporation 2012) and Wikipedia ('began as a YC-backed startup in the summer of 2012'). HQ San Francisco from the Form D. Total funding conflicts: Global Venturing 2017 'approximately $35m'; Global Venturing 2016 '$33.7m'; SiliconANGLE 2016 '$37.27 million'; the listed rounds sum to $34.6M. Used $35M (failure either way). Weak spots: Series C $100M valuation wording; 2017 shutdown coded as shutdown although Lyft took the team.",
+    "pitch_facts": [
+      {
+        "date": "2012-08",
+        "metric": "developers signed up",
+        "value": "about 800",
+        "quote": "800 developers",
+        "sources": [
+          "https://techcrunch.com/2012/08/14/yc-backed-kamcord-helps-record-and-share-those-epic-mobile-gaming-moments"
+        ]
+      },
+      {
+        "date": "2012-08",
+        "metric": "live games",
+        "value": "22",
+        "quote": "22 Kamcord-enabled games",
+        "sources": [
+          "https://techcrunch.com/2012/08/14/yc-backed-kamcord-helps-record-and-share-those-epic-mobile-gaming-moments"
+        ]
+      },
+      {
+        "date": "2012-12",
+        "metric": "growth",
+        "value": "Games using SDK more than doubled since launch; recordings per second rose from 3 to 7 over two weeks",
+        "quote": "from three to seven",
+        "sources": [
+          "https://techcrunch.com/2012/12/19/mobile-game-recording-yc-alum-kamcord-raises-1-5-million-from-andreessen-horowitz-google-ventures-and-others"
+        ]
+      }
+    ]
   },
   {
     "id": "c0023",
@@ -241,12 +380,71 @@
       "Yishan Wong",
       "Y Combinator"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Pavo",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Fintech",
+      "problem": "Online platforms must collect money from buyers and pay out many third parties. Standard payment processors handle only the first part well.",
+      "product": "Payment tools for online platforms that pay out to many third parties: card collection, fee handling, fraud checks, tax reporting and payouts to sellers' bank accounts.",
+      "business_model": "No upfront cost. Earns a percentage fee on each card payment and a flat fee per seller payout.",
+      "traction": "More than 150 companies are in its beta program.",
+      "team": "Three co-founders with early-stage e-commerce startup experience. Accelerator alumni.",
+      "terms": "Raising $1.4M at a $7M post-money valuation",
+      "risk": "Larger, better-funded payment processors offer similar collection tools. Handling payouts adds fraud and compliance exposure.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "More than 150 companies in its beta program; named customers are marketplaces (TheFancy, Kitchit, CrowdTilt, Copious, Zaarly)",
+          "date": "2012-11",
+          "url": "https://techcrunch.com/2012/11/16/balanced-marketplace-payments/amp/"
+        },
+        {
+          "field": "business_model",
+          "claim": "2.9% + $0.30 per card transaction; $0.25 per next-day seller deposit; no upfront costs",
+          "date": "2012-11",
+          "url": "https://techcrunch.com/2012/11/16/balanced-marketplace-payments/amp/"
+        },
+        {
+          "field": "team",
+          "claim": "All three founders were early employees at Milo.com, acquired by eBay in 2010; Y Combinator Winter 2011",
+          "date": "2012-11",
+          "url": "https://ycombinator.com/blog/balanced-yc-w11-raises-14m-to-provide-a-payme/"
+        },
+        {
+          "field": "risk",
+          "claim": "Stripe offers many similar collection features",
+          "date": "2012-11",
+          "url": "https://techcrunch.com/2012/11/16/balanced-marketplace-payments/amp/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
-    "research_notes": "YC W11 payments platform for marketplaces (began as PoundPay). Founded 2010 from the 2011 Pound Payments Form D (year of incorporation 2010). HQ San Francisco per VentureBeat 2013 (the 2011 Form D listed Palo Alto). Weak spots: (1) whether the Nov 2012 $1.4M was raised earlier in 2011 and only reported in 2012 (rule: first press report date, so 2012-11); (2) the 2013 $2M is a seed extension, labeled Seed."
+    "research_notes": "YC W11 payments platform for marketplaces (began as PoundPay). Founded 2010 from the 2011 Pound Payments Form D (year of incorporation 2010). HQ San Francisco per VentureBeat 2013 (the 2011 Form D listed Palo Alto). Weak spots: (1) whether the Nov 2012 $1.4M was raised earlier in 2011 and only reported in 2012 (rule: first press report date, so 2012-11); (2) the 2013 $2M is a seed extension, labeled Seed.",
+    "pitch_facts": [
+      {
+        "date": "2012-11",
+        "metric": "companies in beta program",
+        "value": "more than 150",
+        "quote": "more than 150 companies in its beta program",
+        "sources": [
+          "https://techcrunch.com/2012/11/16/balanced-marketplace-payments/amp/"
+        ]
+      },
+      {
+        "date": "2012-11",
+        "metric": "pricing",
+        "value": "2.9% + $0.30 per card transaction; $0.25 per next-day payout",
+        "quote": "",
+        "sources": [
+          "https://techcrunch.com/2012/11/16/balanced-marketplace-payments/amp/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0024",
@@ -300,12 +498,83 @@
       "Sam Altman",
       "Y Combinator"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Castor",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "problem": "Couples' conversations are scattered across texts, email and social networks, none of which is built for just two people.",
+      "product": "A private mobile app for couples to share messages, photos, sketches, locations, a shared to-do list and milestone reminders.",
+      "business_model": "Free. No revenue model has been announced.",
+      "traction": "Over 200,000 downloads since launch earlier this year, with heavy messaging activity in the first days.",
+      "team": "A team of accelerator alumni.",
+      "terms": "Raising $4.2M at a $21M post-money valuation",
+      "risk": "Early downloads may not turn into lasting use. Several similar couples apps exist, and a larger private social network could add the same features.",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Couples share messages, photos, sketches, location, a to-do list and milestone reminders",
+          "date": "2012-03",
+          "url": "https://thenextweb.com/news/pair-the-path-for-couples-hits-50k-downloads-and-1-million-messages-in-4-days"
+        },
+        {
+          "field": "traction",
+          "claim": "50,000 downloads and 1 million messages in 4 days since launch",
+          "date": "2012-03",
+          "url": "https://thenextweb.com/news/pair-the-path-for-couples-hits-50k-downloads-and-1-million-messages-in-4-days"
+        },
+        {
+          "field": "traction",
+          "claim": "Over 220K downloads in the month since launch",
+          "date": "2012-05",
+          "url": "https://techcrunch.com/2012/05/01/yuri-milner-dave-morin-sv-angel-crunchfund-and-more-hook-up-pair-with-4-2m"
+        },
+        {
+          "field": "team",
+          "claim": "Five co-founders; a Y Combinator startup",
+          "date": "2012-05",
+          "url": "https://techcrunch.com/2012/05/01/yuri-milner-dave-morin-sv-angel-crunchfund-and-more-hook-up-pair-with-4-2m"
+        },
+        {
+          "field": "risk",
+          "claim": "Earlier couples social apps already existed",
+          "date": "2012-03",
+          "url": "https://thenextweb.com/news/pair-wasnt-the-first-social-network-for-couples-remember-cupple-duet-and-between"
+        },
+        {
+          "field": "risk",
+          "claim": "Path seen as closest competitor",
+          "date": "2012-05",
+          "url": "https://techcrunch.com/2012/05/01/yuri-milner-dave-morin-sv-angel-crunchfund-and-more-hook-up-pair-with-4-2m"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
-    "research_notes": "YC W12 private messaging app for couples (company TenthBit Inc.). Founded 2012 per YC directory and TechCrunch ('First launched in 2012'). HQ: TechCrunch 2016 says 'based in Mountain View'; YC directory says San Francisco; used Mountain View. Not a failure under the mix rule (funding_1x value equals total funding). Weak spot: the YC directory page for 'Couple' lists founder bios that mention a different 'Pair (YC W12)' acquired by Dropbox, which conflicts with TechCrunch; TechCrunch 2012 and 2016 consistently describe Pair/Couple as the same company acquired by Life360, so TechCrunch was followed."
+    "research_notes": "YC W12 private messaging app for couples (company TenthBit Inc.). Founded 2012 per YC directory and TechCrunch ('First launched in 2012'). HQ: TechCrunch 2016 says 'based in Mountain View'; YC directory says San Francisco; used Mountain View. Not a failure under the mix rule (funding_1x value equals total funding). Weak spot: the YC directory page for 'Couple' lists founder bios that mention a different 'Pair (YC W12)' acquired by Dropbox, which conflicts with TechCrunch; TechCrunch 2012 and 2016 consistently describe Pair/Couple as the same company acquired by Life360, so TechCrunch was followed.",
+    "pitch_facts": [
+      {
+        "date": "2012-03",
+        "metric": "downloads and messages in first 4 days",
+        "value": "50,000 downloads; 1 million messages",
+        "quote": "hits 50K downloads and 1 million messages in 4 days",
+        "sources": [
+          "https://thenextweb.com/news/pair-the-path-for-couples-hits-50k-downloads-and-1-million-messages-in-4-days"
+        ]
+      },
+      {
+        "date": "2012-05",
+        "metric": "downloads in first month",
+        "value": "over 220,000",
+        "quote": "Pair has seen over 220K downloads in the past month since its launch",
+        "sources": [
+          "https://techcrunch.com/2012/05/01/yuri-milner-dave-morin-sv-angel-crunchfund-and-more-hook-up-pair-with-4-2m"
+        ]
+      }
+    ]
   },
   {
     "id": "c0026",
@@ -426,12 +695,68 @@
       "Dragoneer Investment Group",
       "Science Inc."
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Lagoon",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "Southern California",
+      "sector": "Consumer",
+      "problem": "Name-brand personal-care refills are expensive, and buying them means regular trips to a store.",
+      "product": "A subscription service that mails personal-care consumables to members every month, starting with one everyday item. The reusable starter part comes free.",
+      "business_model": "Low-priced monthly plans in a few tiers by quantity, plus shipping. Plans to add other grooming products for men and women.",
+      "traction": "A bootstrapped beta site tested the concept for most of last year. The full public launch is happening this month. No customer numbers are public yet.",
+      "team": "A founder who bootstrapped the early version before raising outside money.",
+      "terms": "Raising $1M at a $5M post-money valuation",
+      "risk": "Large incumbent brands dominate the category and could respond on price. How long subscribers stay is unproven.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Founder ran a bootstrapped beta site for about eight months in 2011 before raising money",
+          "date": "2011-12",
+          "url": "https://fortune.com/2015/03/10/dollar-shave-club-founding/"
+        },
+        {
+          "field": "traction",
+          "claim": "Membership service relaunched publicly on the same day the seed round closed",
+          "date": "2012-03",
+          "url": "https://fortune.com/2015/03/10/dollar-shave-club-founding/"
+        },
+        {
+          "field": "team",
+          "claim": "Founder worked at a large magazine publisher in New York for years before the company",
+          "date": "2011-01",
+          "url": "https://fortune.com/2015/03/10/dollar-shave-club-founding/"
+        },
+        {
+          "field": "team",
+          "claim": "Incubated by a startup studio whose partners have built, run and sold companies",
+          "date": "2012-03",
+          "url": "https://betakit.com/science-inc-s-dollar-shave-club-raises-1m-for-razor-delivery/"
+        },
+        {
+          "field": "business_model",
+          "claim": "Free razor; blades from a low monthly price plus shipping, other plans by blade count; plans for other grooming products",
+          "date": "2012-03",
+          "url": "https://betakit.com/science-inc-s-dollar-shave-club-raises-1m-for-razor-delivery/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
-    "research_notes": "Discovery lane: non-YC, Los Angeles. HQ address from Unilever's 20-F subsidiary list (13335 Maxella Ave, Marina del Rey, CA); press usually says 'LA-based' or Venice. Total funding: TechCrunch (June 2015) $148M = sum of the five equity rounds ($147.8M); PYMNTS/WSJ says $149M equity plus an untapped $60M credit line; Fortune (2016) says 'over $160 million' (may include later money or debt; not used). Forge Global and archive.org were not reachable (HTTP 403 / 429), so no Forge post-money check was possible for the four estimated rounds. Non-failure: $1B exit vs $148M funding."
+    "research_notes": "Discovery lane: non-YC, Los Angeles. HQ address from Unilever's 20-F subsidiary list (13335 Maxella Ave, Marina del Rey, CA); press usually says 'LA-based' or Venice. Total funding: TechCrunch (June 2015) $148M = sum of the five equity rounds ($147.8M); PYMNTS/WSJ says $149M equity plus an untapped $60M credit line; Fortune (2016) says 'over $160 million' (may include later money or debt; not used). Forge Global and archive.org were not reachable (HTTP 403 / 429), so no Forge post-money check was possible for the four estimated rounds. Non-failure: $1B exit vs $148M funding.",
+    "pitch_facts": [
+      {
+        "date": "2011-12",
+        "metric": "beta period",
+        "value": "about eight months of a bootstrapped beta site before outside investment",
+        "quote": "ran it from his apartment for about eight months, bootstrapped (paraphrase from Fortune)",
+        "sources": [
+          "https://fortune.com/2015/03/10/dollar-shave-club-founding/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0027",
@@ -715,12 +1040,89 @@
       "Index Ventures",
       "Ron Johnson"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Starling",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "Southern California",
+      "sector": "Consumer",
+      "problem": "Young women who want distinctive, trend-led clothing find most online fashion stores bland and hard to browse.",
+      "product": "An online women's fashion retailer with a strong brand voice, selling trend-led clothing.",
+      "business_model": "Buys inventory and sells directly to consumers online at moderate prices. It has a large social media following.",
+      "traction": "Tens of millions of dollars in revenue last year, growing several-fold each year, and profitable. About 150,000 customers.",
+      "team": "Founder-led, with about 100 staff.",
+      "terms": "Raising $9M at a $70M post-money valuation",
+      "risk": "Fashion taste shifts quickly, and the brand relies heavily on its founder's eye. Fast-fashion chains and large online retailers compete for the same shoppers.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "$28M revenue in 2011, growing 500% year over year since the beginning",
+          "date": "2012-03",
+          "url": "https://techcrunch.com/?p=512840"
+        },
+        {
+          "field": "traction",
+          "claim": "Profitable since its early days",
+          "date": "2012-03",
+          "url": "https://techcrunch.com/?p=512840"
+        },
+        {
+          "field": "traction",
+          "claim": "150,000 customers",
+          "date": "2012-03",
+          "url": "https://techcrunch.com/?p=512840"
+        },
+        {
+          "field": "team",
+          "claim": "Founder-led; roughly 100-person company; this is the first institutional round",
+          "date": "2012-03",
+          "url": "https://techcrunch.com/?p=512840"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
-    "research_notes": "Founded 2006 by Sophia Amoruso as an eBay vintage store in San Francisco; moved to LA (Wikipedia: based in Los Angeles since 2010). Bootstrapped until the March 2012 Index round, so entry = 2012 Series A. Total funding: TechCrunch (Jan 2017, citing CrunchBase) 'around $65 million'; Glossy's three rounds ($9M + $40M + $16M) sum to $65M. Form D amounts sold are lower ($25M in 2012, $12.69M in 2015); press totals used. Non-YC, Los Angeles. Failure: $20M exit vs $65M funding."
+    "research_notes": "Founded 2006 by Sophia Amoruso as an eBay vintage store in San Francisco; moved to LA (Wikipedia: based in Los Angeles since 2010). Bootstrapped until the March 2012 Index round, so entry = 2012 Series A. Total funding: TechCrunch (Jan 2017, citing CrunchBase) 'around $65 million'; Glossy's three rounds ($9M + $40M + $16M) sum to $65M. Form D amounts sold are lower ($25M in 2012, $12.69M in 2015); press totals used. Non-YC, Los Angeles. Failure: $20M exit vs $65M funding.",
+    "pitch_facts": [
+      {
+        "date": "2011-12",
+        "metric": "revenue",
+        "value": "$28M in 2011",
+        "quote": "brought in the aforementioned $28 million in revenue in 2011",
+        "sources": [
+          "https://techcrunch.com/?p=512840"
+        ]
+      },
+      {
+        "date": "2012-03",
+        "metric": "revenue growth",
+        "value": "500% year over year since the beginning",
+        "quote": "growing 500% year over year since the very beginning",
+        "sources": [
+          "https://techcrunch.com/?p=512840"
+        ]
+      },
+      {
+        "date": "2012-03",
+        "metric": "customers",
+        "value": "150,000",
+        "quote": "150,000 customers",
+        "sources": [
+          "https://techcrunch.com/?p=512840"
+        ]
+      },
+      {
+        "date": "2012-03",
+        "metric": "headcount",
+        "value": "about 100",
+        "quote": "100-person company",
+        "sources": [
+          "https://techcrunch.com/?p=512840"
+        ]
+      }
+    ]
   },
   {
     "id": "c0029",
@@ -815,12 +1217,62 @@
       "Jerome Griffith",
       "Martin Trust"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Banyan",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Consumer",
+      "problem": "Online shoppers waiting for an item to go on sale must keep checking retailer sites, and they often miss short-lived discounts and coupon codes.",
+      "product": "A free web tool that lets shoppers save products from online stores and get an alert when the price drops or a coupon code appears.",
+      "business_model": "Free for shoppers. The company has not disclosed how it will make money.",
+      "traction": "In an invite-only beta since spring. User numbers have not been disclosed.",
+      "team": "Two co-founders with retail-industry experience.",
+      "terms": "Raising $750K at a $3.8M post-money valuation",
+      "risk": "Price alerts are easy to copy, and large retailers and shopping sites could offer the same feature.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Launched in private, invitation-only beta in May 2012",
+          "date": "2012-05",
+          "url": "https://en.wikipedia.org/wiki/Hukkster"
+        },
+        {
+          "field": "team",
+          "claim": "Founders met as merchandisers at a fashion retailer and later worked in retail consulting; company founded December 2011",
+          "date": "2011-12",
+          "url": "https://en.wikipedia.org/wiki/Hukkster"
+        },
+        {
+          "field": "team",
+          "claim": "Founders were both merchandisers and management consultants before launching",
+          "date": "2011-12",
+          "url": "https://poetsandquants.com/2013/11/25/the-duke-mba-behind-ecommerce-hit-hukkster/"
+        },
+        {
+          "field": "product",
+          "claim": "Free tool that tracks products online and notifies users about sales and coupon codes",
+          "date": "2012-05",
+          "url": "https://en.wikipedia.org/wiki/Hukkster"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent; entry corrected from $1M to the $750K Winklevoss-led round (the $250K angel seed is under $500K)."
     },
-    "research_notes": "Founded December 2011 in New York by Katie Finnegan and Erica Bell (Wikipedia; Form D says incorporated 2012). Non-YC, New York. Total funding: TechCrunch and BuzzFeed both say $4.5M, which matches $1M + $2M + $1.5M. Weak spots: (1) entry amount $1M (Wikipedia/DealBook) vs CNBC $750K for the twins' share; (2) the 2013 Form D shows $2.5M sold vs $2M in press. Failure: shutdown."
+    "research_notes": "Founded December 2011 in New York by Katie Finnegan and Erica Bell (Wikipedia; Form D says incorporated 2012). Non-YC, New York. Total funding: TechCrunch and BuzzFeed both say $4.5M, which matches $1M + $2M + $1.5M. Weak spots: (1) entry amount $1M (Wikipedia/DealBook) vs CNBC $750K for the twins' share; (2) the 2013 Form D shows $2.5M sold vs $2M in press. Failure: shutdown.",
+    "pitch_facts": [
+      {
+        "date": "2012-05",
+        "metric": "launch stage",
+        "value": "private invitation-only beta",
+        "quote": "launched in private, invitation-only beta in May 2012",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hukkster"
+        ]
+      }
+    ]
   },
   {
     "id": "c0031",
@@ -883,12 +1335,80 @@
       "Y Combinator",
       "Seattle Angel Conference IV"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Ibis",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "Seattle area",
+      "sector": "Media",
+      "problem": "Self-published authors pay for editing, design and marketing up front, while traditional publishers take on few new writers.",
+      "product": "A publishing platform that connects selected authors with freelance editors, designers and marketers. Books sell as e-books and print-on-demand through major online and physical stores.",
+      "business_model": "No up-front fees for authors. The company and its contributors share in book profits.",
+      "traction": "Several hundred titles published, with more than two million copies distributed.",
+      "team": "Founders from outside traditional publishing, including a technical co-founder who built the platform.",
+      "terms": "Raising $1.2M at a $6.2M post-money valuation",
+      "risk": "Most books sell few copies, and freelancers paid only from sales may not stay.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "nearly 400 titles published; distributed 2.5 million copies",
+          "date": "2015-02",
+          "url": "https://techcrunch.com/2015/02/26/yc-booktrope/"
+        },
+        {
+          "field": "traction",
+          "claim": "won the Seattle Angel Conference investment competition",
+          "date": "2013-11",
+          "url": "http://www.seattleangelconference.com/2013/11/startup-booktrope-is-winner-of-fourth.html"
+        },
+        {
+          "field": "team",
+          "claim": "founders 'don't come from the publishing world'; real launch came after the CTO joined and built the technology",
+          "date": "2015-02",
+          "url": "https://techcrunch.com/2015/02/26/yc-booktrope/"
+        },
+        {
+          "field": "business_model",
+          "claim": "company takes 30 percent of profits, the team gets the remaining 70 percent; authors pay nothing out of pocket",
+          "date": "2015-02",
+          "url": "https://techcrunch.com/2015/02/26/yc-booktrope/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
-    "research_notes": "YC W15 (YC directory lists it Inactive, Seattle, with '** NO LONGER IN BUSINESS **'). Founded 2010 per Wikipedia; the 2013 Form D gives year of incorporation 2009 (Washington) under the name Libertary Co. Entry = the April 2015 Khosla-led seed, because the earlier 2012-13 angel note offering totals only $450,252 (under $500K, so no check fits). total_funding = $450,252 + $1,242,500 from the two Form Ds (equity and notes actually sold). GeekWire pages were read through archive.org copies (geekwire.com returned 403). Failure under the mix rule (shutdown)."
+    "research_notes": "YC W15 (YC directory lists it Inactive, Seattle, with '** NO LONGER IN BUSINESS **'). Founded 2010 per Wikipedia; the 2013 Form D gives year of incorporation 2009 (Washington) under the name Libertary Co. Entry = the April 2015 Khosla-led seed, because the earlier 2012-13 angel note offering totals only $450,252 (under $500K, so no check fits). total_funding = $450,252 + $1,242,500 from the two Form Ds (equity and notes actually sold). GeekWire pages were read through archive.org copies (geekwire.com returned 403). Failure under the mix rule (shutdown).",
+    "pitch_facts": [
+      {
+        "date": "2015-02",
+        "metric": "titles published",
+        "value": "nearly 400",
+        "quote": "Booktrope has published nearly 400 titles (paraphrase)",
+        "sources": [
+          "https://techcrunch.com/2015/02/26/yc-booktrope/"
+        ]
+      },
+      {
+        "date": "2015-02",
+        "metric": "copies distributed",
+        "value": "2.5 million",
+        "quote": "distributed 2.5 million copies of those books",
+        "sources": [
+          "https://techcrunch.com/2015/02/26/yc-booktrope/"
+        ]
+      },
+      {
+        "date": "2015-02",
+        "metric": "revenue split",
+        "value": "company 30% / creative team 70% of per-book profits",
+        "quote": "takes 30 percent of profits while the team gets the remaining 70 percent",
+        "sources": [
+          "https://techcrunch.com/2015/02/26/yc-booktrope/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0032",
@@ -960,12 +1480,98 @@
       "Marcos Galperin",
       "Semil Shah"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Polaris",
+      "year": 2015,
+      "stage": "Series A",
+      "region": "New York area",
+      "sector": "Hardware",
+      "problem": "Travelers often lose track of their belongings and run out of phone battery on the road.",
+      "product": "A connected consumer travel product with a companion app and a built-in battery that charges devices. The app adds tracking and security features.",
+      "business_model": "Premium-priced hardware, with more connected travel products planned.",
+      "traction": "A crowdfunding pre-sale raised far more than its goal, and first deliveries began a few months ago.",
+      "team": "Several co-founders with travel-startup and hardware engineering experience.",
+      "terms": "Raising $11.5M at a $52.3M post-money valuation",
+      "risk": "Mass-producing electronics overseas is hard, and premium pricing pits it against established consumer brands.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Crowdfunding raised over $2.2M (goal $50K) and pre-sold 10,000 units to 114 countries",
+          "date": "2014-12",
+          "url": "https://en.wikipedia.org/wiki/Bluesmart"
+        },
+        {
+          "field": "traction",
+          "claim": "15,000 pre-orders",
+          "date": "2015-10",
+          "url": "https://globalventuring.com/bluesmart-bags-11-5m"
+        },
+        {
+          "field": "traction",
+          "claim": "Shipping began August 2015",
+          "date": "2015-08",
+          "url": "https://en.wikipedia.org/wiki/Bluesmart"
+        },
+        {
+          "field": "team",
+          "claim": "CEO previously co-founded a hostel-booking startup that was acquired; co-founder with hardware experience and an aerospace engineering PhD; five co-founders",
+          "date": "2015-01",
+          "url": "https://techcrunch.com/2015/01/23/yc-backed-bluesmart-raises-2-million-for-its-self-tracking-suitcase/"
+        },
+        {
+          "field": "product",
+          "claim": "Tracking, proximity lock, separation alerts, built-in scale, device-charging battery",
+          "date": "2014-11",
+          "url": "https://techcrunch.com/2014/11/17/bluesmart-indiegogo/"
+        },
+        {
+          "field": "business_model",
+          "claim": "Premium pricing vs high-end luggage brands; airport distribution deals; future connected travel products",
+          "date": "2015-01",
+          "url": "https://techcrunch.com/2015/01/23/yc-backed-bluesmart-raises-2-million-for-its-self-tracking-suitcase/"
+        },
+        {
+          "field": "risk",
+          "claim": "Manufacturing through overseas factories; premium pricing",
+          "date": "2015-01",
+          "url": "https://techcrunch.com/2015/01/23/yc-backed-bluesmart-raises-2-million-for-its-self-tracking-suitcase/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
-    "research_notes": "YC W15. Founded 2013 and HQ New York City per Wikipedia (YC directory also New York, NY; a 2017 Fortune line seen only in a search snippet said Mountain View, so HQ is a minor weak spot). Entry round check: TechCrunch (2015-01-23) says Bluesmart had 'raised more than $2 million' but 'the majority of that money comes from an Indiegogo campaign' (pre-orders = revenue, not equity). Earlier money was small convertible notes: SEC Form Ds for 'Blue Smart LLC' (New York; executive officer Tomas Pierucci) show $155,000 (first sale 2014-03-03) and $170,000 (first sale 2014-09-08) of debt sold (https://www.sec.gov/Archives/edgar/data/1609632/000160963214000001/primary_doc.xml, https://www.sec.gov/Archives/edgar/data/1609632/000160963214000002/primary_doc.xml). These look like the 'small friends and family round' and are each under $500K, so the entry round is Oct 2015. The link between Blue Smart LLC and Bluesmart rests on the co-founder's name only, so these notes are left out of rounds and total_funding. total_funding = $11.5M + $12M = $23.5M (sum of the two reported rounds; no single source gives a total; excludes ~$2.2M Indiegogo pre-orders and the possible ~$325K notes). Failure under the mix rule (shutdown)."
+    "research_notes": "YC W15. Founded 2013 and HQ New York City per Wikipedia (YC directory also New York, NY; a 2017 Fortune line seen only in a search snippet said Mountain View, so HQ is a minor weak spot). Entry round check: TechCrunch (2015-01-23) says Bluesmart had 'raised more than $2 million' but 'the majority of that money comes from an Indiegogo campaign' (pre-orders = revenue, not equity). Earlier money was small convertible notes: SEC Form Ds for 'Blue Smart LLC' (New York; executive officer Tomas Pierucci) show $155,000 (first sale 2014-03-03) and $170,000 (first sale 2014-09-08) of debt sold (https://www.sec.gov/Archives/edgar/data/1609632/000160963214000001/primary_doc.xml, https://www.sec.gov/Archives/edgar/data/1609632/000160963214000002/primary_doc.xml). These look like the 'small friends and family round' and are each under $500K, so the entry round is Oct 2015. The link between Blue Smart LLC and Bluesmart rests on the co-founder's name only, so these notes are left out of rounds and total_funding. total_funding = $11.5M + $12M = $23.5M (sum of the two reported rounds; no single source gives a total; excludes ~$2.2M Indiegogo pre-orders and the possible ~$325K notes). Failure under the mix rule (shutdown).",
+    "pitch_facts": [
+      {
+        "date": "2014-12",
+        "metric": "crowdfunding pre-sale",
+        "value": "over $2.2M raised (goal $50K); 10,000 units pre-sold to 114 countries",
+        "quote": "pre-sold 10,000 units to 114 countries and collected more than $2.2 million",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bluesmart"
+        ]
+      },
+      {
+        "date": "2015-10",
+        "metric": "pre-orders",
+        "value": "15,000 pre-orders, expected to ship by end of 2015",
+        "quote": "raised $2.2m ... and produced 15,000 pre-orders",
+        "sources": [
+          "https://globalventuring.com/bluesmart-bags-11-5m"
+        ]
+      },
+      {
+        "date": "2015-08",
+        "metric": "first shipments",
+        "value": "shipping of first product began August 2015",
+        "quote": "began shipping ... in August 2015",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bluesmart"
+        ]
+      }
+    ]
   },
   {
     "id": "c0034",
@@ -1026,12 +1632,71 @@
     "real_investors": [
       "Y Combinator"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Lark",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "problem": "Apps need to reach users by email, push notification and text, but triggered campaigns across these channels usually take a lot of engineering work.",
+      "product": "Software that lets marketers set up messages triggered by what users do in an app, across push, email, text and in-app channels, with A/B tests and dashboards.",
+      "business_model": "Monthly subscription priced by active users messaged, from about $150 to about $900 a month.",
+      "traction": "Launched last summer. Used by 16 companies, mostly in education, financial services and healthcare.",
+      "team": "Two co-founders who worked on growth and engineering at a consumer marketplace startup.",
+      "terms": "Raising $550K at a $2.8M post-money valuation",
+      "risk": "Marketing automation is crowded with larger vendors, and the customer base is small.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Public launch summer 2014; 16 customer companies, mainly education, financial services and healthcare",
+          "date": "2015-03",
+          "url": "https://techcrunch.com/2015/03/04/yc-backed-outbound-helps-businesses-message-customers-over-both-email-and-mobile"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founders previously worked at a car-sharing marketplace (Getaround), one as an engineer on growth, one on activation",
+          "date": "2015-03",
+          "url": "https://techcrunch.com/2015/03/04/yc-backed-outbound-helps-businesses-message-customers-over-both-email-and-mobile"
+        },
+        {
+          "field": "business_model",
+          "claim": "$149/month (2,000 active users) to $899/month (30,000 users), priced by active users messaged",
+          "date": "2015-03",
+          "url": "https://techcrunch.com/2015/03/04/yc-backed-outbound-helps-businesses-message-customers-over-both-email-and-mobile"
+        },
+        {
+          "field": "product",
+          "claim": "Push, email, SMS and in-app messages triggered by user actions; A/B testing and dashboards",
+          "date": "2015-03",
+          "url": "https://techcrunch.com/2015/03/04/yc-backed-outbound-helps-businesses-message-customers-over-both-email-and-mobile"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
-    "research_notes": "YC W15 (YC directory: Outbound, San Francisco, 'Acquired'). Delaware corporation, year of incorporation 2013 per its Form Ds; officers listed are Dhruvkaran Mehta, Joshua Weissburg and Christina Yeung. Entry = the March 2015 equity round, because the Oct 2014 note offering was only $400K (no check fits). total_funding = $400,000 + $10,000 + $550,000 = $960,000 from the three Form D offerings. This is a floor: later money raised without a Form D, if any, isn't captured, and no other investors are named in any source opened. The SEC price ($16.6M) is far above funding, so this is NOT a failure. This is the assignment's 'any outcome' slot."
+    "research_notes": "YC W15 (YC directory: Outbound, San Francisco, 'Acquired'). Delaware corporation, year of incorporation 2013 per its Form Ds; officers listed are Dhruvkaran Mehta, Joshua Weissburg and Christina Yeung. Entry = the March 2015 equity round, because the Oct 2014 note offering was only $400K (no check fits). total_funding = $400,000 + $10,000 + $550,000 = $960,000 from the three Form D offerings. This is a floor: later money raised without a Form D, if any, isn't captured, and no other investors are named in any source opened. The SEC price ($16.6M) is far above funding, so this is NOT a failure. This is the assignment's 'any outcome' slot.",
+    "pitch_facts": [
+      {
+        "date": "2015-03",
+        "metric": "customers",
+        "value": "16 companies",
+        "quote": "16 companies",
+        "sources": [
+          "https://techcrunch.com/2015/03/04/yc-backed-outbound-helps-businesses-message-customers-over-both-email-and-mobile"
+        ]
+      },
+      {
+        "date": "2015-03",
+        "metric": "pricing",
+        "value": "$149 to $899 per month by active users",
+        "quote": "$149 per month ... $899 per month",
+        "sources": [
+          "https://techcrunch.com/2015/03/04/yc-backed-outbound-helps-businesses-message-customers-over-both-email-and-mobile"
+        ]
+      }
+    ]
   },
   {
     "id": "c0036",
@@ -1101,12 +1766,78 @@
       "Correlation Ventures",
       "Mousse Partners"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Egret",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Hardware",
+      "problem": "Specialty drinks taste very different depending on how they are brewed, and most people brew them at home by guesswork.",
+      "product": "A connected kitchen appliance for specialty beverages that tailors brewing via an app.",
+      "business_model": "Sells the appliance at a premium price, plus its own consumables.",
+      "traction": "A first pre-order batch of several hundred machines sold out, bringing in a few hundred thousand dollars. A second batch is on pre-order for spring delivery.",
+      "team": "Led by an experienced consumer-hardware engineer.",
+      "terms": "Raising $5.1M at a $25.5M post-money valuation",
+      "risk": "It costs many times more than ordinary brewing appliances, so demand beyond early adopters is unproven. Building hardware is expensive.",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Adjusts brew time and water temperature for known teas; saves user preferences in an app; machine learning",
+          "date": "2015-12",
+          "url": "https://fortune.com/2015/12/04/teforia-funding"
+        },
+        {
+          "field": "business_model",
+          "claim": "Pre-order $649-$699, retail $1,299; company also provides teas",
+          "date": "2015-12",
+          "url": "https://fortune.com/2015/12/04/teforia-funding"
+        },
+        {
+          "field": "traction",
+          "claim": "Pre-order campaign raised roughly $300,000 at $649; first 500 machines sold out; batch two of 250 at $699 for spring 2016 delivery",
+          "date": "2015-12",
+          "url": "https://techcrunch.com/2015/12/04/tea-making-robot-teforia-brews-up-5-1-million-in-seed-funding/"
+        },
+        {
+          "field": "team",
+          "claim": "Founder previously helped design the Xbox 360 and Kindle Fire",
+          "date": "2015-12",
+          "url": "https://techcrunch.com/2015/12/04/tea-making-robot-teforia-brews-up-5-1-million-in-seed-funding/"
+        },
+        {
+          "field": "risk",
+          "claim": "A competing one-touch tea maker sells for $242",
+          "date": "2015-12",
+          "url": "https://techcrunch.com/2015/12/04/tea-making-robot-teforia-brews-up-5-1-million-in-seed-funding/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
-    "research_notes": "Not a Y Combinator company. Lemnos Labs is a hardware-focused seed investor/incubator; it appears only as a participant in the priced $5.1M seed, and no separate accelerator deal was reported, so the seed is the entry round. founded = 2014 from the Form D 'year of incorporation' (2014). HQ Mountain View per TechCrunch (2016) and the Form D. total_funding $17.1M per Crunchbase News (2017), which equals the $5.1M seed + $12M Series A reported by TechCrunch. Failure under the mix rule (shut down)."
+    "research_notes": "Not a Y Combinator company. Lemnos Labs is a hardware-focused seed investor/incubator; it appears only as a participant in the priced $5.1M seed, and no separate accelerator deal was reported, so the seed is the entry round. founded = 2014 from the Form D 'year of incorporation' (2014). HQ Mountain View per TechCrunch (2016) and the Form D. total_funding $17.1M per Crunchbase News (2017), which equals the $5.1M seed + $12M Series A reported by TechCrunch. Failure under the mix rule (shut down).",
+    "pitch_facts": [
+      {
+        "date": "2015-12",
+        "metric": "first pre-order batch",
+        "value": "500 machines sold out, roughly $300,000 raised at $649 each",
+        "quote": "",
+        "sources": [
+          "https://techcrunch.com/2015/12/04/tea-making-robot-teforia-brews-up-5-1-million-in-seed-funding/"
+        ]
+      },
+      {
+        "date": "2015-12",
+        "metric": "price",
+        "value": "$699 pre-order (batch two); $1,299 retail",
+        "quote": "",
+        "sources": [
+          "https://techcrunch.com/2015/12/04/tea-making-robot-teforia-brews-up-5-1-million-in-seed-funding/",
+          "https://fortune.com/2015/12/04/teforia-funding"
+        ]
+      }
+    ]
   },
   {
     "id": "c0037",
@@ -1174,11 +1905,67 @@
       "Magic Johnson",
       "Adam Goldstein"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Azurite",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "Southern California",
+      "sector": "Consumer",
+      "problem": "Renting a car at the airport means shuttles, counters and lines. Three large companies control most of the market.",
+      "product": "An app that delivers a rental car to the customer at the airport curb. Delivery to homes and hotels is in beta.",
+      "business_model": "Owns no cars. It rents out spare cars from independent rental companies through its app.",
+      "traction": "Just launched at one major airport, with access to more than 5,000 partner cars in that metro area. A second city is planned next.",
+      "team": "Three co-founders with earlier startup and consulting experience.",
+      "terms": "Raising $1.3M at a $6.5M post-money valuation",
+      "risk": "Delivery adds labor and logistics cost to every rental, and the large rental companies could offer the same service.",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "About 95% of the rental market held by three holding companies",
+          "date": "2015-10",
+          "url": "https://socaltech.com/skurt_raises___3m_for_on_demand_car_rentals_starting_with_lax/s-0062264.html"
+        },
+        {
+          "field": "product",
+          "claim": "Rental car delivered at the airport curb; home/hotel delivery in beta",
+          "date": "2015-10",
+          "url": "https://socaltech.com/how_skurt_is_hoping_to_revolutionize_the_rental_car_experience/s-0062265.html"
+        },
+        {
+          "field": "business_model",
+          "claim": "Agreements with independent rental companies with excess inventory",
+          "date": "2015-10",
+          "url": "https://techcrunch.com/2015/10/06/rental-car-delivery-startup-skurt-raises-1-3-million-from-upfront-ventures-and-others"
+        },
+        {
+          "field": "traction",
+          "claim": "Live only at LAX; access to over 5,000 cars in LA; SFO launch planned",
+          "date": "2015-10",
+          "url": "https://techcrunch.com/2015/10/06/rental-car-delivery-startup-skurt-raises-1-3-million-from-upfront-ventures-and-others"
+        },
+        {
+          "field": "team",
+          "claim": "Three co-founders; one started small companies young and ran consulting firms, one went through Y Combinator as a teen",
+          "date": "2015-10",
+          "url": "https://socaltech.com/how_skurt_is_hoping_to_revolutionize_the_rental_car_experience/s-0062265.html"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
-    "research_notes": "Fills the one 'any outcome' slot. Not a Y Combinator company; no accelerator mentioned in any source. founded = 2015 per Business Insider ('Founded in 2015, Skurt...'). HQ Los Angeles per TechCrunch 2017 and socaltech 2015. total_funding $11.3M per TechCrunch 2018 ('had raised around $11.3 million'), which equals $1.3M seed + $10M Series A."
+    "research_notes": "Fills the one 'any outcome' slot. Not a Y Combinator company; no accelerator mentioned in any source. founded = 2015 per Business Insider ('Founded in 2015, Skurt...'). HQ Los Angeles per TechCrunch 2017 and socaltech 2015. total_funding $11.3M per TechCrunch 2018 ('had raised around $11.3 million'), which equals $1.3M seed + $10M Series A.",
+    "pitch_facts": [
+      {
+        "date": "2015-10",
+        "metric": "partner cars available",
+        "value": "over 5,000 in Los Angeles",
+        "quote": "Skurt reported access to over 5,000 cars in Los Angeles",
+        "sources": [
+          "https://techcrunch.com/2015/10/06/rental-car-delivery-startup-skurt-raises-1-3-million-from-upfront-ventures-and-others"
+        ]
+      }
+    ]
   }
 ]

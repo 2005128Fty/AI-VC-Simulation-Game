@@ -43,12 +43,128 @@
       "Maveron",
       "Diplo"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Orion",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Consumer",
+      "problem": "People want playful ways to capture moments with friends.",
+      "product": "A photo-sharing app with animated formats, a feed and group sharing, plus a paid events product for brands.",
+      "business_model": "The consumer app is free. Brands pay for the events product and sponsored filters.",
+      "traction": "Over a million registered users within nine months of launch and tens of millions of posts. The events product has hundreds of corporate clients. Said it was profitable in late 2014.",
+      "team": "A three-person founding team.",
+      "terms": "Raising $1.5M at a $7.5M post-money valuation",
+      "risk": "Large photo platforms can copy new formats quickly, and keeping a consumer app growing is hard.",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Looping moving photos; feed; group 'parties' feature launched with the round",
+          "date": "2015-11",
+          "url": "https://techcrunch.com/2015/11/19/phhhoto-with-1-5m-in-new-seed-launches-group-gif-sharing"
+        },
+        {
+          "field": "business_model",
+          "claim": "Sponsors pay for branded filters; paid photo booth version for events",
+          "date": "2014-12",
+          "url": "https://venturebeat.com/business/phhhoto-is-a-profitable-photo-app-thats-grabbing-the-attention-of-pop-stars-top-tech-execs"
+        },
+        {
+          "field": "traction",
+          "claim": "Over 1 million registered users in nine months since launch",
+          "date": "2015-03",
+          "url": "https://techcrunch.com/2015/03/30/phhhoto-tops-1-million-users"
+        },
+        {
+          "field": "traction",
+          "claim": "Over 40 million posts to date",
+          "date": "2015-11",
+          "url": "https://techcrunch.com/2015/11/19/phhhoto-with-1-5m-in-new-seed-launches-group-gif-sharing"
+        },
+        {
+          "field": "traction",
+          "claim": "Event booth has about 300 corporate clients and more than 1,000 events",
+          "date": "2015-03",
+          "url": "https://techcrunch.com/2015/03/30/phhhoto-tops-1-million-users"
+        },
+        {
+          "field": "traction",
+          "claim": "Founders said the app was turning a profit",
+          "date": "2014-12",
+          "url": "https://venturebeat.com/business/phhhoto-is-a-profitable-photo-app-thats-grabbing-the-attention-of-pop-stars-top-tech-execs"
+        },
+        {
+          "field": "team",
+          "claim": "Three founders; product began as an iPad event photo booth before the consumer app",
+          "date": "2015-03",
+          "url": "https://techcrunch.com/2015/03/30/phhhoto-tops-1-million-users"
+        },
+        {
+          "field": "team",
+          "claim": "Three founders",
+          "date": "2014-12",
+          "url": "https://venturebeat.com/business/phhhoto-is-a-profitable-photo-app-thats-grabbing-the-attention-of-pop-stars-top-tech-execs"
+        },
+        {
+          "field": "risk",
+          "claim": "Instagram launched Boomerang, a one-second looping video app, on Oct 22, 2015",
+          "date": "2015-10",
+          "url": "https://thenextweb.com/news/instagram-just-launched-a-new-video-app-for-1-second-video-loops"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). Decision 7: shutdown $0; no source names an acquirer or price. Entry round confirmed."
     },
-    "research_notes": "Failure (shutdown 2017, total raised $1.73M). Total funding: TechCrunch Nov 2015 says $1.75M, TechCrunch June 2017 says $1.73M; used the later figure. Sources conflict: Startupintros reports a $2M seed and $2.2M total (not used). Shutdown classification (app shut, parent HYPNO continues photobooths) is a judgment call worth a look. Founded 2014 per search summaries and the Aug 2014 Form D (CIK 1617790)."
+    "research_notes": "Failure (shutdown 2017, total raised $1.73M). Total funding: TechCrunch Nov 2015 says $1.75M, TechCrunch June 2017 says $1.73M; used the later figure. Sources conflict: Startupintros reports a $2M seed and $2.2M total (not used). Shutdown classification (app shut, parent HYPNO continues photobooths) is a judgment call worth a look. Founded 2014 per search summaries and the Aug 2014 Form D (CIK 1617790).",
+    "pitch_facts": [
+      {
+        "date": "2015-03",
+        "metric": "registered users",
+        "value": "over 1 million",
+        "quote": "has topped 1 million registered users over the course of the past nine months",
+        "sources": [
+          "https://techcrunch.com/2015/03/30/phhhoto-tops-1-million-users"
+        ]
+      },
+      {
+        "date": "2015-11",
+        "metric": "total posts",
+        "value": "over 40 million",
+        "quote": "over 40 million Phhhotos posted to date",
+        "sources": [
+          "https://techcrunch.com/2015/11/19/phhhoto-with-1-5m-in-new-seed-launches-group-gif-sharing"
+        ]
+      },
+      {
+        "date": "2015-03",
+        "metric": "event booth corporate clients",
+        "value": "about 300; 1,000+ events",
+        "quote": "about 300 corporate clients and more than 1,000 events",
+        "sources": [
+          "https://techcrunch.com/2015/03/30/phhhoto-tops-1-million-users"
+        ]
+      },
+      {
+        "date": "2014-12",
+        "metric": "profitability",
+        "value": "turning a profit (founder claim)",
+        "quote": "the founders say the app is turning a profit",
+        "sources": [
+          "https://venturebeat.com/business/phhhoto-is-a-profitable-photo-app-thats-grabbing-the-attention-of-pop-stars-top-tech-execs"
+        ]
+      },
+      {
+        "date": "2014-12",
+        "metric": "revenue growth",
+        "value": "22% month over month (company claim)",
+        "quote": "revenue grew 22 percent month over month",
+        "sources": [
+          "https://venturebeat.com/business/phhhoto-is-a-profitable-photo-app-thats-grabbing-the-attention-of-pop-stars-top-tech-execs"
+        ]
+      }
+    ]
   },
   {
     "id": "c0062",
@@ -113,12 +229,71 @@
       "Matrix Partners",
       "Structure Capital"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Cygnus",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "problem": "Online orders usually arrive during the day, when many people are at work, so packages get missed.",
+      "product": "Shoppers send online orders to the company's warehouse, then pick an evening delivery hour in an app, any day. Retailers can add it through an API.",
+      "business_model": "A small flat fee per delivery or a monthly subscription. Partners can offer it free to their customers.",
+      "traction": "Live in one city with over 25,000 packages delivered. One API partner signed, others testing. Two more cities planned this summer.",
+      "team": "Two co-founders: a technical founder and an engineer who built the partner API.",
+      "terms": "Raising $1.5M at a $7.5M post-money valuation",
+      "risk": "Late-evening delivery is costly to run, and large retailers and carriers are building faster delivery of their own.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "First market San Francisco, over 25,000 packages delivered",
+          "date": "2015-06",
+          "url": "https://techcrunch.com/2015/06/02/doorman-raises-1-5-million-to-eliminate-missed-package-deliveries/"
+        },
+        {
+          "field": "traction",
+          "claim": "First API partner (a winery shipping software platform); several other API partners in testing",
+          "date": "2015-06",
+          "url": "https://techcrunch.com/2015/06/02/doorman-raises-1-5-million-to-eliminate-missed-package-deliveries/"
+        },
+        {
+          "field": "traction",
+          "claim": "Expansion to Chicago and New York planned this summer",
+          "date": "2015-06",
+          "url": "https://techcrunch.com/2015/06/02/doorman-raises-1-5-million-to-eliminate-missed-package-deliveries/"
+        },
+        {
+          "field": "team",
+          "claim": "Founder is a former technical director at an animation studio; co-founder built the API largely on his own",
+          "date": "2015-06",
+          "url": "https://techcrunch.com/2015/06/02/doorman-raises-1-5-million-to-eliminate-missed-package-deliveries/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). Decision 7: shutdown $0; no source names an acquirer or price. Entry round confirmed."
     },
-    "research_notes": "Failure (shutdown Oct 2017). total_funding 3,375,000 = $375K prior (TechCrunch June 2015) + $1.5M (June 2015) + $1.5M (Jan 2016); TechCrunch Jan 2016 says the new money doubled the seed, but it states no total, so this is a sum of reported amounts. Doorman was on Shark Tank (Season 6; Wikipedia says Robert Herjavec invested, deal terms not confirmed); that money is assumed to be inside the $375K and is not counted separately. HQ San Francisco per Wikipedia (citing doorman.co) and TechCrunch (first market SF). Verifier: check whether the 'joining forces' wording means an acquisition."
+    "research_notes": "Failure (shutdown Oct 2017). total_funding 3,375,000 = $375K prior (TechCrunch June 2015) + $1.5M (June 2015) + $1.5M (Jan 2016); TechCrunch Jan 2016 says the new money doubled the seed, but it states no total, so this is a sum of reported amounts. Doorman was on Shark Tank (Season 6; Wikipedia says Robert Herjavec invested, deal terms not confirmed); that money is assumed to be inside the $375K and is not counted separately. HQ San Francisco per Wikipedia (citing doorman.co) and TechCrunch (first market SF). Verifier: check whether the 'joining forces' wording means an acquisition.",
+    "pitch_facts": [
+      {
+        "date": "2015-06",
+        "metric": "packages delivered",
+        "value": "over 25,000 (first market)",
+        "quote": "over 25,000 packages delivered",
+        "sources": [
+          "https://techcrunch.com/2015/06/02/doorman-raises-1-5-million-to-eliminate-missed-package-deliveries/"
+        ]
+      },
+      {
+        "date": "2015-06",
+        "metric": "pricing",
+        "value": "flat $3.99 per delivery or monthly subscription",
+        "quote": "$3.99 per delivery",
+        "sources": [
+          "https://techcrunch.com/2015/06/02/doorman-raises-1-5-million-to-eliminate-missed-package-deliveries/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0066",
@@ -181,12 +356,62 @@
       "Axioma Ventures",
       "Intel Capital"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Butte",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "Seattle area",
+      "sector": "Consumer",
+      "problem": "Watching other people play games online is popular, but virtual reality games are hard to share with viewers.",
+      "product": "A platform for sharing and watching VR game experiences, built to keep the immersive feel for viewers.",
+      "business_model": "Advertising and sponsorships, including branded virtual items.",
+      "traction": "Has met with more than 50 game studios about building its technology into their games. Beta planned for this summer.",
+      "team": "Founder is a former executive in game technology.",
+      "terms": "Raising $3.3M at a $16.5M post-money valuation",
+      "risk": "VR headsets are still rare, and the product depends on studios building it into their games.",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "VR game livestreaming where streamer and viewers share the game world via avatars",
+          "date": "2016-04",
+          "url": "https://www.fortune.com/2016/04/27/vreal-launching-virtual-reality-game-livestreaming-platform"
+        },
+        {
+          "field": "business_model",
+          "claim": "Ads plus sponsors selling branded avatar items",
+          "date": "2016-04",
+          "url": "https://www.fortune.com/2016/04/27/vreal-launching-virtual-reality-game-livestreaming-platform"
+        },
+        {
+          "field": "traction",
+          "claim": "Met with over 50 game studios at GDC; Sony PlayStation partner; beta late summer 2016",
+          "date": "2016-04",
+          "url": "https://www.fortune.com/2016/04/27/vreal-launching-virtual-reality-game-livestreaming-platform"
+        },
+        {
+          "field": "team",
+          "claim": "Founder and CEO was previously VP of online at Unity Technologies",
+          "date": "2016-04",
+          "url": "https://www.fortune.com/2016/04/27/vreal-launching-virtual-reality-game-livestreaming-platform"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27. Decision 12 (usual entry rule): the 2015-07 Form D convertible offering had only $150K sold (D/A, 2015-10-07), under $500K, so it isn't the entry round; the April 2016 round stands."
     },
-    "research_notes": "Entry round is the April 2016 $3.3M seed (first reported institutional money; no earlier round found). Founded 2015 per TechCrunch. Total funding $15M = $3.3M seed + $11.7M Series A (UploadVR: 'total funding raised to $15 million'). GeekWire (HTTP 403 on fetch) was seen only in search snippets and is not cited."
+    "research_notes": "Entry round is the April 2016 $3.3M seed (first reported institutional money; no earlier round found). Founded 2015 per TechCrunch. Total funding $15M = $3.3M seed + $11.7M Series A (UploadVR: 'total funding raised to $15 million'). GeekWire (HTTP 403 on fetch) was seen only in search snippets and is not cited.",
+    "pitch_facts": [
+      {
+        "date": "2016-04",
+        "metric": "game studios met",
+        "value": "over 50",
+        "quote": "met with over 50 game studios at the Game Developers Conference (summary of article)",
+        "sources": [
+          "https://www.fortune.com/2016/04/27/vreal-launching-virtual-reality-game-livestreaming-platform"
+        ]
+      }
+    ]
   },
   {
     "id": "c0067",
@@ -233,12 +458,86 @@
       "Tandem Capital",
       "Bojiang Capital"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Atoll",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Healthcare",
+      "problem": "Breast pumps are loud, uncomfortable and give mothers little information about how much milk they produce.",
+      "product": "A redesigned breast pump with app connectivity, built to be quieter and more comfortable. It measures milk output.",
+      "business_model": "Sells the pump to consumers at a premium price. Aims for insurance coverage and retail distribution.",
+      "traction": "Pre-revenue. Medical-device clearance is expected within a few months, with first shipments planned for later this year. About three years of development.",
+      "team": "Two co-founders with medical-device and healthcare experience.",
+      "terms": "Raising $3.9M at a $19.5M post-money valuation",
+      "risk": "It needs regulatory clearance before selling, and established pump brands dominate the category.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Needs FDA approval; expected to be certified as a class II medical device within a few months; not yet in stores",
+          "date": "2016-04",
+          "url": "https://techcrunch.com/2016/04/25/naya-health-raises-3-9-million-to-build-a-better-breast-pump/"
+        },
+        {
+          "field": "traction",
+          "claim": "Sales opening with pumps available as soon as August 2016; about three years of development",
+          "date": "2016-04",
+          "url": "https://www.ksl.com/article/39559351"
+        },
+        {
+          "field": "team",
+          "claim": "Married co-founders; Jeff Alvarez a medical device engineer with surgical robotics skills; Janica Alvarez previously worked at Intermountain Healthcare",
+          "date": "2016-04",
+          "url": "https://www.ksl.com/article/39559351"
+        },
+        {
+          "field": "business_model",
+          "claim": "Retail price $599; insurers may cover it soon; plans for retail channels",
+          "date": "2016-04",
+          "url": "https://www.ksl.com/article/39559351"
+        },
+        {
+          "field": "risk",
+          "claim": "Established competitors such as Philips Avent and Lansinoh",
+          "date": "2016-04",
+          "url": "https://techcrunch.com/2016/04/25/naya-health-raises-3-9-million-to-build-a-better-breast-pump/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
-    "research_notes": "Total funding sources conflict: TechCrunch (citing Crunchbase) '$4.6 million in angel and seed funding'; Fortune (citing Bloomberg) '$6.5 million'; CNBC (search snippet only) about $5M. Used $4.6M. Founded 2013 per TechCrunch Oct 2018. Entry is the April 2016 $3.9M seed; the ~$0.7M of earlier angel money implied by the $4.6M total has no found date or amount, and it is not an identified round. A verifier should confirm no earlier institutional round of at least $500K exists. Kickstarter (smart bottle) is crowdfunding, ignored."
+    "research_notes": "Total funding sources conflict: TechCrunch (citing Crunchbase) '$4.6 million in angel and seed funding'; Fortune (citing Bloomberg) '$6.5 million'; CNBC (search snippet only) about $5M. Used $4.6M. Founded 2013 per TechCrunch Oct 2018. Entry is the April 2016 $3.9M seed; the ~$0.7M of earlier angel money implied by the $4.6M total has no found date or amount, and it is not an identified round. A verifier should confirm no earlier institutional round of at least $500K exists. Kickstarter (smart bottle) is crowdfunding, ignored.",
+    "pitch_facts": [
+      {
+        "date": "2016-04",
+        "metric": "retail price",
+        "value": "$599",
+        "quote": "Retail price is $599",
+        "sources": [
+          "https://www.ksl.com/article/39559351"
+        ]
+      },
+      {
+        "date": "2016-04",
+        "metric": "regulatory status",
+        "value": "FDA class II clearance expected within a few months",
+        "quote": "should be certified as a class II medical device within a few months",
+        "sources": [
+          "https://techcrunch.com/2016/04/25/naya-health-raises-3-9-million-to-build-a-better-breast-pump/"
+        ]
+      },
+      {
+        "date": "2016-04",
+        "metric": "shipping date",
+        "value": "as soon as August 2016",
+        "quote": "available as soon as August 2016",
+        "sources": [
+          "https://www.ksl.com/article/39559351"
+        ]
+      }
+    ]
   },
   {
     "id": "c0068",
@@ -284,12 +583,56 @@
       "Nathan Myhrvold",
       "Aspect Ventures"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Granite",
+      "year": 2016,
+      "stage": "Series A",
+      "region": "Seattle area",
+      "sector": "Enterprise Software",
+      "problem": "People's documents, messages and web pages are spread across many apps and devices, and finding something seen weeks ago is hard.",
+      "product": "A cross-app personal search tool that indexes a user's documents, messages and browsing history in one place, on desktop and mobile. Users can block apps or delete items.",
+      "business_model": "Free basic version. Paid team and admin features are planned. No advertising.",
+      "traction": "Just opened a public beta on two platforms, with two more coming. User numbers are not disclosed.",
+      "team": "Led by a repeat founder with a security-engineering background.",
+      "terms": "Raising $20.7M at a $94.1M post-money valuation",
+      "risk": "Indexing so much personal data raises privacy concerns, and large platform companies could build similar search.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Open beta on macOS and iOS; Windows 10 and Android on the way; no user numbers given",
+          "date": "2016-11",
+          "url": "https://techcrunch.com/2016/11/02/atlas-recall-a-search-engine-for-your-entire-digital-life-gets-an-open-beta-and-20m-in-backing/"
+        },
+        {
+          "field": "team",
+          "claim": "CEO formerly of a famous file-sharing startup among other companies, and a former security engineer",
+          "date": "2016-11",
+          "url": "https://techcrunch.com/2016/11/02/atlas-recall-a-search-engine-for-your-entire-digital-life-gets-an-open-beta-and-20m-in-backing/"
+        },
+        {
+          "field": "business_model",
+          "claim": "Freemium; paid tiers for workgroup sharing and admin tools; no advertising",
+          "date": "2016-11",
+          "url": "https://techcrunch.com/2016/11/02/atlas-recall-a-search-engine-for-your-entire-digital-life-gets-an-open-beta-and-20m-in-backing/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
-    "research_notes": "Founded 2015: taken from a search-result snippet (GeekWire says Atlas came out of stealth in Nov 2015 as the first spin-out of Ivy Softworks); that page was not opened, so a verifier should confirm. CB Insights (not opened) reportedly attributes the round to Maveron and calls it a Series A; TechCrunch and Global Venturing do not name Maveron. Earlier funding was the founder's own money (TechCrunch: CEO's 'open-ended funding' gave him carte blanche), no outside round found. Investor list is uncertain across sources; only the three named by TechCrunch and Global Venturing are listed."
+    "research_notes": "Founded 2015: taken from a search-result snippet (GeekWire says Atlas came out of stealth in Nov 2015 as the first spin-out of Ivy Softworks); that page was not opened, so a verifier should confirm. CB Insights (not opened) reportedly attributes the round to Maveron and calls it a Series A; TechCrunch and Global Venturing do not name Maveron. Earlier funding was the founder's own money (TechCrunch: CEO's 'open-ended funding' gave him carte blanche), no outside round found. Investor list is uncertain across sources; only the three named by TechCrunch and Global Venturing are listed.",
+    "pitch_facts": [
+      {
+        "date": "2016-11",
+        "metric": "platforms in open beta",
+        "value": "2 live (desktop and mobile), 2 more planned",
+        "quote": "available now for macOS and iOS, with Windows 10 and Android on the way",
+        "sources": [
+          "https://techcrunch.com/2016/11/02/atlas-recall-a-search-engine-for-your-entire-digital-life-gets-an-open-beta-and-20m-in-backing/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0070",
@@ -442,9 +785,78 @@
         "sources": [
           "https://techcrunch.com/2013/05/16/pebble-nabs-15m-in-funding-outs-pebblekit-sdk-and-pebble-sports-api-to-spur-smartwatch-app-development"
         ]
+      },
+      {
+        "date": "2013-05",
+        "metric": "retail plans",
+        "value": "retail availability targeted in four to six months",
+        "quote": "retail availability in four to six months",
+        "sources": [
+          "https://techcrunch.com/2013/05/16/pebble-nabs-15m-in-funding-outs-pebblekit-sdk-and-pebble-sports-api-to-spur-smartwatch-app-development"
+        ]
+      },
+      {
+        "date": "2012-04",
+        "metric": "team's earlier product",
+        "value": "previously made an earlier smartwatch compatible with one phone platform",
+        "quote": "previously made the inPulse",
+        "sources": [
+          "https://www.macrumors.com/2012/04/17/iphone-compatible-pebble-wristwatch-tallies-nearly-4-million-in-kickstarter-presales/"
+        ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Feldspar",
+      "year": 2013,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "problem": "People pull out their phones many times a day just to check messages and alerts.",
+      "product": "A smartwatch that shows phone notifications, works with both major phone platforms, and runs third-party apps.",
+      "business_model": "Sells watches online, with retail planned within months. Outside apps add value to the hardware.",
+      "traction": "Strong pre-orders through crowdfunding, most now delivered, with more orders since. Thousands of developers have downloaded its new toolkit and built thousands of apps.",
+      "team": "A hardware startup team, now hiring more software engineers.",
+      "terms": "Raising $15M at a $68.2M post-money valuation",
+      "risk": "Large tech companies are expected to launch watches, and it is still clearing its order backlog.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "85,000 crowdfunded orders, 70,000 delivered; tens of thousands of additional orders",
+          "date": "2013-05",
+          "url": "https://techcrunch.com/2013/05/16/pebble-nabs-15m-in-funding-outs-pebblekit-sdk-and-pebble-sports-api-to-spur-smartwatch-app-development"
+        },
+        {
+          "field": "traction",
+          "claim": "SDK downloaded 8,000+ times; 5,000+ watchapps; 300,000 installs in the last month",
+          "date": "2013-05",
+          "url": "https://techcrunch.com/2013/05/16/pebble-nabs-15m-in-funding-outs-pebblekit-sdk-and-pebble-sports-api-to-spur-smartwatch-app-development"
+        },
+        {
+          "field": "team",
+          "claim": "Company previously made an earlier smartwatch for one phone platform",
+          "date": "2012-04",
+          "url": "https://www.macrumors.com/2012/04/17/iphone-compatible-pebble-wristwatch-tallies-nearly-4-million-in-kickstarter-presales/"
+        },
+        {
+          "field": "product",
+          "claim": "E-paper display; Bluetooth to iPhone and Android; notifications; SDK and app store",
+          "date": "2012-04",
+          "url": "https://www.macrumors.com/2012/04/17/iphone-compatible-pebble-wristwatch-tallies-nearly-4-million-in-kickstarter-presales/"
+        },
+        {
+          "field": "business_model",
+          "claim": "Retail availability targeted in four to six months",
+          "date": "2013-05",
+          "url": "https://techcrunch.com/2013/05/16/pebble-nabs-15m-in-funding-outs-pebblekit-sdk-and-pebble-sports-api-to-spur-smartwatch-app-development"
+        },
+        {
+          "field": "risk",
+          "claim": "Rumored competing watch from a large tech company; other wearables advancing; backlog of orders",
+          "date": "2013-05",
+          "url": "https://techcrunch.com/2013/05/16/pebble-nabs-15m-in-funding-outs-pebblekit-sdk-and-pebble-sports-api-to-spur-smartwatch-app-development"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). Entry $15M and Fitbit $23.4M (10-K) confirmed. 2015-16 raise added as a round under decision 10 (Claude's reading of 'treated as equity'; Tianyun may reverse). Still a failure."
@@ -1127,9 +1539,69 @@
         "sources": [
           "https://techcrunch.com/2013/12/18/zero-commission-stock-trading-robinhood/"
         ]
+      },
+      {
+        "date": "2013-10",
+        "metric": "regulatory approval",
+        "value": "Broker-dealer approval after about eight months",
+        "quote": "approved by FINRA as a broker-dealer",
+        "sources": [
+          "https://techcrunch.com/2013/12/18/zero-commission-stock-trading-robinhood/"
+        ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Catalpa",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Fintech",
+      "problem": "Online brokers charge a fee on every trade, a large cost on a small investor's purchase.",
+      "product": "A mobile-first stock brokerage with lower trading costs than traditional brokers. Trading launches early next year.",
+      "business_model": "Plans to earn interest on margin loans and customer cash, plus payments tied to customers' trading activity.",
+      "traction": "Has the regulatory approval it needs to offer trading. A waitlist has formed ahead of launch.",
+      "team": "Two technical founders with finance-software experience.",
+      "terms": "Raising $3M at a $15M post-money valuation",
+      "risk": "Large brokers have big marketing budgets and could match on price. The revenue model is unproven.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "FINRA broker-dealer approval in October 2013 after about eight months",
+          "date": "2013-10",
+          "url": "https://techcrunch.com/2013/12/18/zero-commission-stock-trading-robinhood/"
+        },
+        {
+          "field": "traction",
+          "claim": "Over 10,000 signups in 24 hours after the sign-up page leaked online",
+          "date": "2013-12",
+          "url": "https://techcrunch.com/2013/12/18/zero-commission-stock-trading-robinhood/"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founders were math undergraduates; founded an algorithmic trading startup and a firm selling financial software to top investment banks",
+          "date": "2013-12",
+          "url": "https://techcrunch.com/2013/12/18/zero-commission-stock-trading-robinhood/"
+        },
+        {
+          "field": "product",
+          "claim": "Launched April 2013 as a stock-tracking/prediction app; pulled to redesign around trading; free trading launches early next year",
+          "date": "2013-12",
+          "url": "https://techcrunch.com/2013/12/18/zero-commission-stock-trading-robinhood/"
+        },
+        {
+          "field": "business_model",
+          "claim": "Planned revenue: API access fees, margin interest, payment for order flow, interest on custody of assets",
+          "date": "2013-12",
+          "url": "https://techcrunch.com/2013/12/18/zero-commission-stock-trading-robinhood/"
+        },
+        {
+          "field": "risk",
+          "claim": "Competition from big brokers with marketing budgets; earlier free-trading broker (Zecco) later started charging",
+          "date": "2013-12",
+          "url": "https://techcrunch.com/2013/12/18/zero-commission-stock-trading-robinhood/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). The decision 11 notes round (2021-02, 424B4) was added at verification. Decision 15 (Tianyun, 2026-10-27): keep the Dec 2013 $3M seed as the entry round; the earlier Google Ventures-led seed (TechCrunch 2013-04-18) has no reported amount, and the $16M total after the Series A (= 3M + 13M) suggests it was small or inside the $3M."
@@ -1368,12 +1840,68 @@
       "In-Q-Tel",
       "Y Combinator"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Drizzle",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "problem": "Companies tune ads and products by trial and error, and A/B testing explores only a few options at a time.",
+      "product": "Software that speeds up tuning of anything with adjustable parameters, from ad campaigns to product formulas.",
+      "business_model": "Paid products and services built around free open-source software.",
+      "traction": "Has early customers, but no customer counts or revenue are public.",
+      "team": "Two technical co-founders. The CEO holds a quantitative PhD. Accelerator alumni.",
+      "terms": "Raising $2M at a $10M post-money valuation",
+      "risk": "Setup needs technical skill, demand for paid optimization tools is unproven, and users can run the free engine themselves.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "An initial customer uses SigOpt to test chemical combinations for shaving creams",
+          "date": "2015-02",
+          "url": "https://techcrunch.com/2015/02/12/sigopt-launch"
+        },
+        {
+          "field": "traction",
+          "claim": "MOE built at Yelp; Netflix's former director of algorithms engineering mentioned using MOE",
+          "date": "2015-02",
+          "url": "https://techcrunch.com/2015/02/12/sigopt-launch"
+        },
+        {
+          "field": "team",
+          "claim": "Scott Clark has a PhD in applied mathematics from Cornell and co-developed MOE on Yelp's ad-targeting team; Y Combinator",
+          "date": "2015-02",
+          "url": "https://techcrunch.com/2015/02/12/sigopt-launch"
+        },
+        {
+          "field": "team",
+          "claim": "Two co-founders (Scott Clark, Patrick Hayes); Winter 2015 batch",
+          "date": "2015-03",
+          "url": "https://www.ycombinator.com/companies/sigopt"
+        },
+        {
+          "field": "business_model",
+          "claim": "MOE is open source; SigOpt sells premium products and services around it",
+          "date": "2015-06",
+          "url": "https://techcrunch.com/2015/06/16/sigopt-seed-funding/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
-    "research_notes": "YC S15 (TechCrunch 2015: 'Y Combinator-incubated'). Total funding 8.6M = 2M seed + 6.6M Series A, consistent with TechCrunch 2020 'less than $10 million'. In-Q-Tel's investment amount and date were not found; TechCrunch 2020 lists In-Q-Tel among investors, so some of the 8.6M may include it, or there may be a small extra amount (still under $10M). Real-world outcome is not a disaster, but under the rules an undisclosed price is 0.5x funding, so it counts as a failure for the mix rule. A verifier should confirm no earlier institutional round exists."
+    "research_notes": "YC S15 (TechCrunch 2015: 'Y Combinator-incubated'). Total funding 8.6M = 2M seed + 6.6M Series A, consistent with TechCrunch 2020 'less than $10 million'. In-Q-Tel's investment amount and date were not found; TechCrunch 2020 lists In-Q-Tel among investors, so some of the 8.6M may include it, or there may be a small extra amount (still under $10M). Real-world outcome is not a disaster, but under the rules an undisclosed price is 0.5x funding, so it counts as a failure for the mix rule. A verifier should confirm no earlier institutional round exists.",
+    "pitch_facts": [
+      {
+        "date": "2015-02",
+        "metric": "early customer use case",
+        "value": "testing chemical combinations for shaving cream",
+        "quote": "",
+        "sources": [
+          "https://techcrunch.com/2015/02/12/sigopt-launch"
+        ]
+      }
+    ]
   },
   {
     "id": "c0077",
@@ -1454,12 +1982,64 @@
       "Decibel Ventures",
       "Hewlett Packard Pathfinder"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Dunlin",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "problem": "Big data tools are complex and need specialized skills, which keeps many developers from using them.",
+      "product": "Open-source data infrastructure software built on newer infrastructure technology. It aims to make large-scale data processing simpler. A shared web interface for analysis jobs is planned.",
+      "business_model": "The software is free and open source. No pricing has been announced.",
+      "traction": "Early adopters are companies already invested in that newer technology. The founders report growing interest from companies and universities but share no user numbers.",
+      "team": "Two co-founders, both infrastructure software engineers.",
+      "terms": "Raising $2M at a $10M post-money valuation",
+      "risk": "It aims to replace an entrenched ecosystem, and it depends on newer technology catching on.",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Open source platform running analytics in containers; no Java or MapReduce knowledge needed; GitHub-like web interface planned",
+          "date": "2015-06",
+          "url": "https://techcrunch.com/2015/06/10/pachyderm-raises-2-million-seed-round/"
+        },
+        {
+          "field": "traction",
+          "claim": "Growing customer interest and notable interest from academic institutions; no figures",
+          "date": "2015-06",
+          "url": "https://techcrunch.com/2015/06/10/pachyderm-raises-2-million-seed-round/"
+        },
+        {
+          "field": "traction",
+          "claim": "'Our earliest adopters are people and companies that have heavily invested in the Docker ecosystem'",
+          "date": "2015-05",
+          "url": "https://www.analyticsvidhya.com/blog/2015/05/interview-joe-doliner-founder-pachyderm-ycombinator-startup/"
+        },
+        {
+          "field": "team",
+          "claim": "CEO worked at RethinkDB; Y Combinator Winter 2015",
+          "date": "2015-05",
+          "url": "https://www.analyticsvidhya.com/blog/2015/05/interview-joe-doliner-founder-pachyderm-ycombinator-startup/"
+        },
+        {
+          "field": "team",
+          "claim": "Two co-founders",
+          "date": "2015-06",
+          "url": "https://techcrunch.com/2015/06/10/pachyderm-raises-2-million-seed-round/"
+        },
+        {
+          "field": "risk",
+          "claim": "Aims to be a complete replacement for the Hadoop ecosystem; convincing people Hadoop can be replaced is hard",
+          "date": "2015-05",
+          "url": "https://www.analyticsvidhya.com/blog/2015/05/interview-joe-doliner-founder-pachyderm-ycombinator-startup/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
-    "research_notes": "YC W15 (YC directory mirror: batch w15). total_funding 28.1M from TechCrunch 2023 ('$28.1 million in venture capital'); the three listed rounds add to 28M, and the remaining ~0.1M is probably the Feb 2022 HPE Pathfinder investment (amount not found). Founded 2014 per TechCrunch 2023. Failure under the mix rule (14.05M < 28.1M). A verifier should confirm the Series A date/amount with a second source, since only an investor's blog was opened."
+    "research_notes": "YC W15 (YC directory mirror: batch w15). total_funding 28.1M from TechCrunch 2023 ('$28.1 million in venture capital'); the three listed rounds add to 28M, and the remaining ~0.1M is probably the Feb 2022 HPE Pathfinder investment (amount not found). Founded 2014 per TechCrunch 2023. Failure under the mix rule (14.05M < 28.1M). A verifier should confirm the Series A date/amount with a second source, since only an investor's blog was opened.",
+    "pitch_facts": []
   },
   {
     "id": "c0078",
@@ -1616,12 +2196,52 @@
       "John Thompson",
       "Mark Leslie"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Ginkgo",
+      "year": 2015,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "problem": "Corporate data backup relies on a patchwork of separate software and storage products that are complex and costly to manage.",
+      "product": "An integrated system that combines backup, recovery and data management in one box, and can move data to public clouds.",
+      "business_model": "Sells integrated hardware and software to enterprise IT departments. Pricing is not disclosed.",
+      "traction": "Just out of stealth, with the first product in an early-access program and at least one named customer. Revenue is not disclosed.",
+      "team": "Four co-founders with long experience building enterprise infrastructure, mostly senior engineers.",
+      "terms": "Raising $10.3M at a $46.6M post-money valuation",
+      "risk": "Incumbent backup vendors are large and entrenched, and enterprise sales cycles are long.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Emerged from stealth; product available through an early access programme with a named early customer",
+          "date": "2015-03",
+          "url": "https://www.theregister.com/2015/03/24/rubrik_gets_10_million_and_silicon_valley_elite_funding/"
+        },
+        {
+          "field": "team",
+          "claim": "CEO was a founding investor and board member at infrastructure startups; co-founders include a former Google distinguished engineer and Riverbed founding engineer, a Google search-index architect and startup co-founder, and an Oracle Exadata co-founder",
+          "date": "2015-03",
+          "url": "https://www.datacenterknowledge.com/management/rubrik-raises-10m-for-converged-data-management-system"
+        },
+        {
+          "field": "team",
+          "claim": "Angel investors include former CEOs of Symantec, Veritas and Data Domain",
+          "date": "2015-03",
+          "url": "https://www.theregister.com/2015/03/24/rubrik_gets_10_million_and_silicon_valley_elite_funding/"
+        },
+        {
+          "field": "product",
+          "claim": "Two-rack-unit appliance providing backup, de-duplication, compression and version management; data can move to public clouds",
+          "date": "2015-03",
+          "url": "https://www.datacenterknowledge.com/management/rubrik-raises-10m-for-converged-data-management-system"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks). Open minor question (not game-driving, ~4% dilution after 2020): keep the derived $159M Aug 2021 round at ~$4B (SiliconANGLE citing Bloomberg), or fold it into the 2019 Series E."
     },
-    "research_notes": "STRONG PERFORMER (IPO Apr 2024, lock-up close market cap about $6.1B vs $715M raised). Entry = Series A, first reported Mar 24, 2015 (The Register). Series A and B are 2 months apart, both in 2015. total_funding 715.1M = sum of preferred-stock proceeds in the 424B4 (A 10.255 + B 41.0 + C 61.25 + D 182.6 + E 420.0); the 2024 bridge notes are debt and excluded. Press amounts differ slightly from the SEC table (A $10M, B $40M, C $61M, D $180M); the SEC amounts are used. Round valuations for A, B, C are estimates (none found; Forge returned HTTP 403). Series E extension (2021) is a judgment call, see that round's notes. The game's priced rounds before the IPO: A, B, C, D, E, E-ext."
+    "research_notes": "STRONG PERFORMER (IPO Apr 2024, lock-up close market cap about $6.1B vs $715M raised). Entry = Series A, first reported Mar 24, 2015 (The Register). Series A and B are 2 months apart, both in 2015. total_funding 715.1M = sum of preferred-stock proceeds in the 424B4 (A 10.255 + B 41.0 + C 61.25 + D 182.6 + E 420.0); the 2024 bridge notes are debt and excluded. Press amounts differ slightly from the SEC table (A $10M, B $40M, C $61M, D $180M); the SEC amounts are used. Round valuations for A, B, C are estimates (none found; Forge returned HTTP 403). Series E extension (2021) is a judgment call, see that round's notes. The game's priced rounds before the IPO: A, B, C, D, E, E-ext.",
+    "pitch_facts": []
   },
   {
     "id": "c0079",

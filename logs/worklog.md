@@ -386,3 +386,27 @@
   - The artifact is private. Others can open it only after Tianyun shares it from the page's Share menu.
   - For the resume link (GitHub Pages), clear `POWER_LAW_PUBLIC_URL` in `game/config.js` and deploy `game/`.
 - **Tianyun's time:** 
+
+## 2026-11-22 — Pitch cards for the other 90 companies
+- **What I did:**
+  - Treated Tianyun's "do pitch card for every company" as approval of the card style.
+  - **Drafting:** nine research agents (10 companies each) researched pre-round facts and drafted cards from the style guide and the first 10 cards.
+  - **Automatic checks** (`check.py`): words, exact terms, no names, cities, investors or URLs, and source dates on or before the entry month.
+  - **Leak tests:** fresh agents tested every batch. Each researcher then rewrote its identified cards (71 rewritten), and two new agents re-tested all the rewrites.
+  - **Into the game:** 74 cards written into the batch files; merge, validate (0 errors), export, 32 tests pass. Republished the artifact (version 3).
+  - **Review sheet:** `data/raw/pitch-cards-02-review.md` (every card, its final leak result, researcher notes, held list).
+- **Results:**
+  - 84 of 100 companies now have real cards.
+  - 16 are held: these companies were in stealth or pre-launch, so the only product descriptions come from after the round. Some held cards also point to data issues: Blue Apron's entry round, the dates for SpoonRocket, Tally, Cheddar and Compass, and Compass's post-money.
+  - Final leak test on the 74 shipped cards: 47 high, 23 medium, 1 low, and 3 never identified. One tester's summary miscounted its own table; the table counts are used.
+- **What went wrong:**
+  1. Most first drafts leaked.
+  2. The Move Loot card used "move", which the real-name check flags.
+  3. `merge_fixes.py` crashed once while Move Loot was briefly missing from `companies.json`. It had already saved its output, so nothing was lost.
+  4. Agents dated some sources by when the fact was true rather than when the article was published, which the date check can't catch. Skully was caught by reading the notes.
+- **How it was fixed:**
+  1. Rewrites and a second leak test.
+  2. Reworded to "transport".
+  3. Re-ran the apply and merge steps.
+  4. Logged in the review sheet. Tianyun may want to spot-check the source dates.
+- **Tianyun's time:** 

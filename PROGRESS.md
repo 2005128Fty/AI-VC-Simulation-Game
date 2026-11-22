@@ -64,9 +64,10 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 
 ## Weeks 4–5 — Pitch cards
 - [x] Write the first 10 pitch cards (2026-11-22): 5 failures, 5 successes, all five years; researched by two agents, rewritten after the first leak test; review sheet `data/raw/pitch-cards-01-review.md`, style guide `docs/pitch-card-style.md`
-- [ ] **(Tianyun)** Approve the card style (no more cards until this is done)
-- [ ] Write the remaining cards
-- [ ] Leak test for every card (separate session) and rewrite the cards that fail
+- [x] **(Tianyun)** Approve the card style (2026-11-22: "do pitch card for every company")
+- [x] Write the remaining cards (2026-11-22): 74 of 90 in the game; **16 held** (product only described after the round, or the record's date looks wrong). Review sheet `data/raw/pitch-cards-02-review.md`
+- [x] Leak test for every card (fresh agents) and rewrite the cards that fail: 2 rounds. Still identified by the AI tester: 47 high / 23 medium of the 74. **Decision for Tianyun:** round sizes as bands, swap famous companies, or accept (see `docs/pitch-card-style.md`)
+- [ ] **(Tianyun)** Decide on the 16 held cards (policy for companies in stealth at their round) and the 5 possible data fixes they revealed (Blue Apron entry round, SpoonRocket / Tally / Cheddar / Compass dates, Compass post-money)
 - [x] Add the name check for pitch card fields to `validate.js` (already there; export test also checks names, cities, investors and URLs)
 
 ## Weeks 5–7 — v1 features

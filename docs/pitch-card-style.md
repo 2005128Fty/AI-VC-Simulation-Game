@@ -38,3 +38,9 @@ A fresh agent sees only what the player sees, shuffled and relabeled. It must no
 1. **Exact round size on the card.** The tester says the exact amount ("Raising $2.4M…") is the strongest remaining fingerprint for famous seeds. Option: show a band on the card ("about $2–3M at about $10–15M post-money") while the math keeps the exact numbers. The ownership preview would then need to show a band too.
 2. **Companies whose concept names them** (Ouya, GitLab, PlanGrid): keep them and accept that well-informed players will recognize them, or swap them for less famous companies from the same year.
 3. **How strict to be.** The tester is an AI with very broad startup knowledge, so most human players will recognize far fewer. Should the bar be "an AI can't tell" or "a typical player can't tell"?
+
+## What the other 90 cards showed (2026-11-22)
+
+- **Founder pedigree** was the most common tell in the first drafts ("built a server company and sold it to a chipmaker", "early executives at a fast-growing direct-to-consumer brand"). Team lines now describe roles and skills.
+- **Even after two rounds of rewriting, the AI tester identified 47 of the 74 shipped cards with high confidence.** For famous companies, the concept plus year, region and the exact round size is enough, even when every phrase is generic. That supports open questions 1–3 above: showing round sizes as bands and swapping the most famous companies would help most. More rewording mostly makes cards vaguer.
+- **Stealth companies:** 16 companies had no public product description from before their round. They're held, and the policy question is whether a card may use facts published within a few months after the round when they describe the plan at the time.

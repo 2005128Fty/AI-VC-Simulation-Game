@@ -189,12 +189,74 @@
       "SV Angel",
       "Seacrest Global Group"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Topaz",
+      "year": 2013,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "problem": "Privately owned cars often sit unused for days while their owners travel, and renters pay high rates at rental counters.",
+      "product": "A car-sharing marketplace that puts idle privately owned cars to work as rentals. The company handles drop-off, cleaning and insurance.",
+      "business_model": "Renters pay less than traditional rental rates. Owners save on parking and get a small credit for each day their car is rented.",
+      "traction": "Live in one market since February. Rented more than 100 cars in its first weeks with little marketing. A second market is next.",
+      "team": "Three first-time founders.",
+      "terms": "Raising $5.5M at a $25M post-money valuation",
+      "risk": "Established rental and parking operators may push back. Damage and insurance costs could squeeze margins.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Soft-launched at SFO on February 5, 2013; rented more than 100 cars in a few weeks with little marketing",
+          "date": "2013-02",
+          "url": "https://techcrunch.com/?p=758903"
+        },
+        {
+          "field": "traction",
+          "claim": "Boston Logan is the next planned market",
+          "date": "2013-04",
+          "url": "https://techcrunch.com/2013/04/15/flightcar-5-5m-funding"
+        },
+        {
+          "field": "product",
+          "claim": "Own lot with valet, cleaning, $1M insurance policy",
+          "date": "2013-02",
+          "url": "https://techcrunch.com/?p=758903"
+        },
+        {
+          "field": "business_model",
+          "claim": "Owners get free parking (vs about $18/day) and gas cards of up to $10 per rented day; renters pay less than airport chains",
+          "date": "2013-04",
+          "url": "https://techcrunch.com/2013/04/15/flightcar-5-5m-funding"
+        },
+        {
+          "field": "team",
+          "claim": "Three founders who were 18 when the company was founded; came through The Brandery and Y Combinator",
+          "date": "2013-02",
+          "url": "https://techcrunch.com/?p=758903"
+        },
+        {
+          "field": "team",
+          "claim": "The three were just 18 years old when the company was founded",
+          "date": "2013-04",
+          "url": "https://techcrunch.com/2013/04/15/flightcar-5-5m-funding"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent; outcome coded under rules v1.8 (undisclosed asset sale at 0.5x total funding)."
     },
-    "research_notes": "YC W13. total_funding $20M = TechCrunch Sept 2014: this round 'follows $6.5 million previously raised' plus $13.5M. A search-result snippet (Auto Rental News, not found on the fetched page) said FlightCar 'raised roughly $40 million'; I found no source for money after Sept 2014, so a later raise cannot be ruled out. 'Founded 2012' comes from the same snippet. Weak spots for the verifier: total funding after 2014, Series B label, shutdown vs asset-sale classification, estimated post-moneys."
+    "research_notes": "YC W13. total_funding $20M = TechCrunch Sept 2014: this round 'follows $6.5 million previously raised' plus $13.5M. A search-result snippet (Auto Rental News, not found on the fetched page) said FlightCar 'raised roughly $40 million'; I found no source for money after Sept 2014, so a later raise cannot be ruled out. 'Founded 2012' comes from the same snippet. Weak spots for the verifier: total funding after 2014, Series B label, shutdown vs asset-sale classification, estimated post-moneys.",
+    "pitch_facts": [
+      {
+        "date": "2013-02",
+        "metric": "cars rented",
+        "value": "more than 100 in first few weeks",
+        "quote": "already rented more than 100 cars",
+        "sources": [
+          "https://techcrunch.com/?p=758903"
+        ]
+      }
+    ]
   },
   {
     "id": "c0043",
@@ -301,12 +363,80 @@
       "Khosla Ventures",
       "Y Combinator"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Cinnabar",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "problem": "Small companies handle HR tasks such as benefits, payroll deductions and new-hire paperwork with paper forms and outside advisers.",
+      "product": "Online HR software for small businesses that automates onboarding paperwork, benefits enrollment and payroll deductions.",
+      "business_model": "The software is free to clients. Revenue comes from commissions on related products that clients buy through it.",
+      "traction": "Launched about five months ago. More than 110 client companies, adding about 10 a week. A team of 12.",
+      "team": "Two co-founders: a business-focused founder with earlier startup experience and an engineer.",
+      "terms": "Raising $2.1M at a $10.5M post-money valuation",
+      "risk": "Revenue depends on commission rates the company does not control. It needs regulatory approval state by state, and new rivals are likely.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Over 110 clients, adding an average of 10 customers each week; team of 12; launched about five months earlier",
+          "date": "2013-07",
+          "url": "https://techcrunch.com/?p=852335"
+        },
+        {
+          "field": "team",
+          "claim": "Conrad worked at Wikinvest and SigFig; recruited Laks Srini, a fellow SigFig software engineer",
+          "date": "2013-02",
+          "url": "https://techcrunch.com/2013/02/18/y-combinator-backed-zenefits-gives-small-businesses-a-one-stop-shop-for-finding-and-managing-employee-benefits"
+        },
+        {
+          "field": "business_model",
+          "claim": "Free to use; earns commissions from insurers as a digital broker",
+          "date": "2013-07",
+          "url": "https://techcrunch.com/?p=852335"
+        },
+        {
+          "field": "risk",
+          "claim": "Regulation limits brokers to a few states; commissions expected to shrink under health reform; many new companies expected",
+          "date": "2013-07",
+          "url": "https://techcrunch.com/?p=852335"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
-    "research_notes": "YC W13. total_funding = 2.1M + 15M + 66.5M + 500M = $583.6M, matching TechCrunch (June 2014: total $84M after Series B) and Wikipedia ('$583 million'); Inc/Business Insider (seen in search results) says about $582M. Wikipedia mentions a March 2021 financing agreement with Francisco Partners that gave it control; amount and terms not found, so no 2021 round is modeled (it would not change the failure status). Weak spots for the verifier: seed amount includes $372K YC money; Series C $4.5B pre/post; Series A estimated post-money; TriNet price definition ($209M vs $223M)."
+    "research_notes": "YC W13. total_funding = 2.1M + 15M + 66.5M + 500M = $583.6M, matching TechCrunch (June 2014: total $84M after Series B) and Wikipedia ('$583 million'); Inc/Business Insider (seen in search results) says about $582M. Wikipedia mentions a March 2021 financing agreement with Francisco Partners that gave it control; amount and terms not found, so no 2021 round is modeled (it would not change the failure status). Weak spots for the verifier: seed amount includes $372K YC money; Series C $4.5B pre/post; Series A estimated post-money; TriNet price definition ($209M vs $223M).",
+    "pitch_facts": [
+      {
+        "date": "2013-07",
+        "metric": "clients",
+        "value": "over 110",
+        "quote": "the company has signed on over 110 clients",
+        "sources": [
+          "https://techcrunch.com/?p=852335"
+        ]
+      },
+      {
+        "date": "2013-07",
+        "metric": "client growth",
+        "value": "about 10 new customers per week",
+        "quote": "bringing on an average of 10 customers each week",
+        "sources": [
+          "https://techcrunch.com/?p=852335"
+        ]
+      },
+      {
+        "date": "2013-07",
+        "metric": "team size",
+        "value": "12",
+        "quote": "has expanded its team to 12",
+        "sources": [
+          "https://techcrunch.com/?p=852335"
+        ]
+      }
+    ]
   },
   {
     "id": "c0044",
@@ -373,12 +503,83 @@
       "Formation 8",
       "Andreessen Horowitz"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Arcturus",
+      "year": 2013,
+      "stage": "Series A",
+      "region": "Southern California",
+      "sector": "Hardware",
+      "problem": "Immersive gaming displays have existed for decades but remain expensive and unconvincing.",
+      "product": "An immersive display headset for gaming that connects to a PC. Developer versions are out now, and a consumer version is planned.",
+      "business_model": "Sells developer kits now. Plans a consumer headset and a wider software platform.",
+      "traction": "Developer kits have shipped, and several major game-engine makers support the device.",
+      "team": "A hardware founder who built the prototype, and a CEO who previously co-founded and sold a technology company.",
+      "terms": "Raising $16M at a $72.7M post-money valuation",
+      "risk": "Consumer demand is unproven, there is no consumer release date, and the hardware still needs major improvements.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Kickstarter raised over $2.4M against a $250K goal (about 10x)",
+          "date": "2012-09",
+          "url": "https://www.engadget.com/2013/06/17/oculus-rift-16-million/"
+        },
+        {
+          "field": "traction",
+          "claim": "Development kits manufactured and shipped to Kickstarter backers",
+          "date": "2013-06",
+          "url": "https://thenextweb.com/news/oculus-rift-raises-16m-from-spark-capital-to-bring-its-virtual-reality-platform-to-the-masses"
+        },
+        {
+          "field": "traction",
+          "claim": "Support from developers at major game-engine and game-platform companies",
+          "date": "2013-06",
+          "url": "https://thenextweb.com/news/oculus-rift-raises-16m-from-spark-capital-to-bring-its-virtual-reality-platform-to-the-masses"
+        },
+        {
+          "field": "team",
+          "claim": "Founder is the inventor of the headset",
+          "date": "2013-06",
+          "url": "https://www.engadget.com/2013/06/17/oculus-rift-16-million/"
+        },
+        {
+          "field": "team",
+          "claim": "CEO co-founded a game user-interface technology company that was sold to a large software company; became CEO in August 2012",
+          "date": "2012-08",
+          "url": "https://en.wikipedia.org/wiki/Brendan_Iribe"
+        },
+        {
+          "field": "business_model",
+          "claim": "Funds to build a full VR platform for consumers; no consumer release date set",
+          "date": "2013-06",
+          "url": "https://www.engadget.com/2013/06/17/oculus-rift-16-million/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Corrected by the verifier: see outcome notes."
     },
-    "research_notes": "total_funding = Series A $16M + Series B $75M = $91M; Wikipedia says 'raised $91 million with $2.4 million raised via crowdfunding', which could mean $91M includes the Kickstarter; either way the price is far above funding. Founded 2012 (company formed before the Aug 2012 Kickstarter; exact founding source not opened). HQ Irvine, CA per Form D and Wikipedia; offices also in Menlo Park. Weak spots for the verifier: Series A and B valuations are estimates; acquisition value definition ($1,853M vs $1,873M vs the $2B headline)."
+    "research_notes": "total_funding = Series A $16M + Series B $75M = $91M; Wikipedia says 'raised $91 million with $2.4 million raised via crowdfunding', which could mean $91M includes the Kickstarter; either way the price is far above funding. Founded 2012 (company formed before the Aug 2012 Kickstarter; exact founding source not opened). HQ Irvine, CA per Form D and Wikipedia; offices also in Menlo Park. Weak spots for the verifier: Series A and B valuations are estimates; acquisition value definition ($1,853M vs $1,873M vs the $2B headline).",
+    "pitch_facts": [
+      {
+        "date": "2012-09",
+        "metric": "crowdfunding pre-sale",
+        "value": "over $2.4M raised against a $250,000 goal",
+        "quote": "almost 10 times its fundraising goal",
+        "sources": [
+          "https://www.engadget.com/2013/06/17/oculus-rift-16-million/"
+        ]
+      },
+      {
+        "date": "2013-06",
+        "metric": "developer kits",
+        "value": "shipped to crowdfunding backers",
+        "quote": "has manufactured and successfully shipped the Rift development kits",
+        "sources": [
+          "https://www.engadget.com/2013/06/17/oculus-rift-16-million/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0045",
@@ -426,12 +627,86 @@
       "Founders' Co-op",
       "Y Combinator"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Talc",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "problem": "Small teams share logins to many web apps through spreadsheets and email, and removing a departing employee's access is slow and risky.",
+      "product": "A web tool for managing a team's access to its web apps. Admins grant and revoke each employee's access in one place.",
+      "business_model": "Free for very small teams. Paid monthly plans for larger companies.",
+      "traction": "Launched early this year and gained early users in its first weeks.",
+      "team": "Three technical co-founders with experience at large software companies.",
+      "terms": "Raising $1M at a $5M post-money valuation",
+      "risk": "Several startups are building team password tools, and big identity vendors could move down to small businesses.",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "shared login spreadsheets and manual removal of departing employees' access",
+          "date": "2013-02",
+          "url": "https://ycombinator.com/blog/save-your-business-from-password-hell-meldium/"
+        },
+        {
+          "field": "traction",
+          "claim": "supports more than 300 apps; over 2,000 users (Chinese-language report citing TechCrunch)",
+          "date": "2013-03",
+          "url": "https://www.ifanr.com/news/269842"
+        },
+        {
+          "field": "business_model",
+          "claim": "free for teams of 5 or fewer; up to 250 employees for US$199 per month",
+          "date": "2013-03",
+          "url": "https://www.ifanr.com/news/269842"
+        },
+        {
+          "field": "team",
+          "claim": "co-founders: one spent seven years in Microsoft's tools group, two are former Amazon employees",
+          "date": "2013-07",
+          "url": "https://ycombinator.com/blog/meldium-yc-w13-raises-1m-in-seed-funding-to-help-teams-manage-their-passwords-securely/"
+        },
+        {
+          "field": "risk",
+          "claim": "competing team password manager launched for small businesses",
+          "date": "2013-05",
+          "url": "https://techcrunch.com/?p=822501"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
-    "research_notes": "YC W13. Acquired for about 10x the $1M seed, so not a failure. total_funding $1.0M is the YC-blog seed figure; aggregator pages (CB Insights, not used) show about $1.02M including a small angel round, and Dealroom shows a separate $125K seed. 'Founded 2012' is inferred from the YC W13 cohort and not sourced; HQ San Francisco is from the YC directory mirror (yc-oss). Wikipedia-style claims that Meldium was acquired in 2015 are wrong; the SEC filing says August 2014. Weak spots for the verifier: lead investors, founding year, acquisition value definition."
+    "research_notes": "YC W13. Acquired for about 10x the $1M seed, so not a failure. total_funding $1.0M is the YC-blog seed figure; aggregator pages (CB Insights, not used) show about $1.02M including a small angel round, and Dealroom shows a separate $125K seed. 'Founded 2012' is inferred from the YC W13 cohort and not sourced; HQ San Francisco is from the YC directory mirror (yc-oss). Wikipedia-style claims that Meldium was acquired in 2015 are wrong; the SEC filing says August 2014. Weak spots for the verifier: lead investors, founding year, acquisition value definition.",
+    "pitch_facts": [
+      {
+        "date": "2013-03",
+        "metric": "web apps supported",
+        "value": "more than 300",
+        "quote": "Meldium 支持的应用服务超过 300 多个",
+        "sources": [
+          "https://www.ifanr.com/news/269842"
+        ]
+      },
+      {
+        "date": "2013-03",
+        "metric": "users",
+        "value": "over 2,000",
+        "quote": "目前用户已经超过 2000 个",
+        "sources": [
+          "https://www.ifanr.com/news/269842"
+        ]
+      },
+      {
+        "date": "2013-03",
+        "metric": "pricing",
+        "value": "free for teams of 5 or fewer; $199/month for up to 250 employees",
+        "quote": "5 人以下团队可免费使用 ... 每月 199 美元 (paraphrase of the pricing passage)",
+        "sources": [
+          "https://www.ifanr.com/news/269842"
+        ]
+      }
+    ]
   },
   {
     "id": "c0046",
@@ -515,12 +790,77 @@
       "Great Oaks",
       "Sherpa Ventures"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Zephyr",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "problem": "Buying and selling used furniture online is a hassle, because large items are hard to transport and listings are unreliable.",
+      "product": "An online used-furniture store. The company picks up sellers' items, photographs and lists them, and delivers them to buyers.",
+      "business_model": "Consignment: sellers receive a share of the sale price. Buyers pay a delivery fee on cheaper items, and prices drop if items don't sell.",
+      "traction": "Live in one city since late last year. Growing about 40% a month, and recently expanded its storage space.",
+      "team": "Four co-founders covering operations, technology, product and the business side.",
+      "terms": "Raising $2.8M at a $14M post-money valuation",
+      "risk": "Pickup, storage and delivery are costly, and each new city needs its own warehouse and staff.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Online since October 2013, San Francisco only",
+          "date": "2014-01",
+          "url": "https://techcrunch.com/2014/01/28/yc-backed-move-loot-brings-furniture-consignment-into-the-21st-century"
+        },
+        {
+          "field": "traction",
+          "claim": "Growing about 40% month over month; moved from 5,000 to 30,000 sq ft warehouse",
+          "date": "2014-06",
+          "url": "https://techcrunch.com/2014/06/09/move-loot-raises-2-8m-seed-round-to-expand-its-online-furniture-consignment-store/"
+        },
+        {
+          "field": "team",
+          "claim": "Four co-founders: CEO, CTO, COO, CPO",
+          "date": "2014-01",
+          "url": "https://techcrunch.com/2014/01/28/yc-backed-move-loot-brings-furniture-consignment-into-the-21st-century"
+        },
+        {
+          "field": "business_model",
+          "claim": "Sellers receive half; delivery fee on items under $500; price drops after 30 days",
+          "date": "2014-01",
+          "url": "https://techcrunch.com/2014/01/28/yc-backed-move-loot-brings-furniture-consignment-into-the-21st-century"
+        },
+        {
+          "field": "product",
+          "claim": "Pickup and delivery moved in-house",
+          "date": "2014-06",
+          "url": "https://techcrunch.com/2014/06/09/move-loot-raises-2-8m-seed-round-to-expand-its-online-furniture-consignment-store/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
-    "research_notes": "YC W14 company; YC's standard deal never counts, but the June 2014 $2.8M seed was led by First Round and Index, so it is the entry round (pool year 2014). total_funding: Global Venturing says 'approximately $21m'; Wikipedia says $21.8M as of Nov 2015; the three rounds listed sum to $21.24M. $21.0M used (Global Venturing). Mix rule: shutdown, so failure. Founded: Wikipedia and Form D say 2013."
+    "research_notes": "YC W14 company; YC's standard deal never counts, but the June 2014 $2.8M seed was led by First Round and Index, so it is the entry round (pool year 2014). total_funding: Global Venturing says 'approximately $21m'; Wikipedia says $21.8M as of Nov 2015; the three rounds listed sum to $21.24M. $21.0M used (Global Venturing). Mix rule: shutdown, so failure. Founded: Wikipedia and Form D say 2013.",
+    "pitch_facts": [
+      {
+        "date": "2014-06",
+        "metric": "growth",
+        "value": "about 40% month over month",
+        "quote": "growing about 40 percent month-over-month",
+        "sources": [
+          "https://techcrunch.com/2014/06/09/move-loot-raises-2-8m-seed-round-to-expand-its-online-furniture-consignment-store/"
+        ]
+      },
+      {
+        "date": "2014-06",
+        "metric": "warehouse",
+        "value": "moved from 5,000 sq ft to 30,000 sq ft",
+        "quote": "moved from a 5,000 square-foot warehouse to a 30,000 square-foot space",
+        "sources": [
+          "https://techcrunch.com/2014/06/09/move-loot-raises-2-8m-seed-round-to-expand-its-online-furniture-consignment-store/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0047",
@@ -605,12 +945,98 @@
       "Structure Capital",
       "Benchmark"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Falcon",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "Southern California",
+      "sector": "Consumer",
+      "problem": "Hiring an interior designer is costly and usually only practical for large budgets.",
+      "product": "Online interior design. Customers describe their room and style, and professional designers create designs remotely.",
+      "business_model": "Customers pay a fixed price per project rather than hourly. Independent designers do the work.",
+      "traction": "A basic test site drew about 1,500 sign-ups in six weeks. Early on, a few dozen designers finished about 50 paid projects in two to three months. The full site launched this summer.",
+      "team": "A founder with interior-design industry experience. Two staff when fundraising.",
+      "terms": "Raising $1.1M at a $5.5M post-money valuation",
+      "risk": "Revenue per project is small and online design demand is unproven. Designers and clients may take work off the platform.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "About 1,500 people signed up over six weeks for the bare-bones first version (early 2014)",
+          "date": "2014-01",
+          "url": "https://createcultivate.com/blog/2016/3/16/breaking-down-how-to-launch-with-leura-fine"
+        },
+        {
+          "field": "traction",
+          "claim": "35 designer friends; 'We did 50 projects in those first two or three months' (early 2014)",
+          "date": "2014-03",
+          "url": "https://www.fortune.com/2016/04/06/startup-lessons/"
+        },
+        {
+          "field": "traction",
+          "claim": "Working site went live by June 2014",
+          "date": "2014-06",
+          "url": "https://www.fortune.com/2016/04/06/startup-lessons/"
+        },
+        {
+          "field": "team",
+          "claim": "Founder worked at a large design studio, then ran her own practice for affluent clients; little technical background",
+          "date": "2014-01",
+          "url": "https://www.fortune.com/2016/04/06/startup-lessons/"
+        },
+        {
+          "field": "team",
+          "claim": "Two people when the company raised money",
+          "date": "2014-04",
+          "url": "https://createcultivate.com/blog/2016/3/16/breaking-down-how-to-launch-with-leura-fine"
+        },
+        {
+          "field": "business_model",
+          "claim": "Room designs at a discounted ~$300 each, done over email by designer network",
+          "date": "2014-03",
+          "url": "https://www.fortune.com/2016/04/06/startup-lessons/"
+        },
+        {
+          "field": "product",
+          "claim": "Style quiz, information page and waitlist built from customer feedback",
+          "date": "2014-03",
+          "url": "https://www.fortune.com/2016/04/06/startup-lessons/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
-    "research_notes": "Founded 2014 (Built In LA, Feb 2015: 'six-month old startup'; Business of Home: 'launched in 2014'). HQ West Hollywood / Los Angeles per SocalTech and Business of Home. Entry round is the Aug 2014 $1.1M seed with outside investors (Tim Draper and others); no accelerator involved. total_funding: Fortune says $25.5M (matches the three rounds). Mix rule: shutdown, so failure. Weak spot for the verifier: Series B post-money ('more than $100 million') and exact shutdown date."
+    "research_notes": "Founded 2014 (Built In LA, Feb 2015: 'six-month old startup'; Business of Home: 'launched in 2014'). HQ West Hollywood / Los Angeles per SocalTech and Business of Home. Entry round is the Aug 2014 $1.1M seed with outside investors (Tim Draper and others); no accelerator involved. total_funding: Fortune says $25.5M (matches the three rounds). Mix rule: shutdown, so failure. Weak spot for the verifier: Series B post-money ('more than $100 million') and exact shutdown date.",
+    "pitch_facts": [
+      {
+        "date": "2014-01",
+        "metric": "test-site sign-ups",
+        "value": "about 1,500 in six weeks",
+        "quote": "1,500 people signed up over six weeks",
+        "sources": [
+          "https://createcultivate.com/blog/2016/3/16/breaking-down-how-to-launch-with-leura-fine"
+        ]
+      },
+      {
+        "date": "2014-03",
+        "metric": "paid projects",
+        "value": "about 50 in first two or three months, 35 designers",
+        "quote": "We did 50 projects in those first two or three months",
+        "sources": [
+          "https://www.fortune.com/2016/04/06/startup-lessons/"
+        ]
+      },
+      {
+        "date": "2014-03",
+        "metric": "price",
+        "value": "about $300 per room (discounted)",
+        "quote": "$300 each",
+        "sources": [
+          "https://www.fortune.com/2016/04/06/startup-lessons/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0048",
@@ -679,12 +1105,71 @@
       "Expansion Venture Capital",
       "Semil Shah"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Alder",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "problem": "Busy parents struggle to get children to school and activities, and standard ride-hailing services are not built for kids riding alone.",
+      "product": "An app for booking rides for children in advance. Drivers have childcare experience and pass background checks, and parents can track each ride.",
+      "business_model": "A small monthly family membership plus per-ride fares.",
+      "traction": "Just launched in one metro area, with more than 100 drivers signed up.",
+      "team": "Led by a repeat founder with transportation-startup experience.",
+      "terms": "Raising $2.6M at a $13M post-money valuation",
+      "risk": "Parents may need a long safety record before trusting it. Pre-booking and extra driver screening raise costs, and large ride-hailing companies could enter.",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Rides scheduled in advance; drivers pass background checks and must have childcare experience; driver photo, live location and a secret password",
+          "date": "2014-10",
+          "url": "https://goodmorningamerica.com/news/story/shuddle-car-service-26505747"
+        },
+        {
+          "field": "business_model",
+          "claim": "$9 a month plus per-ride fees",
+          "date": "2014-10",
+          "url": "https://www.nbcbayarea.com/blogs/press-here/Uber-for-Kids-Gets-26-Million-280273472.html"
+        },
+        {
+          "field": "traction",
+          "claim": "Launched in San Francisco in October 2014 with over 100 drivers",
+          "date": "2014-10",
+          "url": "https://goodmorningamerica.com/news/story/shuddle-car-service-26505747"
+        },
+        {
+          "field": "team",
+          "claim": "Founded by Nick Allen, co-founder of the ride-sharing service Sidecar",
+          "date": "2014-10",
+          "url": "https://www.nbcbayarea.com/blogs/press-here/Uber-for-Kids-Gets-26-Million-280273472.html"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
-    "research_notes": "Press says 'founded in 2014' (Fortune, Global Venturing); Form D shows incorporation 2013 and an Oakland, CA address on the 2014 filing and San Francisco on the 2015 filing. SF used. total_funding: Global Venturing (Mar 2015) '$12.2m' after the Series A, Fortune and SiliconANGLE say $12.2M; the Apr 2016 Global Venturing piece says $12.6M and 'more than $12m'. $12.2M used. Mix rule: shutdown, so failure. Weak spot: seed date (Oct 2014 press vs Apr 2014 Form D)."
+    "research_notes": "Press says 'founded in 2014' (Fortune, Global Venturing); Form D shows incorporation 2013 and an Oakland, CA address on the 2014 filing and San Francisco on the 2015 filing. SF used. total_funding: Global Venturing (Mar 2015) '$12.2m' after the Series A, Fortune and SiliconANGLE say $12.2M; the Apr 2016 Global Venturing piece says $12.6M and 'more than $12m'. $12.2M used. Mix rule: shutdown, so failure. Weak spot: seed date (Oct 2014 press vs Apr 2014 Form D).",
+    "pitch_facts": [
+      {
+        "date": "2014-10",
+        "metric": "drivers",
+        "value": "over 100",
+        "quote": "",
+        "sources": [
+          "https://goodmorningamerica.com/news/story/shuddle-car-service-26505747"
+        ]
+      },
+      {
+        "date": "2014-10",
+        "metric": "pricing",
+        "value": "$9 monthly membership plus per-ride fees",
+        "quote": "",
+        "sources": [
+          "https://www.nbcbayarea.com/blogs/press-here/Uber-for-Kids-Gets-26-Million-280273472.html"
+        ]
+      }
+    ]
   },
   {
     "id": "c0049",
@@ -821,12 +1306,113 @@
       "Elad Gil",
       "David Spector"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Coral",
+      "year": 2014,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "problem": "Companies that hire many workers need fast background checks. Traditional providers are slow and hard to connect to.",
+      "product": "An HR compliance service that screens candidates for companies hiring at high volume. It connects to clients' hiring systems. Most reports are ready within a day, from the same data sources as incumbents.",
+      "business_model": "Employers pay per report, with standard and premium tiers and volume discounts.",
+      "traction": "Launched six months ago. About 50 business customers, mostly from inbound leads. In July it ran about 1,500 checks a month, growing about 25% a week.",
+      "team": "Two software engineers.",
+      "terms": "Raising $9M at a $40.9M post-money valuation",
+      "risk": "Consumer reporting rules make compliance hard. Demand depends on fast-growing startup customers.",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Order via online form or REST API; most reports within 24 hours; same data sources as traditional companies",
+          "date": "2014-07",
+          "url": "https://techcrunch.com/2014/07/24/checkr/amp/"
+        },
+        {
+          "field": "business_model",
+          "claim": "$25 standard and $35 premium report; bulk discounts",
+          "date": "2014-07",
+          "url": "https://techcrunch.com/2014/07/24/checkr/amp/"
+        },
+        {
+          "field": "traction",
+          "claim": "Launched April 2014",
+          "date": "2014-07",
+          "url": "https://techcrunch.com/2014/07/24/checkr/amp/"
+        },
+        {
+          "field": "traction",
+          "claim": "About 50 customers using the API",
+          "date": "2014-10",
+          "url": "https://globalventuring.com/blog/2014/10/16/checkr-jumps-to-9m-for-series-a/"
+        },
+        {
+          "field": "traction",
+          "claim": "Customers are on-demand startups; most came as inbound leads",
+          "date": "2014-10",
+          "url": "https://venturebeat.com/2014/10/14/checkr-raises-9m-to-help-on-demand-and-sharing-economy-business-with-background-checks"
+        },
+        {
+          "field": "traction",
+          "claim": "About 1,500 checks a month, growing about 25% a week",
+          "date": "2014-07",
+          "url": "https://techcrunch.com/2014/07/24/checkr/amp/"
+        },
+        {
+          "field": "team",
+          "claim": "Two software engineers who previously worked at an on-demand delivery startup that struggled with driver background checks",
+          "date": "2014-07",
+          "url": "https://techcrunch.com/2014/07/24/checkr/amp/"
+        },
+        {
+          "field": "risk",
+          "claim": "'The hardest thing to do is compliance' (FCRA)",
+          "date": "2014-10",
+          "url": "https://venturebeat.com/2014/10/14/checkr-raises-9m-to-help-on-demand-and-sharing-economy-business-with-background-checks"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Corrected by the verifier: see outcome notes."
     },
-    "research_notes": "Founded April 2014 (Global Venturing); YC Summer 2014. Entry round is the Oct 2014 Series A ($9M, outside investors); the YC $120K does not count. Series B post-money is only a reported range (250-300M); Series C valuation not public (estimate). total_funding: company blog says $550M as of Sept 2021 (aggregators say about $680M including 2022 and later money). Non-failure (still private). Weak spots for the verifier: Series B date choice (2015-10 vs 2016-03), omitted 2022/2025 rounds."
+    "research_notes": "Founded April 2014 (Global Venturing); YC Summer 2014. Entry round is the Oct 2014 Series A ($9M, outside investors); the YC $120K does not count. Series B post-money is only a reported range (250-300M); Series C valuation not public (estimate). total_funding: company blog says $550M as of Sept 2021 (aggregators say about $680M including 2022 and later money). Non-failure (still private). Weak spots for the verifier: Series B date choice (2015-10 vs 2016-03), omitted 2022/2025 rounds.",
+    "pitch_facts": [
+      {
+        "date": "2014-07",
+        "metric": "background checks per month",
+        "value": "about 1,500",
+        "quote": "processes about 1,500 background checks a month",
+        "sources": [
+          "https://techcrunch.com/2014/07/24/checkr/amp/"
+        ]
+      },
+      {
+        "date": "2014-07",
+        "metric": "weekly growth in check volume",
+        "value": "about 25% a week",
+        "quote": "growing by about 25 percent a week",
+        "sources": [
+          "https://techcrunch.com/2014/07/24/checkr/amp/"
+        ]
+      },
+      {
+        "date": "2014-07",
+        "metric": "clients",
+        "value": "about 40",
+        "quote": "has about 40 clients, including Instacart, DoorDash, and Shyp",
+        "sources": [
+          "https://techcrunch.com/2014/07/24/checkr/amp/"
+        ]
+      },
+      {
+        "date": "2014-10",
+        "metric": "customers",
+        "value": "about 50",
+        "quote": "about 50 customers were using its API",
+        "sources": [
+          "https://globalventuring.com/blog/2014/10/16/checkr-jumps-to-9m-for-series-a/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0050",
@@ -918,12 +1504,52 @@
       "Norwest Venture Partners",
       "Temasek"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Hazel",
+      "year": 2014,
+      "stage": "Series A",
+      "region": "New York area",
+      "sector": "Consumer",
+      "problem": "Online shopping carries hidden costs, such as shipping and fulfillment, that shoppers pay without seeing. A few very large retailers dominate.",
+      "product": "A new general online store, still in development, that aims to be more efficient and give shoppers more control than existing retailers. Launch is planned for next year.",
+      "business_model": "Retail margins on products sold online. Details of the pricing model are not public.",
+      "traction": "Pre-launch. No customers or revenue yet.",
+      "team": "Led by a repeat e-commerce founder with a prior exit, joined by two former colleagues.",
+      "terms": "Raising $55M at a $250M post-money valuation",
+      "risk": "Competing with the largest online retailers on price takes huge capital, and the valuation is high for a company with no product yet.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Website placeholder says 'Coming 2015'; founder declined to share product details",
+          "date": "2014-05",
+          "url": "https://fortune.com/2014/05/13/diapers-com-co-founder-quietly-working-on-new-startup-called-jet/"
+        },
+        {
+          "field": "traction",
+          "claim": "Company expected to launch in 2015",
+          "date": "2014-07",
+          "url": "https://thedomains.com/2014/07/29/founder-of-diapers-com-buys-jet-com-from-chernoff-backed-by-55-million-to-take-on-amazon"
+        },
+        {
+          "field": "team",
+          "claim": "Founder co-founded an online retailer sold to a large e-commerce company in 2010; building the new company with two former executives of that company",
+          "date": "2014-05",
+          "url": "https://fortune.com/2014/05/13/diapers-com-co-founder-quietly-working-on-new-startup-called-jet/"
+        },
+        {
+          "field": "product",
+          "claim": "Founder's blog post: the company will bring 'unprecedented transparency and efficiencies' to e-commerce and empower customers",
+          "date": "2014-07",
+          "url": "https://venturebeat.com/ai/ceo-behind-diapers-com-raises-55m-for-a-mystery-ecommerce-venture"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Corrected by the verifier: see outcome notes."
     },
-    "research_notes": "Founded April 2014 (Walmart 10-K: Marc Lore CEO of Jet.com from April 2014; Wikipedia); Global Venturing says 2013. HQ Hoboken, NJ (Wikipedia; Recode via TheDomains). Entry is the July 2014 $55M first round (no accelerator). total_funding: Global Venturing says $570M after the Nov 2015 round; Wikipedia says '$820 million over four venture rounds' (a later 2016 raise is possible but no Form D after Nov 2015 found; not included as no source). Non-failure: acquired for far more than funding. Weak spots for the verifier: Series A post-money (estimate) and the acquisition price choice."
+    "research_notes": "Founded April 2014 (Walmart 10-K: Marc Lore CEO of Jet.com from April 2014; Wikipedia); Global Venturing says 2013. HQ Hoboken, NJ (Wikipedia; Recode via TheDomains). Entry is the July 2014 $55M first round (no accelerator). total_funding: Global Venturing says $570M after the Nov 2015 round; Wikipedia says '$820 million over four venture rounds' (a later 2016 raise is possible but no Form D after Nov 2015 found; not included as no source). Non-failure: acquired for far more than funding. Weak spots for the verifier: Series A post-money (estimate) and the acquisition price choice.",
+    "pitch_facts": []
   },
   {
     "id": "c0051",
@@ -1117,12 +1743,86 @@
       "Sam Altman",
       "Ashton Kutcher"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Vega",
+      "year": 2016,
+      "stage": "Series A",
+      "region": "New York area",
+      "sector": "Healthcare",
+      "problem": "Residents of long-term care facilities are often sent to hospital for problems that could be handled on site, at high cost.",
+      "product": "Remote care services for long-term care facilities, so staff can get a physician's help quickly and avoid unnecessary transfers.",
+      "business_model": "Facilities pay a subscription. The company also bills public and private insurers for patient visits.",
+      "traction": "Live in three facilities since last summer. Says hospital transfers fell by roughly half among patients seen. Twelve full-time staff.",
+      "team": "A founding team that includes an emergency physician and a technical co-founder.",
+      "terms": "Raising $10M at a $45.5M post-money valuation",
+      "risk": "Results come from a small sample, malpractice liability is a concern, and revenue depends on insurer reimbursement.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Live in three New York nursing homes since launching in June 2015",
+          "date": "2016-01",
+          "url": "https://techcrunch.com/2016/01/14/call9-raises-10-million-series-a-led-by-index-ventures"
+        },
+        {
+          "field": "traction",
+          "claim": "Company claims it prevented 55 percent of ER trips among patients seen",
+          "date": "2016-01",
+          "url": "https://techcrunch.com/2016/01/14/call9-raises-10-million-series-a-led-by-index-ventures"
+        },
+        {
+          "field": "traction",
+          "claim": "12 full-time employees",
+          "date": "2016-01",
+          "url": "https://techcrunch.com/2016/01/14/call9-raises-10-million-series-a-led-by-index-ventures"
+        },
+        {
+          "field": "team",
+          "claim": "Former emergency medicine physician and medical school faculty member; radiology postdoctoral fellow; recent computer science graduate",
+          "date": "2016-01",
+          "url": "https://techcrunch.com/2016/01/14/call9-raises-10-million-series-a-led-by-index-ventures"
+        },
+        {
+          "field": "business_model",
+          "claim": "Subscription fee from nursing homes plus billing Medicare, Medicaid and insurers",
+          "date": "2016-01",
+          "url": "https://techcrunch.com/2016/01/14/call9-raises-10-million-series-a-led-by-index-ventures"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots). Technical.ly added as a source for the Sept 2017 $24M round."
     },
-    "research_notes": "YC S15 (TechCrunch). HQ: Palo Alto in 2016 per TechCrunch; Brooklyn, NY at shutdown per Skilled Nursing News; recorded as Brooklyn, NY. Founded 2015 per TechCrunch ('nine-month-old' in Jan 2016, came together spring 2015)."
+    "research_notes": "YC S15 (TechCrunch). HQ: Palo Alto in 2016 per TechCrunch; Brooklyn, NY at shutdown per Skilled Nursing News; recorded as Brooklyn, NY. Founded 2015 per TechCrunch ('nine-month-old' in Jan 2016, came together spring 2015).",
+    "pitch_facts": [
+      {
+        "date": "2016-01",
+        "metric": "nursing homes live",
+        "value": "3",
+        "quote": "has gone live in three nursing homes in New York",
+        "sources": [
+          "https://techcrunch.com/2016/01/14/call9-raises-10-million-series-a-led-by-index-ventures"
+        ]
+      },
+      {
+        "date": "2016-01",
+        "metric": "ER trips prevented (company claim)",
+        "value": "55% of patients seen",
+        "quote": "it has prevented 55 percent of trips to the ER in the patients it has seen",
+        "sources": [
+          "https://techcrunch.com/2016/01/14/call9-raises-10-million-series-a-led-by-index-ventures"
+        ]
+      },
+      {
+        "date": "2016-01",
+        "metric": "full-time employees",
+        "value": "12",
+        "quote": "currently employs 12 people full time",
+        "sources": [
+          "https://techcrunch.com/2016/01/14/call9-raises-10-million-series-a-led-by-index-ventures"
+        ]
+      }
+    ]
   },
   {
     "id": "c0053",
@@ -1279,12 +1979,62 @@
       "Norwest Venture Partners",
       "Menlo Ventures"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Shale",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "Elsewhere in the US",
+      "sector": "Hardware",
+      "problem": "Warehouses need to pick orders faster as e-commerce grows.",
+      "product": "Robots and software to automate order fulfillment in e-commerce and retail warehouses. Still in development.",
+      "business_model": "Will sell its systems to e-commerce and retail warehouse operators. Pricing is not public.",
+      "traction": "Founded last year. Pilot programs with customers are under way.",
+      "team": "Founders with warehouse-automation, robotics and hardware product experience. The new money will grow the engineering team.",
+      "terms": "Raising $6M at a $30M post-money valuation",
+      "risk": "Robots are costly and slow to deploy, and several funded startups are chasing the same opening.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "founded in 2015; customer pilot programs in progress",
+          "date": "2016-03",
+          "url": "https://www.dcvelocity.com/articles/27900-6-river-systems-lands-6-million-funding-to-develop-warehouse-fulfillment-robot"
+        },
+        {
+          "field": "team",
+          "claim": "founders came from Mimio (classroom technology) and Kiva Systems (warehouse robotics, acquired by Amazon in 2012)",
+          "date": "2016-03",
+          "url": "https://www.dcvelocity.com/articles/27900-6-river-systems-lands-6-million-funding-to-develop-warehouse-fulfillment-robot"
+        },
+        {
+          "field": "problem",
+          "claim": "Amazon Robotics now serves only Amazon; investor: the acquisition of Kiva left a void in this space",
+          "date": "2016-03",
+          "url": "https://www.dcvelocity.com/articles/27900-6-river-systems-lands-6-million-funding-to-develop-warehouse-fulfillment-robot"
+        },
+        {
+          "field": "risk",
+          "claim": "other robotics startups pursuing warehouse automation: Clearpath, Locus, Harvest",
+          "date": "2016-03",
+          "url": "https://www.dcvelocity.com/articles/27900-6-river-systems-lands-6-million-funding-to-develop-warehouse-fulfillment-robot"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27. Decision 8 (rules v1.9: debt is ignored): the 2015-09 Form D ($655K, 10 investors) is marked debt only, with no option/convertible flag, so it isn't an entry round; the 2016 seed stands."
     },
-    "research_notes": "Total funding: TechCrunch 2018 says $21M was raised 'over the past two years' before the $25M Series B, so 46M (CB Insights shows $46.66M; not used as a source). The Xconomy article for the 2017 round (cited as $21.6M total) could not be opened (certificate error). HQ: Waltham, MA per Shopify's filing; TechCrunch says Boston-based. Later (2023) Shopify sold 6RS to Ocado; the first exit (Shopify 2019) is used. Non-failure: price 393.7M >> 46M funding."
+    "research_notes": "Total funding: TechCrunch 2018 says $21M was raised 'over the past two years' before the $25M Series B, so 46M (CB Insights shows $46.66M; not used as a source). The Xconomy article for the 2017 round (cited as $21.6M total) could not be opened (certificate error). HQ: Waltham, MA per Shopify's filing; TechCrunch says Boston-based. Later (2023) Shopify sold 6RS to Ocado; the first exit (Shopify 2019) is used. Non-failure: price 393.7M >> 46M funding.",
+    "pitch_facts": [
+      {
+        "date": "2016-03",
+        "metric": "customer pilots",
+        "value": "in progress",
+        "quote": "supporting the ongoing customer pilot programs (paraphrase)",
+        "sources": [
+          "https://www.dcvelocity.com/articles/27900-6-river-systems-lands-6-million-funding-to-develop-warehouse-fulfillment-robot"
+        ]
+      }
+    ]
   },
   {
     "id": "c0055",
@@ -1425,12 +2175,83 @@
       "Dragoneer Investment Group",
       "Silver Lake"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Monsoon",
+      "year": 2016,
+      "stage": "Series A",
+      "region": "Elsewhere in the US",
+      "sector": "Fintech",
+      "problem": "Many insurance prices rest mainly on demographic data rather than actual behavior, so low-risk customers end up paying for high-risk ones.",
+      "product": "An insurance startup that sells and services policies through a mobile app and uses mobile data to price them.",
+      "business_model": "A licensed insurer that earns premiums, backed by reinsurance.",
+      "traction": "Just launched in one state after a private trial, and has applied in more. It says its best-rated customers save substantially.",
+      "team": "A founder with industry experience and a technical co-founder.",
+      "terms": "Raising $5M at a $22.7M post-money valuation",
+      "risk": "Getting licensed state by state is slow and needs capital, and behavior-based pricing is unproven at scale.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Officially launching in Ohio; applied in Illinois; targets ten more states by early 2017",
+          "date": "2016-10",
+          "url": "https://techcrunch.com/2016/10/25/root-insurance-launches-a-new-car-insurance-company"
+        },
+        {
+          "field": "traction",
+          "claim": "Launched publicly after limited private availability; licensed carrier in one state",
+          "date": "2016-10",
+          "url": "https://www.prweb.com/releases/2016/10/prweb13792734.htm"
+        },
+        {
+          "field": "traction",
+          "claim": "Company says it cut prices in half for the best 30% of drivers; average savings about 20%",
+          "date": "2016-10",
+          "url": "https://techcrunch.com/2016/10/25/root-insurance-launches-a-new-car-insurance-company"
+        },
+        {
+          "field": "team",
+          "claim": "CEO worked in insurance from a young age and began at a large insurer out of college",
+          "date": "2016-10",
+          "url": "https://techcrunch.com/2016/10/25/root-insurance-launches-a-new-car-insurance-company"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founder serves as Chief Technical Officer",
+          "date": "2016-10",
+          "url": "https://www.prweb.com/releases/2016/10/prweb13792734.htm"
+        },
+        {
+          "field": "business_model",
+          "claim": "Licensed carrier, reinsured; insures only good drivers",
+          "date": "2016-10",
+          "url": "https://www.prweb.com/releases/2016/10/prweb13792734.htm"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All entry and IPO numbers confirmed; stale $3M notes removed."
     },
-    "research_notes": "WEAK SPOTS for the verifier: (1) entry round amount/date: $3M first reported Oct 2016 vs Crunchbase News's $5M Series A in Mar 2016; (2) 2017-2019 round valuations: C is an estimate; D and E are press 'valuation' figures not labeled pre/post; (3) lock-up end Mar 8, 2021 (8-K) and the Mar 8 close; (4) total_funding 523M is TechCrunch's 'total equity raised' after Series E (the Series E-1 $10M SAFE conversion is presumably included); no equity was sold between Sept 2019 and the IPO. Non-failure: market cap ~$3.1B at lock-up end, above funding."
+    "research_notes": "WEAK SPOTS for the verifier: (1) entry round amount/date: $3M first reported Oct 2016 vs Crunchbase News's $5M Series A in Mar 2016; (2) 2017-2019 round valuations: C is an estimate; D and E are press 'valuation' figures not labeled pre/post; (3) lock-up end Mar 8, 2021 (8-K) and the Mar 8 close; (4) total_funding 523M is TechCrunch's 'total equity raised' after Series E (the Series E-1 $10M SAFE conversion is presumably included); no equity was sold between Sept 2019 and the IPO. Non-failure: market cap ~$3.1B at lock-up end, above funding.",
+    "pitch_facts": [
+      {
+        "date": "2016-10",
+        "metric": "launch footprint",
+        "value": "launched in one state (Ohio); applied in Illinois; targeting ten more states by early 2017",
+        "quote": "Officially launching in Ohio ... has applied for approval in Illinois",
+        "sources": [
+          "https://techcrunch.com/2016/10/25/root-insurance-launches-a-new-car-insurance-company"
+        ]
+      },
+      {
+        "date": "2016-10",
+        "metric": "claimed savings",
+        "value": "prices cut in half for best 30% of drivers; about 20% average savings (company claim)",
+        "quote": "cut prices in half for the best 30% of drivers",
+        "sources": [
+          "https://techcrunch.com/2016/10/25/root-insurance-launches-a-new-car-insurance-company"
+        ]
+      }
+    ]
   },
   {
     "id": "c0056",
@@ -1602,12 +2423,89 @@
       "Eric Schmidt",
       "Marc Benioff"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Linden",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Fintech",
+      "problem": "Recent graduates often lack credit history, so they struggle to fund a new business or an unusual career path.",
+      "product": "An online platform that funds recent graduates using their academic records. Individual backers supply the money.",
+      "business_model": "Takes a small percentage of money raised and a small cut of repayments to backers.",
+      "traction": "Early stage. A few graduates have been funded so far.",
+      "team": "An experienced technology executive.",
+      "terms": "Raising $1.8M at a $8.8M post-money valuation",
+      "risk": "Returns for backers are untested, and many funded graduates may not succeed.",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Graduates verify academic credentials, set a funding target; commit up to 7% of income; nothing owed in years under $30K",
+          "date": "2012-08",
+          "url": "https://techcrunch.com/?p=624659"
+        },
+        {
+          "field": "product",
+          "claim": "Share of income over 10 years",
+          "date": "2012-08",
+          "url": "https://fortune.com/2012/08/08/ex-google-exec-brings-kickstarter-model-to-careers-of-new-grads/"
+        },
+        {
+          "field": "business_model",
+          "claim": "3% of funding offered to students and 1.5% of money returned to investors",
+          "date": "2012-08",
+          "url": "https://fortune.com/2012/08/08/ex-google-exec-brings-kickstarter-model-to-careers-of-new-grads/"
+        },
+        {
+          "field": "traction",
+          "claim": "Pilot at Rhode Island School of Design; Arizona State, Dartmouth, Michigan, Washington planned for the fall",
+          "date": "2012-08",
+          "url": "https://techcrunch.com/?p=624659"
+        },
+        {
+          "field": "traction",
+          "claim": "Pilot already helped finance several would-be entrepreneurs",
+          "date": "2012-08",
+          "url": "https://fortune.com/2012/08/08/ex-google-exec-brings-kickstarter-model-to-careers-of-new-grads/"
+        },
+        {
+          "field": "team",
+          "claim": "Founder spent 8 years at Google, latest as president of the enterprise business",
+          "date": "2012-08",
+          "url": "https://fortune.com/2012/08/08/ex-google-exec-brings-kickstarter-model-to-careers-of-new-grads/"
+        },
+        {
+          "field": "risk",
+          "claim": "Founder: 'Will some fail? Yes.'; 6% return assumption untested",
+          "date": "2012-08",
+          "url": "https://fortune.com/2012/08/08/ex-google-exec-brings-kickstarter-model-to-careers-of-new-grads/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots)."
     },
-    "research_notes": "Failure? No (IPO market cap at lock-up end $9.59B vs $166M total funding). Seed is the first equity round with outside investors (press Aug 2012, $1.75M, fits a $250K or $500K check under the 50% limit). Entry post-money is an estimate (no valuation ever published for the early rounds); every pre-IPO round uses the estimate rule, so all pre-IPO post-moneys are flagged. total_funding = aggregate liquidation preference of all convertible preferred in the 424B4 table ($166,257K at Dec 31, 2019 and Sep 30, 2020); the pre-IPO round amounts used above sum to $139.5M, lower than $166.3M because press-announced amounts are used for the C extension ($32.5M vs $55.6M C-1 in the 424B4) and Series D ($50M vs $54.1M). Upstart's Forge Global page could not be opened (HTTP 403). Series B date (month) and amount are the weakest items: verify against another source if one can be found."
+    "research_notes": "Failure? No (IPO market cap at lock-up end $9.59B vs $166M total funding). Seed is the first equity round with outside investors (press Aug 2012, $1.75M, fits a $250K or $500K check under the 50% limit). Entry post-money is an estimate (no valuation ever published for the early rounds); every pre-IPO round uses the estimate rule, so all pre-IPO post-moneys are flagged. total_funding = aggregate liquidation preference of all convertible preferred in the 424B4 table ($166,257K at Dec 31, 2019 and Sep 30, 2020); the pre-IPO round amounts used above sum to $139.5M, lower than $166.3M because press-announced amounts are used for the C extension ($32.5M vs $55.6M C-1 in the 424B4) and Series D ($50M vs $54.1M). Upstart's Forge Global page could not be opened (HTTP 403). Series B date (month) and amount are the weakest items: verify against another source if one can be found.",
+    "pitch_facts": [
+      {
+        "date": "2012-08",
+        "metric": "fees",
+        "value": "3% of funding offered; 1.5% of money returned to investors",
+        "quote": "3% cut ... 1.5% cut",
+        "sources": [
+          "https://fortune.com/2012/08/08/ex-google-exec-brings-kickstarter-model-to-careers-of-new-grads/"
+        ]
+      },
+      {
+        "date": "2012-08",
+        "metric": "pilot",
+        "value": "1 school live, 4 more in the fall",
+        "quote": "Rhode Island School of Design ... planned for that fall",
+        "sources": [
+          "https://techcrunch.com/?p=624659"
+        ]
+      }
+    ]
   },
   {
     "id": "c0057",

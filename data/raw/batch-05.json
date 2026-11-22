@@ -248,8 +248,72 @@
       "Salesforce Ventures",
       "Silicon Valley Bank"
     ],
-    "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_facts": [
+      {
+        "date": "2013-12",
+        "metric": "service subscribers",
+        "value": "1,700+",
+        "quote": "We have reached 1700+ subscribers to our service",
+        "sources": [
+          "https://auth0.com/blog/Closing-2013-Update-on-Auth0"
+        ]
+      },
+      {
+        "date": "2013-12",
+        "metric": "apps supported for SSO",
+        "value": "1,000+",
+        "quote": "Auth0 easily integrates with +1000 of apps that are SAML, WS-Fed or OAuth capable",
+        "sources": [
+          "https://auth0.com/blog/Closing-2013-Update-on-Auth0"
+        ]
+      }
+    ],
+    "pitch_card": {
+      "codename": "Project Agate",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "Seattle area",
+      "sector": "Enterprise Software",
+      "problem": "Most apps need the same security plumbing, and building it in-house is slow, brittle and risky.",
+      "product": "A developer tool that handles a common piece of app security, so teams add it with a small integration instead of building it themselves.",
+      "business_model": "A hosted service, or customers can deploy their own instance in any cloud or on their own servers.",
+      "traction": "Launched a year ago. More than 1,700 sign-ups, and several companies run a self-hosted version daily.",
+      "team": "Two technical co-founders with long experience in security software, including work for a large software company.",
+      "terms": "Raising $2.4M at a $12M post-money valuation",
+      "risk": "Security is critical, so buyers may hesitate to trust a young startup. Established vendors compete.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Auth0 announced February 10, 2013",
+          "date": "2013-02",
+          "url": "https://auth0.com/blog/announcing-auth0/"
+        },
+        {
+          "field": "traction",
+          "claim": "1,700+ subscribers to the service; many companies using the private cloud appliance daily",
+          "date": "2013-12",
+          "url": "https://auth0.com/blog/Closing-2013-Update-on-Auth0"
+        },
+        {
+          "field": "team",
+          "claim": "Eugenio Pace (program and product management) and Matias Woloski (subject matter expert) on the Microsoft patterns & practices claims-based identity guide",
+          "date": "2011-09",
+          "url": "https://learn.microsoft.com/en-us/previous-versions/msp-n-p/ff359116(v=pandp.10)"
+        },
+        {
+          "field": "business_model",
+          "claim": "'Use Auth0 as a service. Deploy your own instance... Run it on-premises.'",
+          "date": "2014-02",
+          "url": "http://web.archive.org/web/20140208032058/http://www.auth0.com/"
+        },
+        {
+          "field": "product",
+          "claim": "Connects apps to enterprise (AD, LDAP, Office365, Google Apps) and social (Facebook, Twitter, LinkedIn, etc.) identity providers via SDKs",
+          "date": "2014-02",
+          "url": "http://web.archive.org/web/20140208032058/http://www.auth0.com/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks). Entry date corrected to the Form D first sale (2014-02); a pitch fact dated after it was removed."
@@ -574,7 +638,46 @@
       "Institutional Venture Partners"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Elm",
+      "year": 2014,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "problem": "Online video creators want better ways to make money from their work.",
+      "product": "A new online video service focused on short-form content from creators. Still in development; details are promised later this year.",
+      "business_model": "Not yet disclosed.",
+      "traction": "Pre-launch. No product or users yet.",
+      "team": "Experienced media and technology executives, with a team of product and engineering staff.",
+      "terms": "Raising $77M at a $350M post-money valuation",
+      "risk": "This is a very large round at a high valuation before any product exists, and online video is crowded with free options.",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "focused mainly on original video content; more details later in the year; 'we still have more work to do'",
+          "date": "2014-06",
+          "url": "https://venturebeat.com/technology/former-hulu-boss-raises-75m-for-new-video-startup-vessel"
+        },
+        {
+          "field": "problem",
+          "claim": "author expects it to target online video creators, possibly paying them more than rival platforms (speculation in the article)",
+          "date": "2014-06",
+          "url": "https://venturebeat.com/technology/former-hulu-boss-raises-75m-for-new-video-startup-vessel"
+        },
+        {
+          "field": "team",
+          "claim": "team includes the former CEO, CTO, head of advertising and VP of product of a large streaming service; 'strong experience building and innovating at places like Hulu, Netflix and Amazon'",
+          "date": "2014-06",
+          "url": "https://venturebeat.com/technology/former-hulu-boss-raises-75m-for-new-video-startup-vessel"
+        },
+        {
+          "field": "traction",
+          "claim": "pre-launch; product details not yet public",
+          "date": "2014-06",
+          "url": "https://venturebeat.com/technology/former-hulu-boss-raises-75m-for-new-video-startup-vessel"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
@@ -627,12 +730,68 @@
       "Social Capital",
       "Y Combinator"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Draco",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Fintech",
+      "problem": "Many young people find bank statements and budgeting tools hard to read, so they rarely track their spending.",
+      "product": "A mobile app that links to bank accounts and explains spending through a chat-style conversation, with weekly summaries, category breakdowns and comparisons. Users tap suggested replies instead of typing.",
+      "business_model": "Free to use. No revenue yet; the company is still testing how to make money.",
+      "traction": "Live on both major mobile platforms. User numbers are not disclosed.",
+      "team": "A small founding team that plans to hire machine-learning engineers.",
+      "terms": "Raising $1.2M at a $6M post-money valuation",
+      "risk": "There is no business model yet, and banks and established finance apps offer similar spending insights for free.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Available as iOS and Android app; no user numbers given",
+          "date": "2016-05",
+          "url": "https://techcrunch.com/2016/05/23/penny-raises-1-2m-in-seed-funding-for-its-personal-finance-bot/"
+        },
+        {
+          "field": "traction",
+          "claim": "Chat-based coach launched with pre-written prompts",
+          "date": "2015-10",
+          "url": "https://techcrunch.com/2015/10/15/penny-is-a-chat-based-personal-finance-coach/"
+        },
+        {
+          "field": "team",
+          "claim": "Plans to hire one or two people with machine learning expertise",
+          "date": "2016-05",
+          "url": "https://techcrunch.com/2016/05/23/penny-raises-1-2m-in-seed-funding-for-its-personal-finance-bot/"
+        },
+        {
+          "field": "business_model",
+          "claim": "No monetization components yet",
+          "date": "2016-05",
+          "url": "https://techcrunch.com/2016/05/23/penny-raises-1-2m-in-seed-funding-for-its-personal-finance-bot/"
+        },
+        {
+          "field": "problem",
+          "claim": "Consumers dislike bank portals and find statements hard to parse; designed for younger users",
+          "date": "2015-10",
+          "url": "https://techcrunch.com/2015/10/15/penny-is-a-chat-based-personal-finance-coach/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
-    "research_notes": "Failure under the mix rule (acqui-hire style sale, undisclosed price, treated as 0.5x funding). Total funding: TechCrunch says $1.2M seed. Free trackers (CB Insights page, not opened as a source) show about $1.32M total, probably the $1.2M seed plus a YC investment of about $120K; I did not use that figure because no allowed source states it. If the verifier prefers $1.32M, the acquisition value becomes $660,000 (still below funding, still a failure). HQ: YC's company page lists San Francisco (American Banker gives no city). TechCrunch 2016 article has no numeric traction facts, so pitch_facts is empty."
+    "research_notes": "Failure under the mix rule (acqui-hire style sale, undisclosed price, treated as 0.5x funding). Total funding: TechCrunch says $1.2M seed. Free trackers (CB Insights page, not opened as a source) show about $1.32M total, probably the $1.2M seed plus a YC investment of about $120K; I did not use that figure because no allowed source states it. If the verifier prefers $1.32M, the acquisition value becomes $660,000 (still below funding, still a failure). HQ: YC's company page lists San Francisco (American Banker gives no city). TechCrunch 2016 article has no numeric traction facts, so pitch_facts is empty.",
+    "pitch_facts": [
+      {
+        "date": "2016-05",
+        "metric": "monetization",
+        "value": "no monetization yet",
+        "quote": "the app currently doesn't have any monetization components",
+        "sources": [
+          "https://techcrunch.com/2016/05/23/penny-raises-1-2m-in-seed-funding-for-its-personal-finance-bot/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0086",
@@ -715,12 +874,89 @@
       "GGV Capital",
       "Grab"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Canyon",
+      "year": 2016,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Transportation",
+      "problem": "Self-driving vehicles could move people and goods without drivers, but the software that makes driving decisions is still a hard, unsolved problem.",
+      "product": "Self-driving software and hardware for commercial fleets.",
+      "business_model": "Sales to business fleets on fixed routes, such as delivery, ride-hailing and transit. Automaker deals are possible later.",
+      "traction": "Has approval to test on public roads. A few test vehicles are being prepared, and pilots with partners are planned.",
+      "team": "A team of AI researchers.",
+      "terms": "Raising $12M at a $54.5M post-money valuation",
+      "risk": "Large tech companies and automakers are spending far more on autonomy, and safety of the approach is unproven.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "California autonomous vehicle testing license awarded April 2016",
+          "date": "2016-04",
+          "url": "https://fortune.com/2016/08/30/self-driving-drive-ai"
+        },
+        {
+          "field": "traction",
+          "claim": "Six autonomous test vehicles being outfitted; pilot programs with unnamed partners planned",
+          "date": "2016-08",
+          "url": "https://fortune.com/2016/08/30/self-driving-drive-ai"
+        },
+        {
+          "field": "team",
+          "claim": "Eight co-founders, all from Stanford's AI Lab",
+          "date": "2016-08",
+          "url": "https://fortune.com/2016/08/30/self-driving-drive-ai"
+        },
+        {
+          "field": "team",
+          "claim": "Former GM board member (seven years, until June 2016) joined the board",
+          "date": "2016-08",
+          "url": "https://fortune.com/2016/08/30/self-driving-drive-ai"
+        },
+        {
+          "field": "product",
+          "claim": "Deep learning from object recognition to decision-making; retrofit kits for business fleets",
+          "date": "2016-08",
+          "url": "https://fortune.com/2016/08/30/self-driving-drive-ai"
+        },
+        {
+          "field": "business_model",
+          "claim": "Prove technology with route-based fleets (freight delivery, ride-sharing, transit); later work with automakers",
+          "date": "2016-08",
+          "url": "https://fortune.com/2016/08/30/self-driving-drive-ai"
+        },
+        {
+          "field": "risk",
+          "claim": "Competitors named: Google, Tesla, Uber, Ford, GM, Toyota, nuTonomy",
+          "date": "2016-08",
+          "url": "https://fortune.com/2016/08/30/self-driving-drive-ai"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks). Open rule question 13 (batch-05 sheet): cap the estimated June 2017 Series B post-money ($277.8M) at the next reported round's pre-money ($185M)?"
     },
-    "research_notes": "Failure under the mix rule (exit $38.5M estimated vs $77M funding; company was days from closing). Weak spots for the verifier: (1) entry date: The Verge says the $12M came 'last year' (2015), press first reported it 2016-08; (2) the 2017 valuation of $200M is assigned to the Sept 2017 round (see round notes); (3) Series A post-money is an estimate. HQ Mountain View per TechCrunch 2019 ('Mountain View headquarters'). No numeric business traction facts before Aug 2016 in the articles (pre-launch), so pitch_facts is empty."
+    "research_notes": "Failure under the mix rule (exit $38.5M estimated vs $77M funding; company was days from closing). Weak spots for the verifier: (1) entry date: The Verge says the $12M came 'last year' (2015), press first reported it 2016-08; (2) the 2017 valuation of $200M is assigned to the Sept 2017 round (see round notes); (3) Series A post-money is an estimate. HQ Mountain View per TechCrunch 2019 ('Mountain View headquarters'). No numeric business traction facts before Aug 2016 in the articles (pre-launch), so pitch_facts is empty.",
+    "pitch_facts": [
+      {
+        "date": "2016-08",
+        "metric": "test vehicles",
+        "value": "6 being outfitted",
+        "quote": "Six autonomous test vehicles",
+        "sources": [
+          "https://fortune.com/2016/08/30/self-driving-drive-ai"
+        ]
+      },
+      {
+        "date": "2016-04",
+        "metric": "testing permit",
+        "value": "California AV testing license",
+        "quote": "license to test autonomous vehicles in California",
+        "sources": [
+          "https://fortune.com/2016/08/30/self-driving-drive-ai"
+        ]
+      }
+    ]
   },
   {
     "id": "c0087",
@@ -789,12 +1025,52 @@
       "Madrona Venture Group",
       "Lightspeed Venture Partners"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Magpie",
+      "year": 2016,
+      "stage": "Series A",
+      "region": "Seattle area",
+      "sector": "Enterprise Software",
+      "problem": "Large companies want to run modern cloud software across providers without lock-in, but the open-source tools for this are still hard to set up.",
+      "product": "No product yet. Plans cloud infrastructure tooling, plus support and services, to help enterprises adopt popular open-source software.",
+      "business_model": "Sells products, plus support and services, around open-source software.",
+      "traction": "None yet. Its first offerings are expected in a few months.",
+      "team": "Two co-founders, a senior engineer and a senior product leader from a large tech company, both with deep open-source infrastructure experience.",
+      "terms": "Raising $8.5M at a $38.6M post-money valuation",
+      "risk": "Large cloud providers offer competing managed services, and open-source companies often struggle to convert free users into paying customers.",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Gaps in the Kubernetes toolchain, especially standing up clusters; enterprise worries about cloud lock-in",
+          "date": "2016-11",
+          "url": "https://techcrunch.com/2016/11/17/kubernetes-founders-launch-heptio-with-8-5m-in-funding-to-help-bring-containers-to-the-enterprise/"
+        },
+        {
+          "field": "traction",
+          "claim": "Likely no services on the market for the next few months; team is just the two founders",
+          "date": "2016-11",
+          "url": "https://techcrunch.com/2016/11/17/kubernetes-founders-launch-heptio-with-8-5m-in-funding-to-help-bring-containers-to-the-enterprise/"
+        },
+        {
+          "field": "team",
+          "claim": "Craig McLuckie (former Google group product manager) and Joe Beda co-started Kubernetes at Google",
+          "date": "2016-11",
+          "url": "https://techcrunch.com/2016/11/17/kubernetes-founders-launch-heptio-with-8-5m-in-funding-to-help-bring-containers-to-the-enterprise/"
+        },
+        {
+          "field": "business_model",
+          "claim": "A product company that also expects to sell support and services",
+          "date": "2016-11",
+          "url": "https://techcrunch.com/2016/11/17/kubernetes-founders-launch-heptio-with-8-5m-in-funding-to-help-bring-containers-to-the-enterprise/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
-    "research_notes": "Strong performer: Series A $8.5M (est. post $38.6M) to a $435M exit (excluding $117M employee retention); 13x total funding of $33.5M. Total funding = $8.5M + $25M (TechCrunch). Weak spots for the verifier: Series A post-money is an estimate; the exit price uses the 10-K net figure plus cash acquired; close date is inferred from Dec 2018 coverage. At entry (Nov 2016) the company was two founders (Kubernetes co-creators Craig McLuckie and Joe Beda) with no product yet (TechCrunch: 'the company likely won't have any services on the market for the next few months'; 'For now, the Heptio team is just McLuckie and Beda'). No numeric pitch facts."
+    "research_notes": "Strong performer: Series A $8.5M (est. post $38.6M) to a $435M exit (excluding $117M employee retention); 13x total funding of $33.5M. Total funding = $8.5M + $25M (TechCrunch). Weak spots for the verifier: Series A post-money is an estimate; the exit price uses the 10-K net figure plus cash acquired; close date is inferred from Dec 2018 coverage. At entry (Nov 2016) the company was two founders (Kubernetes co-creators Craig McLuckie and Joe Beda) with no product yet (TechCrunch: 'the company likely won't have any services on the market for the next few months'; 'For now, the Heptio team is just McLuckie and Beda'). No numeric pitch facts.",
+    "pitch_facts": []
   },
   {
     "id": "c0088",
@@ -860,12 +1136,74 @@
       "BMW i Ventures",
       "Toyota AI Ventures"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Heron",
+      "year": 2016,
+      "stage": "Series A",
+      "region": "Elsewhere in the US",
+      "sector": "Hardware",
+      "problem": "Self-driving cars need to see fine detail and judge how fast nearby objects are moving.",
+      "product": "A lidar sensor for autonomous vehicles that also measures how fast objects are moving. The current unit is about the size of a drink can. A smaller version with no moving parts is in development.",
+      "business_model": "Plans to sell units to carmakers, autonomous-vehicle developers and suppliers, plus security customers.",
+      "traction": "A working system, not yet tuned on a vehicle. 22 full-time staff.",
+      "team": "Engineers with a laser research background.",
+      "terms": "Raising $3.5M at a $15.9M post-money valuation",
+      "risk": "Better-funded lidar makers lead the market, and it must shrink the unit and cut cost.",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Frequency modulation gives range, size and motion; current system about soda-can size; miniaturized version without mechanical parts planned",
+          "date": "2016-12",
+          "url": "https://techcrunch.com/2016/12/12/blackmore-raises-3-5-million-to-build-better-eyes-for-your-self-driving-car/"
+        },
+        {
+          "field": "business_model",
+          "claim": "Expects relationships with OEMs, AV startups and tier 1 suppliers; defense background drives non-automotive business",
+          "date": "2016-12",
+          "url": "https://techcrunch.com/2016/12/12/blackmore-raises-3-5-million-to-build-better-eyes-for-your-self-driving-car/"
+        },
+        {
+          "field": "traction",
+          "claim": "'We already have a working system, now we need to get it dialed in on a vehicle'",
+          "date": "2016-12",
+          "url": "https://techcrunch.com/2016/12/12/blackmore-raises-3-5-million-to-build-better-eyes-for-your-self-driving-car/"
+        },
+        {
+          "field": "traction",
+          "claim": "22 full-time staff",
+          "date": "2016-12",
+          "url": "https://techcrunch.com/2016/12/12/blackmore-raises-3-5-million-to-build-better-eyes-for-your-self-driving-car/"
+        },
+        {
+          "field": "team",
+          "claim": "Spun out of a photonics R&D firm that built lidar for precision laser cutting/welding and military surveillance",
+          "date": "2016-12",
+          "url": "https://techcrunch.com/2016/12/12/blackmore-raises-3-5-million-to-build-better-eyes-for-your-self-driving-car/"
+        },
+        {
+          "field": "risk",
+          "claim": "Competes with well-funded lidar makers Quanergy and Velodyne",
+          "date": "2016-12",
+          "url": "https://techcrunch.com/2016/12/12/blackmore-raises-3-5-million-to-build-better-eyes-for-your-self-driving-car/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
     },
-    "research_notes": "Moderate success: $74.7M exit vs $21.5M funding (3.5x), so not a failure under the mix rule. Founded 2016 as a spin-out of Bridger Photonics (TechCrunch 2016 and 2019: 'spun out of ... Bridger Photonics'; 'founded in January 2016' comes from a search-result summary of a trade article that I did not open). Series A and Series B post-moneys are estimates (no valuation reported). Total funding $21.5M is TechCrunch/Crunchbase News (3.5 + 18). No numeric pitch facts (pre-revenue lidar developer)."
+    "research_notes": "Moderate success: $74.7M exit vs $21.5M funding (3.5x), so not a failure under the mix rule. Founded 2016 as a spin-out of Bridger Photonics (TechCrunch 2016 and 2019: 'spun out of ... Bridger Photonics'; 'founded in January 2016' comes from a search-result summary of a trade article that I did not open). Series A and Series B post-moneys are estimates (no valuation reported). Total funding $21.5M is TechCrunch/Crunchbase News (3.5 + 18). No numeric pitch facts (pre-revenue lidar developer).",
+    "pitch_facts": [
+      {
+        "date": "2016-12",
+        "metric": "full-time staff",
+        "value": "22",
+        "quote": "employs 22 full-time staff",
+        "sources": [
+          "https://techcrunch.com/2016/12/12/blackmore-raises-3-5-million-to-build-better-eyes-for-your-self-driving-car/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0089",
@@ -1000,9 +1338,57 @@
         "sources": [
           "https://techcrunch.com/2016/10/19/productboard-raises-1-3-million-to-help-product-teams-prioritize-what-to-build-next/"
         ]
+      },
+      {
+        "date": "2016-09",
+        "metric": "pricing",
+        "value": "tiered plans from $24 per month; startup plan $99 per month; custom enterprise pricing",
+        "quote": "Plans start at $24 per month",
+        "sources": [
+          "https://techcrunch.com/2016/09/12/productboard-helps-product-managers-figure-out-what-to-build-next-and-why"
+        ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Amber",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "problem": "Product teams gather feature requests from support tickets, emails and research, but track them in spreadsheets and wikis, so prioritizing is hard.",
+      "product": "Software that collects customer feedback, links it to planned features and goals, and scores features by user impact. Connects to common support tools.",
+      "business_model": "Monthly software subscriptions in tiers, with custom pricing for large companies.",
+      "traction": "Launched publicly last month after a paid beta. Over 150 customers, up from over 100 paying beta customers.",
+      "team": "An experienced product leader from an enterprise software company, with an engineering co-founder as CTO.",
+      "terms": "Raising $1.3M at a $6.5M post-money valuation",
+      "risk": "A narrow category: teams may stick with free general tools, and larger vendors could add similar features.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Over 150 customers at the seed announcement, up from over 100 paying beta customers",
+          "date": "2016-10",
+          "url": "https://techcrunch.com/2016/10/19/productboard-raises-1-3-million-to-help-product-teams-prioritize-what-to-build-next/"
+        },
+        {
+          "field": "traction",
+          "claim": "Official public launch in September 2016 after a beta",
+          "date": "2016-09",
+          "url": "https://techcrunch.com/2016/09/12/productboard-helps-product-managers-figure-out-what-to-build-next-and-why"
+        },
+        {
+          "field": "team",
+          "claim": "Founder was employee No. 6 at a business intelligence company and rose from junior PM to VP of product management; co-founder is CTO",
+          "date": "2016-09",
+          "url": "https://techcrunch.com/2016/09/12/productboard-helps-product-managers-figure-out-what-to-build-next-and-why"
+        },
+        {
+          "field": "business_model",
+          "claim": "Tiered plans from $24/month, startup plan $99/month, custom pricing for large companies",
+          "date": "2016-10",
+          "url": "https://techcrunch.com/2016/10/19/productboard-raises-1-3-million-to-help-product-teams-prioritize-what-to-build-next/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks)."
@@ -1423,7 +1809,40 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Condor",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Media",
+      "problem": "Readers face more news than they can keep up with, especially on mobile devices.",
+      "product": "A mobile news app with its own editorial approach, still in development, meant to help people get informed quickly. Most details are not yet public.",
+      "business_model": "Not yet disclosed.",
+      "traction": "Pre-launch. A five-person team, backed by experienced angel investors, plans to hire more engineers.",
+      "team": "Two experienced internet entrepreneurs.",
+      "terms": "Raising $750K at a $3.8M post-money valuation",
+      "risk": "The product is unproven, consumer news apps are crowded, and there is no business model yet.",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Mobile news startup addressing information overload; not a pure aggregator; details under wraps; goal to educate people in 5 minutes",
+          "date": "2012-04",
+          "url": "https://techcrunch.com/2012/04/27/all-star-cast-invests-750k-in-ben-huh-and-matt-galligans-mobile-news-startup-circa/"
+        },
+        {
+          "field": "traction",
+          "claim": "Five-person company; pre-launch; 'all-star cast' of angel investors",
+          "date": "2012-04",
+          "url": "https://techcrunch.com/2012/04/27/all-star-cast-invests-750k-in-ben-huh-and-matt-galligans-mobile-news-startup-circa/"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founders from SimpleGeo and the Cheezburger network",
+          "date": "2012-04",
+          "url": "https://techcrunch.com/2012/04/27/all-star-cast-invests-750k-in-ben-huh-and-matt-galligans-mobile-news-startup-circa/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 by a fresh subagent (entry round, entry rule, outcome, weak spots, v1.8 checks). Derived 2014 round corrected to $3.3M."
@@ -1628,7 +2047,52 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Tamarack",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Education",
+      "problem": "Quality university teaching reaches relatively few students, and most online offerings are recorded lectures with little interaction.",
+      "product": "An online learning platform that partners with universities to offer free interactive courses at large scale.",
+      "business_model": "Courses are free to students. The revenue model is not yet set.",
+      "traction": "Several universities have signed on and pilot courses have run, with more planned. The founders' earlier free online classes drew large international enrollments.",
+      "team": "Two university faculty members with technical backgrounds.",
+      "terms": "Raising $22.2M at a $101M post-money valuation",
+      "risk": "Courses carry no formal credit, faculty buy-in is uncertain, and rival platforms are launching.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Princeton, Stanford, Michigan and UPenn will use the platform",
+          "date": "2012-04",
+          "url": "https://techcrunch.com/2012/04/18/coursera-raises-16m/"
+        },
+        {
+          "field": "traction",
+          "claim": "Seven beta courses run; 30 more planned",
+          "date": "2012-04",
+          "url": "https://techcrunch.com/2012/04/18/coursera-raises-16m/"
+        },
+        {
+          "field": "traction",
+          "claim": "Founders' earlier Stanford online classes reached 350K enrollments across 172 countries",
+          "date": "2012-04",
+          "url": "https://techcrunch.com/2012/04/18/coursera-raises-16m/"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founders are both computer science professors at Stanford",
+          "date": "2012-04",
+          "url": "https://techcrunch.com/2012/04/18/coursera-raises-16m/"
+        },
+        {
+          "field": "risk",
+          "claim": "No formal credit; faculty buy-in hard; competitors Udacity, 2tor, StraighterLine",
+          "date": "2012-04",
+          "url": "https://techcrunch.com/2012/04/18/coursera-raises-16m/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All checks confirmed."

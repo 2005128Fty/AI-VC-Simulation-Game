@@ -88,12 +88,71 @@
       "Baillie Gifford",
       "Allen & Company"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Poplar",
+      "year": 2013,
+      "stage": "Series A",
+      "region": "New York area",
+      "sector": "Healthcare",
+      "problem": "Cancer centers and oncologists have few tools to analyze their own clinical data, which sits in scattered records.",
+      "product": "A cloud data platform for cancer care that structures clinical data, tracks adherence to treatment guidelines and matches patients to clinical trials.",
+      "business_model": "Software subscriptions sold to oncology practices and hospitals.",
+      "traction": "In private beta. Five major hospital systems have signed on, mostly on the East Coast, including an academic cancer center.",
+      "team": "Experienced software founders. Twelve employees.",
+      "terms": "Raising $8M at a $42M post-money valuation",
+      "risk": "Hospital sales cycles are long, clinical data is messy, and pilot results are not in yet.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Private beta; five major hospital systems signed, mostly Northeast/East Coast, including a well-known academic cancer center",
+          "date": "2013-01",
+          "url": "https://techcrunch.com/2013/01/15/flatiron-health-raises-8m-from-google-ventures-first-round-to-build-an-intelligent-data-platform-for-oncology/"
+        },
+        {
+          "field": "team",
+          "claim": "Founders previously built an ad-tech company sold to a large tech company in 2010",
+          "date": "2013-01",
+          "url": "https://techcrunch.com/2013/01/15/flatiron-health-raises-8m-from-google-ventures-first-round-to-build-an-intelligent-data-platform-for-oncology/"
+        },
+        {
+          "field": "team",
+          "claim": "12 employees",
+          "date": "2013-01",
+          "url": "https://techcrunch.com/2013/01/15/flatiron-health-raises-8m-from-google-ventures-first-round-to-build-an-intelligent-data-platform-for-oncology/"
+        },
+        {
+          "field": "business_model",
+          "claim": "SaaS sold to oncologists and hospitals",
+          "date": "2013-01",
+          "url": "https://techcrunch.com/2013/01/15/flatiron-health-raises-8m-from-google-ventures-first-round-to-build-an-intelligent-data-platform-for-oncology/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
     },
-    "research_notes": "Entry year 2013 is settled by the TechCrunch press date (Jan 2013) under the 6-month rule; Form D first sale was Oct 29, 2012. Founders previously sold Invite Media to Google (2010). All three post-money values are from news reports (two citing PitchBook). Outcome value choice ($2.15B whole-company vs $1.9B paid for remaining 87.4%) explained in outcome notes; flag for Tianyun if she prefers the headline."
+    "research_notes": "Entry year 2013 is settled by the TechCrunch press date (Jan 2013) under the 6-month rule; Form D first sale was Oct 29, 2012. Founders previously sold Invite Media to Google (2010). All three post-money values are from news reports (two citing PitchBook). Outcome value choice ($2.15B whole-company vs $1.9B paid for remaining 87.4%) explained in outcome notes; flag for Tianyun if she prefers the headline.",
+    "pitch_facts": [
+      {
+        "date": "2013-01",
+        "metric": "signed hospital systems",
+        "value": "5, mostly on the East Coast, incl. an academic cancer center",
+        "quote": "five major hospital systems, mostly in the Northeast and East Coast, including a well-known academic cancer center",
+        "sources": [
+          "https://techcrunch.com/2013/01/15/flatiron-health-raises-8m-from-google-ventures-first-round-to-build-an-intelligent-data-platform-for-oncology/"
+        ]
+      },
+      {
+        "date": "2013-01",
+        "metric": "employees",
+        "value": "12",
+        "quote": "12 employees",
+        "sources": [
+          "https://techcrunch.com/2013/01/15/flatiron-health-raises-8m-from-google-ventures-first-round-to-build-an-intelligent-data-platform-for-oncology/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0096",
@@ -184,9 +243,57 @@
         "sources": [
           "https://thenextweb.com/news/sunrise-seed-round"
         ]
+      },
+      {
+        "date": "2013-06",
+        "metric": "employees",
+        "value": "3, growing to 6",
+        "quote": "Headcount was three at the app's launch and is set to double to six (paraphrase)",
+        "sources": [
+          "https://thenextweb.com/news/sunrise-seed-round"
+        ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Opal",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Consumer",
+      "problem": "Phone calendars show little beyond times and titles, so people often lack context before meetings.",
+      "product": "A redesigned free mobile calendar app that pulls in useful context about events and the people in them. Versions for other platforms and desktop are planned.",
+      "business_model": "Free, with no revenue model announced yet.",
+      "traction": "Launched this year. About 200,000 registered users, and about 20% of early adopters still use it weekly.",
+      "team": "Two co-founders with consumer mobile product experience. Bootstrapped so far; three staff, growing to six.",
+      "terms": "Raising $2.2M at a $11M post-money valuation",
+      "risk": "Funded calendar apps compete, and built-in phone calendars are free and good enough for many people.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "iOS app launched February 2013; 200,000 registered users; 20% of early adopters use it at least weekly",
+          "date": "2013-06",
+          "url": "https://thenextweb.com/news/sunrise-seed-round"
+        },
+        {
+          "field": "team",
+          "claim": "founders left jobs at Foursquare; bootstrapped; headcount three at launch, set to double to six",
+          "date": "2013-06",
+          "url": "https://thenextweb.com/news/sunrise-seed-round"
+        },
+        {
+          "field": "product",
+          "claim": "adds social network information to a personal calendar; planned Android, Windows and desktop versions",
+          "date": "2013-06",
+          "url": "https://thenextweb.com/news/sunrise-seed-round"
+        },
+        {
+          "field": "risk",
+          "claim": "competitors Tempo and Fantastical",
+          "date": "2013-06",
+          "url": "https://thenextweb.com/news/sunrise-seed-round"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
@@ -322,12 +429,77 @@
       "Red Sea Ventures",
       "BoxGroup"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Merlin",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "problem": "Court decisions are public, but the main legal research services charge high prices for access.",
+      "product": "A legal research platform with over a million court decisions and community-contributed analysis.",
+      "business_model": "Free core access. Paid premium features are planned.",
+      "traction": "Covers the top federal courts and one state so far. Early contributors include legal academics and practicing lawyers.",
+      "team": "Two co-founders with legal backgrounds. One has also built websites.",
+      "terms": "Raising $1.8M at a $9M post-money valuation",
+      "risk": "Incumbents dominate, most lawyers practice in state courts it doesn't yet cover, and it needs busy lawyers to contribute for free.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Over a million cases; covers US Supreme Court, federal appellate courts, some federal district courts and Delaware",
+          "date": "2013-08",
+          "url": "https://techcrunch.com/2013/08/12/yc-backed-casetext-takes-a-new-angle-on-value-added-legal-research"
+        },
+        {
+          "field": "traction",
+          "claim": "Early users include law professors and lawyers",
+          "date": "2013-08",
+          "url": "https://techcrunch.com/2013/08/12/yc-backed-casetext-takes-a-new-angle-on-value-added-legal-research"
+        },
+        {
+          "field": "team",
+          "claim": "Two co-founders, former law review presidents who clerked for a federal appellate judge; prior web development",
+          "date": "2013-08",
+          "url": "https://techcrunch.com/2013/08/12/yc-backed-casetext-takes-a-new-angle-on-value-added-legal-research"
+        },
+        {
+          "field": "business_model",
+          "claim": "Free core; premium features planned",
+          "date": "2013-08",
+          "url": "https://techcrunch.com/2013/08/12/yc-backed-casetext-takes-a-new-angle-on-value-added-legal-research"
+        },
+        {
+          "field": "risk",
+          "claim": "Most lawyers practice in state courts; incumbents and a startup rival",
+          "date": "2013-08",
+          "url": "https://techcrunch.com/2013/08/12/yc-backed-casetext-takes-a-new-angle-on-value-added-legal-research"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). Verifier proposed relabeling the unnamed 2019/2020 rounds Series C/D; kept as B-1/B-2 because the 2022 round is reported as Series C. Post-money values are the same under either label (previous post + amount dominates)."
     },
-    "research_notes": "Total funding = sum of the six listed rounds = $64,314,620, matching LawNext's $64.3M (Jan 2022) and TechCrunch's 'over $64 million' (2023). A possible ~$1.65M 2016 Series A extension (Form D/A) is not counted, because the reported totals exclude it. HQ: Palo Alto, CA on the 2015 Form D (later San Francisco). Labels 'Series B-1' and 'Series B-2' are assumptions (explained in notes); the amounts and dates are sourced."
+    "research_notes": "Total funding = sum of the six listed rounds = $64,314,620, matching LawNext's $64.3M (Jan 2022) and TechCrunch's 'over $64 million' (2023). A possible ~$1.65M 2016 Series A extension (Form D/A) is not counted, because the reported totals exclude it. HQ: Palo Alto, CA on the 2015 Form D (later San Francisco). Labels 'Series B-1' and 'Series B-2' are assumptions (explained in notes); the amounts and dates are sourced.",
+    "pitch_facts": [
+      {
+        "date": "2013-08",
+        "metric": "cases in database",
+        "value": "over a million cases",
+        "quote": "over a million cases",
+        "sources": [
+          "https://techcrunch.com/2013/08/12/yc-backed-casetext-takes-a-new-angle-on-value-added-legal-research"
+        ]
+      },
+      {
+        "date": "2013-08",
+        "metric": "court coverage",
+        "value": "US Supreme Court, federal appellate courts, some federal district courts, and Delaware",
+        "quote": "Supreme Court, federal appellate courts, some district court decisions, and Delaware",
+        "sources": [
+          "https://techcrunch.com/2013/08/12/yc-backed-casetext-takes-a-new-angle-on-value-added-legal-research"
+        ]
+      }
+    ]
   },
   {
     "id": "c0098",
@@ -478,12 +650,77 @@
       "Accel",
       "MHS Capital"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Jade",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "problem": "Busy city workers want healthy dinners fast, but restaurant delivery is often slow and uneven.",
+      "product": "A mobile app for ordering chef-prepared dinners, delivered quickly.",
+      "business_model": "A low flat price per meal plus a small delivery fee.",
+      "traction": "Soft launch began this month in a few city neighborhoods, dinner hours only. Wider coverage is planned for early next year.",
+      "team": "A repeat founder and an experienced chef.",
+      "terms": "Raising $1.2M at a $6M post-money valuation",
+      "risk": "Several funded rivals offer similar prepared-meal delivery. Cooking and delivering fast is costly, and the economics depend on dense orders.",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Three meals each night; own executive chef and delivery team; delivered within about 15 minutes; mobile app",
+          "date": "2013-11",
+          "url": "https://techcrunch.com/2013/11/06/sprig/"
+        },
+        {
+          "field": "business_model",
+          "claim": "Meals cost $12 each plus a $3 delivery fee",
+          "date": "2013-11",
+          "url": "https://techcrunch.com/2013/11/06/sprig/"
+        },
+        {
+          "field": "traction",
+          "claim": "Soft opening in four San Francisco zip codes, 6-9 pm; citywide planned for early 2014",
+          "date": "2013-11",
+          "url": "https://techcrunch.com/2013/11/06/sprig/"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founder on Udemy's founding team and a Lyft adviser; executive chef previously executive chef at Google as it grew from 400 to about 40,000 employees",
+          "date": "2013-11",
+          "url": "https://techcrunch.com/2013/11/06/sprig/"
+        },
+        {
+          "field": "risk",
+          "claim": "SpoonRocket and Munchery also produce their own food",
+          "date": "2013-11",
+          "url": "https://techcrunch.com/2013/11/06/sprig/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
     },
-    "research_notes": "Founded 2013 by Gagan Biyani (ex-Udemy) and others; launched in San Francisco Nov 2013. Total funding $56.7M per TechCrunch (listed rounds add to $56.2M). The Series B post-money isn't reported, so the estimate rule gives $250M."
+    "research_notes": "Founded 2013 by Gagan Biyani (ex-Udemy) and others; launched in San Francisco Nov 2013. Total funding $56.7M per TechCrunch (listed rounds add to $56.2M). The Series B post-money isn't reported, so the estimate rule gives $250M.",
+    "pitch_facts": [
+      {
+        "date": "2013-11",
+        "metric": "price per meal",
+        "value": "$12 plus $3 delivery fee",
+        "quote": "Meals cost $12 each (plus a $3 delivery fee)",
+        "sources": [
+          "https://techcrunch.com/2013/11/06/sprig/"
+        ]
+      },
+      {
+        "date": "2013-11",
+        "metric": "delivery time",
+        "value": "about 15 minutes",
+        "quote": "food is delivered within about 15 minutes",
+        "sources": [
+          "https://techcrunch.com/2013/11/06/sprig/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0102",
@@ -572,12 +809,58 @@
       "Emerson Collective",
       "Cross Culture Ventures"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Olive",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Media",
+      "problem": "Most podcasts are made by hobbyists or public radio. Few companies produce high-quality narrative shows as a for-profit business.",
+      "product": "A podcast company with one show live and more in development.",
+      "business_model": "Advertising in its shows. A paid listener subscription is being considered.",
+      "traction": "The first show is climbing the podcast charts. Download numbers are not disclosed.",
+      "team": "Two co-founders with audio production and business backgrounds.",
+      "terms": "Raising $1.5M at a $10M post-money valuation",
+      "risk": "Podcast advertising is a small market and shows are costly to make. Listener numbers are hard to measure.",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "First show launched Sept 5, 2014; second show debuted Nov 24, 2014; plans a network of podcasts",
+          "date": "2014-11",
+          "url": "https://en.wikipedia.org/wiki/Gimlet_Media"
+        },
+        {
+          "field": "product",
+          "claim": "Plans to launch a network of podcasts",
+          "date": "2014-11",
+          "url": "https://climateerinvest.blogspot.com/2014/11/attention-journalists-podcast-startup.html?m=0"
+        },
+        {
+          "field": "business_model",
+          "claim": "Show praised for advertising innovations; premium listener subscription under consideration",
+          "date": "2014-11",
+          "url": "https://knightlab.northwestern.edu/2014/11/19/blumberg"
+        },
+        {
+          "field": "traction",
+          "claim": "First show 'climbing the iTunes charts'",
+          "date": "2014-11",
+          "url": "https://knightlab.northwestern.edu/2014/11/19/blumberg"
+        },
+        {
+          "field": "team",
+          "claim": "Blumberg: This American Life producer and Planet Money co-founder; Lieber: MIT Sloan MBA, WNYC producer, BCG consultant",
+          "date": "2014-11",
+          "url": "https://en.wikipedia.org/wiki/Gimlet_Media"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
     },
-    "research_notes": "Founded 2014 in Brooklyn by Alex Blumberg (ex-This American Life / Planet Money) and Matt Lieber; documented its own founding in the podcast StartUp. Entry round = the 2014 seed notes (first outside money; no accelerator). total_funding = 1.5M seed + 6.0M Series A (press) + 19,832,013 Series B (Form D/A) = 27,332,013; Form D amounts sold at filing for the seed/A were lower (0.95M and 5.43M) because filings were made mid-raise. Outcome is a clear success (~7x total funding)."
+    "research_notes": "Founded 2014 in Brooklyn by Alex Blumberg (ex-This American Life / Planet Money) and Matt Lieber; documented its own founding in the podcast StartUp. Entry round = the 2014 seed notes (first outside money; no accelerator). total_funding = 1.5M seed + 6.0M Series A (press) + 19,832,013 Series B (Form D/A) = 27,332,013; Form D amounts sold at filing for the seed/A were lower (0.95M and 5.43M) because filings were made mid-raise. Outcome is a clear success (~7x total funding).",
+    "pitch_facts": []
   },
   {
     "id": "c0103",
@@ -664,12 +947,52 @@
       "Omidyar Network",
       "Sam Altman"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Lyra",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "Southern California",
+      "sector": "Hardware",
+      "problem": "Deep learning is spreading, but general-purpose hardware is becoming the bottleneck for running these models at scale.",
+      "product": "Specialized processors for machine learning, designed to cut data movement between parallel processors for higher performance at lower power. Still in development.",
+      "business_model": "Not yet announced. Target users are companies running large machine-learning workloads, such as recommendations and drug research.",
+      "traction": "Early research and development. No product or revenue yet.",
+      "team": "The founding team includes an experienced processor designer from large chip companies.",
+      "terms": "Raising $600K at a $3M post-money valuation",
+      "risk": "Chip development is slow and expensive, and large chipmakers could build competing products. Demand for dedicated deep-learning hardware is unproven.",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Co-founder says hardware is already the bottleneck for deep learning",
+          "date": "2014-04",
+          "url": "https://techcrunch.com/2014/04/21/nervana/"
+        },
+        {
+          "field": "product",
+          "claim": "Developing specialized machine-learning hardware that reduces data movement between parallel processors for higher performance at lower power",
+          "date": "2014-04",
+          "url": "https://techcrunch.com/2014/04/21/nervana/"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founder is a computational neuroscientist who worked on processors at Sun Microsystems and later in Qualcomm's neuromorphic research group",
+          "date": "2014-04",
+          "url": "https://techcrunch.com/2014/04/21/nervana/"
+        },
+        {
+          "field": "traction",
+          "claim": "Article describes hardware under development; no product, timeline or revenue described",
+          "date": "2014-04",
+          "url": "https://techcrunch.com/2014/04/21/nervana/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
     },
-    "research_notes": "San Diego deep-learning hardware/software startup founded 2014 (Wikipedia) by Naveen Rao (ex-Qualcomm, Sun), Amir Khosrowshahi and Arjun Bansal; later also Palo Alto. Entry round = April 2014 $600K angel seed (>= $500K, outside investors). Strong performer: $408M exit on $24.4M raised."
+    "research_notes": "San Diego deep-learning hardware/software startup founded 2014 (Wikipedia) by Naveen Rao (ex-Qualcomm, Sun), Amir Khosrowshahi and Arjun Bansal; later also Palo Alto. Entry round = April 2014 $600K angel seed (>= $500K, outside investors). Strong performer: $408M exit on $24.4M raised.",
+    "pitch_facts": []
   },
   {
     "id": "c0104",
@@ -764,9 +1087,72 @@
         "sources": [
           "https://techcrunch.com/2014/10/02/navdy-raises-6-5m-for-its-in-car-heads-up-display-platform/"
         ]
+      },
+      {
+        "date": "2014-08",
+        "metric": "pre-order goal",
+        "value": "$60,000",
+        "quote": "planning to raise $60,000 through its pre-sales",
+        "sources": [
+          "https://www.ibtimes.com/navdy-watch-startup-unveil-google-glass-your-car-video-1649946"
+        ]
+      },
+      {
+        "date": "2014-10",
+        "metric": "retail interest",
+        "value": "over 650 retailers and distributors",
+        "quote": "over 650 retailers and distributors (summary of article)",
+        "sources": [
+          "https://techcrunch.com/2014/10/02/navdy-raises-6-5m-for-its-in-car-heads-up-display-platform/"
+        ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Squall",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Hardware",
+      "problem": "Drivers look at their phones for navigation, calls and messages, which is distracting.",
+      "product": "A connected-car accessory that reduces phone distraction while driving. It pairs with the driver's smartphone and works in existing cars without complex installation.",
+      "business_model": "Consumer hardware priced at a few hundred dollars, sold through pre-orders now and retail later.",
+      "traction": "Strong pre-order demand, well above its goal. Hundreds of retailers and distributors have asked to carry it.",
+      "team": "Co-founded by a CEO and an experienced inventor.",
+      "terms": "Raising $6.5M at a $32.5M post-money valuation",
+      "risk": "Consumer hardware is hard to build, and units ship next year. Carmakers and navigation-device makers offer competing products.",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Dashboard HUD with voice and touchless gestures, phone pairing over Bluetooth, car data from onboard computer",
+          "date": "2014-08",
+          "url": "https://techcrunch.com/2014/08/05/navdys-heads-up-display-wants-to-be-the-safer-alternative-to-using-your-smartphone-while-driving"
+        },
+        {
+          "field": "business_model",
+          "claim": "Pre-order price $299 vs projected retail $499; ship early 2015; pre-sale goal $60,000",
+          "date": "2014-08",
+          "url": "https://www.ibtimes.com/navdy-watch-startup-unveil-google-glass-your-car-video-1649946"
+        },
+        {
+          "field": "traction",
+          "claim": "$2.4 million in committed orders since August 5; over 650 retailers and distributors interested",
+          "date": "2014-10",
+          "url": "https://techcrunch.com/2014/10/02/navdy-raises-6-5m-for-its-in-car-heads-up-display-platform/"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founders Doug Simpson (CEO) and Karl Guttag, a 'serial inventor'",
+          "date": "2014-08",
+          "url": "https://www.ibtimes.com/navdy-watch-startup-unveil-google-glass-your-car-video-1649946"
+        },
+        {
+          "field": "risk",
+          "claim": "Competing HUDs from Garmin and in high-end cars",
+          "date": "2014-08",
+          "url": "https://techcrunch.com/2014/08/05/navdys-heads-up-display-wants-to-be-the-safer-alternative-to-using-your-smartphone-while-driving"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
@@ -906,9 +1292,63 @@
         "sources": [
           "https://techcrunch.com/2014/10/15/natural-language-platform-wit-ai-raises-3m-seed-round-led-by-andreessen-horowitz/"
         ]
+      },
+      {
+        "date": "2014-03",
+        "metric": "signed customers",
+        "value": "a major device maker, a car company, a TV channel and several home automation startups (unnamed)",
+        "quote": "a major device maker, a car company, a TV channel and several home automation startups",
+        "sources": [
+          "https://techcrunch.com/2014/03/17/with-a-voice-interface-api-for-any-app-wit-ai-wants-to-be-the-twilio-for-natural-language/"
+        ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Deneb",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "problem": "Adding voice and natural-language commands to an app or device is costly. Each interface has taken months of specialist work.",
+      "product": "A developer API that turns spoken or typed phrases into structured data an app can act on, so developers can add voice commands without building their own language system.",
+      "business_model": "A developer platform. Pricing has not been announced.",
+      "traction": "Thousands of developers have signed up, and it powers hundreds of apps and devices. Early customers include hardware makers.",
+      "team": "Led by a founder with prior experience in language technology.",
+      "terms": "Raising $3M at a $15M post-money valuation",
+      "risk": "Large tech companies are investing heavily in speech technology and could offer competing tools cheaply.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "2,000 developers within two months of beta",
+          "date": "2014-03",
+          "url": "https://techcrunch.com/2014/03/17/with-a-voice-interface-api-for-any-app-wit-ai-wants-to-be-the-twilio-for-natural-language/"
+        },
+        {
+          "field": "traction",
+          "claim": "Signed customers include a major device maker and a car company (unnamed)",
+          "date": "2014-03",
+          "url": "https://techcrunch.com/2014/03/17/with-a-voice-interface-api-for-any-app-wit-ai-wants-to-be-the-twilio-for-natural-language/"
+        },
+        {
+          "field": "traction",
+          "claim": "Thousands of developers; powers hundreds of apps, wearables and home automation systems",
+          "date": "2014-10",
+          "url": "https://techcrunch.com/2014/10/15/natural-language-platform-wit-ai-raises-3m-seed-round-led-by-andreessen-horowitz/"
+        },
+        {
+          "field": "team",
+          "claim": "Founder previously founded a virtual-assistant company acquired by a large speech-technology company",
+          "date": "2014-03",
+          "url": "https://techcrunch.com/2014/03/17/with-a-voice-interface-api-for-any-app-wit-ai-wants-to-be-the-twilio-for-natural-language/"
+        },
+        {
+          "field": "problem",
+          "claim": "Each natural language interface took 3 to 6 months to build",
+          "date": "2014-10",
+          "url": "https://venturebeat.com/business/wit-ais-api-is-helping-developers-easily-add-siri-like-language-processing-to-their-apps"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
@@ -983,12 +1423,107 @@
       "Thrive Capital",
       "Institutional Venture Partners"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Cypress",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "problem": "Software teams need better tools to store, review and share code together.",
+      "product": "Developer collaboration software for storing, reviewing and sharing code, used by individual developers and by companies.",
+      "business_model": "Revenue comes from paid plans for private projects and from licenses for companies.",
+      "traction": "Profitable, with revenue growing about 300% a year and over a million users.",
+      "team": "Four founders. About 100 staff, with only a handful in sales and marketing.",
+      "terms": "Raising $99.5M at a $750M post-money valuation",
+      "risk": "Established enterprise software vendors and other code-hosting services compete, and many users pay nothing.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "profitable nearly the entire way; growing revenue at nearly 300% annually",
+          "date": "2012-07",
+          "url": "https://a16z.com/2012/07/09/software-eats-software-development-2/"
+        },
+        {
+          "field": "traction",
+          "claim": "1.7 million users; 300% year-over-year revenue growth",
+          "date": "2012-07",
+          "url": "https://fortune.com/2012/07/09/andreessen-horowitzs-100-million-bet-on-developers/"
+        },
+        {
+          "field": "team",
+          "claim": "about 100 employees; first outside funding",
+          "date": "2012-07",
+          "url": "https://fortune.com/2012/07/09/andreessen-horowitzs-100-million-bet-on-developers/"
+        },
+        {
+          "field": "team",
+          "claim": "grew to over 100 people from four founders, with a handful of people in sales and marketing",
+          "date": "2012-07",
+          "url": "https://a16z.com/2012/07/09/software-eats-software-development-2/"
+        },
+        {
+          "field": "business_model",
+          "claim": "sells private repositories and on-premise instances for enterprises",
+          "date": "2012-07",
+          "url": "https://techcrunch.com/2012/07/14/what-exactly-is-github-anyway/"
+        },
+        {
+          "field": "product",
+          "claim": "GitHub Enterprise, an on-premise version of the hosted service",
+          "date": "2012-07",
+          "url": "https://techcrunch.com/2012/07/09/github-pours-energies-into-enterprise-raises-100-million-from-power-vc-andreesen-horowitz/"
+        },
+        {
+          "field": "risk",
+          "claim": "competitors named: IBM Rational, Perforce, ClearCase; Atlassian's Stash and Bitbucket",
+          "date": "2012-07",
+          "url": "https://techcrunch.com/2012/07/09/github-pours-energies-into-enterprise-raises-100-million-from-power-vc-andreesen-horowitz/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
     },
-    "research_notes": "Entry year 2012: first outside money was the July 2012 a16z Series A (TC: 'first infusion of venture capital'). Form D lists year of incorporation 2012 (reincorporation); company founded 2008. Total funding = sum of the two Form Ds ($350.5M); TC says 'a total of $350 million'. No pitch facts saved (no pre-July-2012 user metric found in opened sources)."
+    "research_notes": "Entry year 2012: first outside money was the July 2012 a16z Series A (TC: 'first infusion of venture capital'). Form D lists year of incorporation 2012 (reincorporation); company founded 2008. Total funding = sum of the two Form Ds ($350.5M); TC says 'a total of $350 million'. No pitch facts saved (no pre-July-2012 user metric found in opened sources).",
+    "pitch_facts": [
+      {
+        "date": "2012-07",
+        "metric": "users",
+        "value": "1.7 million",
+        "quote": "1.7 million users",
+        "sources": [
+          "https://fortune.com/2012/07/09/andreessen-horowitzs-100-million-bet-on-developers/"
+        ]
+      },
+      {
+        "date": "2012-07",
+        "metric": "revenue growth",
+        "value": "about 300% a year",
+        "quote": "growing revenue at nearly 300% annually",
+        "sources": [
+          "https://a16z.com/2012/07/09/software-eats-software-development-2/"
+        ]
+      },
+      {
+        "date": "2012-07",
+        "metric": "employees",
+        "value": "about 100",
+        "quote": "about 100 employees",
+        "sources": [
+          "https://fortune.com/2012/07/09/andreessen-horowitzs-100-million-bet-on-developers/"
+        ]
+      },
+      {
+        "date": "2012-07",
+        "metric": "code repositories",
+        "value": "over 3 million",
+        "quote": "over 3 million Git repositories",
+        "sources": [
+          "https://a16z.com/2012/07/09/software-eats-software-development-2/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0110",
@@ -1264,9 +1799,72 @@
         "sources": [
           "https://techcrunch.com/2012/05/17/kickstarter-for-groups-and-events-yc-alum-crowdtilt-picks-up-2-1m-from-sv-angel-yc-partners-and-more/"
         ]
+      },
+      {
+        "date": "2012-05",
+        "metric": "users",
+        "value": "about 10,000 users in the last 11 weeks, all word of mouth",
+        "quote": "About 10,000 users in the last 11 weeks (TechCrunch summary)",
+        "sources": [
+          "https://techcrunch.com/2012/05/17/kickstarter-for-groups-and-events-yc-alum-crowdtilt-picks-up-2-1m-from-sv-angel-yc-partners-and-more/"
+        ]
+      },
+      {
+        "date": "2012-05",
+        "metric": "repeat usage",
+        "value": "34.6% of users return",
+        "quote": "34.6% of users return to use the service again",
+        "sources": [
+          "https://techcrunch.com/2012/05/17/kickstarter-for-groups-and-events-yc-alum-crowdtilt-picks-up-2-1m-from-sv-angel-yc-partners-and-more/"
+        ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Curlew",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Fintech",
+      "problem": "When friends split the cost of a trip or event, one person usually pays and then chases everyone for money.",
+      "product": "A web service that lets a private group pool money toward a shared event or purchase. Payouts arrive within a day of closing.",
+      "business_model": "A small percentage fee on money collected.",
+      "traction": "About $1M pooled in the three months since launch. Around 10,000 users came by word of mouth, and about a third come back.",
+      "team": "A founder who previously helped set up a fundraising platform.",
+      "terms": "Raising $2.1M at a $10.5M post-money valuation",
+      "risk": "Payment apps and crowdfunding sites could add group features, and small fees add up slowly.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Nearly $1M of events funded since February 2012 launch",
+          "date": "2012-05",
+          "url": "https://techcrunch.com/2012/05/17/kickstarter-for-groups-and-events-yc-alum-crowdtilt-picks-up-2-1m-from-sv-angel-yc-partners-and-more/"
+        },
+        {
+          "field": "traction",
+          "claim": "About 10,000 users in 11 weeks through word of mouth; 34.6% return",
+          "date": "2012-05",
+          "url": "https://techcrunch.com/2012/05/17/kickstarter-for-groups-and-events-yc-alum-crowdtilt-picks-up-2-1m-from-sv-angel-yc-partners-and-more/"
+        },
+        {
+          "field": "team",
+          "claim": "CEO from the nonprofit sector who helped set up a crowdfunding platform while volunteering abroad",
+          "date": "2012-05",
+          "url": "https://techcrunch.com/2012/05/17/kickstarter-for-groups-and-events-yc-alum-crowdtilt-picks-up-2-1m-from-sv-angel-yc-partners-and-more/"
+        },
+        {
+          "field": "business_model",
+          "claim": "2.5% fee only if the project is fully funded",
+          "date": "2012-05",
+          "url": "https://techcrunch.com/2012/05/17/kickstarter-for-groups-and-events-yc-alum-crowdtilt-picks-up-2-1m-from-sv-angel-yc-partners-and-more/"
+        },
+        {
+          "field": "product",
+          "claim": "Payout within 24 hours of a project closing",
+          "date": "2012-05",
+          "url": "https://techcrunch.com/2012/05/17/kickstarter-for-groups-and-events-yc-alum-crowdtilt-picks-up-2-1m-from-sv-angel-yc-partners-and-more/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
@@ -1479,12 +2077,58 @@
       "Atreides Management",
       "Tiger Global"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Spruce",
+      "year": 2016,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Hardware",
+      "problem": "AI workloads run on chips that were not designed for them, so the work is slow and costly.",
+      "product": "Specialized AI computing hardware. It is still in design; no product exists yet.",
+      "business_model": "Not disclosed. There is no product to sell yet.",
+      "traction": "Pre-product. The company is the founders and a plan; the hardware must still be designed and manufactured.",
+      "team": "Experienced hardware founders with a prior exit.",
+      "terms": "Raising $27M at a $123M post-money valuation",
+      "risk": "Hardware development is slow and very expensive. Others have tried and failed, and demand for dedicated AI hardware is unproven.",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Pitched a new kind of chip designed for AI training; the industry could not yet manufacture it",
+          "date": "2016-05",
+          "url": "https://techcrunch.com/2026/05/14/cerebras-ipo-makes-billions-for-benchmark-but-vc-eric-vishria-almost-didnt-take-the-meeting/"
+        },
+        {
+          "field": "problem",
+          "claim": "Founder's claim at the pitch that GPUs are poorly suited to deep learning",
+          "date": "2016-05",
+          "url": "https://techcrunch.com/2026/05/14/cerebras-ipo-makes-billions-for-benchmark-but-vc-eric-vishria-almost-didnt-take-the-meeting/"
+        },
+        {
+          "field": "traction",
+          "claim": "Pitch was 'five founders and a deck'; no product",
+          "date": "2016-05",
+          "url": "https://techcrunch.com/2026/05/14/cerebras-ipo-makes-billions-for-benchmark-but-vc-eric-vishria-almost-didnt-take-the-meeting/"
+        },
+        {
+          "field": "team",
+          "claim": "Five founders previously worked together at SeaMicro, which two of them started in 2007 and AMD bought in 2012",
+          "date": "2012-03",
+          "url": "https://en.wikipedia.org/wiki/Cerebras_Systems"
+        },
+        {
+          "field": "risk",
+          "claim": "Investor: effort would be hard, 'Others have tried and failed', worried there would be no market",
+          "date": "2016-05",
+          "url": "https://techcrunch.com/2026/05/14/cerebras-ipo-makes-billions-for-benchmark-but-vc-eric-vishria-almost-didnt-take-the-meeting/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed. Entry date May 2016 = earliest supported date (no Form D; the Dec 2016 TechCrunch story describes the later Series B). Lock-up not ended (Nov 10, 2026 or earlier after Q3 earnings; none filed by 2026-10-27)."
     },
-    "research_notes": "Total funding = all preferred stock in the 424B4 table ($1,908,266K liquidation preference, Series A-G) + Series H $1,014,248,998 = $2,922,514,998. Excludes the OpenAI Working Capital Loan (debt) and IPO proceeds. Round amounts use the 424B4's original-issue amounts rather than rounded press figures. Weak spots for the verifier: (1) entry month (May 2016 per Wikipedia/board dates vs. TC Dec 2016 first press mention; same year either way); (2) all pre-2019 post-money values are estimate-rule (Forge page blocked); (3) lock-up interpretation."
+    "research_notes": "Total funding = all preferred stock in the 424B4 table ($1,908,266K liquidation preference, Series A-G) + Series H $1,014,248,998 = $2,922,514,998. Excludes the OpenAI Working Capital Loan (debt) and IPO proceeds. Round amounts use the 424B4's original-issue amounts rather than rounded press figures. Weak spots for the verifier: (1) entry month (May 2016 per Wikipedia/board dates vs. TC Dec 2016 first press mention; same year either way); (2) all pre-2019 post-money values are estimate-rule (Forge page blocked); (3) lock-up interpretation.",
+    "pitch_facts": []
   },
   {
     "id": "c0113",
@@ -1790,12 +2434,58 @@
       "Joe Lonsdale",
       "Emmett Shear"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Puffin",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "problem": "Programmers often leave their editor to search documentation and code examples, which breaks their focus.",
+      "product": "A developer productivity tool that surfaces relevant documentation and code examples inside the editor as the programmer types.",
+      "business_model": "The basic product will stay free. Paid team features are under consideration.",
+      "traction": "Just unveiled and still very early, with no usage numbers yet.",
+      "team": "Led by a repeat software founder.",
+      "terms": "Raising $4M at a $20M post-money valuation",
+      "risk": "The core product is promised free, and how it will make money is still unsettled. Developers may be slow to adopt a new tool.",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Plugs into Atom, Vim, Sublime Text; type inference and ML on GitHub code; ranks by popularity; Python-only and OS X-only",
+          "date": "2016-04",
+          "url": "https://techcrunch.com/2016/04/14/kite-wants-to-be-every-developers-pair-programming-buddy/"
+        },
+        {
+          "field": "business_model",
+          "claim": "Basic product will always be available for free; team-oriented tools suggested",
+          "date": "2016-04",
+          "url": "https://techcrunch.com/2016/04/14/kite-wants-to-be-every-developers-pair-programming-buddy/"
+        },
+        {
+          "field": "traction",
+          "claim": "'It's very early days for Kite'; no user numbers",
+          "date": "2016-04",
+          "url": "https://thenextweb.com/news/kite-plugin"
+        },
+        {
+          "field": "team",
+          "claim": "CEO Adam Smith previously founded Xobni (2007), acquired by Yahoo in 2013",
+          "date": "2016-04",
+          "url": "https://techcrunch.com/2016/04/14/kite-wants-to-be-every-developers-pair-programming-buddy/"
+        },
+        {
+          "field": "risk",
+          "claim": "As you type, Kite sends queries through its own servers",
+          "date": "2016-04",
+          "url": "https://thenextweb.com/news/kite-plugin"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
     },
-    "research_notes": "Total funding = $4M angel round + $17M round = $21M (TC). TC's 2022 postmortem says 'tens of millions of dollars in VC backing'; no other rounds found. Entry-date weak spot: the $4M may predate 2016 (no Form D, no earlier press found)."
+    "research_notes": "Total funding = $4M angel round + $17M round = $21M (TC). TC's 2022 postmortem says 'tens of millions of dollars in VC backing'; no other rounds found. Entry-date weak spot: the $4M may predate 2016 (no Form D, no earlier press found).",
+    "pitch_facts": []
   },
   {
     "id": "c0115",
@@ -1865,12 +2555,68 @@
       "Boat Rocker Ventures",
       "TEGNA"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Yew",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Media",
+      "problem": "Digital news sites depend on social platforms and cheap banner ads, and many look alike.",
+      "product": "A new digital publication covering politics, technology and culture, aimed at readers aged about 20 to 40. Launch is planned within months, with a focus on mobile readers.",
+      "business_model": "Advertising, including branded content made in-house. Events and niche subscriptions may come later.",
+      "traction": "Pre-launch. Hiring an initial staff of 20 to 30.",
+      "team": "Led by a veteran digital media editor and a revenue chief with publishing experience.",
+      "terms": "Raising $5M at a $15.8M post-money valuation",
+      "risk": "Digital media is crowded, and two big platforms capture most ad growth. Building a large audience may take years.",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Coverage themes power, future, culture; target 20-40 year olds; fall launch; mobile-focused, browser-accessible, no native apps",
+          "date": "2016-08",
+          "url": "https://www.niemanlab.org/2016/08/newsonomics-sketching-in-the-details-of-josh-topolskys-new-outline/"
+        },
+        {
+          "field": "business_model",
+          "claim": "Ad-dependent; in-house 'micro-native' branded content; events and niche subscriptions further out",
+          "date": "2016-08",
+          "url": "https://www.niemanlab.org/2016/08/newsonomics-sketching-in-the-details-of-josh-topolskys-new-outline/"
+        },
+        {
+          "field": "traction",
+          "claim": "Initial staff planned at 20-30, hiring underway",
+          "date": "2016-08",
+          "url": "https://www.niemanlab.org/2016/08/newsonomics-sketching-in-the-details-of-josh-topolskys-new-outline/"
+        },
+        {
+          "field": "team",
+          "claim": "CEO/editor previously at Engadget, co-founded The Verge, top digital editor at Bloomberg Media; CRO previously at Talking Points Memo",
+          "date": "2016-08",
+          "url": "https://www.niemanlab.org/2016/08/newsonomics-sketching-in-the-details-of-josh-topolskys-new-outline/"
+        },
+        {
+          "field": "risk",
+          "claim": "Crowded market (Vice, Vox, BuzzFeed, Mic, Quartz); Google and Facebook make digital advertising harder; audience goal ambitious",
+          "date": "2016-08",
+          "url": "https://www.niemanlab.org/2016/08/newsonomics-sketching-in-the-details-of-josh-topolskys-new-outline/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
     },
-    "research_notes": "Total funding = $5M (2016) + $5.15M (2018) = $10.15M; Variety 'around $10 million', TC Dec 2020 'Total Raised: $10.2 million'. Recode (Jan 2016) reported Topolsky was raising; the round was first reported closed by WSJ in Aug 2016."
+    "research_notes": "Total funding = $5M (2016) + $5.15M (2018) = $10.15M; Variety 'around $10 million', TC Dec 2020 'Total Raised: $10.2 million'. Recode (Jan 2016) reported Topolsky was raising; the round was first reported closed by WSJ in Aug 2016.",
+    "pitch_facts": [
+      {
+        "date": "2016-08",
+        "metric": "planned initial staff",
+        "value": "20 to 30",
+        "quote": "initial staff is planned at 20 to 30 people",
+        "sources": [
+          "https://www.niemanlab.org/2016/08/newsonomics-sketching-in-the-details-of-josh-topolskys-new-outline/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0116",
@@ -2026,8 +2772,64 @@
       "T. Rowe Price",
       "Fidelity Investments"
     ],
-    "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_facts": [
+      {
+        "date": "2014-01",
+        "metric": "crowdfunding",
+        "value": "$30,000 goal reached in just over 24 hours; about $119,000 raised in total",
+        "quote": "reached its $30,000 Kickstarter target in just over 24 hours",
+        "sources": [
+          "https://nzherald.co.nz/business/kickstarter-has-shoe-up-and-running/5JI365ICRWR56Z7A67OZ4TZUE4",
+          "https://en.wikipedia.org/wiki/Allbirds"
+        ]
+      }
+    ],
+    "pitch_card": {
+      "codename": "Project Mesquite",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "problem": "Most casual sneakers are made from synthetic materials. Shoppers who want comfortable, simple shoes made from natural materials have few options.",
+      "product": "Minimalist casual sneakers made from a natural, sustainable material, using a fabric the founders developed.",
+      "business_model": "Plans to sell directly to consumers online rather than through retailers.",
+      "traction": "An earlier crowdfunding pre-sale of a first version reached its goal in about a day and closed well above it.",
+      "team": "Two co-founders: a designer and an engineer.",
+      "terms": "Raising $2.3M at a $11.7M post-money valuation",
+      "risk": "Footwear is crowded and dominated by large brands, and the new material is unproven at scale.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Crowdfunding campaign reached its $30,000 target in just over 24 hours",
+          "date": "2014-01",
+          "url": "https://nzherald.co.nz/business/kickstarter-has-shoe-up-and-running/5JI365ICRWR56Z7A67OZ4TZUE4"
+        },
+        {
+          "field": "traction",
+          "claim": "Crowdfunding campaign raised $119,000 in five days",
+          "date": "2014-02",
+          "url": "https://en.wikipedia.org/wiki/Allbirds"
+        },
+        {
+          "field": "team",
+          "claim": "Founder developed the wool fabric with support from a wool-industry research body; patent-pending process",
+          "date": "2014-01",
+          "url": "https://nzherald.co.nz/business/kickstarter-has-shoe-up-and-running/5JI365ICRWR56Z7A67OZ4TZUE4"
+        },
+        {
+          "field": "team",
+          "claim": "Founder began working in 2015 with a co-founder, a biotechnology engineer who previously sold algae-based fuel",
+          "date": "2015-08",
+          "url": "https://en.wikipedia.org/wiki/Allbirds"
+        },
+        {
+          "field": "business_model",
+          "claim": "Company sells mainly direct to consumers",
+          "date": "2015-08",
+          "url": "https://en.wikipedia.org/wiki/Allbirds"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
@@ -2170,8 +2972,63 @@
       "Marc Benioff",
       "Drew Houston"
     ],
-    "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_facts": [
+      {
+        "date": "2015-10",
+        "metric": "first customer",
+        "value": "one shipper using the service at launch",
+        "quote": "Shipper Guided Products ... has been using the service (summary of article)",
+        "sources": [
+          "https://fortune.com/2015/10/27/superstar-investors-back-convoys-plan-to-streamline-freight-operations"
+        ]
+      }
+    ],
+    "pitch_card": {
+      "codename": "Project Hydra",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "Seattle area",
+      "sector": "Transportation",
+      "problem": "Booking a local truck is slow. Shippers rely on brokers who coordinate by phone and take a large share of each job.",
+      "product": "A digital freight marketplace that connects shippers with local trucking companies and tracks each shipment.",
+      "business_model": "Takes a percentage of each job, smaller than a traditional broker's cut.",
+      "traction": "Launching now in one state, with a first shipper already using the service.",
+      "team": "Founder is an experienced product executive from the tech industry.",
+      "terms": "Raising $2.5M at a $12.5M post-money valuation",
+      "risk": "Brokers could improve their own service, and other startups and large tech companies are entering logistics.",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Quick freight quotes for shippers, matching with nearby trucking companies; mobile app for carriers",
+          "date": "2015-10",
+          "url": "https://techcrunch.com/2015/10/26/convoy-a-smart-logistics-service-for-regional-trucking-businesses-raises-2-5m/"
+        },
+        {
+          "field": "business_model",
+          "claim": "Charges a smaller percentage than brokers, who take 20%-45%",
+          "date": "2015-10",
+          "url": "https://fortune.com/2015/10/27/superstar-investors-back-convoys-plan-to-streamline-freight-operations"
+        },
+        {
+          "field": "traction",
+          "claim": "Starting in Washington state; Android app live; a shipper (Guided Products) already using it",
+          "date": "2015-10",
+          "url": "https://fortune.com/2015/10/27/superstar-investors-back-convoys-plan-to-streamline-freight-operations"
+        },
+        {
+          "field": "team",
+          "claim": "Founder previously worked at Microsoft and Amazon and was a top product executive at Wavii, acquired by Google",
+          "date": "2015-10",
+          "url": "https://fortune.com/2015/10/27/superstar-investors-back-convoys-plan-to-streamline-freight-operations"
+        },
+        {
+          "field": "risk",
+          "claim": "Brokers could improve; other logistics startups and large tech companies are focusing on logistics",
+          "date": "2015-10",
+          "url": "https://techcrunch.com/2015/10/26/convoy-a-smart-logistics-service-for-regional-trucking-businesses-raises-2-5m/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
@@ -2341,9 +3198,63 @@
         "sources": [
           "https://web.archive.org/web/2016/http://venturebeat.com/2015/06/04/peter-fentons-latest-investment-is-a-database-startup-called-cockroach/"
         ]
+      },
+      {
+        "date": "2014-08",
+        "metric": "release stage",
+        "value": "initial alpha",
+        "quote": "recently announced its initial alpha version",
+        "sources": [
+          "https://www.infoq.com/news/2014/08/CockroachDB/"
+        ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Spica",
+      "year": 2015,
+      "stage": "Series A",
+      "region": "New York area",
+      "sector": "Enterprise Software",
+      "problem": "Traditional data systems are hard to scale across many servers, and many scalable alternatives make trade-offs on correctness.",
+      "product": "Open-source data infrastructure software designed to keep running reliably when servers fail.",
+      "business_model": "The software is open source. The near-term focus is developer adoption, and the revenue model is not yet set.",
+      "traction": "The open-source project has been public for more than a year and released an early alpha. The company formed this year and has nine engineers.",
+      "team": "Three experienced infrastructure engineers.",
+      "terms": "Raising $6.3M at a $25.1M post-money valuation",
+      "risk": "The product is early and not yet production-ready. Companies switch core infrastructure slowly, and open-source revenue is unproven.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Company started earlier in 2015; nine engineers",
+          "date": "2015-06",
+          "url": "https://web.archive.org/web/2016/http://venturebeat.com/2015/06/04/peter-fentons-latest-investment-is-a-database-startup-called-cockroach/"
+        },
+        {
+          "field": "traction",
+          "claim": "Initial alpha version announced; looking for contributors",
+          "date": "2014-08",
+          "url": "https://www.infoq.com/news/2014/08/CockroachDB/"
+        },
+        {
+          "field": "team",
+          "claim": "Founders Ben Darnell, Spencer Kimball and Peter Mattis previously worked at Google",
+          "date": "2015-06",
+          "url": "https://web.archive.org/web/2016/http://venturebeat.com/2015/06/04/peter-fentons-latest-investment-is-a-database-startup-called-cockroach/"
+        },
+        {
+          "field": "team",
+          "claim": "Kimball and Mattis co-founded Viewfinder, whose team joined Square",
+          "date": "2013-12",
+          "url": "https://techcrunch.com/2013/12/03/square-acquires-ex-googler-team-behind-viewfinder-to-help-grow-its-nyc-presence"
+        },
+        {
+          "field": "business_model",
+          "claim": "'We are going to be laser-focused on developer adoption and building the open source community'",
+          "date": "2015-06",
+          "url": "https://web.archive.org/web/2016/http://venturebeat.com/2015/06/04/peter-fentons-latest-investment-is-a-database-startup-called-cockroach/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed."
@@ -2500,8 +3411,63 @@
       "Andreessen Horowitz",
       "General Catalyst"
     ],
-    "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_facts": [
+      {
+        "date": "2015-05",
+        "metric": "shipping status",
+        "value": "first product to early-access customers within weeks",
+        "quote": "ship its first product to early access customers in a few weeks",
+        "sources": [
+          "https://www.theregister.com/2015/05/21/andreessen_tips_spare_change_into_sensor_startup_samsara/"
+        ]
+      }
+    ],
+    "pitch_card": {
+      "codename": "Project Bittern",
+      "year": 2015,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "problem": "Operational data from industrial equipment and supply chains is hard to collect, so large monitoring projects are expensive custom jobs.",
+      "product": "Wireless sensors, connectivity and cloud software sold as one integrated system. Data can be viewed online, exported or pulled through an API.",
+      "business_model": "Sells sensor hardware plus subscriptions to its cloud software and analytics.",
+      "traction": "Pre-revenue. First shipments to early-access customers are a few weeks away.",
+      "team": "Experienced founders, plus engineers from top universities and big tech companies.",
+      "terms": "Raising $25M at a $115M post-money valuation",
+      "risk": "Dozens of companies already sell connected sensors, and industrial buyers are slow to adopt new systems.",
+      "sources": [
+        {
+          "field": "traction",
+          "claim": "Plans to ship first product to early access customers in a few weeks",
+          "date": "2015-05",
+          "url": "https://www.theregister.com/2015/05/21/andreessen_tips_spare_change_into_sensor_startup_samsara/"
+        },
+        {
+          "field": "team",
+          "claim": "Founders previously co-founded a networking company sold for $1.2 billion",
+          "date": "2015-05",
+          "url": "https://fortune.com/2015/05/19/meraki-founders-score-25-million-from-andreessen-horowitz-for-sensor-startup/"
+        },
+        {
+          "field": "team",
+          "claim": "Engineering talent from MIT, Stanford, Google, Apple and the founders' previous company",
+          "date": "2015-05",
+          "url": "https://www.theregister.com/2015/05/21/andreessen_tips_spare_change_into_sensor_startup_samsara/"
+        },
+        {
+          "field": "business_model",
+          "claim": "Sells hardware and attaches subscriptions to its cloud data and analytics platforms",
+          "date": "2015-05",
+          "url": "https://www.theregister.com/2015/05/21/andreessen_tips_spare_change_into_sensor_startup_samsara/"
+        },
+        {
+          "field": "risk",
+          "claim": "Dozens of other companies offer similar sensors and software",
+          "date": "2015-05",
+          "url": "https://fortune.com/2015/05/19/meraki-founders-score-25-million-from-andreessen-horowitz-for-sensor-startup/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-10-27 (fresh verifier, rules v1.9). All game-driving checks confirmed. Lock-up ended at the close of Fri 2022-06-03; recorded 2022-06-04 gives the same first trading day (2022-06-06)."
