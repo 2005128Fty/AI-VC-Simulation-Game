@@ -254,3 +254,35 @@
 - **What went wrong:** The transcripts show 2 agents with no worklog entry: a v1.9-session research agent (0.40M new tokens) and a first verification of the held records, which was repeated in this session.
 - **How it was fixed:** Both are noted in the stats file.
 - **Tianyun's time:** 
+
+## 2026-11-22 — Game engine and tests
+- **What I did:**
+  - Wrote `game/engine.js` from `docs/rules.md` v1.9 and CLAUDE.md section 6. It covers:
+    - seeded deals (10 of each year's 20)
+    - checks with the 50% limit
+    - follow-on offers (full/half/skip, including same-year rounds offered the next year and two rounds in one year, offered one after the other)
+    - IPO raises and post-2020 rounds applied with $0
+    - exits stopping offers
+    - lock-up and acquisition cash timing, the private haircut, no recycling
+    - TVPI/DPI with the $80M floor, IRR without it, net TVPI, the quartile lookup (empty until `data/benchmarks.json` exists), top-deal share, fund returners, estimate flags
+    - the 1,000-fund random benchmark
+    - an exact hindsight fund
+  - **How the hindsight fund works:** cash only goes down, so the cash rule is just total spending ≤ $100M. Each company's plans (check × full/half/skip per offer) are enumerated and pruned, then a knapsack in $10K steps picks one plan per company. The result is replayed through the normal engine to confirm it follows every rule.
+  - Wrote `tests/engine.test.js`: 25 tests, all passing.
+    - All the tests listed in CLAUDE.md section 6.
+    - The hindsight fund checked against brute force on a small example.
+    - On the real data: 200 random games (cash never negative; every holding matches an independent recalculation), and hindsight ≥ the player and ≥ every random fund.
+  - **Speed on the real data:** 1,000 random funds take about 1.1 s; the hindsight fund about 0.1 s.
+  - Cleaned up outdated unchecked items in PROGRESS.md.
+- **What went wrong:**
+  1. The Mac's disk was full, so no command could run. Tianyun freed space.
+  2. The portable Node from October had been deleted along with the old temp folder, so it was downloaded again (Node v26.13.1 LTS, checksum verified, session scratchpad only).
+  3. **Balance finding (not an engine bug):** the real data makes the game very easy. Over 300 seeds:
+     - Investing in 30% of deals and skipping follow-ons: median gross TVPI 4.6x (52% of funds at ≥ 3x net).
+     - 60% of deals with random follow-ons: 12.0x (96% at ≥ 3x net).
+     - Every deal with full pro rata: 18.2x (100%).
+     - The cause: 21 of the 100 companies return ≥ 50x on an entry check with no follow-ons (DoorDash ~1,020x, Robinhood ~500x, Upstart ~390x, GitLab ~350x), and 56 return < 1x. Seed-stage post-money estimates (amount ÷ 20%) also make entries cheap.
+- **How it was fixed:**
+  1–2. Fixed as above.
+  3. Not changed, because it's a data/rules decision. Logged as decision 16 for Tianyun. The random-fund percentile still measures skill against luck, but the historical quartile would put almost everyone in the top quartile.
+- **Tianyun's time:** 
