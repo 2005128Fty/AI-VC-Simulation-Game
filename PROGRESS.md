@@ -31,7 +31,7 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 
 ## Weeks 2–4 — Research at scale
 - [x] Write `scripts/merge.js`
-- [ ] Write `scripts/export.js` (builds `game/data.js` for the playable version)
+- [x] Write `scripts/export.js` (builds `game/data.js`, verified records only, base64-encoded as a spoiler guard; placeholder cards from generic fields) (2026-11-22)
 - [x] Research batches 02–06 (target 100 total, about 20 per entry year 2012–2016)
   - [x] Research brief v2 (`logs/research-brief.md`) with all rules through v1.7, plus merge.js
   - [x] **Batch 02:** 14 researched; 13 verified and merged (1 correction: Hukkster). ROSS (c0033) waits on Tianyun (US HQ at entry). 6 slots short; they'll be filled in later batches.
@@ -58,7 +58,8 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 - [x] `game/engine.js`: pure functions, seeded RNG; follow-ons, lock-up timing, TVPI/DPI/IRR/net TVPI, quartile lookup, random-fund benchmark, and an exact hindsight fund (2026-11-22)
 - [x] `tests/engine.test.js`: all CLAUDE.md section 6 tests plus real-data checks (25 tests pass; run `node --test tests/`)
 - [ ] **Decision 16 (Tianyun): game balance.** On the real data, a diversified player almost always lands far above real VC returns (median gross TVPI 4.6x–18.2x depending on style; 96–100% of active funds reach ≥ 3x net). 21 of 100 companies return ≥ 50x on an entry check. Options and simulated effects: `docs/decision-16-balance.md` Follow-up (realistic constraints) done 2026-11-22: only the deal cap matters; the reserve and LPAC rule don't change balance; new problem found: "back the biggest rounds" wins without skill (4.8–5.2x median). Waiting for Tianyun.
-- [ ] Simplest playable version: 100 companies, invest and reveal
+- [x] Playable version (2026-11-22): `game/index.html` + `ui.js` + `style.css`, current rules v1.9 (no decision-16 changes yet). Open `game/index.html` directly.
+- [ ] **(Tianyun)** Playtest the first playable version
 - [ ] **(Tianyun)** Playtest
 
 ## Weeks 4–5 — Pitch cards
@@ -69,14 +70,14 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 - [ ] Add the name check for pitch card fields to `validate.js`
 
 ## Weeks 5–7 — v1 features
-- [ ] Follow-on offers (full / half / skip)
-- [ ] IPO lock-ups and cash flow timing
-- [ ] TVPI, DPI, IRR, net TVPI
-- [ ] Historical benchmark quartile
-- [ ] Power-law chart and stats
-- [ ] Random-fund benchmark (1,000 funds)
-- [ ] Hindsight fund
-- [ ] Reveal screen (real names, outcomes, real investors, estimate flags)
+- [x] Follow-on offers (full / half / skip) (in the playable version)
+- [x] IPO lock-ups and cash flow timing (engine; cash-flow chart on the reveal)
+- [x] TVPI, DPI, IRR, net TVPI
+- [ ] Historical benchmark quartile (code ready; needs `data/benchmarks.json` with sourced 2012 cutoffs)
+- [x] Power-law chart and stats
+- [x] Random-fund benchmark (1,000 funds)
+- [x] Hindsight fund
+- [x] Reveal screen (real names, outcomes, real investors, estimate flags, sources, missed deals)
 - [ ] **(Tianyun)** Playtest
 
 ## Weeks 8–9 — Playtest, check, deploy

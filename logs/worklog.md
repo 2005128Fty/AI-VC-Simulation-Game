@@ -311,3 +311,30 @@
 - **What went wrong:** (1) A simulation bug: the C1–C3 deal draw always put the allowed big winner in 2012, near the top of the list (logged in errors.md). (2) Shell heredocs were blocked by a safety check twice.
 - **How it was fixed:** (1) The draw is now random in year, company, and position; all C numbers rerun and corrected in the doc. (2) Wrote the files with the file tool instead.
 - **Tianyun's time:** 
+
+## 2026-11-22 — First playable version
+- **What I did:**
+  - `scripts/export.js` builds `game/data.js` from verified records only.
+    - The data is base64-encoded, so names and outcomes aren't readable in the page source (a spoiler guard, not security).
+    - Until the real pitch cards exist, each company gets a **placeholder card** made only from generic fields: a neutral codename ("Project Heron"), year, stage, broad sector, region, founded year, and the round terms.
+    - The detailed sector, city, investors, and pitch facts are left out because they can name the company (for example "Transportation / Hyperloop"). Codenames that match any real company or investor name are dropped automatically.
+  - `game/index.html`, `game/ui.js`, `game/style.css`: start screen (seed); one screen per year; the 2026 reveal.
+    - **Each year:** confirm follow-on offers (full/half/skip, with ownership after each choice and valuation step-ups), then pick new deals by check size (changeable until "End year").
+    - **Always shown:** the "Invested so far: $X of $80M" tracker. The 2016 warning appears when invested < $40M. Years with no decisions are skipped.
+    - **Side panels:** portfolio with ownership and last round price, and a fund diary.
+    - **Reveal:** TVPI/DPI/IRR/net TVPI, top-deal share, fund returners, the quartile line (says the benchmark isn't collected yet), random-fund percentile with a histogram, the hindsight fund's plan, a power-law chart, cash flows by year, the portfolio table (real names, outcomes, stake, proceeds, multiple, estimate flags with reasons, sources, real investors), and "the ones that got away".
+    - Saved in the browser after every step (resume works). Light and dark mode. Works at phone width. Chart.js 4.4.1 from cdnjs; without internet the game still works, just without charts.
+  - `tests/export.test.js` (5 tests): only verified records; unique, non-hinting codenames; no names, cities, investors, or detailed sectors on cards; `data.js` decodes and plays exactly like `companies.json`. All 30 tests pass.
+  - Played full games in the in-app browser through the real UI: several seeds, an all-follow-on fund, an empty fund, the 2016 warning, undo, resume after reload, phone width. No console errors. The displayed TVPI matches the engine, and hindsight ≥ player.
+- **What went wrong:**
+  1. The 2026 timeline pill used the class `reveal`, which clashed with the reveal page's layout class.
+  2. A test false positive: the investor "DeNA" matched as a substring of another word.
+  3. The in-app browser can't load local scripts from a `file://` page.
+- **How it was fixed:**
+  1. Renamed the class.
+  2. Whole-word matching.
+  3. Added `.claude/launch.json` with a local Python server for testing. Opening `game/index.html` directly still works in a normal browser.
+- **Not done / for Tianyun:**
+  - Decision 16 (balance) isn't applied, so the game is still too easy.
+  - Real pitch cards (milestone 4–5) and the benchmark data are still to do.
+- **Tianyun's time:** 

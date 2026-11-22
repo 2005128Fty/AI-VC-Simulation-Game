@@ -1,0 +1,169 @@
+#!/usr/bin/env node
+/* export.js — builds game/data.js from data/companies.json (verified records only).
+ *
+ *   node scripts/export.js
+ *
+ * game/data.js sets window.COMPANIES, window.BENCHMARKS and window.DATA_INFO, so index.html works
+ * when opened straight from the computer (no server).
+ *
+ * The company data is base64-encoded so real names and outcomes don't show up in the page
+ * source during play. This is a spoiler guard, not security: anyone with dev tools can decode it.
+ *
+ * Each company gets:
+ *   - the fields the engine needs (rounds, entry_round_index, outcome, total_funding)
+ *   - card: what the player sees during play. Until the real pitch cards are written (milestone
+ *     4–5, Tianyun approves the style), this is a placeholder built from generic fields only:
+ *     codename, year, stage, broad sector (the part before " / "), region, founded year, terms.
+ *     The detailed sector, city, investors and pitch facts are left out because they can name
+ *     the company (for example "Transportation / Hyperloop").
+ *   - reveal: what the 2026 reveal shows (real name, real investors, sources).
+ */
+'use strict';
+const fs = require('fs');
+const path = require('path');
+
+const ROOT = path.join(__dirname, '..');
+const COMPANIES = path.join(ROOT, 'data', 'companies.json');
+const BENCHMARKS = path.join(ROOT, 'data', 'benchmarks.json');
+const OUT = path.join(ROOT, 'game', 'data.js');
+
+// Neutral codenames (trees, birds, minerals, stars, weather). Any word that appears in a real
+// company name is dropped automatically, so no codename hints at its company.
+const CODENAMES = `Alder Birch Cedar Cypress Elm Hazel Hemlock Juniper Larch Linden Rowan Spruce Sycamore Willow Yew
+Aspen Hawthorn Hickory Laurel Magnolia Olive Poplar Sequoia Tamarack Acacia Baobab Banyan Catalpa Ginkgo Mesquite
+Heron Kestrel Osprey Wren Finch Lark Plover Egret Ibis Tern Falcon Harrier Merlin Curlew Dunlin Avocet Bittern
+Condor Crane Gannet Grebe Kingfisher Lapwing Magpie Nightjar Oriole Petrel Puffin Sandpiper Starling Swallow Thrush
+Warbler Agate Basalt Beryl Garnet Jasper Onyx Opal Quartz Topaz Zircon Feldspar Granite Obsidian Pyrite Mica
+Jade Amber Coral Flint Gypsum Marble Shale Talc Cinnabar Malachite Azurite Sirius Vega Rigel Altair Deneb Antares
+Polaris Capella Arcturus Spica Mira Castor Pollux Lyra Orion Cygnus Draco Hydra Pavo Tucana Monsoon Zephyr Mistral
+Sirocco Squall Drizzle Tundra Delta Fjord Mesa Butte Canyon Glacier Lagoon Atoll Steppe Savanna`.split(/\s+/);
+
+// Region from HQ city, kept broad so it can't name a company.
+const REGIONS = [
+  [/San Francisco|Mountain View|Palo Alto|San Mateo|Redwood City|Menlo Park|Woodside|Berkeley|Sunnyvale|San Jose|Oakland|Santa Clara|Cupertino|Burlingame|South San Francisco/, 'SF Bay Area'],
+  [/New York|Brooklyn|, NJ/, 'New York area'],
+  [/Los Angeles|Marina del Rey|West Hollywood|Santa Monica|Irvine|San Diego|Venice|Culver City|Pasadena/, 'Southern California'],
+  [/Seattle|Bellevue|Redmond|Kirkland/, 'Seattle area'],
+  [/Boston|Cambridge, MA|Waltham|Somerville/, 'Boston area'],
+  [/, (UT|MT|CO|ID|NV|AZ|NM|WY)$/, 'Mountain West'],
+  [/, (OH|IL|MI|MN|WI|IN|MO|IA)$/, 'Midwest'],
+  [/, (GA|FL|NC|SC|TN|AL)$/, 'Southeast'],
+  [/, (TX|OK)$/, 'Texas'],
+  [/Washington, DC|, (VA|MD|PA|DE)$/, 'Mid-Atlantic'],
+];
+function region(hq) {
+  for (const [re, name] of REGIONS) if (re.test(hq || '')) return name;
+  return 'United States';
+}
+
+const SECTOR_GROUPS = {
+  Enterprise: 'Enterprise Software', Software: 'Enterprise Software', 'Developer Tools': 'Enterprise Software',
+  'Business Services': 'Enterprise Software', 'Consumer Hardware': 'Hardware', Robotics: 'Hardware',
+  'Deep Tech': 'Hardware', Mobility: 'Transportation', 'Consumer Health': 'Healthcare',
+};
+function broadSector(s) {
+  const top = String(s || 'Other').split('/')[0].trim();
+  return SECTOR_GROUPS[top] || top;
+}
+
+function money(x) {
+  if (x >= 1e9) return `$${+(x / 1e9).toFixed(2)}B`;
+  if (x >= 1e6) return `$${+(x / 1e6).toFixed(x >= 1e8 ? 0 : 1)}M`;
+  return `$${Math.round(x / 1e3)}K`;
+}
+
+// Fixed shuffle so codenames stay the same between exports.
+function shuffled(list, seed) {
+  const a = list.slice();
+  let s = seed >>> 0;
+  const rnd = () => {
+    s = (s + 0x6d2b79f5) >>> 0;
+    let t = Math.imul(s ^ (s >>> 15), s | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(rnd() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function build(companies, benchmarks) {
+  const verified = companies.filter((c) => c.verification && c.verification.status === 'verified');
+  const nameText = verified.map((c) => `${c.real_name} ${(c.real_investors || []).join(' ')}`).join(' ').toLowerCase();
+  const names = shuffled([...new Set(CODENAMES)].filter((w) => !new RegExp(`\\b${w.toLowerCase()}\\b`).test(nameText)), 20121226);
+  if (names.length < verified.length) throw new Error(`Only ${names.length} codenames for ${verified.length} companies`);
+  const ids = verified.map((c) => c.id).sort();
+  const codename = Object.fromEntries(ids.map((id, i) => [id, `Project ${names[i]}`]));
+
+  const out = verified.map((c) => {
+    const entry = c.rounds[c.entry_round_index];
+    const pc = c.pitch_card || null;
+    const card = pc ? { ...pc, codename: pc.codename || codename[c.id] } : {
+      codename: codename[c.id],
+      year: parseInt(entry.date.slice(0, 4), 10),
+      stage: /seed/i.test(entry.type) ? 'Seed' : entry.type,
+      region: region(c.hq),
+      sector: broadSector(c.sector),
+      founded: c.founded || null,
+      terms: `Raising ${money(entry.amount)} at a ${money(entry.post_money)} post-money valuation`,
+      placeholder: true,
+    };
+    const o = c.outcome;
+    return {
+      id: c.id,
+      entry_round_index: c.entry_round_index,
+      total_funding: c.total_funding,
+      rounds: c.rounds.map((r) => ({
+        date: r.date,
+        type: r.type,
+        amount: r.amount,
+        post_money: r.post_money,
+        post_money_estimated: !!r.post_money_estimated,
+        post_money_basis: r.post_money_basis || null,
+        amount_estimated: !!r.amount_estimated,
+      })),
+      outcome: Object.fromEntries(Object.entries({
+        type: o.type, value: o.value, estimated: !!o.estimated, value_basis: o.value_basis,
+        ipo_date: o.ipo_date, lockup_end: o.lockup_end, price_date: o.price_date,
+        year: o.year, date: o.date, last_round_date: o.last_round_date,
+      }).filter(([, v]) => v !== undefined)),
+      card,
+      reveal: {
+        name: c.real_name,
+        sector: c.sector,
+        hq: c.hq,
+        investors: c.real_investors || [],
+        outcome_sources: (o.sources || []).slice(0, 3),
+        entry_sources: (entry.sources || []).slice(0, 2),
+      },
+    };
+  });
+  return { companies: out, benchmarks };
+}
+
+function main() {
+  const companies = JSON.parse(fs.readFileSync(COMPANIES, 'utf8'));
+  const benchmarks = fs.existsSync(BENCHMARKS) ? JSON.parse(fs.readFileSync(BENCHMARKS, 'utf8')) : [];
+  const { companies: out, benchmarks: bm } = build(companies, benchmarks);
+  const b64 = Buffer.from(JSON.stringify(out), 'utf8').toString('base64');
+  const info = { exported: new Date().toISOString().slice(0, 10), companies: out.length, benchmarks: bm.length };
+  const js = `// Generated by scripts/export.js from data/companies.json (verified records only). Do not edit by hand.
+// Company data is base64-encoded so names and outcomes don't show in the page source (a spoiler guard, not security).
+(function () {
+  var bin = atob(${JSON.stringify(b64)});
+  var bytes = new Uint8Array(bin.length);
+  for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  window.COMPANIES = JSON.parse(new TextDecoder().decode(bytes));
+})();
+window.BENCHMARKS = ${JSON.stringify(bm)};
+window.DATA_INFO = ${JSON.stringify(info)};
+`;
+  fs.writeFileSync(OUT, js);
+  const skipped = companies.length - out.length;
+  console.log(`Wrote ${path.relative(ROOT, OUT)}: ${out.length} companies${skipped ? ` (${skipped} unverified skipped)` : ''}, ${bm.length} benchmark records, ${(js.length / 1024).toFixed(0)} KB`);
+}
+
+module.exports = { build, region, broadSector, money };
+if (require.main === module) main();
