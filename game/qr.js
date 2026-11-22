@@ -79,15 +79,17 @@
 
   // The public address of the game page (no query or hash). `seed` adds ?seed= so the scanner gets the same deals.
   function gameUrl(seed) {
-    const u = new URL(root.location.href);
+    // A configured public address wins (needed when the page runs inside a host that frames it).
+    const configured = root.POWER_LAW_PUBLIC_URL;
+    const u = new URL(configured || root.location.href);
     u.hash = '';
     u.search = '';
-    u.pathname = u.pathname.replace(/qr\.html$/, '').replace(/index\.html$/, '');
+    if (!configured) u.pathname = u.pathname.replace(/qr\.html$/, '').replace(/index\.html$/, '');
     if (seed) u.searchParams.set('seed', seed);
     return u.toString();
   }
 
-  const isLocal = () => root.location.protocol === 'file:' || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(root.location.hostname);
+  const isLocal = () => !root.POWER_LAW_PUBLIC_URL && (root.location.protocol === 'file:' || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(root.location.hostname));
 
   root.PowerLawQR = { svg, gameUrl, isLocal };
 })(typeof window !== 'undefined' ? window : this);

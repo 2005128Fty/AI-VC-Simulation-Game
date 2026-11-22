@@ -377,3 +377,12 @@
   - Decide whether to keep Ouya or swap it out (its concept alone gives it away).
   - Deploying the game needs a GitHub repo, so the QR code can point to a public link.
 - **Tianyun's time:** 
+
+## 2026-11-22 — Game published as a Claude artifact
+- **What I did:** Published `game/` as a private Claude artifact at https://claude.ai/artifact/SvjXBcYG2HpufafJfJSoA8 (8 files). Added `game/config.js` (`POWER_LAW_PUBLIC_URL`), so the Share QR code and the poster point to that link. Inside an artifact, the page's own address isn't the shareable one.
+- **What went wrong:** I couldn't open the published page to check it, because the in-app browser isn't signed in to Claude. The same files were tested locally earlier in the session.
+- **How it was fixed:** Not fixed. Tianyun should open the link and play a turn to confirm it works.
+- **Open:**
+  - The artifact is private. Others can open it only after Tianyun shares it from the page's Share menu.
+  - For the resume link (GitHub Pages), clear `POWER_LAW_PUBLIC_URL` in `game/config.js` and deploy `game/`.
+- **Tianyun's time:** 
