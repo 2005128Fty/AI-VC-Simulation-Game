@@ -468,3 +468,10 @@
 - **What went wrong:** the portable Node in the old scratchpad was gone (used `~/.local/node`). A scripted edit broke a line in `export.js` (fixed). The research used two blog sources and some source pages mention later events.
 - **How it was fixed:** blog-sourced numbers held out (`pending`) for Tianyun; briefing sources moved to the 2026 reveal.
 - **Tianyun's time:**
+
+## 2026-12-01 — Briefing IPO counts: original sources instead of blogs
+- **What I did:** Following Tianyun's decision, replaced the two blog sources with the original Thomson Reuters/NVCA Exit Poll releases, found as Web Archive copies: 2011 = 52 (Thomson Reuters, Jan 4, 2012) and 2015 = 77 (NVCA, Jan 7, 2016). Both numbers are unchanged, and both come from the same series as the other years. Confirmed the Kickstarter line names no campaign (kept). Export allows "n/a" indicators without a source. 33 tests pass. Artifact republished.
+- **What went wrong:** A search agent found no acceptable copy. The Jan 2012 release on PR Newswire turned out to be Dow Jones VentureSource (45 IPOs, a different definition). Thomson Reuters' investor site carries Exit Poll releases only up to 2010.
+- **How it was fixed:** Searched the Web Archive's capture index for Thomson Reuters' 2012 press-room pages and for NVCA's Feb 2016 press-release list in the built-in browser, then read both releases there.
+- **Tianyun's time:**
+

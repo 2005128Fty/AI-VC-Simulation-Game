@@ -16,10 +16,8 @@
         "label": "VC-backed IPOs in 2011",
         "value": "52",
         "note": "Thomson Reuters/NVCA Exit Poll",
-        "source": "https://venturecapitalreport.blogspot.com/2012/01/ventured-backed-ipo-momentum-in-fourth.html",
-        "source_date": "2012-01",
-        "pending": true,
-        "pending_reason": "Source is a blog (not a CLAUDE.md section 3 source); waiting for Tianyun"
+        "source": "https://web.archive.org/web/20120316195531/http://thomsonreuters.com/content/press_room/financial/2012_01_04_venture_backed_IPO_momentum_Q4_not_enough_for_2011_recovery",
+        "source_date": "2012-01"
       },
       {
         "label": "Nasdaq in 2011",
@@ -259,10 +257,8 @@
         "label": "VC-backed IPOs in 2015",
         "value": "77",
         "note": "Thomson Reuters/NVCA Exit Poll",
-        "source": "https://clsbluesky.law.columbia.edu/2016/03/29/financial-distress-risk-in-initial-public-offerings-how-much-do-venture-capitalists-matter/",
-        "source_date": "2016-03",
-        "pending": true,
-        "pending_reason": "Source is a blog (not a CLAUDE.md section 3 source); waiting for Tianyun"
+        "source": "https://web.archive.org/web/20170302194452/http://nvca.org/pressreleases/seventy-seven-venture-backed-companies-went-public-in-2015/",
+        "source_date": "2016-01"
       },
       {
         "label": "Nasdaq in 2015",

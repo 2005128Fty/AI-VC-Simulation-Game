@@ -238,7 +238,7 @@
     return `<figure class="vc-chart"><figcaption>${esc(BRIEFINGS[0].indicators[0].chart_label || 'US venture investment by year')}</figcaption>
       <svg viewBox="0 0 ${w} ${h}" role="img" aria-label="US venture investment, ${pts.map((p) => `${p.year} ${p.label}`).join(', ')}">${bars}</svg></figure>`;
   }
-  const srcLinks = (urls) => (urls || []).map((u, i) => `<a class="src" href="${esc(u)}" target="_blank" rel="noopener" title="${esc(u)}">[${i + 1}]</a>`).join('');
+  const srcLinks = (urls) => (urls || []).filter(Boolean).map((u, i) => `<a class="src" href="${esc(u)}" target="_blank" rel="noopener" title="${esc(u)}">[${i + 1}]</a>`).join('');
 
   function renderBriefing() {
     destroyCharts();

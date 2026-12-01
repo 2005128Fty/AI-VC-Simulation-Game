@@ -179,7 +179,8 @@ function checkBriefings(briefings, companies) {
     if (!Array.isArray(b.bullets) || b.bullets.length < 3) errors.push(`${tag}: needs at least 3 bullets`);
     const latest = `${b.year}-03`;  // sources published by the end of March of that year
     const items = [...(b.bullets || []).map((x) => ({ urls: x.sources, date: x.source_date, what: 'bullet' })),
-      ...(b.indicators || []).map((x) => ({ urls: [x.source], date: x.source_date, what: `indicator "${x.label}"` }))];
+      // an indicator shown as "n/a" (no approved source found) has no number, so it needs no source
+      ...(b.indicators || []).filter((x) => x.value !== 'n/a').map((x) => ({ urls: [x.source], date: x.source_date, what: `indicator "${x.label}"` }))];
     for (const it of items) {
       if (!(it.urls || []).length || !it.urls.every((u) => /^https?:\/\//.test(u || ''))) errors.push(`${tag}: ${it.what} has no source URL`);
       if (!/^\d{4}-\d{2}/.test(it.date || '')) errors.push(`${tag}: ${it.what} has no source_date`);
