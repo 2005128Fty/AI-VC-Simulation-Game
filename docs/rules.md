@@ -1,6 +1,6 @@
 # Power Law — Game Rules
 
-> **Status: v2.0 — APPROVED by Tianyun on 2026-11-22** (v2.0 adds the 5-new-deals-a-year cap, decision 16a; v1.9 approved 2026-10-27).
+> **Status: v2.1 — APPROVED by Tianyun on 2026-12-01** (v2.1 raises the target to 300 companies by adding 200 failures; v2.0 added the 5-new-deals-a-year cap, decision 16a, 2026-11-22).
 > Every rule here comes from CLAUDE.md or from Tianyun's answers (see section 9). Any change needs her approval and a new version number.
 > Tianyun owns this file. Claude may not change it after approval without asking.
 
@@ -26,7 +26,7 @@
 Each turn has two steps, in this order:
 
 1. **Follow-on offers** (2013–2020). For every portfolio company that raises a new round this year, the player chooses full pro rata, half pro rata, or skip (section 4).
-2. **New deals** (2012–2016 only). The game shows 10 companies picked at random from that year's pool. A company's pool year is the year of its entry round. The target is about 20 companies per pool (100 in total), so every game is different. 300 companies (about 60 per pool) is a stretch goal. Every pool follows the mix rule: at least half its companies shut down or exited for less than their total funding. The player can invest in **at most 5** of the 10, or none (v2.0, decision 16a). Follow-ons don't count toward the 5.
+2. **New deals** (2012–2016 only). The game shows 10 companies picked at random from that year's pool. A company's pool year is the year of its entry round. The target is about 60 companies per pool (300 in total), so every game is different: the first 100 plus 200 companies that shut down or exited for less than their total funding (v2.1). Every pool follows the mix rule: at least half its companies shut down or exited for less than their total funding. The player can invest in **at most 5** of the 10, or none (v2.0, decision 16a). Follow-ons don't count toward the 5.
 
 From 2017 to 2020 there are no new deals. A year with no follow-on offers is skipped automatically.
 
@@ -251,6 +251,12 @@ For each portfolio company, the reveal shows the real name, the outcome, the fun
 
 Tianyun's answers are listed below. Open: the rest of decision 16 (game balance, see `docs/decision-16-balance.md`).
 
+### Changed in v2.0 → v2.1
+
+| # | Topic | Decision |
+|---|---|---|
+| 1 | Company target | 300 companies, about 60 per entry year: the first 100 plus 200 failures from free sources (YC "Inactive" companies, post-mortem lists, shutdown news, SEC Form D filings, news articles that cite PitchBook). Goal: a good player (beats 75% of random funds) lands near 2–3x net. The mix rule stays. |
+
 ### Changed in v1.9 → v2.0
 
 | # | Topic | Decision |
@@ -360,6 +366,7 @@ Tianyun's answers are listed below. Open: the rest of decision 16 (game balance,
 ---
 
 ## Changelog
+- v2.1 (2026-12-01): target raised to 300 companies (the first 100 plus 200 failures), approved by Tianyun.
 - v1.9 (2026-10-27): US HQ at entry; product-shutdown coding; debt ignored; multi-closing round amounts; pre-IPO notes as a round; estimate cap at the next reported pre-money; earliest supported date.
 - v1.8 (2026-10-27): undisclosed acquisitions at 0.5× total funding (or a lower upper limit); the SEC date is used when the press date is more than 6 months later; derived round amounts allowed (flagged).
 - v1.7 (2026-10-26): lock-up end = the actual date from filings (last release if stepped; 180 days after the IPO if not found).

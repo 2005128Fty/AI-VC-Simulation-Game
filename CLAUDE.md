@@ -29,7 +29,7 @@ You are helping Tianyun build **Power Law**, a VC fund simulation game. This is 
 3. Shows real VC mechanics: ownership, dilution, follow-ons, reserves, lock-ups, power law, and TVPI/DPI/IRR.
 4. Free to host on GitHub Pages, so there is a link for Tianyun's resume.
 
-**Done means:** 100 verified companies (about 20 per entry year, 2012–2016; 300 is a stretch goal only), every game mechanic working, fund math confirmed by an independent spreadsheet check, and at least 2 players have playtested it.
+**Done means:** 300 verified companies (about 60 per entry year, 2012–2016: the first 100 plus 200 failures, approved by Tianyun 2026-12-01), every game mechanic working, fund math confirmed by an independent spreadsheet check, and at least 2 players have playtested it.
 
 ## 2. Game Rules
 
@@ -42,7 +42,7 @@ You are helping Tianyun build **Power Law**, a VC fund simulation game. This is 
 - All companies are valued as of 2026.
 
 **Each turn (one year)**
-- Show 10 random companies whose entry round happened that year. Each year has a pool of about 20 companies (about 60 if the 300-company stretch goal is reached), so every game is different. The player can back at most 5 new companies a year (follow-ons don't count).
+- Show 10 random companies whose entry round happened that year. Each year has a pool of about 60 companies, so every game is different. The player can back at most 5 new companies a year (follow-ons don't count).
 - Check sizes are $250K, $500K, $1M, $2M, $3M, or $5M. A check can't be more than 50% of the round or more than the cash left. Small rounds stay in the pools (removing them would break the mix rule).
 - The entry round is the company's first institutional round. If no check size fits it (the round is under $500K), use the next round as the entry round, and the company goes in that round's year pool.
 - Entry price is the real round's post-money valuation, so ownership = check ÷ post-money.
@@ -91,7 +91,7 @@ Rounds after 2020, including the IPO raise, are applied automatically with amoun
 
 **Round dates:** use the date the round was first reported in the press. Use the SEC filing date (Form D first sale) when there was no press report, or when the press date is more than 6 months after the SEC first-sale date. If only the year is known, record month 01 with `date_estimated: true` and a note. If there's no Form D and no contemporary press report, use the earliest date a source supports.
 
-**Total funding** counts only money the company actually received. Announced amounts that were never delivered are left out. (Example: SoftBank announced $240M for Brandless, but only about $100M arrived.) The target is 100 companies, about 20 per entry year. 300 companies (about 60 per year) is a stretch goal only.
+**Total funding** counts only money the company actually received. Announced amounts that were never delivered are left out. (Example: SoftBank announced $240M for Brandless, but only about $100M arrived.) The target is 300 companies, about 60 per entry year: the first 100, plus 200 companies that shut down or exited for less than their total funding (Tianyun, 2026-12-01, so a good player lands near 2–3x net). The added failures should raise entry rounds about as large as the winners' (roughly 40% at $5M or more), so round size doesn't signal the outcome.
 
 **Mix rule:** Each year's pool should look like a real early-stage cohort. At least half the companies must have shut down or exited for less than their total funding. Research failures as carefully as successes. Otherwise the game is too easy and the data has survivorship bias. The only outcome types are IPO, acquired, shut down, and still private.
 
@@ -369,13 +369,14 @@ Track status in `PROGRESS.md`.
 |---|---|---|
 | 1 | Draft `docs/rules.md` from section 2 for Tianyun to approve. Set up the repo and data schema. Run a pilot batch of 20. | Approved rules; pilot data |
 | 2–4 | Research 100 companies (about 20 per entry year); verification runs alongside. Collect benchmark data. | 100 verified by week 3 |
+| 10+ | Add 200 failures (about 40 per entry year), batches of 20; re-run the balance simulation after each batch | 300 verified |
 | 3–4 | Engine with tests, plus the simplest playable version (100 companies, invest and reveal) | Working game |
 | 4–5 | Pitch cards and leak tests | All cards approved |
 | 5–7 | Follow-ons, lock-ups, IRR/DPI/net TVPI, benchmark quartile, power-law chart, random-fund benchmark, reveal screen | v1 complete |
 | 8–9 | Playtests (at least 2 players), fixes, spreadsheet math check, deploy | Live link |
 | 10 | Tianyun prepares the presentation from the logs | Slides |
 
-**Stretch features:** 300 companies (about 60 per entry year), liquidation preferences, a shared leaderboard, a China mode, and a short market briefing at the start of each year (2012–2016) about what investors were excited about at the time, written without hindsight.
+**Stretch features:** liquidation preferences, a shared leaderboard, a China mode, and a short market briefing at the start of each year (2012–2016) about what investors were excited about at the time, written without hindsight.
 
 ## 9. Logging
 
@@ -406,7 +407,7 @@ Do not change these without Tianyun's approval:
 - Entry round: the first institutional round, or the next round if no check size fits the first (round under $500K)
 - Estimated post-money: max(amount ÷ dilution, previous post-money + amount), unless a source says it was a down round; capped at the next reported round's pre-money unless that round was a reported down round
 - No liquidation preferences in v1
-- Company count: target 100 (about 20 per entry year, 2012–2016), with the mix rule in every year. 300 is a stretch goal only.
+- Company count: target 300 (about 60 per entry year, 2012–2016): the first 100 plus 200 failures (approved 2026-12-01), with the mix rule in every year.
 - News articles that cite PitchBook or Crunchbase are normal public sources (no secondhand flag). PitchBook and Crunchbase Pro are never accessed directly.
 - Check sizes: $250K, $500K, $1M, $2M, $3M, $5M. Small rounds stay in the deal pools.
 - Scoring floor: TVPI, DPI, and net TVPI divide by max(invested, $80M). IRR doesn't use the floor.

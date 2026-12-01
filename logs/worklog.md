@@ -475,3 +475,10 @@
 - **How it was fixed:** Searched the Web Archive's capture index for Thomson Reuters' 2012 press-room pages and for NVCA's Feb 2016 press-release list in the built-in browser, then read both releases there.
 - **Tianyun's time:**
 
+
+## 2026-12-01 — Target raised to 300 companies (200 failures)
+- **Task:** Tianyun wants fewer big winners (25 of 100 companies exit at 50x+ of the entry valuation) so a good player lands near 2–3x net.
+- **What I did:** simulated added failures under the current rules (400 games per size). A good player (beats 75% of random funds) gets 3.2x net at 300 companies and 2.7x at 400; the added failures need entry rounds about as large as the winners' (today 26% of failures vs 42% of the others raised $5M+), or "back the biggest rounds" still earns 5.8x at 300. Tianyun approved 300 (200 failures from free sources). Updated CLAUDE.md (sections 1, 2, 3, 8, 11), rules v2.1, PROGRESS.md. Added `data/pitchbook/` to .gitignore for her PitchBook exports.
+- **What went wrong:** nothing yet.
+- **Open:** how to use Tianyun's PitchBook account (she asked 2026-12-01; recommended: she exports a candidate list, every game number still comes from public sources).
+- **Tianyun's time:**

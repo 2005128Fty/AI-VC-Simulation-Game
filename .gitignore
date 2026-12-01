@@ -2,3 +2,6 @@
 node_modules/
 *.log
 ~$*
+
+# PitchBook exports: licensed data, never committed or published
+data/pitchbook/
