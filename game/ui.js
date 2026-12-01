@@ -15,12 +15,18 @@
     return;
   }
   const BENCHMARKS = window.BENCHMARKS || [];
+  const BRIEFINGS = Array.isArray(window.BRIEFINGS) ? window.BRIEFINGS : [];
+  const briefing = (year) => BRIEFINGS.find((b) => b.year === year) || null;
   const db = E.buildDb(window.COMPANIES);
   const SAVE_KEY = 'powerlaw.save.v1';
   const YEARS = [2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2026];
-  let G = null;
-  const flipped = new Set();  // deal cards showing their back (this year only; not saved)        // the current game: {seed, state, log, offersDone, pendingOffers, pendingDeals, dealOrder, bench, hind}
+  // Each year has its own color (a hue for the year band and the briefing). Follow-on years share a quiet one.
+  const YEAR_HUE = { 2012: 250, 2013: 205, 2014: 160, 2015: 75, 2016: 25, 2026: 150 };
+  const hue = (y) => (YEAR_HUE[y] != null ? YEAR_HUE[y] : 285);
+  let G = null;  // the current game: {seed, state, log, offersDone, pendingOffers, pendingDeals, dealOrder, briefed, bench, hind}
+  const flipped = new Set();  // deal cards showing their back (this year only; not saved)
   let charts = [];
+  let modalOpener = null;  // the button that opened the open dialog, to return focus to it
 
   // ---------- formatting ----------
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
@@ -105,8 +111,10 @@
     G.dealOrder = [];
     flipped.clear();
     G.offersDone = currentOffers().length === 0;
+    G.briefed = G.briefed || {};
     save();
-    renderTurn();
+    // New-deal years open with that year's market briefing (once per year).
+    if (briefing(G.state.year) && !G.briefed[G.state.year]) renderBriefing(); else renderTurn();
   }
 
   function confirmOffers() {
@@ -155,38 +163,124 @@
     app.innerHTML = `
       <main class="start">
         <div class="start-hero">
-          <p class="eyebrow">A venture capital simulation with real startup data</p>
-          <h1>Power Law</h1>
-          <p class="lede">You run a <strong>$100M venture fund</strong>. From 2012 to 2016 you see real US startups at their first
-          institutional round, with names hidden. Decide who to back and how much. Until 2020 you decide on follow-on rounds.
-          Then the game jumps to <strong>2026</strong> and shows what really happened.</p>
-          <form class="start-form" data-form="start">
-            <label for="seed">Game seed <span class="muted">(optional; the same seed shows the same deals)</span></label>
-            <div class="row">
-              <input id="seed" name="seed" type="text" autocomplete="off" placeholder="random" maxlength="40" value="${esc(linkSeed)}">
-              <button class="btn primary" type="submit">Start a new fund</button>
+          <div class="start-copy">
+            <p class="eyebrow">A venture capital game with real startup data</p>
+            <h1>Power Law</h1>
+            <p class="lede">You run a <strong>$100M venture fund</strong>. From 2012 to 2016 you see real US startups at their first
+            institutional round, with names hidden. Decide who to back and how much. Until 2020 you decide on follow-on rounds.
+            Then the game jumps to <strong>2026</strong> and shows what really happened.</p>
+            <form class="start-form" data-form="start">
+              <label for="seed">Game code <span class="muted">(optional: players who type the same code get the same deals)</span></label>
+              <div class="row">
+                <input id="seed" name="seed" type="text" autocomplete="off" placeholder="Leave empty for random deals" maxlength="40" value="${esc(linkSeed)}">
+                <button class="btn primary" type="submit">Start a new fund</button>
+              </div>
+            </form>
+            <div class="start-more">
+              ${resumable ? `<button class="btn" data-action="resume">Resume your ${saved.state.year} fund</button>` : ''}
+              ${saved && saved.state.finished ? `<button class="btn ghost" data-action="resume">See your last fund's results</button>` : ''}
+              <button class="linklike" data-action="share">Share the game (QR code)</button>
             </div>
-          </form>
-          ${resumable ? `<button class="btn" data-action="resume">Resume your ${saved.state.year} fund (seed ${esc(saved.seed)})</button>` : ''}
-          ${saved && saved.state.finished ? `<button class="btn ghost" data-action="resume">See your last fund's results</button>` : ''}
-          ${linkSeed ? `<p class="muted small">The seed <strong>${esc(linkSeed)}</strong> came from your link: you'll see the same deals as the person who shared it.</p>` : ''}
-          <p class="share-line"><button class="linklike" data-action="share">Share the game (QR code)</button></p>
+            ${linkSeed ? `<p class="muted small">The code <strong>${esc(linkSeed)}</strong> came from your link: you'll see the same deals as the person who shared it.</p>` : ''}
+          </div>
+          ${powerCurve()}
         </div>
-        <section class="rules-grid">
-          ${ruleCard('2012–2016', 'Invest', 'Each year, 10 companies raising their first round. Back up to 5 of them with checks of $250K–$5M (at most 50% of the round), at the real post-money valuation.')}
-          ${ruleCard('2013–2020', 'Follow on', 'When a portfolio company raises again: full pro rata (keep your %), half, or skip and get diluted. Keep cash in reserve.')}
+        <ol class="rules-grid">
+          ${ruleCard('2012–2016', 'Invest', 'Each year starts with a market briefing, then 10 companies raising their first round. Back up to 5 of them with checks of $250K–$5M (at most 50% of the round), at the real post-money valuation.')}
+          ${ruleCard('2013–2020', 'Follow on', 'When a portfolio company raises again: full pro rata (keep your %), half, or skip and get diluted. Open its pitch again to remember what you backed.')}
           ${ruleCard('2026', 'Reveal', 'Real outcomes: IPOs (valued when the lock-up ends), acquisitions, shutdowns, still private. Exit cash is not reinvested.')}
           ${ruleCard('Score', 'TVPI, DPI, IRR', 'TVPI and DPI divide by at least $80M, so unused cash counts against you. Compare yourself with 1,000 random funds and the best fund hindsight allows.')}
-        </section>
+        </ol>
         <p class="fineprint">${window.DATA_INFO ? `${window.DATA_INFO.companies} verified companies, data exported ${esc(window.DATA_INFO.exported)}.` : ''}
-        Every number has a source; estimates are marked in the reveal. Pitch cards are placeholders until the full cards are written.</p>
+        Every number has a source; estimates are marked <span class="est">est.</span> in the game and the reveal.</p>
       </main>`;
   }
-  const ruleCard = (when, title, text) => `<div class="rule-card"><span class="when">${when}</span><h3>${title}</h3><p>${text}</p></div>`;
+  const ruleCard = (when, title, text) => `<li class="rule-card"><span class="when">${when}</span><h3>${title}</h3><p>${text}</p></li>`;
+
+  // Decorative: the shape the game is named after. A few deals return most of the money.
+  // (An illustration of a power-law curve, not the game's data.)
+  function powerCurve() {
+    const n = 24, w = 320, h = 220, bw = w / n;
+    const bars = Array.from({ length: n }, (_, i) => {
+      const v = Math.pow(i + 1, -1.35);
+      const bh = Math.max(3, v * (h - 26));
+      return `<rect x="${(i * bw + 1.5).toFixed(1)}" y="${(h - bh).toFixed(1)}" width="${(bw - 3).toFixed(1)}" height="${bh.toFixed(1)}" rx="2" class="${i === 0 ? 'pc-top' : ''}"/>`;
+    }).join('');
+    return `<figure class="power-curve" aria-hidden="true"><svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none">${bars}</svg>
+      <figcaption>One deal can return the whole fund. Most return little or nothing.</figcaption></figure>`;
+  }
+
+  // ---------- market briefing (start of each new-deal year, 2012–2016) ----------
+  // Facts dated before the year starts; every line has a source (data/briefings.json).
+  function parseMoney(s) {
+    const m = /\$\s*([\d.,]+)\s*([BMK])?/i.exec(String(s || ''));
+    if (!m) return null;
+    const x = parseFloat(m[1].replace(/,/g, ''));
+    return x * ({ B: 1e9, M: 1e6, K: 1e3 }[(m[2] || '').toUpperCase()] || 1);
+  }
+  // The first indicator (US venture investment in the year before) over all briefings up to this year.
+  function vcChart(year) {
+    const pts = BRIEFINGS.filter((b) => b.year <= year && b.indicators && b.indicators[0])
+      .map((b) => ({ year: b.year - 1, value: parseMoney(b.indicators[0].value), label: b.indicators[0].value }))
+      .filter((p) => p.value);
+    if (pts.length < 2) return '';
+    const w = 300, h = 120, pad = 18, max = Math.max(...pts.map((p) => p.value));
+    const bw = Math.min(46, (w - 8) / pts.length - 10);
+    const step = (w - 8) / pts.length;
+    const bars = pts.map((p, i) => {
+      const bh = Math.max(2, (p.value / max) * (h - pad * 2));
+      const x = 4 + i * step + (step - bw) / 2, y = h - pad - bh, last = i === pts.length - 1;
+      return `<g class="${last ? 'now' : ''}"><title>${p.year}: ${esc(p.label)}</title>
+        <rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${bh.toFixed(1)}" rx="3"/>
+        ${last ? `<text x="${(x + bw / 2).toFixed(1)}" y="${(y - 5).toFixed(1)}" text-anchor="middle" class="v">${esc(p.label)}</text>` : ''}
+        <text x="${(x + bw / 2).toFixed(1)}" y="${h - 3}" text-anchor="middle" class="yr">${p.year}</text></g>`;
+    }).join('');
+    return `<figure class="vc-chart"><figcaption>${esc(BRIEFINGS[0].indicators[0].chart_label || 'US venture investment by year')}</figcaption>
+      <svg viewBox="0 0 ${w} ${h}" role="img" aria-label="US venture investment, ${pts.map((p) => `${p.year} ${p.label}`).join(', ')}">${bars}</svg></figure>`;
+  }
+  const srcLinks = (urls) => (urls || []).map((u, i) => `<a class="src" href="${esc(u)}" target="_blank" rel="noopener" title="${esc(u)}">[${i + 1}]</a>`).join('');
+
+  function renderBriefing() {
+    destroyCharts();
+    closeModal();
+    const s = G.state, b = briefing(s.year);
+    if (!b) return renderTurn();
+    const offers = currentOffers().length, deals = (s.shown[s.year] || []).length;
+    const yearNo = s.year - E.FIRST_YEAR + 1, nYears = E.LAST_NEW_DEAL_YEAR - E.FIRST_YEAR + 1;
+    const seen = G.briefed && G.briefed[s.year];
+    app.innerHTML = `
+      ${header()}
+      <main class="brief-screen" style="--yh:${hue(s.year)}">
+        <article class="brief" aria-labelledby="brief-title">
+          <div class="brief-head">
+            <p class="eyebrow">Market briefing · as of ${esc(b.as_of)} · year ${yearNo} of ${nYears} for new deals</p>
+            <div class="brief-year" aria-hidden="true">${s.year}</div>
+            <h1 id="brief-title">${esc(b.headline)}</h1>
+            ${b.summary ? `<p class="lede">${esc(b.summary)}</p>` : ''}
+          </div>
+          <div class="brief-body">
+            <ul class="brief-bullets">${(b.bullets || []).map((x) => `<li>${esc(x.text)}</li>`).join('')}</ul>
+            <aside class="brief-side">
+              <dl class="indicators">${(b.indicators || []).map((x) => `<div class="ind"><dt>${esc(x.label)}</dt><dd>${esc(x.value)}</dd>${x.note ? `<p class="muted small">${esc(x.note)}</p>` : ''}</div>`).join('')}</dl>
+              ${vcChart(s.year)}
+            </aside>
+          </div>
+          <div class="brief-foot">
+            <p class="muted small">Written only from what was known at the time. The sources are listed at the end of the game (some of those pages mention later events).</p>
+            <button class="btn primary big" data-action="start-year">${seen ? 'Back to' : 'Open'} the ${s.year} deal room →</button>
+          </div>
+          <p class="brief-agenda">${offers ? `${offers} follow-on ${offers === 1 ? 'offer' : 'offers'} and ` : ''}${deals} new pitches are waiting.</p>
+        </article>
+      </main>`;
+    centerTimeline();
+    const go = app.querySelector('[data-action="start-year"]');
+    if (go) go.focus({ preventScroll: true });
+  }
 
   // ---------- year screen ----------
   function renderTurn() {
     destroyCharts();
+    closeModal(true);
     const s = G.state;
     const offers = currentOffers();
     const deals = s.year <= E.LAST_NEW_DEAL_YEAR ? s.shown[s.year] || [] : [];
@@ -199,6 +293,7 @@
 
     app.innerHTML = `
       ${header()}
+      ${yearBand(offers, deals)}
       <main class="turn">
         <section class="stats">
           ${stat('Cash left', money(s.cash - planned), planned ? `${money(s.cash)} before this year's choices` : 'No recycling: exit cash is not reinvested')}
@@ -251,6 +346,31 @@
   }
   const stat = (label, value, sub) => `<div class="stat"><span class="label">${label}</span><span class="value">${value}</span><span class="sub">${sub}</span></div>`;
 
+  // The colored band at the top of each year: the year, where it sits in the fund's life, and the briefing headline.
+  function yearBand(offers, deals) {
+    const y = G.state.year, b = briefing(y);
+    const invest = y <= E.LAST_NEW_DEAL_YEAR;
+    const phase = invest
+      ? `Investment period · year ${y - E.FIRST_YEAR + 1} of ${E.LAST_NEW_DEAL_YEAR - E.FIRST_YEAR + 1}`
+      : `Follow-on period · year ${y - E.LAST_NEW_DEAL_YEAR} of ${E.LAST_FOLLOW_ON_YEAR - E.LAST_NEW_DEAL_YEAR}`;
+    const title = b ? b.headline : invest ? 'New deals this year' : 'No new deals: follow-on rounds only';
+    const steps = [];
+    if (offers.length || !G.offersDone) steps.push(['Follow-on offers', G.offersDone ? 'done' : 'now']);
+    if (deals.length) steps.push([`Pick up to ${E.DEAL_CAP} new deals`, G.offersDone ? 'now' : '']);
+    steps.push([y === E.LAST_FOLLOW_ON_YEAR ? 'Jump to 2026' : `End ${y}`, '']);
+    return `<section class="year-band" style="--yh:${hue(y)}">
+      <div class="yb-inner">
+        <div class="yb-year" aria-hidden="true">${y}</div>
+        <div class="yb-text">
+          <p class="eyebrow">${phase}</p>
+          <h1><span class="sr-only">${y}: </span>${esc(title)}</h1>
+          <ol class="steps" aria-label="This year's steps">${steps.map(([t, st]) => `<li class="${st}">${t}</li>`).join('')}</ol>
+        </div>
+        ${b ? '<button class="btn band-btn" data-action="open-brief">Read the market briefing</button>' : ''}
+      </div>
+    </section>`;
+  }
+
   function offersSection(offers) {
     const allChosen = offers.every((o) => G.pendingOffers[o.id]);
     return `<section class="panel offers">
@@ -277,8 +397,13 @@
     const step = r.post_money / prev.post_money;
     return `<article class="offer ${chosen ? 'chosen' : ''}">
       <div class="offer-top">
-        <div><h3>${esc(c.card.codename)}</h3><span class="chip">${esc(c.card.sector)}</span> <span class="chip">in portfolio since ${h.entryYear}</span></div>
-        <div class="round"><strong>${esc(r.type)}</strong>: raising ${money(r.amount)} at ${money(r.post_money)} post${r.post_money_estimated ? '<span class="est" title="Post-money estimated by the rules in docs/rules.md">est.</span>' : ''}</div>
+        <div class="offer-id">
+          <h3><button class="name-btn" data-action="view-pitch" data-id="${o.id}" title="See the pitch you backed">${esc(c.card.codename)}</button></h3>
+          <div class="chips"><span class="chip">${esc(c.card.sector)}</span><span class="chip">backed in ${h.entryYear}</span></div>
+          ${c.card.hook ? `<p class="offer-hook">${esc(c.card.hook)}</p>` : ''}
+          <button class="flip-btn" data-action="view-pitch" data-id="${o.id}" aria-label="See the pitch for ${esc(c.card.codename)}">See pitch →</button>
+        </div>
+        <div class="round"><span class="round-type">${esc(r.type)}</span> raising <strong>${money(r.amount)}</strong> at ${money(r.post_money)} post${r.post_money_estimated ? '<span class="est" title="Post-money estimated by the rules in docs/rules.md">est.</span>' : ''}</div>
       </div>
       <dl class="facts">
         <div><dt>Your ownership</dt><dd>${pct(o.ownership)}</dd></div>
@@ -384,10 +509,47 @@
       ${hs.length ? `<ul class="holdings">${hs.slice().sort((a, b) => a.entryYear - b.entryYear).map((h) => {
         const c = company(h.id);
         const last = lastKnownRound(h);
-        return `<li><div class="h-top"><strong>${esc(c.card.codename)}</strong><span class="muted">${h.entryYear} · ${esc(c.card.sector)}</span></div>
-          <div class="h-nums"><span>${money(h.invested)} in</span><span>${pct(knownOwnership(h))}</span><span class="muted" title="Last known round">${esc(last.type)} ${last.date.slice(0, 4)} @ ${money(last.post_money)}</span></div></li>`;
-      }).join('')}</ul>` : '<p class="muted">No investments yet.</p>'}
+        return `<li><button class="holding" data-action="view-pitch" data-id="${h.id}" title="See the pitch">
+          <span class="h-top"><strong>${esc(c.card.codename)}</strong><span class="muted">${h.entryYear} · ${esc(c.card.sector)}</span></span>
+          <span class="h-nums"><span>${money(h.invested)} in</span><span>${pct(knownOwnership(h))}</span><span class="muted" title="Last known round">${esc(last.type)} ${last.date.slice(0, 4)} @ ${money(last.post_money)}</span></span></button></li>`;
+      }).join('')}</ul><p class="muted small">Click a company to see its pitch again.</p>` : '<p class="muted">No investments yet.</p>'}
     </section>`;
+  }
+
+  // ---------- pitch viewer (portfolio companies) ----------
+  // The same pitch the player saw when they invested, plus their position and the rounds since.
+  function pitchModal(id) {
+    const c = company(id), k = c.card, entry = E.entryRound(c);
+    const h = G.state.holdings.find((x) => x.id === id);
+    if (!h) return;
+    const est = (r) => (r.post_money_estimated ? ' <span class="est" title="Post-money estimated by the rules in docs/rules.md">est.</span>' : '');
+    const lines = PITCH_LINES.filter(([f]) => k[f]);
+    const legacy = [['business_model', 'Business model'], ['risk', 'Risk']].filter(([f]) => k[f]);
+    const rounds = [];
+    for (let i = c.entry_round_index + 1; i < Math.min(h.next, c.rounds.length); i++) if (c.rounds[i].type !== 'IPO') rounds.push(c.rounds[i]);
+    const offer = currentOffers().find((o) => o.id === id);
+    const html = `<div class="modal pitch-modal" role="dialog" aria-modal="true" aria-labelledby="pm-title" style="--yh:${hue(h.entryYear)}">
+      <button class="modal-x" data-action="close-modal" aria-label="Close">×</button>
+      <p class="eyebrow">The pitch you backed in ${h.entryYear}</p>
+      <h2 id="pm-title">${esc(k.codename)}</h2>
+      <div class="chips"><span class="chip strong">${esc(k.stage)}</span><span class="chip">${esc(k.sector)}</span><span class="chip">${esc(k.region)}</span>${k.founded ? `<span class="chip">founded ${esc(k.founded)}</span>` : ''}</div>
+      ${k.hook ? `<p class="back-hook">${esc(k.hook)}</p>` : ''}
+      <ul class="back-lines">${lines.concat(legacy).map(([f, label]) => `<li><span class="k">${label}</span>${esc(k[f])}</li>`).join('')}</ul>
+      <p class="pm-terms">Raised ${money(entry.amount)} at a ${money(entry.post_money)} post-money valuation${est(entry)}</p>
+      <div class="pm-position">
+        <h3>Your position</h3>
+        <dl class="facts">
+          <div><dt>First check</dt><dd>${money(h.check)} <span class="muted">for ${pct(h.check / entry.post_money)}</span></dd></div>
+          <div><dt>Invested so far</dt><dd>${money(h.invested)}</dd></div>
+          <div><dt>Ownership now</dt><dd>${pct(knownOwnership(h))}</dd></div>
+          <div><dt>Last round vs. entry</dt><dd>${(lastKnownRound(h).post_money / entry.post_money).toFixed(1)}×</dd></div>
+        </dl>
+        ${rounds.length ? `<ol class="pm-rounds">${rounds.map((r) => `<li><span class="mono">${esc(r.date.slice(0, 7))}</span> ${esc(r.type)}: ${money(r.amount)} at ${money(r.post_money)}${est(r)}</li>`).join('')}</ol>` : '<p class="muted small">No new rounds since you invested.</p>'}
+        ${offer ? `<p class="pm-offer">Raising now: <strong>${esc(offer.round.type)}</strong>, ${money(offer.round.amount)} at ${money(offer.round.post_money)}${est(offer.round)}.</p>` : ''}
+      </div>
+      <div class="modal-actions"><button class="btn primary" data-action="close-modal">Back to the year</button></div>
+    </div>`;
+    openModal(html);
   }
 
   function logPanel() {
@@ -491,6 +653,12 @@
         ${missed.length ? `<section class="panel"><h2>The ones that got away</h2>
           <p class="muted">The best companies you were shown but passed on, with what a $1M check (or the most the round allowed) would have returned with no follow-ons.</p>
           <ul class="missed">${missed.map((x) => `<li><strong>${esc(x.c.reveal.name)}</strong> <span class="muted">(${esc(x.c.card.codename)}, ${x.c.card.year})</span> · ${esc(outcomeLabel(x.c))} · ${money(x.check)} → <strong>${money(x.proceeds)}</strong> (${multiple(x.proceeds / x.check)})</li>`).join('')}</ul></section>` : ''}
+
+        ${BRIEFINGS.length ? `<details class="panel brief-sources"><summary><h2>Sources for the market briefings</h2></summary>
+          ${BRIEFINGS.map((b) => `<h4>${b.year}: ${esc(b.headline)}</h4><ul>
+            ${(b.indicators || []).map((x) => `<li>${esc(x.label)}: ${esc(x.value)}${x.note ? ` (${esc(x.note)})` : ''} ${srcLinks([x.source])}</li>`).join('')}
+            ${(b.bullets || []).map((x) => `<li>${esc(x.text)} ${srcLinks(x.sources)}</li>`).join('')}</ul>`).join('')}
+        </details>` : ''}
 
         <div class="end-row center">
           <button class="btn primary big" data-action="new">Start a new fund</button>
@@ -667,7 +835,6 @@
 
   // ---------- share (QR code) ----------
   function openShare(withSeed) {
-    closeShare();
     const Q = window.PowerLawQR;
     const seed = withSeed && G ? G.seed : '';
     let qr = '<p class="muted">The QR library didn\'t load (it comes from a CDN). The link below still works.</p>';
@@ -677,10 +844,8 @@
       try { qr = Q.svg(url, { size: 240, title: 'QR code: scan to play Power Law' }); } catch (e) { /* keep the message */ }
     }
     const local = Q ? Q.isLocal() : true;
-    const wrap = document.createElement('div');
-    wrap.className = 'modal-backdrop';
-    wrap.innerHTML = `<div class="modal" role="dialog" aria-modal="true" aria-labelledby="share-title">
-      <button class="modal-x" data-action="close-share" aria-label="Close">×</button>
+    openModal(`<div class="modal share-modal" role="dialog" aria-modal="true" aria-labelledby="share-title">
+      <button class="modal-x" data-action="close-modal" aria-label="Close">×</button>
       <h2 id="share-title">Scan to play</h2>
       <p class="muted small">Point a phone camera at the code to open Power Law.</p>
       <div class="qr-box">${qr}</div>
@@ -691,14 +856,36 @@
         ${G ? `<button class="btn ghost" data-action="share-seed">${withSeed ? 'Link without seed' : `Same deals (seed ${esc(G.seed)})`}</button>` : ''}
         <a class="btn ghost" href="qr.html${seed ? '?seed=' + encodeURIComponent(seed) : ''}" target="_blank" rel="noopener">Printable poster</a>
       </div>
-    </div>`;
+    </div>`);
+  }
+
+  // ---------- dialogs ----------
+  // One dialog at a time. Esc, the × button or a click outside closes it; focus returns to the opener.
+  function openModal(html) {
+    const prev = modalOpener, opener = document.activeElement;
+    const fromDialog = opener && opener.closest && opener.closest('.modal-backdrop');
+    closeModal(true);
+    modalOpener = fromDialog ? prev : opener;  // switching dialogs keeps the first opener
+    const wrap = document.createElement('div');
+    wrap.className = 'modal-backdrop';
+    wrap.innerHTML = html;
     document.body.appendChild(wrap);
-    wrap.addEventListener('click', (e) => { if (e.target === wrap) closeShare(); });
+    document.body.classList.add('modal-open');
+    app.setAttribute('inert', '');
+    wrap.addEventListener('click', (e) => { if (e.target === wrap) closeModal(); });
     const x = wrap.querySelector('.modal-x');
     if (x) x.focus();
   }
-  function closeShare() { document.querySelectorAll('.modal-backdrop').forEach((m) => m.remove()); }
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeShare(); });
+  function closeModal(silent) {
+    const had = document.querySelector('.modal-backdrop');
+    document.querySelectorAll('.modal-backdrop').forEach((m) => m.remove());
+    document.body.classList.remove('modal-open');
+    app.removeAttribute('inert');
+    if (silent) return;
+    if (had && modalOpener && document.contains(modalOpener)) modalOpener.focus({ preventScroll: true });
+    modalOpener = null;
+  }
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
 
   // ---------- events ----------
   document.addEventListener('submit', (e) => {
@@ -756,8 +943,19 @@
       openShare(false);
     } else if (a === 'share-seed') {
       openShare(!/without/.test(el.textContent));
-    } else if (a === 'close-share') {
-      closeShare();
+    } else if (a === 'close-modal') {
+      closeModal();
+    } else if (a === 'view-pitch') {
+      pitchModal(el.dataset.id);
+    } else if (a === 'start-year') {
+      G.briefed = G.briefed || {};
+      G.briefed[G.state.year] = true;
+      save();
+      renderTurn();
+      window.scrollTo(0, 0);
+    } else if (a === 'open-brief') {
+      renderBriefing();
+      window.scrollTo(0, 0);
     } else if (a === 'copy-link') {
       const done = () => { el.textContent = 'Copied'; setTimeout(() => { el.textContent = 'Copy link'; }, 1500); };
       try { navigator.clipboard.writeText(el.dataset.url).then(done, () => { el.textContent = 'Copy failed'; }); } catch (err) { el.textContent = 'Copy failed'; }

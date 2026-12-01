@@ -93,6 +93,7 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 - [ ] Playtests with at least 2 players and fixes
 - [ ] Spreadsheet math check (separate session, built from `docs/rules.md`) → `checks/math-check.xlsx`
 - [ ] Deploy to GitHub Pages (needs a GitHub repo; the share QR code and poster `game/qr.html` are ready and use whatever address the game is served from)
+- [x] **UI redesign (2026-11-30):** new look (type, colors, a colored band per year), year screen with steps (follow-ons, new deals, end year), market briefing screen for 2012–2016, "See pitch" on every follow-on offer and portfolio company (the original pitch plus your position and the rounds since), compact stats on phones. Artifact republished (version 6).
 - [x] QR code: in-game Share button (QR + link, optional seed) and printable poster `game/qr.html` with SVG/PNG download (2026-11-22)
 
 ## Week 10 — Presentation
@@ -103,4 +104,6 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 - [ ] Liquidation preferences
 - [ ] Shared leaderboard
 - [ ] China mode
-- [ ] Market briefing at the start of each year (2012–2016): what investors were excited about at the time, written without hindsight (Tianyun's idea, 2026-10-27; not for now)
+- [x] Market briefing at the start of each year (2012–2016), written without hindsight (Tianyun asked for it 2026-11-30). `data/briefings.json`: per year a headline, 3 indicators (US venture investment, VC-backed IPOs, Nasdaq), 4 bullets; every line sourced, all sources published by March of that year; no game company named (`export.js` checks this and stops on a problem; test added). Sources show only in the 2026 reveal, because some source pages mention later events.
+  - [ ] **(Tianyun) decision:** two IPO counts come from blogs, which aren't section 3 sources: 2011 = 52 (a blog repost of the Thomson Reuters/NVCA release) and 2015 = 77 (a Columbia Law School blog citing the Exit Poll). They are held out of the game (`"pending": true`) until you say yes or no.
+  - [ ] **(Tianyun) check:** the 2013 bullet on Kickstarter's 2012 totals may hint at the three crowdfunded hardware companies in the 2013 pool. Keep or drop?

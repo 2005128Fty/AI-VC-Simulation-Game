@@ -457,3 +457,14 @@
   1. Reworded (caught by validate.js).
   2. Restarted.
 - **Tianyun's time:** 
+
+## 2026-11-30 — UI redesign, yearly market briefings, pitch viewer for follow-ons
+- **What I did:**
+  - Redesigned the game's look (`game/style.css` rewritten, `index.html` loads three Google fonts): green accent, new display type, a colored band per year with the year, the phase ("investment period, year 2 of 5") and the year's steps.
+  - Market briefings: a research agent wrote `data/briefings.json` (5 years, 3 indicators and 4 bullets each, every line sourced, sources published by March of that year, no game company named). `export.js` checks sources, dates and names and stops on a problem; it exports `window.BRIEFINGS`. The game opens each year from 2012 to 2016 with the briefing (once; "Read the market briefing" reopens it), including a small chart of US venture investment by year so far.
+  - Follow-ons: every offer and every portfolio company has "See pitch". It opens the original pitch card plus the player's position (first check, invested, ownership, rounds since entry, the round raising now). Dialogs close with Esc, ×, or a click outside, and focus returns to the button.
+  - Start screen: "Game seed" is now "Game code" with a plainer explanation; the outdated "placeholder cards" note is gone.
+  - Tests: 33 pass (new briefing check test). Validation: 0 errors. Checked in the browser (desktop dark, phone light): no sideways scroll, no console errors, a full game plays to the reveal. Artifact republished (version 6).
+- **What went wrong:** the portable Node in the old scratchpad was gone (used `~/.local/node`). A scripted edit broke a line in `export.js` (fixed). The research used two blog sources and some source pages mention later events.
+- **How it was fixed:** blog-sourced numbers held out (`pending`) for Tianyun; briefing sources moved to the 2026 reveal.
+- **Tianyun's time:**

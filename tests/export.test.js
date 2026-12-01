@@ -88,3 +88,22 @@ test('game/data.js decodes, has 100 companies, and plays exactly like the source
     assert.deepEqual(play(dbB), play(dbA));
   }
 });
+
+test('market briefings: one per year 2012–2016, every line sourced before the year, no game company named', () => {
+  const file = path.join(ROOT, 'data', 'briefings.json');
+  const sample = (year) => ({ year, as_of: `January ${year}`, headline: 'Money keeps flowing', indicators: [],
+    bullets: [1, 2, 3].map(() => ({ text: 'Seed funds multiplied.', sources: ['https://example.com/a'], source_date: `${year - 1}-12` })) });
+  const good = [2012, 2013, 2014, 2015, 2016].map(sample);
+  assert.deepEqual(X.checkBriefings(good, source), []);
+  const late = JSON.parse(JSON.stringify(good)); late[2].bullets[0].source_date = '2014-07';
+  assert.ok(X.checkBriefings(late, source).some((e) => /hindsight/.test(e)));
+  const named = JSON.parse(JSON.stringify(good)); named[0].bullets[1].text = 'Investors loved Snapchat.';
+  assert.ok(X.checkBriefings(named, source).some((e) => /Snapchat/.test(e)));
+  const unsourced = JSON.parse(JSON.stringify(good)); unsourced[4].bullets[0].sources = [];
+  assert.ok(X.checkBriefings(unsourced, source).some((e) => /no source/.test(e)));
+  if (fs.existsSync(file)) {
+    const real = JSON.parse(fs.readFileSync(file, 'utf8'));
+    assert.deepEqual(X.checkBriefings(real, source), []);
+    assert.equal(loadDataJs().BRIEFINGS.length, real.length);
+  }
+});
