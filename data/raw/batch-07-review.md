@@ -22,7 +22,7 @@ Every record is a failure. 4 per entry year. 8 of 20 have an entry round of $5M 
 | c0133 | Bak USA | 2015-05 Seed $4.0M | shutdown 2018 | PitchBook list |
 | c0134 | Goldfinch Bio | 2016-12 Series A $55M ★ | shutdown 2023 | free sources |
 | c0135 | Clinkle | 2012-06 Seed notes $7.9M ★ (Form D date) | shutdown 2016 | free sources |
-| c0136 | MegaBots (replaces Raden) | 2016-05 Seed notes $3.85M (Form D/A amount; press said $2.4M mid-raise) | shutdown 2019 (bankruptcy, assets sold) | free sources |
+| ~~c0136~~ | ~~MegaBots (replaces Raden)~~ dropped 2026-12-06 | 2016-05 Seed notes $3.85M (Form D/A amount; press said $2.4M mid-raise) | shutdown 2019 (bankruptcy, assets sold) | free sources |
 | c0137 | Zirtual | 2013-01 Series A $2.0M | acquired 2015 by Startups.co, undisclosed → 0.5× = $2.28M | free sources |
 | c0138 | Homepolish | 2016-01 Series A $16.97M at $100M post ★ (Form D amount) | shutdown 2019 | PitchBook list |
 | c0139 | Leap Transit | 2015-03 Seed $2.5M | shutdown 2015 (Chapter 7) | free sources |
@@ -70,7 +70,7 @@ Every record is a failure. 4 per entry year. 8 of 20 have an entry round of $5M 
 5. ~~Leap Transit~~ **Decided 2026-12-05: keep in the 2015 pool** (first press report, Mar 2015; no Form D).
 6. ~~Clinkle~~ **Decided 2026-12-05: two rounds**, as the SEC lists them; the entry round is the 2012 $7.9M notes.
 
-7. **MegaBots (open):** both Form Ds tick only "Debt" and no source says "convertible"; the press calls it a VC seed round from 21 investors. Form D has no separate box for convertible notes, so startups' note rounds are usually filed as "Debt" (Compass and Maple were coded the same way). Keep it as a convertible-note seed, or drop it as possible plain debt?
+7. ~~MegaBots~~ **Decided 2026-12-06: drop.** Moved to `logs/dropped/c0136-megabots.json`; id c0136 is left empty (batch 07 now has 19 records, 3 in 2016). The 2016 slot will be refilled in a later batch. Original question: both Form Ds tick only "Debt" and no source says "convertible"; the press calls it a VC seed round from 21 investors. Form D has no separate box for convertible notes, so startups' note rounds are usually filed as "Debt" (Compass and Maple were coded the same way). Keep it as a convertible-note seed, or drop it as possible plain debt?
 
 ## Skipped (so later batches don't re-check)
 - Entry round before 2012: HealthSpot, Tout, PanOptica, Breaktime Studios, AUM Cardiovascular, AnyPresence, Aereo, Sidecar, Kitchit, Munchery, Ark.com, Aviacomm, Active Storage, Everyme, Everpix, Wheelz, Boundless, SideTour

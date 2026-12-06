@@ -502,3 +502,8 @@
 - **What went wrong:** SEC started returning 502 errors to my requests while I checked Goldfinch's 2020 Form D, so I stopped (no bypassing); that figure stays as read by the researcher and verifier.
 - **Open:** the first 100 companies were researched under the old practice; some may use a press amount above the Form D amount (e.g. Hello's 2015 round). Asked Tianyun whether to audit them.
 - **Tianyun's time:**
+
+## 2026-12-06 — Batch 07 decision 7: MegaBots dropped
+- **What I did:** Tianyun decided to drop MegaBots (c0136), because both Form Ds tick only "Debt" and no source says the notes were convertible. Moved the record to `logs/dropped/c0136-megabots.json`. Batch 07 now has 19 records (3 in 2016); the missing 2016 failure will come from a later batch. Validation: 0 errors, mix rule ok.
+- **What went wrong:** nothing.
+- **Tianyun's time:**
