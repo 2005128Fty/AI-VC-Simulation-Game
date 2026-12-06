@@ -482,3 +482,10 @@
 - **What went wrong:** nothing yet.
 - **Open:** how to use Tianyun's PitchBook account (she asked 2026-12-01; recommended: she exports a candidate list, every game number still comes from public sources).
 - **Tianyun's time:**
+
+## 2026-12-05 — Batch 07: first 20 of the 200 added failures
+- **What I did:** saved Tianyun's PitchBook names (rows 1–200 of 849, from screenshots; the export quota is 10 a day) as a candidate list in `data/pitchbook/` (not committed) and screened out about 55 (already in the game, old non-startups, companies that went public, good exits). Wrote research brief v4 (`logs/research-brief-failures.md`: failures only, at least 2 of 5 with a $5M+ entry round, skip companies that went public, PitchBook for names only). Four research agents, then two fresh verifiers. Result: 20 failures, 4 per entry year, 9 with $5M+ entry rounds; 19 verified, 1 mismatch (Raden). Balance re-run with them added: good player 9.8x → 8.9x net.
+- **What went wrong:** (1) the PitchBook slices ran dry (most names lacked public sources or had pre-2012 rounds), so agents fell back on the same famous shutdowns: Luxe researched 3 times, Juicero and Zirtual twice. (2) The Mac's disk filled up mid-run; one agent lost an unsaved draft. (3) I copied old scratchpad files over the project copy the agents had just edited, losing two replacement records. (4) Zinc used 0.5× funding although the acquirer filed the price ($9.4M). (5) The SEC User-Agent with Tianyun's email was blocked by a privacy hook; agents used WebFetch, and I read one filing in the built-in browser.
+- **How it was fixed:** duplicates replaced by agents with exclusive source lanes; the two lost records re-written to an exact path and the batch rebuilt; Zinc corrected from the 424B3 paragraph. All logged in `logs/errors.md`.
+- **Open:** 6 decisions for Tianyun in the review sheet (asset-sale rule conflict, press vs SEC amounts, Bak USA, Raden, Leap, Clinkle). Not merged into the game until she reviews.
+- **Tianyun's time:**

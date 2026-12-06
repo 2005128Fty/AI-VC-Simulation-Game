@@ -1,0 +1,1877 @@
+[
+  {
+    "id": "c0120",
+    "real_name": "Pertino, Inc.",
+    "founded": 2011,
+    "hq": "Cupertino, CA",
+    "sector": "Enterprise Software / Cloud Networking",
+    "entry_round_index": 0,
+    "total_funding": 28850000,
+    "total_funding_sources": [
+      "https://www.datacenterknowledge.com/networking/pertino-raises-20m-to-bring-cloud-networking-to-smbs",
+      "https://techcrunch.com/2013/03/07/pertino-raises-20m-for-cloud-based-networking-service/",
+      "https://www.lightreading.com/cradlepoint-buys-pertino-for-cloud-networking/d/d-id/719861"
+    ],
+    "rounds": [
+      {
+        "date": "2012-04",
+        "type": "Series A",
+        "amount": 8850000,
+        "post_money": 40227273,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Norwest Venture Partners",
+          "Lightspeed Venture Partners"
+        ],
+        "sources": [
+          "https://vcnewsdaily.com/pertino-networks/venture-capital-funding/wdppprvrmr",
+          "https://www.datacenterknowledge.com/networking/pertino-raises-20m-to-bring-cloud-networking-to-smbs",
+          "https://www.sec.gov/Archives/edgar/data/1545993/000154599312000002/primary_doc.xml"
+        ],
+        "notes": "VC News Daily (Apr 3, 2012): 'an $8.85 million Series A' from Norwest Venture Partners and Lightspeed Venture Partners plus individual investors; company founded 2011 by networking and security veterans, HQ Cupertino. Data Center Knowledge (Mar 7, 2013): 'previously raised an $8.85 million Series A round in April of 2012.' Form D (filed Apr 3, 2012, amended Apr 9, 2012; incorporated 2011, Cupertino address): equity, $9,113,490 sold, first sale Mar 19, 2012, 17 investors, one closing; the press amount is used (the Form D figure is about $263K higher, possibly including converted angel money). Press date within 6 months of first sale, so 2012-04. Wikipedia's 'October 2012, $8.5M' conflicts with both and is not used. No earlier round found (first Form D under this CIK). Forge Global page returned 403. Post-money not reported: 8.85M / 0.22 = 40,227,273."
+      },
+      {
+        "date": "2013-03",
+        "type": "Series B",
+        "amount": 20000000,
+        "post_money": 111111111,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Jafco Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2013/03/07/pertino-raises-20m-for-cloud-based-networking-service/",
+          "https://www.datacenterknowledge.com/networking/pertino-raises-20m-to-bring-cloud-networking-to-smbs",
+          "https://www.sec.gov/Archives/edgar/data/1545993/000154599313000001/primary_doc.xml"
+        ],
+        "notes": "TechCrunch Mar 7, 2013: 'Pertino has raised $20 million'; 'New investor Jafco Ventures led the Series B funding' with Norwest and Lightspeed. Form D (signed Mar 8, 2013, Los Gatos address): equity, $19,961,616 sold of $20,504,450, first sale Feb 22, 2013; press amount used. Estimate: max(20M / 0.18 = 111,111,111, 40,227,273 + 20M = 60,227,273) = 111,111,111."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2015,
+      "date": "2015-12",
+      "value": 14425000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://www.lightreading.com/cradlepoint-buys-pertino-for-cloud-networking/d/d-id/719861"
+      ],
+      "notes": "Light Reading (Dec 15, 2015): Cradlepoint 'has acquired Pertino' (announced Dec 8, 2015); financial details not disclosed; Pertino had raised 'about $28 million'. Cradlepoint was privately held, so no SEC filing price. The company itself was acquired, so the undisclosed-price rule applies: 0.5 x 28,850,000 = 14,425,000."
+    },
+    "real_investors": [
+      "Norwest Venture Partners",
+      "Lightspeed Venture Partners",
+      "Jafco Ventures"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-05: verified"
+    },
+    "research_notes": "Entry round $8.85M Series A (>= $5M), Apr 2012; HQ Cupertino on the entry date (Form D, VC News Daily), later Los Gatos. Team: CEO formerly ran a network-appliance company and an international online-services unit at a large consumer-tech company (VC News Daily). No pre-entry business metrics found (product in development; beta began Oct 2012 per Wikipedia), so no pitch_facts. Total funding = 8.85M + 20M = 28.85M (sum of sourced rounds; Light Reading says 'about $28 million'). Weak spots: total funding is a sum; Form D amounts differ slightly from press amounts."
+  },
+  {
+    "id": "c0121",
+    "real_name": "Zinc Inc. (formerly Cotap)",
+    "founded": 2013,
+    "hq": "San Francisco, CA",
+    "sector": "Enterprise Software / Workplace Messaging",
+    "entry_round_index": 0,
+    "total_funding": 31500000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2013/05/29/ex-yammer-execs-raise-5-5m-for-cotap-a-mobile-messaging-app-aiming-to-be-whatsapp-for-the-workplace/",
+      "https://techcrunch.com/2014/01/28/enterprise-messaging-app-cotap-nabs-10m-to-make-every-worker-a-knowledge-worker/",
+      "https://web.archive.org/web/20170927161509/http://www.marketwired.com/press-release/zinc-raises-5-million-to-help-businesses-inform-and-empower-deskless-workers-2131953.htm",
+      "https://web.archive.org/web/20170927161512/http://www.marketwired.com/press-release/zinc-raises-11-million-led-by-ge-ventures-to-transform-deskless-communication-2209881.htm"
+    ],
+    "rounds": [
+      {
+        "date": "2013-05",
+        "type": "Series A",
+        "amount": 5500000,
+        "post_money": 25000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Charles River Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2013/05/29/ex-yammer-execs-raise-5-5m-for-cotap-a-mobile-messaging-app-aiming-to-be-whatsapp-for-the-workplace/"
+        ],
+        "notes": "TechCrunch May 29, 2013: ex-Yammer executives raised a '$5.5 million Series A round' led by Charles River Ventures with Emergence Capital Partners, while still in stealth. No earlier round reported (founded May 2013 per Wikipedia). No Form D found on EDGAR full-text search for 'Cotap'. Post-money not reported: 5.5M / 0.22 = 25,000,000."
+      },
+      {
+        "date": "2014-01",
+        "type": "Series B",
+        "amount": 10000000,
+        "post_money": 55555556,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Emergence Capital Partners"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/01/28/enterprise-messaging-app-cotap-nabs-10m-to-make-every-worker-a-knowledge-worker/"
+        ],
+        "notes": "TechCrunch Jan 28, 2014: '$10 million round of funding', a 'Series B investment' led by Emergence Capital with Charles River Ventures. Estimate: max(10M / 0.18 = 55,555,556, 25M + 10M = 35M) = 55,555,556."
+      },
+      {
+        "date": "2016-06",
+        "type": "Series C",
+        "amount": 5000000,
+        "post_money": 60555556,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Emergence Capital Partners",
+          "Charles River Ventures"
+        ],
+        "sources": [
+          "https://web.archive.org/web/20170927161509/http://www.marketwired.com/press-release/zinc-raises-5-million-to-help-businesses-inform-and-empower-deskless-workers-2131953.htm",
+          "https://globalventuring.com/blog/2019/02/27/zinc-clips-onto-servicemax/?format=md"
+        ],
+        "notes": "Press release (Marketwired, Jun 7, 2016): Zinc, 'formerly known as Cotap, reorganized' under new CEO Stacey Epstein and announced 'a $5 million funding round co-led by Emergence Capital Partners and Charles River Ventures (CRV)'. No series label in the release; 'Series C' is used only for the dilution rule. No source says it was a down round. Estimate: max(5M / 0.15 = 33,333,333, 55,555,556 + 5M = 60,555,556) = 60,555,556."
+      },
+      {
+        "date": "2017-04",
+        "type": "Series D",
+        "amount": 11000000,
+        "post_money": 73333333,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "GE Ventures"
+        ],
+        "sources": [
+          "https://web.archive.org/web/20170927161512/http://www.marketwired.com/press-release/zinc-raises-11-million-led-by-ge-ventures-to-transform-deskless-communication-2209881.htm",
+          "https://globalventuring.com/blog/2019/02/27/zinc-clips-onto-servicemax/?format=md"
+        ],
+        "notes": "Press release (Marketwired, Apr 17, 2017): 'an $11 million funding round led by a strategic investment from GE Ventures with participation from Hearst Ventures. Existing investors Emergence Capital and CRV also participated.' No series label; 'Series D' used only for the dilution rule. Estimate: max(11M / 0.15 = 73,333,333, 60,555,556 + 11M = 71,555,556) = 73,333,333."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2019,
+      "date": "2019-02",
+      "value": 9400000,
+      "value_basis": "sec_filing",
+      "estimated": false,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1839132/000119312521325803/d207679d424b3.htm",
+        "https://globalventuring.com/blog/2019/02/27/zinc-clips-onto-servicemax/?format=md"
+      ],
+      "notes": "ServiceMax (acquirer) financial statements in the Pathfinder Acquisition Corp. 424B3 (2021), note on acquisitions: \"On February 21, 2019, we acquired 100% of Zinc, Inc. ... We paid purchase consideration of $9.4 million in cash for all the stock of Zinc.\" No retention or contingent awards mentioned. Corrected at verification from 0.5x total funding ($15.75M). Global Venturing (Feb 27, 2019): Zinc 'was acquired by service sector software publisher ServiceMax for an undisclosed sum yesterday'. ServiceMax was privately held, so no SEC filing price. Undisclosed price: 0.5 x 31,500,000 = 15,750,000."
+    },
+    "real_investors": [
+      "Charles River Ventures (CRV)",
+      "Emergence Capital Partners",
+      "GE Ventures",
+      "Hearst Ventures"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-05: verified Outcome corrected to the acquirer SEC filing price ($9.4M), read in the 424B3 by the main session."
+    },
+    "research_notes": "Entry round $5.5M (>= $5M), May 2013, pre-launch (TechCrunch: in stealth, free app to launch later in 2013). Total funding = sum of the four sourced rounds (5.5 + 10 + 5 + 11 = 31.5M). Conflict: SiliconANGLE's acquisition story (search snippet only, not opened) reportedly says Zinc raised $16M, which matches only the two Zinc-era rounds; the Cotap-era rounds are separately sourced, so the full sum is used. The two Marketwired releases were read from archive.org copies. Weak spots: total funding is a sum, not a reported total; the 2016 and 2017 round labels are not from sources."
+  },
+  {
+    "id": "c0122",
+    "real_name": "Revolv (formerly Mobiplug Networks Inc.)",
+    "founded": 2012,
+    "hq": "Boulder, CO",
+    "sector": "Consumer Hardware / Smart Home",
+    "entry_round_index": 0,
+    "total_funding": 6700000,
+    "total_funding_sources": [
+      "https://globalventuring.com/blog/2014/10/30/revolv-acquired-to-help-build-nest/?format=md",
+      "https://www.vcpost.com/articles/18744/20131126/revolv-closes-usd4-million-support-more-connected-devices.htm"
+    ],
+    "rounds": [
+      {
+        "date": "2012-09",
+        "type": "Seed",
+        "amount": 2700000,
+        "post_money": 13500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Foundry Group"
+        ],
+        "sources": [
+          "https://techcrunch.com/2012/09/25/smart-money-for-smartphone-controlled-smart-homes-mobiplug-gets-2-7m-led-by-foundry-group",
+          "https://globalventuring.com/blog/2014/10/30/revolv-acquired-to-help-build-nest/?format=md"
+        ],
+        "notes": "TechCrunch Sep 25, 2012: Mobiplug, 'a recent TechStars Boulder 2012 graduate', raised '$2.7 million' led by Foundry Group with Bullet Time Ventures, SK Ventures, Social Leverage and Clarion Direct Investment. TechCrunch and Foundry call it a Series A; Global Venturing (2014) calls it the 2012 seed round and the 2013 $4M round the Series A, so 'Seed' is used here (judgment call; as 'Series A' the estimate would be 2.7M / 0.22 = 12,272,727). Earlier money was the TechStars program ($118,000 = $18,000 seed + $100,000 convertible note), an accelerator deal, so not the entry round and not counted. No Form D found on EDGAR full-text search ('Mobiplug', 'Revolv'). Post-money not reported: 2.7M / 0.20 = 13,500,000."
+      },
+      {
+        "date": "2013-11",
+        "type": "Series A",
+        "amount": 4000000,
+        "post_money": 18181818,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Foundry Group"
+        ],
+        "sources": [
+          "https://www.vcpost.com/articles/18744/20131126/revolv-closes-usd4-million-support-more-connected-devices.htm",
+          "https://globalventuring.com/blog/2014/10/30/revolv-acquired-to-help-build-nest/?format=md"
+        ],
+        "notes": "VC Post (Nov 26, 2013): Revolv closed 'USD4 million' led by The Foundry Group with American Family Insurance and existing investors, bringing total funding to USD6.7 million; the hub had launched two weeks earlier. Global Venturing: Series A, November 2013, $4m (American Family Ventures, Liberty Global Ventures, Foundry Group, SK Ventures). Estimate: max(4M / 0.22 = 18,181,818, 13.5M + 4M = 17.5M) = 18,181,818."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2014,
+      "date": "2014-10",
+      "value": 3350000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://thenextweb.com/news/googles-nest-acquires-home-automation-hub-revolv",
+        "https://globalventuring.com/blog/2014/10/30/revolv-acquired-to-help-build-nest/?format=md"
+      ],
+      "notes": "The Next Web (Oct 24, 2014): Google's Nest acquires Revolv; no terms disclosed; the Revolv product is discontinued and the team joins the Works with Nest program. Global Venturing (Oct 30, 2014): Nest acquired Revolv's engineering team for an 'undisclosed amount'; Revolv had raised $6.7m. Coded as the company being acquired (headlines and Wikipedia: Nest acquired Revolv), so 0.5 x 6,700,000 = 3,350,000. Judgment call: read as an acqui-hire with no price it would be shutdown $0. A failure either way. Alphabet does not disclose the price of individual small acquisitions."
+    },
+    "real_investors": [
+      "Foundry Group",
+      "SK Ventures",
+      "Social Leverage",
+      "Bullet Time Ventures",
+      "Clarion Direct Investment",
+      "American Family Ventures",
+      "Liberty Global Ventures",
+      "Techstars"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2012-09",
+        "metric": "product stage and compatibility",
+        "value": "pre-launch, early-adopter sign-up open; works with hundreds of off-the-shelf devices; no long-term service contract",
+        "quote": "not yet available for purchase",
+        "sources": [
+          "https://techcrunch.com/2012/09/25/smart-money-for-smartphone-controlled-smart-homes-mobiplug-gets-2-7m-led-by-foundry-group"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-05: verified"
+    },
+    "research_notes": "Entry round $2.7M, Sep 2012 (pre-launch; product not yet for sale, so a pitch-time card). HQ Boulder, CO. Founded year not stated in any source opened: 2012 is the earliest year sourced (TechStars Boulder 2012 class), recorded as a lower bound; the company may have been formed in 2011. Total funding $6.7M per Global Venturing and VC Post (Techstars accelerator money excluded; CB Insights' $6.82M likely includes it). Weak spots: founding year; round labels conflict between sources; outcome read as company acquisition vs acqui-hire."
+  },
+  {
+    "id": "c0123",
+    "real_name": "Dinner Lab, Inc.",
+    "founded": 2012,
+    "hq": "New Orleans, LA",
+    "sector": "Consumer / Food & Dining Events",
+    "entry_round_index": 0,
+    "total_funding": 10100000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2014/06/03/dinner-lab-raises-2-1-million-for-its-modern-day-supper-club/",
+      "https://www.sec.gov/Archives/edgar/data/1605145/000160514514000003/primary_doc.xml",
+      "https://techcrunch.com/2015/08/06/dinner-lab-raises-a-7m-series-a-to-expand-its-social-dining-club/",
+      "https://techcrunch.com/2016/04/14/dinner-lab-suspends-operations-after-failing-to-find-a-sustainable-business-model/"
+    ],
+    "rounds": [
+      {
+        "date": "2014-06",
+        "type": "Seed",
+        "amount": 2100000,
+        "post_money": 10500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "John B. Elstrott"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/06/03/dinner-lab-raises-2-1-million-for-its-modern-day-supper-club/",
+          "https://www.sec.gov/Archives/edgar/data/1605145/000160514514000002/primary_doc.xml"
+        ],
+        "notes": "TechCrunch Jun 3, 2014: '$2.1 million' seed round led by Dr. John B. Elstrott (chairman of Whole Foods) with other angels; the company had been bootstrapped and this was its 'first outside funding'. Form D (signed May 12, 2014): equity, $2,126,744 sold, first sale Apr 29, 2014; press date within 6 months, so 2014-06. Post-money not reported: 2.1M / 0.20 = 10,500,000."
+      },
+      {
+        "date": "2014-08",
+        "type": "Seed",
+        "amount": 1000000,
+        "post_money": 11500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1605145/000160514514000003/primary_doc.xml"
+        ],
+        "notes": "Seed extension found only on EDGAR: Form D (signed Sep 3, 2014): equity, $1,000,000 sold of $1,000,000, first sale Aug 20, 2014. No press report, so dated to the first sale. Estimate: max(1M / 0.20 = 5M, 10.5M + 1M = 11.5M) = 11,500,000. A further Form D signed Nov 24, 2014 offered $2,000,001 but reported $0 sold, so it is left out."
+      },
+      {
+        "date": "2015-08",
+        "type": "Series A",
+        "amount": 7000000,
+        "post_money": 31818182,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "James River Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/08/06/dinner-lab-raises-a-7m-series-a-to-expand-its-social-dining-club/",
+          "https://www.sec.gov/Archives/edgar/data/1605145/000160514515000002/primary_doc.xml"
+        ],
+        "notes": "TechCrunch Aug 6, 2015: 'raised a $7 million Series A' led by James River Capital, with all current investors including Dr. John B. Elstrott. Form D (signed Jul 13, 2015): equity, $3,701,302 sold of $5,300,000 offered, first sale Jun 30, 2015 (an early closing; the press amount is used). Estimate: max(7M / 0.22 = 31,818,182, 11.5M + 7M = 18.5M) = 31,818,182."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2016,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/2016/04/14/dinner-lab-suspends-operations-after-failing-to-find-a-sustainable-business-model/"
+      ],
+      "notes": "TechCrunch (Apr 14, 2016): Dinner Lab 'has officially shut down', saying 'we weren't able to turn the corner on creating a profitable enough enterprise'; it had laid off staff in December 2015. No acquisition."
+    },
+    "real_investors": [
+      "John B. Elstrott",
+      "James River Capital"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2014-06",
+        "metric": "members and footprint",
+        "value": "tens of thousands of paying members; 10 cities; 800 pop-up dinners to date",
+        "quote": "tens of thousands of paying members",
+        "sources": [
+          "https://techcrunch.com/2014/06/03/dinner-lab-raises-2-1-million-for-its-modern-day-supper-club/"
+        ]
+      },
+      {
+        "date": "2014-06",
+        "metric": "pricing",
+        "value": "membership $100-$175 per year; meals about $60-$85 per head",
+        "quote": "memberships cost $100-$175 per year",
+        "sources": [
+          "https://techcrunch.com/2014/06/03/dinner-lab-raises-2-1-million-for-its-modern-day-supper-club/"
+        ]
+      },
+      {
+        "date": "2014-06",
+        "metric": "employees",
+        "value": "50",
+        "quote": "50-person company",
+        "sources": [
+          "https://techcrunch.com/2014/06/03/dinner-lab-raises-2-1-million-for-its-modern-day-supper-club/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-05: verified"
+    },
+    "research_notes": "Founded August 2012 in New Orleans (TechCrunch 2014). Total funding = 2.1 + 1.0 + 7.0 = 10.1M. Conflicts: TechCrunch (2016) says 'about $9.1 million' (seed + Series A only, leaving out the Aug 2014 Form D extension); Entrepreneur (2016, search snippet only, not opened) reportedly says $10.5M. The Series A Form D shows only $3.7M sold at filing, against the $7M press figure."
+  },
+  {
+    "id": "c0124",
+    "real_name": "Prayas Analytics",
+    "founded": 2014,
+    "hq": "New York, NY",
+    "sector": "Enterprise Software / Retail Analytics",
+    "entry_round_index": 1,
+    "total_funding": 1020000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2014/08/14/prayas-analytics/",
+      "https://technical.ly/startups/prayas-analytics-shutdown-pranshu-maheshwari/"
+    ],
+    "rounds": [
+      {
+        "date": "2014-08",
+        "type": "Seed",
+        "amount": 20000,
+        "post_money": 100000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Dorm Room Fund"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/08/14/prayas-analytics/"
+        ],
+        "notes": "Context only (under $500K, so not the entry round). TechCrunch Aug 14, 2014: $20,000 from First Round Capital's student-run Dorm Room Fund. Estimate: 20K / 0.20 = 100,000. Y Combinator's Summer 2015 standard investment is an accelerator deal and is not listed."
+      },
+      {
+        "date": "2015-09",
+        "type": "Seed",
+        "amount": 1000000,
+        "post_money": 5000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "date_estimated": true,
+        "leads": [],
+        "sources": [
+          "https://technical.ly/startups/prayas-analytics-shutdown-pranshu-maheshwari/"
+        ],
+        "notes": "Technical.ly (Jun 27, 2016): after the Y Combinator Summer 2015 class 'wrapped up, the company picked up and moved to NYC in the fall of 2015 following a $1 million seed round' (the article links a company tweet as its source; the tweet was not opened). No Form D found (EDGAR full-text search for 'Prayas Analytics') and no contemporary press report opened, so the date is the earliest a source supports: after YC Demo Day (Aug 2015) and by fall 2015; month 09 is approximate (date_estimated). Investors not named in sources opened. Estimate: max(1M / 0.20 = 5,000,000, 100,000 + 1M = 1,100,000) = 5,000,000."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2016,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://technical.ly/startups/prayas-analytics-shutdown-pranshu-maheshwari/"
+      ],
+      "notes": "Technical.ly (Jun 27, 2016): the company 'announced it has permanently shut down due to lack of customer growth' (cofounder's tweet of Jun 21, 2016); total revenue was $5,750; the cofounder returned most investors' money. No acquisition."
+    },
+    "real_investors": [
+      "Y Combinator",
+      "Dorm Room Fund (First Round Capital)"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2014-08",
+        "metric": "case study result",
+        "value": "4% of in-store customers at a Fortune 200 retailer abandoned purchases after waiting 1 min 21 s longer than average",
+        "quote": "a Fortune 200 retailer",
+        "sources": [
+          "https://techcrunch.com/2014/08/14/prayas-analytics/"
+        ]
+      },
+      {
+        "date": "2015-08",
+        "metric": "customers",
+        "value": "pilot underway; customers include some Fortune 500 retailers (office supplies, department stores, apparel, fast food)",
+        "quote": "A pilot program is underway",
+        "sources": [
+          "https://venturebeat.com/business/y-combinator-backed-prayas-analytics-gives-retailers-in-store-analytics-to-help-increase-sales"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-05: verified"
+    },
+    "research_notes": "Founded 2014 by two Penn students in Philadelphia; moved to San Francisco for YC Summer 2015, then to New York in fall 2015 (Technical.ly). HQ on the entry date was in the US either way. Total funding = $20K Dorm Room Fund + $1M seed = $1.02M (YC's standard deal excluded as an accelerator deal). Weak spots: the seed date is approximate and its only opened source is a 2016 article."
+  },
+  {
+    "id": "c0125",
+    "real_name": "Anki, Inc.",
+    "founded": 2010,
+    "hq": "San Francisco, CA",
+    "sector": "Consumer / Robotics & AI Toys",
+    "entry_round_index": 0,
+    "total_funding": 199146924,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1544584/000154458412000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1544584/000154458413000002/primary_doc.xml",
+      "https://gamedeveloper.com/business/-55-million-for-toy-cars-smartphone-toy-co-anki-picks-up-major-funding",
+      "https://www.sec.gov/Archives/edgar/data/1544584/000154458417000002/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1544584/000154458418000002/primary_doc.xml",
+      "https://news.crunchbase.com/venture/robotic-startup-anki-is-shutting-down-after-raising-around-200m/"
+    ],
+    "rounds": [
+      {
+        "date": "2012-03",
+        "type": "Series A",
+        "amount": 12790884,
+        "post_money": 58140382,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1544584/000154458412000001/primary_doc.xml",
+          "https://techcrunch.com/2013/06/10/anki-debuts-at-wwdc-with-an-ai-car-racing-game-raises-50m-from-a16z-and-others/"
+        ],
+        "notes": "Form D (Anki, Inc., 860 B Folsom St, San Francisco; incorporated 2010; filed 2012-03-15): equity, $12,790,884 sold, first sale 2012-03-06, 9 investors. This is the company's first Form D (CIK created 2012). The round was not reported in the press until TechCrunch on June 10, 2013 ('$50 million in Series A and Series B funding' from Andreessen Horowitz, Index Ventures and Two Sigma), more than 6 months after the first sale, so the Form D date is used (rules v1.8). The two Form Ds (12,790,884 + 36,700,011 = 49.49M) match the reported $50M A+B, so this is treated as the Series A; no earlier outside round was found. The split of investors between A and B is not public, so leads are left empty. Post-money not reported (Forge page returned 403): 12,790,884 / 0.22 = 58,140,382."
+      },
+      {
+        "date": "2013-06",
+        "type": "Series B",
+        "amount": 36700011,
+        "post_money": 203888950,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1544584/000154458413000002/primary_doc.xml",
+          "https://techcrunch.com/2013/06/10/anki-debuts-at-wwdc-with-an-ai-car-racing-game-raises-50m-from-a16z-and-others/"
+        ],
+        "notes": "Form D (filed 2013-08-09): equity, $36,700,011 sold, first sale 2013-06-07, 10 investors. First press report TechCrunch June 10, 2013 (A+B = $50M from Andreessen Horowitz, Index Ventures, Two Sigma). Post-money not reported: max(36,700,011 / 0.18 = 203,888,950, 58,140,382 + 36,700,011) = 203,888,950."
+      },
+      {
+        "date": "2014-09",
+        "type": "Series C",
+        "amount": 55000000,
+        "post_money": 366666667,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "J.P. Morgan"
+        ],
+        "sources": [
+          "https://gamedeveloper.com/business/-55-million-for-toy-cars-smartphone-toy-co-anki-picks-up-major-funding",
+          "https://fortune.com/2016/06/27/j-p-morgan-anki-investment-robotics/"
+        ],
+        "notes": "Game Developer (Sep 26, 2014): '$55 million' new venture round led by J.P. Morgan, total raised '$105 million'. Fortune (2016): J.P. Morgan 'also led a previous $55 million funding round in Anki in 2014'. No Form D found for this round (Anki's EDGAR list has none in 2014). Labelled Series C as in press headlines (e.g. Red Herring URL; page body not readable). Valuation not disclosed: max(55M / 0.15 = 366,666,667, 203,888,950 + 55M) = 366,666,667."
+      },
+      {
+        "date": "2016-06",
+        "type": "Series D",
+        "amount": 77499965,
+        "post_money": 516666433,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "J.P. Morgan"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1544584/000154458416000001/primary_doc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1544584/000154458417000002/primary_doc.xml",
+          "https://fortune.com/2016/06/27/j-p-morgan-anki-investment-robotics/",
+          "https://news.crunchbase.com/news/robot-maker-anki-issues-series-1-shares-in-new-funding-round/"
+        ],
+        "notes": "Several closings: Fortune (June 27, 2016) reported a '$52.5 million investment round' led by J.P. Morgan with Andreessen Horowitz, Index Ventures and Two Sigma; 'The company did not disclose its valuation.' Form D first sale 2016-06-17 ($52,499,976 sold); Form D/A (2017-03-10) raised the amount sold to $77,499,965; Crunchbase News (2018) confirms the Series D total of $77.5M. Amount = final SEC total, date = first announcement (rules v1.9). Post-money: max(77,499,965 / 0.15 = 516,666,433, 366,666,667 + 77,499,965) = 516,666,433."
+      },
+      {
+        "date": "2018-09",
+        "type": "Series E",
+        "amount": 17156064,
+        "post_money": 533822497,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1544584/000154458418000002/primary_doc.xml",
+          "https://news.crunchbase.com/news/robot-maker-anki-issues-series-1-shares-in-new-funding-round/"
+        ],
+        "notes": "Issued as 'Series 1 Preferred Stock' (labelled Series E here so the dilution rule can be applied; it was the round after the Series D). Form D first sale 2018-08-31: $17,156,064 sold of a $27,241,200 offering; Crunchbase News (Sep 17, 2018) reported it ('$17.15 million had already been raised from five investors'), said the label 'indicates the company has potentially recapitalized', and quoted the company calling it an 'inside round'. No source calls it a down round, so the standard estimate rule applies: max(17,156,064 / 0.15, 533,822,497) = 533,822,497 (likely overstated; a recap usually resets value). A separate Form D (first sale 2018-07-18) for $6,103,000 of 'Debt and Option to Acquire' is left out as debt (it may be a bridge note that converted into this round)."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2019,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://news.crunchbase.com/venture/robotic-startup-anki-is-shutting-down-after-raising-around-200m/",
+        "https://www.therobotreport.com/anki-assets-acquired-by-digital-dream-labs/"
+      ],
+      "notes": "Crunchbase News (Apr 29, 2019): Anki 'has shut its doors' after 'a significant financial deal at a late stage fell through with a strategic investor'. In Dec 2019 Digital Dream Labs bought Anki's IP (patents, trademarks, data, domain), 'didn't disclose the cost' (The Robot Report, Dec 26, 2019). Company shut down first and only assets were sold, with no price: shutdown $0 (rules v1.9)."
+    },
+    "real_investors": [
+      "Andreessen Horowitz",
+      "Index Ventures",
+      "Two Sigma Ventures",
+      "J.P. Morgan"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-05: verified"
+    },
+    "research_notes": "Entry round $12.79M (>= $5M) from the March 2012 Form D. Weak spots for the verifier: (1) no source states this was the very first outside money (founded 2010; the 2012 Form D is the first EDGAR filing and A+B Form Ds add to the reported $50M); (2) Series A press date is June 2013, so the Form D date is used; (3) the 2018 'Series 1' recap is coded as Series E with the standard estimate rule; (4) the $6.1M July 2018 debt/option filing is excluded. Totals: Fortune (2016) says $182.5M through the Series D (50 + 55 + 77.5), consistent with the Form Ds; plus $17.16M Series 1 = $199.1M ('around $200M', Crunchbase News)."
+  },
+  {
+    "id": "c0126",
+    "real_name": "Beepi",
+    "founded": 2013,
+    "hq": "Los Altos, CA",
+    "sector": "Consumer / Used Car Marketplace",
+    "entry_round_index": 0,
+    "total_funding": 150000000,
+    "total_funding_sources": [
+      "https://fortune.com/2016/01/21/saic-beepi/",
+      "https://techcrunch.com/2017/02/16/car-startup-beepi-sold-for-parts-after-potential-exits-to-fair-and-then-dgdg-broke-down/"
+    ],
+    "rounds": [
+      {
+        "date": "2013-11",
+        "type": "Seed",
+        "amount": 1200000,
+        "post_money": 6000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://startupbeat.com/?p=12136",
+          "https://techcrunch.com/2014/04/15/beepi-5m-redpoint/"
+        ],
+        "notes": "StartupBeat (Apr 29, 2014): Beepi 'previously raised $1.2 million in Seed funding back in November' and 'was founded last year' (2013), so the seed is November 2013. TechCrunch (Apr 15, 2014): 'previously raised $1.2 million in seed funding'. No contemporary press report of the seed and no Form D found (EDGAR full-text and company search for 'Beepi' and the legal name 'CarSavvy' return nothing), so the earliest date a source supports is used (rules v1.9). Post-money not reported: 1.2M / 0.20 = 6.0M."
+      },
+      {
+        "date": "2014-04",
+        "type": "Series A",
+        "amount": 5000000,
+        "post_money": 22727273,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Redpoint Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/04/15/beepi-5m-redpoint/"
+        ],
+        "notes": "TechCrunch (Apr 15, 2014): '$5 million in a Series A round of funding led by Redpoint Ventures', with Fabrice Grinda, Tina Sharkey, Brian Sharples, Rich Boyle and Silicon Valley Bank. Valuation not stated: max(5M / 0.22 = 22,727,273, 6M + 5M) = 22,727,273; under the cap (next reported pre-money 200M - 60M = 140M)."
+      },
+      {
+        "date": "2014-10",
+        "type": "Series B",
+        "amount": 60000000,
+        "post_money": 200000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Foundation Capital",
+          "Sherpa Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/10/06/beepi-60m/",
+          "https://fortune.com/2016/01/21/saic-beepi/"
+        ],
+        "notes": "TechCrunch (Oct 6, 2014): 'closed on a $60 million round of funding' from new investors Foundation Capital and Sherpa Ventures (called Series B in the Dec 2014 release quoted by VC News Daily). Post-money: Fortune (Jan 21, 2016) says the company was 'up from a previous valuation of $200 million in 2014'; this 2014 round is the one that set it."
+      },
+      {
+        "date": "2014-12",
+        "type": "Series B-1",
+        "amount": 12700000,
+        "post_money": 212700000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://vcnewsdaily.com/beepi/venture-capital-funding/vdwhrpfmjt",
+          "https://texxr.com/824996"
+        ],
+        "notes": "Add-on after the Series B. VC News Daily (Jan 5, 2015, Los Altos dateline): 'The new investment this round totals $12.7 million', including $2.7M from 86 investors in an AngelList syndicate plus Yuri Milner and Scott Bommer; it 'comes on the heels of the company's $60 million Series B'. First reported by Re/code on Dec 30, 2014 (headline via texxr: 'Beepi raises $12.7M from Yuri Milner, Scott Brommer, AngelList syndicate, and two early investors'). Labelled B-1 (Series B dilution 18%). Post-money not reported: max(12.7M / 0.18 = 70.6M, 200M + 12.7M) = 212.7M."
+      },
+      {
+        "date": "2016-01",
+        "type": "Series C",
+        "amount": 70000000,
+        "post_money": 466666667,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "SAIC Motor"
+        ],
+        "sources": [
+          "https://fortune.com/2016/01/21/saic-beepi/",
+          "https://techcrunch.com/2017/02/16/car-startup-beepi-sold-for-parts-after-potential-exits-to-fair-and-then-dgdg-broke-down/"
+        ],
+        "notes": "Fortune (Jan 21, 2016): Beepi 'revealed' it raised '$70 million in new funding' in late 2015, led by SAIC Motor with Foundation Capital, Sherpa Ventures and Redpoint; total now $150M; CEO 'declined to comment on the valuation'. TechCrunch (2017) calls it a '$70 million round from August 2015'. No earlier press report or Form D found, so dated to Fortune's first report (2016-01). Round label not given in sources (called Series C here). TechCrunch (2017) says Beepi was 'valued as high as $560 million in previous rounds' but does not tie that to this round, so the estimate rule is used: max(70M / 0.15 = 466,666,667, 212.7M + 70M) = 466,666,667."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2017,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/2017/02/16/car-startup-beepi-sold-for-parts-after-potential-exits-to-fair-and-then-dgdg-broke-down/"
+      ],
+      "notes": "TechCrunch (Feb 16, 2017): 'The company has completely shut down and has been sold off in parts to repay creditors' through an Assignment for the Benefit of Creditors (Sherwood Partners); sales to Fair.com and DGDG fell through; no sale prices disclosed; still about $6M short of creditor claims. Assets sold in parts, no price: shutdown $0."
+    },
+    "real_investors": [
+      "Redpoint Ventures",
+      "Foundation Capital",
+      "Sherpa Ventures",
+      "SAIC Motor",
+      "Yuri Milner",
+      "Fabrice Grinda"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-05: verified"
+    },
+    "research_notes": "Legal name CarSavvy, Inc. (per search-result snippets of a data listing; not used as a source). Weak spots: (1) seed month comes from StartupBeat's 'back in November' plus 'founded last year' in an April 2014 article; (2) the $70M round is dated by its first press report (Jan 2016) though TechCrunch later says August 2015; (3) the $12.7M add-on is sourced to VC News Daily (quoting the company release) and a Re/code headline mirror; the Business Wire release itself returned 403. Rounds sum to $148.9M vs. $150M reported total."
+  },
+  {
+    "id": "c0127",
+    "real_name": "Juicero, Inc.",
+    "founded": 2013,
+    "hq": "Brooklyn, NY",
+    "sector": "Consumer / Kitchen Hardware",
+    "entry_round_index": 0,
+    "total_funding": 118500000,
+    "total_funding_sources": [
+      "https://news.crunchbase.com/?p=12361",
+      "https://techcrunch.com/2017/09/01/rip-juicero-the-400-venture-backed-juice-machine/"
+    ],
+    "rounds": [
+      {
+        "date": "2013-09",
+        "type": "Seed",
+        "amount": 4000000,
+        "post_money": 20000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1588182/000158818213000002/primary_doc.xml"
+        ],
+        "notes": "Form D (Juicero, Inc., 80 DeKalb Ave, Brooklyn, NY; incorporated 2013; filed 2013-10-01): equity, $4,000,000 sold, first sale 2013-09-11, 28 investors. The company was in stealth and no press report of this round was found, so the Form D date is used. It is Juicero's first Form D. Labelled Seed (the 2016 press calls the next rounds Series A and B). Post-money not reported: 4M / 0.20 = 20M."
+      },
+      {
+        "date": "2014-03",
+        "type": "Series A",
+        "amount": 16500000,
+        "amount_estimated": true,
+        "post_money": 75000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1588182/000158818214000002/primary_doc.xml",
+          "https://news.crunchbase.com/?p=12361"
+        ],
+        "notes": "Form D (filed 2014-04-14, address 96 Spring St, New York): equity, first sale 2014-03-28, $15,881,830 sold of a $19,281,018 offering, 27 investors. No press report at the time (stealth), so the Form D date is used. Amount worked out from totals: Crunchbase News (Dec 2017) says $118.5M raised in total and $98M of it in 2016, leaving $20.5M before 2016; minus the $4M seed = $16.5M (consistent with the Form D, which was filed before the offering closed). Investors named for Series A/B in TechCrunch (2016) include Kleiner Perkins, GV, Thrive Capital, Campbell Soup, Two Sigma, DBL Partners, First Beverage Group, Acre Venture Partners. Post-money: max(16.5M / 0.22 = 75M, 20M + 16.5M) = 75M."
+      },
+      {
+        "date": "2016-03",
+        "type": "Series B",
+        "amount": 98000000,
+        "amount_estimated": true,
+        "post_money": 544444444,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Artis Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/03/31/investors-pour-70-million-into-juicero-a-smart-kitchen-appliance-maker/",
+          "https://news.crunchbase.com/?p=12361",
+          "https://fortune.com/2016/04/01/juicero-press-venture/"
+        ],
+        "notes": "TechCrunch (Mar 31, 2016): 'raised $70 million in Series B funding', led by Artis Ventures. Crunchbase News (Dec 2017): Juicero 'raised $98 million in 2016 alone'. Data aggregators (not used as sources) list the other $28M as a separate April 2016 'Series C'; no opened source gives its date or label, so the 2016 money is treated as one round with several closings: amount = $98M (the 2016 total), date = first announcement (Mar 2016). Fortune (Apr 1, 2016) quotes a spokesperson: 'To date, the start-up has raised over $100 million' (4 + 16.5 + 98 = 118.5M). No valuation disclosed: max(98M / 0.18 = 544,444,444, 75M + 98M) = 544,444,444."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2017,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/2017/09/01/rip-juicero-the-400-venture-backed-juice-machine/",
+        "https://news.crunchbase.com/?p=12361"
+      ],
+      "notes": "TechCrunch (Sep 1, 2017): Juicero is 'suspending the sale of the Juicero Press and Produce Packs immediately', offering refunds for 90 days, and seeking 'an acquirer'; no sale reported. Crunchbase News (Dec 2017): 'In September, San Francisco-based Juicero shut down.' Shutdown $0."
+    },
+    "real_investors": [
+      "Kleiner Perkins",
+      "GV (Google Ventures)",
+      "Artis Ventures",
+      "Thrive Capital",
+      "Campbell Soup Company",
+      "Two Sigma Ventures",
+      "DBL Partners"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-05: verified"
+    },
+    "research_notes": "Not from the PitchBook slice (found from memory after the slice ran out of clean candidates); check it isn't in another agent's batch. HQ at entry: Brooklyn, NY per the 2013 Form D (New York in 2014; San Francisco by 2017). Weak spots: (1) Series A amount derived from Crunchbase News totals; (2) the 2016 $70M Series B and an extra $28M are merged into one $98M round (judgment call, see notes); Tianyun may prefer a separate round if a dated source for the $28M is found."
+  },
+  {
+    "id": "c0128",
+    "real_name": "Luxe (founded as Luxe Valet)",
+    "founded": 2013,
+    "hq": "San Francisco, CA",
+    "sector": "Consumer / On-Demand Services",
+    "entry_round_index": 0,
+    "total_funding": 75500000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2015/03/03/luxe-confirms-20m/",
+      "https://techcrunch.com/2016/04/07/on-demand-valet-service-luxe-confirms-50m-investment-from-hertz/",
+      "https://techcrunch.com/2017/09/08/volvo-acquires-car-valet-startup-luxe-to-boost-its-digital-services-business/"
+    ],
+    "rounds": [
+      {
+        "date": "2014-10",
+        "type": "Seed",
+        "amount": 5500000,
+        "post_money": 27500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2014/10/23/luxe-aims-to-solve-san-franciscans-parking-woes/",
+          "https://techcrunch.com/2015/03/03/luxe-confirms-20m/"
+        ],
+        "notes": "TechCrunch (Oct 23, 2014): 'a sizable seed round of $5.5 million' from Google Ventures, Redpoint Ventures, Sherpa Ventures, Lightspeed Venture Partners, Foundation Capital and Data Collective. TechCrunch (Mar 3, 2015): $25.5M raised since founding after the $20M Series A, so no earlier outside round. No Form D found (EDGAR full-text search for 'Luxe Valet' and the founders' names returned nothing). Post-money not reported: 5.5M / 0.20 = 27.5M (below the next reported pre-money of $110M)."
+      },
+      {
+        "date": "2015-02",
+        "type": "Series A",
+        "amount": 20000000,
+        "post_money": 90909091,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Redpoint Ventures",
+          "Venrock"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/03/03/luxe-confirms-20m/"
+        ],
+        "notes": "TechCrunch (Mar 3, 2015): '$20 million in Series A funding', 'first reported' the week before (TechCrunch Feb 25, 2015, listed in TechCrunch's archive), led by Venrock and Redpoint. Dated to the first report (2015-02). Valuation not stated: max(20M / 0.22 = 90,909,091, 27.5M + 20M) = 90,909,091; under the cap (next reported pre-money $110M)."
+      },
+      {
+        "date": "2016-04",
+        "type": "Series B",
+        "amount": 50000000,
+        "post_money": 160000000,
+        "post_money_estimated": false,
+        "post_money_basis": "pre_plus_amount",
+        "leads": [
+          "Hertz"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/04/07/on-demand-valet-service-luxe-confirms-50m-investment-from-hertz/",
+          "https://techcrunch.com/2017/09/08/volvo-acquires-car-valet-startup-luxe-to-boost-its-digital-services-business/"
+        ],
+        "notes": "TechCrunch (Apr 7, 2016): Luxe 'has now confirmed that it has raised $50 million in Series B funding from car rental company Hertz', with Redpoint and Venrock. TechCrunch (Sep 8, 2017): PitchBook valued it at 'at least $140 million post-money in its last round' from Hertz, 'on a $110 million pre-money valuation, according to our report'. The pre-money is the exact figure (the $140M is only a lower bound), so post = 110M + 50M = 160M (pre_plus_amount). Using $140M instead would not change the outcome (shutdown)."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2017,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/2017/09/08/volvo-acquires-car-valet-startup-luxe-to-boost-its-digital-services-business/",
+        "https://techcrunch.com/2017/04/26/luxe-to-end-door-to-door-valet-service-in-san-francisco-at-the-end-of-may/",
+        "https://en.wikipedia.org/wiki/Luxe_(company)"
+      ],
+      "notes": "Luxe ended its door-to-door valet service in spring 2017 (Wikipedia, citing TechCrunch Apr 26, 2017). TechCrunch (Sep 8, 2017): Volvo is 'acquiring the startup's platform, technology, key staff and other assets'; 'The terms of the acquisition are not being disclosed' (an unnamed source said 'pennies on the dollar'). Headlines say 'Volvo acquires Luxe', but the deal was an asset purchase with no price, so under rules v1.9 it is coded as a shutdown ($0), like SpoonRocket. If Tianyun prefers 'acquired', the 0.5x rule would give $37.75M; a failure either way."
+    },
+    "real_investors": [
+      "Redpoint Ventures",
+      "Venrock",
+      "Hertz",
+      "Google Ventures",
+      "Lightspeed Venture Partners",
+      "Foundation Capital",
+      "Sherpa Ventures",
+      "Data Collective"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-05: verified"
+    },
+    "research_notes": "Not from the PitchBook slice (found after the slice ran out of clean candidates with a $5M+ entry); check it isn't in another agent's batch. Entry seed $5.5M (>= $5M). Founded 2013 and HQ San Francisco per Wikipedia (uncited there); the Oct 2014 TechCrunch article says the service covered 'San Francisco city limits'. Weak spots: shutdown vs. acquired coding of the Volvo asset deal; Series B post-money choice (160M pre+amount vs. 'at least 140M').",
+    "pitch_facts": [
+      {
+        "date": "2014-10",
+        "metric": "pricing",
+        "value": "$5 an hour, $15 max per day",
+        "quote": "$5 an hour to let someone park your car for you, with a $15 max per day",
+        "sources": [
+          "https://techcrunch.com/2014/10/23/luxe-aims-to-solve-san-franciscans-parking-woes/"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c0129",
+    "real_name": "RealtyShares, Inc.",
+    "founded": 2013,
+    "hq": "San Francisco, CA",
+    "sector": "Fintech / Real Estate Crowdfunding",
+    "entry_round_index": 0,
+    "total_funding": 59900000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2014/04/16/realtyshares-1-9m-general-catalyst/",
+      "https://techcrunch.com/2015/04/07/realtyshares-gets-10m-from-menlo-to-grow-its-platform-for-crowdfunding-real-estate-projects/",
+      "https://www.prnewswire.com/news-releases/realtyshares-announces-new-round-of-financing-300229022.html",
+      "https://techcrunch.com/2017/09/14/realtyshares-raises-28-million-for-commercial-real-estate-investing/"
+    ],
+    "rounds": [
+      {
+        "date": "2014-04",
+        "type": "Seed",
+        "amount": 1900000,
+        "post_money": 9500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "General Catalyst"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/04/16/realtyshares-1-9m-general-catalyst/"
+        ],
+        "notes": "TechCrunch (Apr 16, 2014): the company 'closed its seed funding', $1.9M led by General Catalyst with Greg Framke and Savneet Singh. It was in the 500 Startups accelerator batch (accelerator deals never count). No company-level Form D found: EDGAR full-text search returns hundreds of per-property 'RealtyShares NN, LLC' SPV filings and no parent-company filing in the first results. Post-money not reported: 1.9M / 0.20 = 9.5M."
+      },
+      {
+        "date": "2015-04",
+        "type": "Series A",
+        "amount": 10000000,
+        "post_money": 45454545,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Menlo Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/04/07/realtyshares-gets-10m-from-menlo-to-grow-its-platform-for-crowdfunding-real-estate-projects/"
+        ],
+        "notes": "TechCrunch (Apr 7, 2015): 'a $10 million Series A round of financing' led by Menlo Ventures with General Catalyst. (Forge Global, seen only in search snippets and not opened, lists a $2M Series A in 2014 and an $8.21M Series A-1 in 2015; the press amounts are used.) Valuation not disclosed: max(10M / 0.22 = 45,454,545, 9.5M + 10M) = 45,454,545."
+      },
+      {
+        "date": "2016-02",
+        "type": "Series B",
+        "amount": 20000000,
+        "post_money": 111111111,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Union Square Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/02/24/realtyshares-raises-20-million-for-its-real-investment-marketplace/",
+          "https://www.prnewswire.com/news-releases/realtyshares-announces-new-round-of-financing-300229022.html"
+        ],
+        "notes": "TechCrunch (Feb 24, 2016): 'another $20 million' from new investor Union Square Ventures with Menlo and General Catalyst. Company release (Mar 2, 2016, San Francisco dateline): '$20 million Series B financing, led by Union Square Ventures'. A search snippet says Crowdfund Insider first spotted the raise in a January 2016 SEC filing (not opened), so the true first report may be 2016-01. Valuation not disclosed: max(20M / 0.18 = 111,111,111, 45,454,545 + 20M) = 111,111,111."
+      },
+      {
+        "date": "2017-09",
+        "type": "Series C",
+        "amount": 28000000,
+        "post_money": 186666667,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Cross Creek Advisors"
+        ],
+        "sources": [
+          "https://techcrunch.com/2017/09/14/realtyshares-raises-28-million-for-commercial-real-estate-investing/"
+        ],
+        "notes": "TechCrunch (Sep 14, 2017): 'a $28 million Series C round' led by Cross Creek Advisors with Union Square Ventures, General Catalyst and Menlo Ventures; valuation not disclosed. TechCrunch says the company 'previously raised over $35 million in equity funding' (vs. $31.9M in the rounds listed here), so total funding may be slightly higher than $59.9M. Post-money: max(28M / 0.15 = 186,666,667, 111,111,111 + 28M) = 186,666,667."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2018,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://inman.com/2019/05/14/crowdfunding-platform-buys-whats-left-of-realtyshares",
+        "https://www.commercialsearch.com/news/iintoo-buys-realtyshares-assets"
+      ],
+      "notes": "Inman (May 14, 2019): in November 2018 RealtyShares announced it was laying off staff and no longer accepting new investments because of its inability 'to secure additional capital'; in May 2019 iintoo acquired RealtyShares' assets (in a joint venture with RREAF Holdings, which manages the portfolio); 'financial details of the deal were not publicly disclosed'. Commercial Search (May 15, 2019) says it 'closed the door on new deals' in 2018. Operations stopped in 2018 and only assets were sold later with no price: shutdown $0, year 2018."
+    },
+    "real_investors": [
+      "General Catalyst",
+      "Menlo Ventures",
+      "Union Square Ventures",
+      "Cross Creek Advisors",
+      "500 Startups"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-05: verified"
+    },
+    "research_notes": "Founded 2013 (TechCrunch 2014: launched late 2013). Weak spots: (1) shutdown year 2018 (stopped new investments) vs. 2019 (asset sale); (2) Forge snippet suggests different early round amounts (not opened); (3) total funding is the sum of the four sourced rounds; TechCrunch's 'over $35M' before the Series C hints at ~$63M+.",
+    "pitch_facts": [
+      {
+        "date": "2014-04",
+        "metric": "projects funded",
+        "value": "26 real-estate projects in eight states",
+        "quote": "has helped fund 26 real-estate projects in eight different states across the U.S.",
+        "sources": [
+          "https://techcrunch.com/2014/04/16/realtyshares-1-9m-general-catalyst/"
+        ]
+      },
+      {
+        "date": "2014-04",
+        "metric": "team size",
+        "value": "4 people, planning to grow to 8",
+        "quote": "looking to double its team from four to eight",
+        "sources": [
+          "https://techcrunch.com/2014/04/16/realtyshares-1-9m-general-catalyst/"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c0130",
+    "real_name": "Rubica, Inc. (formerly Cadir Idris, Inc.)",
+    "founded": 2016,
+    "hq": "Kirkland, WA",
+    "sector": "Cybersecurity / Consumer Security Services",
+    "entry_round_index": 0,
+    "total_funding": 15000000,
+    "total_funding_sources": [
+      "https://www.geekwire.com/2020/seattle-cybersecurity-startup-rubica-shuts-running-cash/",
+      "https://www.prweb.com/releases/rubicaseedseries/may2017/prweb14326805.htm",
+      "https://grahamwalker.com/blog/female-founder-feature-frances-dewing-rubica"
+    ],
+    "rounds": [
+      {
+        "date": "2016-08",
+        "type": "Seed",
+        "amount": 5600000,
+        "post_money": 28000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1682774/000168277416000001/primary_doc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1682774/000168277416000004/primary_doc.xml",
+          "https://www.prweb.com/releases/rubicaseedseries/may2017/prweb14326805.htm",
+          "https://grahamwalker.com/blog/female-founder-feature-frances-dewing-rubica"
+        ],
+        "notes": "Date: SEC Form D (filed 2016-08-22 as Cadir Idris, Inc., Kirkland WA) gives date of first sale 2016-08-18; the first press report (PRWeb release, San Francisco, May 16, 2017) is more than 6 months later, so the SEC date is used (rules v1.8). Amount: PRWeb says investors 'have invested $5.6 million' (Lerer Hippeau, Slow Ventures, Upfront, Expa; no lead named); Graham & Walker (Oct 29, 2018) says Rubica 'closed on $5.6M of investment on January 4, 2017'. AMOUNT QUESTION FOR TIANYUN: the original Form D (Aug 2016) shows $1.6M offered and sold (2 investors); the D/A (filed 2016-12-23, now as Rubica, Inc.) raises the offering to $5.6M but still shows only $1.6M sold, $4.0M remaining (3 investors). No later amendment exists. The multi-closing rule says to use the final SEC total ($1.6M), but the last SEC figure predates the Jan 4, 2017 close, so the press/close total of $5.6M (which matches the D/A offering size) is used. Form D ticks both equity and debt, so part may have been convertible notes; no instrument terms found. Forge Global page (forgeglobal.com/rubica_stock/) returned HTTP 403; no valuation found. Estimate rule: 5.6M / 0.20 = 28M; no later reported pre-money to cap it. If $1.6M were used instead: post = 8M, entry still fits a check."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2020,
+      "date": "2020-10",
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://www.geekwire.com/2020/seattle-cybersecurity-startup-rubica-shuts-running-cash/"
+      ],
+      "notes": "GeekWire (Nov 5, 2020): Rubica shut down the previous month (October 2020) after failing to raise more money, was liquidating its assets, had raised $15M since launching in 2016, and had 24 employees. WEAK SPOT: the GeekWire page returned HTTP 403 to the fetch tool, so these facts come from search-result excerpts of that article, not an opened page. Parsers.vc (opened) shows last activity on Nov 5, 2020 and 'probably closed'. A Feb 2018 Form D (offering $15M, $0 sold, first sale yet to occur) shows a planned Series A."
+    },
+    "real_investors": [
+      "Lerer Hippeau Ventures",
+      "Slow Ventures",
+      "Upfront Ventures",
+      "Expa"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-05: verified. Decision for Tianyun: Entry amount: press $5.6M (closed Jan 2017) vs last SEC figure $1.6M sold (Decision 2)."
+    },
+    "research_notes": "Spun out of Concentric Advisors (PRWeb May 2017: 'born from' its former parent). Founders/executive officers: Roderick Jones, Frances Dewing (Form D). HQ Kirkland, WA per all three Form Ds and Graham & Walker (offices also in SF and Seattle). Entry round = seed, dated 2016-08 by the Form D (entry year 2016). Series A: Graham & Walker (opened) confirms a Series A closed by Oct 2018 but gives no amount; a Rubica Medium post titled 'Rubica secures $9M Series A funding' (May 2018 per search excerpts, >$13M total) returned HTTP 403, so the Series A is NOT listed as a round. total_funding $15M is GeekWire's figure (unopened, 403; search excerpt only) and is consistent with $5.6M seed + ~$9M Series A. Weak spots for the verifier: (1) seed amount press $5.6M vs Form D $1.6M sold; (2) shutdown and total funding rest on a GeekWire article that could not be opened. No pitch facts dated on or before 2016-08 were found."
+  },
+  {
+    "id": "c0131",
+    "real_name": "Jaunt, Inc.",
+    "founded": 2013,
+    "hq": "Palo Alto, CA",
+    "sector": "Media / Virtual Reality",
+    "entry_round_index": 1,
+    "total_funding": 101649995,
+    "total_funding_sources": [
+      "https://globalventuring.com/blog/2019/10/01/verizon-takes-jaunt-in-asset-deal/?format=md",
+      "https://techcrunch.com/2019/09/30/verizon-picks-up-the-assets-of-disney-backed-vr-startup-jaunt/",
+      "https://www.sec.gov/Archives/edgar/data/1653737/000165373715000003/primary_doc.xml",
+      "https://globalventuring.com/disney-co-leads-65m-funding-jaunt"
+    ],
+    "rounds": [
+      {
+        "date": "2013-12",
+        "type": "Seed",
+        "amount": 350000,
+        "post_money": 1750000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "British Sky Broadcasting (Sky)"
+        ],
+        "sources": [
+          "https://globalventuring.com/blog/2014/04/07/bskyb-goes-for-jaunt/?format=md",
+          "https://globalventuring.com/disney-co-leads-65m-funding-jaunt",
+          "https://globalventuring.com/blog/2019/10/01/verizon-takes-jaunt-in-asset-deal/?format=md"
+        ],
+        "notes": "Global Venturing: BSkyB 'invested $350,000 in Jaunt in December 2013' (its seed investor). Under $500K, so no check fits and the entry round is the next round (rules v1.3). Listed for context. Estimate rule: 350K / 0.20 = 1.75M.",
+        "instrument": "equity"
+      },
+      {
+        "date": "2014-04",
+        "type": "Series A",
+        "amount": 6800000,
+        "post_money": 30909091,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://roadtovr.com/jaunt-vr-virtual-reality-cinema-platform-6-8-million-funding/",
+          "https://globalventuring.com/blog/2014/04/07/bskyb-goes-for-jaunt/?format=md",
+          "https://globalventuring.com/blog/2019/10/01/verizon-takes-jaunt-in-asset-deal/?format=md"
+        ],
+        "notes": "Road to VR (Apr 3, 2014): Jaunt 'has raised approximately $6.8 million in seed and Series A funding' from Redpoint, Peter Gotcher, Blake Krikorian, SV Angel, BSkyB and others. Global Venturing (Apr 7, 2014) calls it '$6.8m in a series A round' with BSkyB as 'its seed investor'; Global Venturing (Oct 1, 2019) lists seed $350,000 (2013) and Series A $6.8M (April 2014) separately, and its ~$102M total matches 0.35 + 6.8 + 27.8 + 66.7. WEAK SPOT: Road to VR's 'seed and Series A' wording; if the $6.8M included the $350K seed, the Series A would be $6.45M (still the entry round). No Form D found for 2013-2014 (EDGAR shows only 2015 filings). No valuation found. Estimate rule: max(6.8M / 0.22 = 30.91M, 1.75M + 6.8M) = 30.91M."
+      },
+      {
+        "date": "2014-08",
+        "type": "Series B",
+        "amount": 27800000,
+        "post_money": 154444444,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Highland Capital Partners"
+        ],
+        "sources": [
+          "https://roadtovr.com/jaunt-vr-27-8-million-series-b-funding-investment-virtual-reality-cinema/",
+          "https://globalventuring.com/blog/2019/10/01/verizon-takes-jaunt-in-asset-deal/?format=md"
+        ],
+        "notes": "Road to VR (Aug 21, 2014): $27.8M Series B led by Highland Capital Partners with Google Ventures; existing investors Redpoint, BSkyB, Gotcher and Krikorian joined; total raised more than $34M. No valuation found. Estimate rule: max(27.8M / 0.18 = 154.44M, 30.91M + 27.8M) = 154.44M."
+      },
+      {
+        "date": "2015-09",
+        "type": "Series C",
+        "amount": 66699995,
+        "post_money": 444666633,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "The Walt Disney Company",
+          "Evolution Media Partners",
+          "China Media Capital"
+        ],
+        "sources": [
+          "https://globalventuring.com/disney-co-leads-65m-funding-jaunt",
+          "https://www.sec.gov/Archives/edgar/data/1653737/000165373715000001/primary_doc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1653737/000165373715000003/primary_doc.xml",
+          "https://globalventuring.com/blog/2019/10/01/verizon-takes-jaunt-in-asset-deal/?format=md"
+        ],
+        "notes": "Global Venturing (Sep 22, 2015): $65M Series C co-led by Disney (via a subsidiary), Evolution Media Partners and China Media Capital, with BSkyB, ProSiebenSat.1, Google Ventures, Axel Springer, Madison Square Garden, Highland, Redpoint and SV Angel. Several closings: amount = final SEC total, Form D amendment (filed Oct 27, 2015) shows $66,699,995 sold, first sale Sep 11, 2015 (Global Venturing 2019 also says it closed at $66.7M 'according to a securities filing'). Press date (Sep 2015) is within 6 months of first sale. No valuation found. Estimate rule: max(66,699,995 / 0.15 = 444.67M, 154.44M + 66.7M) = 444.67M."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2019,
+      "date": "2019-09",
+      "value": 50824997.5,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://techcrunch.com/2019/09/30/verizon-picks-up-the-assets-of-disney-backed-vr-startup-jaunt/",
+        "https://globalventuring.com/blog/2019/10/01/verizon-takes-jaunt-in-asset-deal/?format=md"
+      ],
+      "notes": "TechCrunch (Sep 30, 2019): Verizon bought Jaunt's technology assets, not the company; 'We don't have a price tag on the deal'; Jaunt had laid off a 'significant portion' of staff in Oct 2018 and auctioned office furniture. Global Venturing (Oct 1, 2019): an asset deal, price not disclosed.  No Verizon SEC filing with a price was checked; the verifier may want to confirm none exists. Undisclosed price: 0.5 x total funding (101,649,995) = 50,824,997.5 (rules v1.8 undisclosed asset sale, as for Zesty and Ouya). A failure."
+    },
+    "real_investors": [
+      "Redpoint Ventures",
+      "British Sky Broadcasting (Sky)",
+      "SV Angel",
+      "Highland Capital Partners",
+      "Google Ventures (GV)",
+      "The Walt Disney Company",
+      "Evolution Media Partners",
+      "China Media Capital",
+      "ProSiebenSat.1",
+      "Axel Springer",
+      "The Madison Square Garden Company"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-05: verified. Decision for Tianyun: Undisclosed asset-only sale (no company, no team): rules.md row 1 says 0.5x ($50.8M) but line 153 implies shutdown $0; pick one and apply it to Jaunt and Luxe alike."
+    },
+    "research_notes": "Entry round: Series A $6.8M, April 2014 (>= $5M); the Dec 2013 $350K BSkyB seed is too small for a check. Total funding $101,649,995 = 350,000 + 6,800,000 + 27,800,000 + 66,699,995 (Global Venturing 2019: 'about $102m'; TechCrunch 2019: '$100 million'). TechCrunch 2019 says its last priced round was the 2015 Series C. HQ Palo Alto (Road to VR interview at the Palo Alto office, 2014; Form D 2015 address Palo Alto). Founded 2013 ('about a year old' in April 2014)."
+  },
+  {
+    "id": "c0132",
+    "real_name": "Closetbox, Inc.",
+    "founded": 2014,
+    "hq": "Denver, CO",
+    "sector": "Consumer / On-Demand Storage",
+    "entry_round_index": 1,
+    "total_funding": 19014604,
+    "total_funding_estimated": true,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1604677/000160467714000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1604677/000160467715000002/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1604677/000160467716000003/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1604677/000160467717000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1604677/000160467718000001/primary_doc.xml",
+      "https://bizwest.com/?p=356288",
+      "https://www.insideselfstorage.com/self-storage-profit-centers/valet-self-storage-firm-closetbox-completes-7-3m-round-of-funding"
+    ],
+    "rounds": [
+      {
+        "date": "2014-03",
+        "type": "Seed",
+        "amount": 200000,
+        "post_money": 1000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1604677/000160467714000001/primary_doc.xml"
+        ],
+        "notes": "Form D (filed Apr 4, 2014): 'Convertible Debt', $200,000 sold to 5 investors, first sale Mar 31, 2014; issuer address Greenwood Village, CO. Under $500K, so the entry round is the next round. No cap reported, so estimate rule: 200K / 0.20 = 1M. Listed for context.",
+        "instrument": "convertible_note"
+      },
+      {
+        "date": "2015-08",
+        "type": "Seed",
+        "amount": 1822811,
+        "post_money": 9114055,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1604677/000160467715000002/primary_doc.xml",
+          "https://www.insideselfstorage.com/companies-and-products/valet-self-storage-firm-closetbox-completes-55m-round-funding"
+        ],
+        "notes": "Form D (filed Oct 8, 2015): equity, $1,822,811 sold of $1,822,900 offered, 21 investors, first sale Aug 31, 2015; issuer address Denver, CO. No press report of this round found, so the Form D first-sale date is used. Label 'Seed' is ours (sources give no name); Inside Self Storage (Apr 2017) counts it as the first of 'three funding rounds' totalling $12.3M (1.8 + 5.0 + 5.5). Estimate rule: max(1,822,811 / 0.20 = 9.11M, 1M + 1.82M) = 9.11M."
+      },
+      {
+        "date": "2016-04",
+        "type": "Seed-2",
+        "amount": 5002367,
+        "post_money": 25011835,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1604677/000160467716000003/primary_doc.xml",
+          "https://www.insideselfstorage.com/companies-and-products/valet-self-storage-firm-closetbox-completes-55m-round-funding",
+          "https://www.insideselfstorage.com/self-storage-profit-centers/valet-self-storage-firm-closetbox-completes-7-3m-round-of-funding"
+        ],
+        "notes": "Form D (filed Apr 12, 2016): equity, $5,002,367 sold, 16 investors, first sale Apr 8, 2016. Inside Self Storage: a '$5 million infusion from 16 investors' in 2016. Unnamed in sources; labeled Seed-2 because the company's first round called 'Series A' came in late 2017. Estimate rule (seed dilution): max(5,002,367 / 0.20 = 25.01M, 9.11M + 5.0M) = 25.01M."
+      },
+      {
+        "date": "2017-04",
+        "type": "Seed-3",
+        "amount": 5499946,
+        "post_money": 30511781,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Boulder Ventures"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1604677/000160467717000001/primary_doc.xml",
+          "https://www.insideselfstorage.com/companies-and-products/valet-self-storage-firm-closetbox-completes-55m-round-funding"
+        ],
+        "notes": "Inside Self Storage (Apr 7, 2017): $5.5M round that 'ended March 22', led by repeat investor Boulder Ventures; no series named. Form D (filed Mar 22, 2017): 'Equity' and 'Debt' checked, $5,499,946 sold, 32 investors, first sale Mar 17, 2017. Press date within 6 months of first sale. No split between debt and equity reported, so the whole round is treated as equity (total_funding_estimated). Label Seed-3 is ours. Estimate rule: max(5,499,946 / 0.20 = 27.50M, 25.01M + 5.50M = 30.51M) = 30.51M."
+      },
+      {
+        "date": "2018-01",
+        "type": "Series A",
+        "amount": 6489480,
+        "post_money": 37001261,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1604677/000160467718000001/primary_doc.xml",
+          "https://www.insideselfstorage.com/self-storage-profit-centers/valet-self-storage-firm-closetbox-completes-7-3m-round-of-funding"
+        ],
+        "notes": "Inside Self Storage (Jan 18, 2018): Closetbox completed a $7.3 million Series A; total raised $19.8M. Form D (filed Jan 10, 2018): equity, $6,489,480 sold of $7,299,986 offered, 39 investors, first sale Nov 16, 2017 (press within 6 months). No amended Form D found, so the SEC amount sold ($6,489,480) is used per the several-closings rule; the press figure is $7.3M. Estimate rule: max(6,489,480 / 0.22 = 29.50M, 30.51M + 6.49M = 37.00M) = 37.00M."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2022,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://bizwest.com/?p=356288"
+      ],
+      "notes": "BizWest (Mar 15, 2022): 'Boulder storage company Closetbox Inc. files for bankruptcy', Chapter 7 (liquidation) filed in the U.S. Bankruptcy Court for the District of Colorado the preceding Friday; it had raised $19.8 million between its 2014 founding and January 2018 according to SEC filings. The article excerpt does not say when operations stopped; year 2022 is the Chapter 7 filing. No buyer or asset sale reported."
+    },
+    "real_investors": [
+      "Boulder Ventures"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2014-09",
+        "metric": "revenue growth",
+        "value": "revenue doubling each month since its May 2014 Denver launch",
+        "quote": "doubled its revenue each month since its debut",
+        "sources": [
+          "https://www.insideselfstorage.com/suppliers-products/valet-self-storage-startup-closetbox-launches-service-in-denver"
+        ]
+      },
+      {
+        "date": "2014-09",
+        "metric": "price",
+        "value": "from $12/month; $2 per box",
+        "quote": "Rent starts at $12/month",
+        "sources": [
+          "https://www.insideselfstorage.com/suppliers-products/valet-self-storage-startup-closetbox-launches-service-in-denver"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-05: verified"
+    },
+    "research_notes": "Valet (pick-up) self-storage, launched in Denver May 2014. HQ on the entry round's date: Denver, CO (Form D Aug 2015); later Greenwood Village, CO; BizWest calls it a Boulder company in 2022. Total funding $19,014,604 = sum of Form D amounts sold (200,000 + 1,822,811 + 5,002,367 + 5,499,946 + 6,489,480); BizWest and Inside Self Storage say $19.8M, which matches the offered amounts (it uses $7.3M for the last round). total_funding_estimated: the Mar 2017 Form D mixes debt and equity with no split. All post-money values are estimates (no valuation found). Round labels other than the last 'Series A' are not given by sources."
+  },
+  {
+    "id": "c0133",
+    "real_name": "BAK USA Technologies Corp. (Bak USA)",
+    "founded": 2014,
+    "hq": "Buffalo, NY",
+    "sector": "Hardware / Tablets and PCs",
+    "entry_round_index": 0,
+    "total_funding": 4000000,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1647885/000164788515000001/primary_doc.xml",
+      "https://www.wkbw.com/news/local-news/former-tablet-maker-bak-usa-has-more-than-39-million-loss"
+    ],
+    "rounds": [
+      {
+        "date": "2015-05",
+        "type": "Seed",
+        "amount": 4000000,
+        "post_money": 20000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Tom Golisano"
+        ],
+        "sources": [
+          "https://www.prnewswire.com/news-releases/golisano-makes-major-investment-in-buffalo-tablet-maker-bak-usa-300076688.html",
+          "https://btpm.org/business-economy/2015-05-04/golisano-makes-major-investment-in-tablet-maker-bak-usa",
+          "https://www.sec.gov/Archives/edgar/data/1647885/000164788515000001/primary_doc.xml",
+          "https://www.wkbw.com/news/local-news/former-tablet-maker-bak-usa-has-more-than-39-million-loss"
+        ],
+        "notes": "PR Newswire (May 4, 2015): Paychex founder Tom Golisano made a 'substantial investment' in Buffalo-based Bak USA (amount undisclosed). WBFO/BTPM (May 4, 2015): the investment 'reportedly gives him 50 percent of the company'. Form D for BAK USA Technologies Corp. (Delaware, incorporated 2015, Buffalo, NY; filed Jul 14, 2015): equity, $4,000,000 sold to 1 investor, first sale Jul 1, 2015. Press date (May 2015) is before the first sale, so it is used. Angel round from an outside investor; labeled Seed. Estimate rule: 4M / 0.20 = 20M. NOTE: $4M for a reported 50% stake would imply about $8M post-money, but no source states a valuation and the stake is only 'reported', so the estimate rule is used. WKBW (bankruptcy story) also says Golisano owned 50% at the 2015 debut.",
+        "instrument": "equity"
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2018,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://www.btpm.org/business-economy/2018-11-01/computer-maker-bak-usa-shutting-down-citing-economic-pressures",
+        "https://www.wkbw.com/news/local-news/former-tablet-maker-bak-usa-has-more-than-39-million-loss"
+      ],
+      "notes": "WBFO/BTPM (Nov 1, 2018): Bak USA shut down 'effective immediately', laying off 77 employees; chairman J.P. Bak cited economic pressures, no profitability, and tariff costs. WKBW: later Chapter 7 filing showing a loss of more than $39 million and assets of $147,430; more than $25 million owed to Golisano (debt, which is ignored)."
+    },
+    "real_investors": [
+      "Tom Golisano"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-05: verified. Decision for Tianyun: Post-money: keep the estimate rule ($20M) or use the reported-50%-stake implied ~$8M (Decision 3)."
+    },
+    "research_notes": "Buffalo maker of rugged tablets and PCs, started under New York's START-UP NY program by the Bak family (who came from a small European computer company). Only one Form D found (the $4M 2015 equity sale). Golisano later held 67% (4 million shares) per the bankruptcy filing reported by WKBW, so some later equity or conversion may exist, but no amount is sourced; his other money appears as liabilities (loans), which are ignored. total_funding is therefore the $4M Form D (could be understated; the record is a $0 shutdown either way). Weak spot: post-money estimate (20M) vs. the implied ~8M from the reported 50% stake."
+  },
+  {
+    "id": "c0134",
+    "real_name": "Goldfinch Bio, Inc.",
+    "founded": 2016,
+    "hq": "Cambridge, MA",
+    "sector": "Biotech / Kidney Disease Therapeutics",
+    "entry_round_index": 0,
+    "total_funding": 160000000,
+    "total_funding_sources": [
+      "https://globalventuring.com/blog/2020/07/01/goldfinch-bio-holds-on-to-100m/?format=md",
+      "https://medcitynews.com/2016/12/third-rock-invests-55m-kidney-renaissance-startup/",
+      "https://www.sec.gov/Archives/edgar/data/1693198/000169319820000001/primary_doc.xml"
+    ],
+    "rounds": [
+      {
+        "date": "2016-12",
+        "type": "Series A",
+        "amount": 55000000,
+        "post_money": 250000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Third Rock Ventures"
+        ],
+        "sources": [
+          "https://medcitynews.com/2016/12/third-rock-invests-55m-kidney-renaissance-startup/",
+          "https://globalventuring.com/blog/2020/07/01/goldfinch-bio-holds-on-to-100m/?format=md"
+        ],
+        "notes": "MedCity News (Dec 14, 2016): Third Rock Ventures launched Goldfinch Bio with a $55 million Series A, funded entirely from its third venture fund; interim CEO was a Third Rock partner. Global Venturing (Jul 2020) also lists the $55M Series A (2016). No valuation and no tranching terms reported; no 2016 Form D found on EDGAR. Third Rock both incubated and funded the company; its fund money is treated as the first outside institutional round. Estimate rule: 55M / 0.22 = 250M."
+      },
+      {
+        "date": "2019-05",
+        "type": "Strategic (pre-Series B)",
+        "amount": 5000000,
+        "post_money": 255000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Gilead Sciences"
+        ],
+        "sources": [
+          "https://globalventuring.com/blog/2020/07/01/goldfinch-bio-holds-on-to-100m/?format=md",
+          "https://globalgenes.org/raredaily/goldfinch-bio-shutting-down/"
+        ],
+        "notes": "Global Venturing (Jul 1, 2020): Gilead Sciences invested '$5m through a strategic partnership deal' in May 2019 and is an existing backer in the Series B. Rare Daily: the 2019 Gilead collaboration carried a $55M upfront payment (a partnership payment, not equity, so not counted). Label is ours; dilution uses the Series B letter (validate.js convention for 'pre-Series' labels). Estimate rule: max(5M / 0.18 = 27.8M, 250M + 5M = 255M) = 255M. WEAK SPOT: whether the $5M was equity is not stated explicitly."
+      },
+      {
+        "date": "2020-06",
+        "type": "Series B",
+        "amount": 100000000,
+        "post_money": 555555556,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Eventide Asset Management"
+        ],
+        "sources": [
+          "https://globalventuring.com/blog/2020/07/01/goldfinch-bio-holds-on-to-100m/?format=md",
+          "https://www.sec.gov/Archives/edgar/data/1693198/000169319820000001/primary_doc.xml"
+        ],
+        "notes": "Global Venturing (Jul 1, 2020): oversubscribed $100M Series B led by Eventide Asset Management with Wellington, Ally Bridge, Casdin, Irving Investors, Yonjin Capital, Schroder Adveq, BlackRock-managed funds and Gilead; total funding $160M. Form D (filed Jul 14, 2020): equity, $69,708,309 sold, 26 investors, first sale Jun 29, 2020, offering amount 'Indefinite'; no amendment found. WEAK SPOT: the several-closings rule says to use the final SEC total, but the only Form D looks like a first-closing report and every news source says $100M closed; $100M is used, consistent with the $160M total. Estimate rule: max(100M / 0.18 = 555.56M, 255M + 100M) = 555.56M."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2023,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://globalgenes.org/raredaily/goldfinch-bio-shutting-down/"
+      ],
+      "notes": "Rare Daily / Global Genes (Jan 30, 2023), citing Fierce Biotech: Goldfinch Bio is shutting down after it was 'unable to raise additional capital' and is in an 'assignment for the benefit of creditors' in Delaware court. Some pipeline assets were later reportedly picked up by Karuna Therapeutics (not verified; terms not found). Coded as a shutdown: the company was wound down through an ABC, not acquired (same treatment as Convoy and Airware)."
+    },
+    "real_investors": [
+      "Third Rock Ventures",
+      "Gilead Sciences",
+      "Eventide Asset Management",
+      "Wellington Management",
+      "Ally Bridge Group",
+      "Casdin Capital",
+      "BlackRock",
+      "Irving Investors",
+      "Yonjin Capital",
+      "Schroder Adveq"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-05: verified"
+    },
+    "research_notes": "Precision-medicine kidney disease biotech launched by Third Rock in Dec 2016 with a $55M Series A (>= $5M). HQ Cambridge, MA (BioSpace launch headline 'Cambridge Startup Goldfinch Bio'; Form D 2020 address 215 First Street, Cambridge). Fierce Biotech and Endpoints articles on the shutdown returned HTTP 403, so Rare Daily (which cites Fierce) is the outcome source. Total funding $160M = 55 + 5 + 100 (Global Venturing). All post-money values are estimates."
+  },
+  {
+    "id": "c0135",
+    "real_name": "Clinkle Corp",
+    "founded": 2012,
+    "hq": "Palo Alto, CA",
+    "sector": "Fintech / Mobile Payments",
+    "entry_round_index": 0,
+    "total_funding": 30500000,
+    "total_funding_sources": [
+      "https://www.entrepreneur.com/article/233084",
+      "https://www.sec.gov/Archives/edgar/data/1585726/000158572613000002/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1585726/000158572613000005/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1585726/000158572613000004/primary_doc.xml"
+    ],
+    "rounds": [
+      {
+        "date": "2012-06",
+        "type": "Seed",
+        "amount": 7900000,
+        "post_money": 39500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "convertible_note",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1585726/000158572613000002/primary_doc.xml"
+        ],
+        "notes": "Form D (filed 2013-09-05, file no. 021-202381): unsecured convertible promissory notes plus warrants, date of first sale 2012-06-12, $7,900,000 sold of a $10,000,000 offering, 18 investors. No 2012 press report found (the company was in stealth; the Apr 2014 Business Insider/Entrepreneur history mentions no 2012 round), so the Form D first-sale date is used. Earlier money (a $15,000 Summer@Highland grant and the founder's parents, per Entrepreneur) was not an outside institutional round. No valuation cap reported; Forge Global page returned HTTP 403. Estimate rule: 7.9M / 0.20 = 39.5M."
+      },
+      {
+        "date": "2013-06",
+        "type": "Seed",
+        "amount": 22100000,
+        "post_money": 110500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "convertible_note",
+        "leads": [],
+        "sources": [
+          "https://venturebeat.com/business/clinkle-raises-one-of-largest-seed-rounds-ever-to-transform-how-we-pay-for-things",
+          "https://www.sec.gov/Archives/edgar/data/1585726/000158572613000003/primary_doc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1585726/000158572613000005/primary_doc.xml"
+        ],
+        "notes": "Press: VentureBeat Jun 27, 2013, 'a whopping $25 million seed round' (Andreessen Horowitz, Peter Thiel, Diane Greene, Jim Breyer, Marc Benioff, Owen Van Natta and others). SEC: separate Form D offering (file no. 021-202384) of convertible notes plus warrants, first sale 2013-04-21; $19,100,000 sold (Form D 2013-09-05), final $22,100,000 from 30 investors (Form D/A 2013-10-11). Press date is within 6 months of first sale, so 2013-06 is used; amount = final SEC total (rules: several closings). The press '$25M' appears to count the 2012 notes too (7.9M + part of this offering); Entrepreneur (Apr 2014) says a further $5M came 'a few months later' (StartX, Richard Branson), consistent with the D/A increase plus the $0.5M note below. Estimate rule: max(22.1M / 0.20 = 110.5M, 39.5M + 22.1M = 61.6M) = 110.5M."
+      },
+      {
+        "date": "2013-09",
+        "type": "Seed",
+        "amount": 500000,
+        "post_money": 111000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "convertible_note",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1585726/000158572613000004/primary_doc.xml"
+        ],
+        "notes": "Form D (filed 2013-10-11, file no. 021-204411): Class A convertible promissory note plus warrants, first sale 2013-09-25, $500,000 from 1 investor. No press report found that dates it separately, so the first-sale date is used. Estimate rule: max(0.5M / 0.20 = 2.5M, 110.5M + 0.5M = 111.0M) = 111.0M."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2016,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Clinkle",
+        "https://techcrunch.com/2015/12/29/i-know-you-thought-it-was-dead-but/"
+      ],
+      "notes": "Wikipedia: 'As of May 2016, the company had shut down' (citing The Economic Times, May 22, 2016, which could not be fetched). TechCrunch (Dec 29, 2015): 'Clinkle imploded after employees quit en masse in May' and survived only as a referral SDK called Treats. No acquisition reported."
+    },
+    "real_investors": [
+      "Andreessen Horowitz",
+      "Accel Partners (Jim Breyer)",
+      "Peter Thiel",
+      "Diane Greene",
+      "Marc Benioff",
+      "Owen Van Natta",
+      "Richard Branson",
+      "StartX"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-05: verified. Decision for Tianyun: Decision 1 is narrower than stated: merging the 2012 and 2013 notes into one round keeps the entry date at 2012-06 (SEC first-sale rule) and only raises the amount to ~$30M; separate SEC offerings support keeping $7.9M."
+    },
+    "research_notes": "Weak spots for the verifier: (1) Entry-round split. Press called the money a single '$25 million seed round' (June 2013), but SEC shows two separate note offerings: $7.9M first sold June 2012 and $22.1M first sold April 2013. Following the SEC filings, the 2012 notes are the entry round (pool year 2012). If Tianyun prefers to treat them as one round, the entry would be 2013-06 at about $30M. (2) Shutdown date rests on Wikipedia (its Economic Times citation could not be opened); TechCrunch Dec 2015 confirms the collapse. (3) Total $30.5M: Entrepreneur/Business Insider (Apr 15, 2014) 'of the $30.5 million raised so far', which equals the three Form D totals exactly (7.9 + 22.1 + 0.5). Wikipedia mentions a Richard Branson investment announced in Jan 2016 (Forbes, not opened); no amount, so not added. Founded in Palo Alto (VentureBeat, June 2013: 'currently based in Palo Alto but is moving to San Francisco tomorrow'); incorporated 2012 per Form D. A $5M+ entry round (≥ $5M quota)."
+  },
+  {
+    "id": "c0136",
+    "real_name": "Raden",
+    "founded": 2014,
+    "hq": "New York, NY",
+    "sector": "Consumer / Travel Hardware",
+    "entry_round_index": 0,
+    "total_funding": 3500000,
+    "total_funding_sources": [
+      "https://www.prweb.com/releases/raden_launches_design_forward_app_connected_luggage_to_provide_a_superior_end_to_end_travel_experience_announces_3_5m_seed_round/prweb13279103.htm",
+      "https://fortune.com/2017/02/17/raden-smart-luggage/"
+    ],
+    "rounds": [
+      {
+        "date": "2016-03",
+        "type": "Seed",
+        "amount": 3500000,
+        "post_money": 17500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "First Round Capital",
+          "Lerer Hippeau Ventures"
+        ],
+        "sources": [
+          "https://www.prweb.com/releases/raden_launches_design_forward_app_connected_luggage_to_provide_a_superior_end_to_end_travel_experience_announces_3_5m_seed_round/prweb13279103.htm",
+          "https://fortune.com/2017/02/17/raden-smart-luggage/"
+        ],
+        "notes": "Press release (PRWeb, New York, 2016-03-29): $3.5M seed round led by First Round Capital and Lerer Hippeau Ventures, with Silas Chou, Pritzker Group, Kal Vepuri and Rachel Zoe. Fortune (2017-02-17): 'Raden raised $3.5 million in venture capital from First Round Capital and Lerer Hippeau Ventures.' No Form D found on EDGAR under the name Raden, so the date is the first press report (2016-03). No valuation reported. Estimate rule: 3.5M / 0.20 = 17.5M."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2018,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://www.engadget.com/2018/05/17/smart-luggage-company-raden-shuts-down-airline-regulations/",
+        "https://www.buzzfeednews.com/article/leticiamiranda/this-smart-luggage-company-is-going-out-of-business"
+      ],
+      "notes": "Engadget (2018-05-17) quotes Raden's website: 'Raden is no longer in operation.' BuzzFeed News (2018-05-17): Raden was forced to shut down after airlines required passengers to remove and check the lithium batteries; Stage Fund bought Raden's debt for less than $2M and planned a full acquisition within 60 days. No completed acquisition was found, so it is coded as a shutdown ($0)."
+    },
+    "real_investors": [
+      "First Round Capital",
+      "Lerer Hippeau Ventures",
+      "Pritzker Group",
+      "Silas Chou",
+      "Kal Vepuri",
+      "Rachel Zoe"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "mismatch",
+      "notes": "Fresh verifier 2026-12-05: mismatch. Decision for Tianyun: An earlier angel round of unknown size exists (Fortune); keep the $3.5M seed as entry (assuming the angel round was under $500K) or skip Raden?"
+    },
+    "research_notes": "Weak spots: (1) Round date: a Business Insider India copy (Apr 2016) says the seed round closed in June 2015; the first press report is the 2016-03-29 release and no Form D was found, so 2016-03 is used. If a 2015 Form D exists, the entry year would move to 2015. (2) Outcome: BuzzFeed reports Stage Fund bought Raden's debt (under $2M) and planned to acquire the business; no completed acquisition found. If one is found, the rule would be the lower of the $2M upper limit and 0.5x funding ($1.75M). (3) Total funding $3.5M is the only round found. (4) Founded 2014 is inferred: the release says nearly two years in stealth before the March 2016 launch, and Fortune (Feb 2017) says the founder started 'three years ago'. Entry round below $5M. Product launched with the round (pre-launch at the round)."
+  },
+  {
+    "id": "c0137",
+    "real_name": "Zirtual Inc.",
+    "founded": 2011,
+    "hq": "San Francisco, CA",
+    "sector": "Business Services / Virtual Assistants",
+    "entry_round_index": 0,
+    "total_funding": 4563475,
+    "total_funding_estimated": true,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1566557/000156655713000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1566557/000089706915000371/primary_doc.xml",
+      "https://fortune.com/2015/08/12/zirtual-returns-startups-co/"
+    ],
+    "rounds": [
+      {
+        "date": "2013-01",
+        "type": "Series A",
+        "amount": 2000000,
+        "post_money": 9090909,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/?p=735868",
+          "https://venturebeat.com/business/zappos-ceo-invests-in-zirtual-a-virtual-assistant-service",
+          "https://www.sec.gov/Archives/edgar/data/1566557/000156655713000001/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (Jan 14, 2013): 'has raised $2 million in Series A funding from Tony Hsieh, VegasTechFund, and Mayfield Fund'. VentureBeat (same day) calls it the company's 'first round of funding'; Wikipedia calls it seed. Form D (filed 2013-01-10): equity, first sale 2013-01-04, $2,000,000 sold, 3 investors, issuer at 1394 Pacific Ave, San Francisco; incorporated 2011. Press date used (within 6 months). Labeled Series A as TechCrunch reports. No valuation reported. Estimate rule: 2M / 0.22 = 9,090,909."
+      },
+      {
+        "date": "2014-10",
+        "type": "Series A",
+        "amount": 2563475,
+        "post_money": 11654384,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "convertible_note",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1566557/000089706914000439/primary_doc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1566557/000089706914000485/primary_doc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1566557/000089706915000371/primary_doc.xml",
+          "https://en.wikipedia.org/wiki/Zirtual"
+        ],
+        "notes": "Form D filings (one offering, Las Vegas address): first sale 2014-10-07; $250,000 sold to 1 investor (Form D 2014-10-21), $1,100,000 to 5 (D/A 2014-12-04), final $2,563,475 to 17 investors of $2,750,000 offered (D/A 2015-06-16); securities flagged as debt plus option/security to be acquired (i.e. notes that convert). Wikipedia (uncited) describes a $250K Oct 2014 financing from TenOneTen and Melo7 and a Dec 2014 '$2 million convertible note' from TenOneTen, Mayfield, Structure Capital, 10.10.10, Jason Calacanis, VegasTechFund and Recruit Strategic Partners; treated as one convertible note round at the SEC final total. No press report found, so the first-sale date is used. Labeled Series A (a note after the Series A) for the dilution rule. Estimate rule: max(2,563,475 / 0.22 = 11,652,159, 9,090,909 + 2,563,475 = 11,654,384) = 11,654,384."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2015,
+      "date": "2015-08",
+      "value": 2281737.5,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://fortune.com/2015/08/12/zirtual-returns-startups-co/",
+        "https://techcrunch.com/?p=1198003"
+      ],
+      "notes": "Fortune (Aug 12, 2015): 'Zirtual has been acquired for an undisclosed amount by Startups.co'; 'It was an all-stock transaction.' The company itself was acquired (operations to resume under the new owner) after it paused all operations on Aug 10, 2015. Price undisclosed → 0.5 × total funding (4,563,475) = 2,281,737.5 (rules v1.8). A failure under the mix rule."
+    },
+    "real_investors": [
+      "Mayfield Fund",
+      "VegasTechFund (Tony Hsieh)",
+      "TenOneTen Ventures",
+      "Structure Capital",
+      "Jason Calacanis"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2013-01",
+        "metric": "assistants",
+        "value": "about 100 US-based assistants, mostly college students",
+        "quote": "signed on about 100 U.S.-based assistants",
+        "sources": [
+          "https://venturebeat.com/business/zappos-ceo-invests-in-zirtual-a-virtual-assistant-service"
+        ]
+      },
+      {
+        "date": "2013-01",
+        "metric": "pricing",
+        "value": "$197 to $997 per month; assistants keep half",
+        "quote": "Clients pay $197 to $997 monthly",
+        "sources": [
+          "https://venturebeat.com/business/zappos-ceo-invests-in-zirtual-a-virtual-assistant-service"
+        ]
+      },
+      {
+        "date": "2013-01",
+        "metric": "employees",
+        "value": "13 full-time employees",
+        "quote": "13 full-time employees",
+        "sources": [
+          "https://venturebeat.com/business/zappos-ceo-invests-in-zirtual-a-virtual-assistant-service"
+        ]
+      },
+      {
+        "date": "2013-01",
+        "metric": "customers",
+        "value": "hundreds of professionals assisted; invite-only because demand exceeds supply",
+        "quote": "has assisted hundreds of professionals",
+        "sources": [
+          "https://techcrunch.com/?p=735868"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-05: verified"
+    },
+    "research_notes": "Weak spots: (1) Debt vs note. The 2014-15 offering ($2,563,475) is flagged in the Form D as debt plus an option to acquire securities; Wikipedia calls the Dec 2014 money a convertible note, so it is counted as an equity-like note. A TechCrunch analysis (Aug 19, 2015, 'The Perils Of Debt') treats both this offering and the July 2015 $650,000 offering (Form D 2015-07-21, first sale 2015-07-06, 'a $3 million debt offering') as debt. The July 2015 $650K is left out as debt. If the 2014-15 notes are also debt, total funding is $2.0M and the outcome would be $1.0M (a failure either way). (2) Total: CEO's own figure was 'almost $5 million over the past three years' (Fortune), which likely includes the $650K debt; total_funding = 2,000,000 + 2,563,475 = 4,563,475, flagged estimated. HQ at entry: San Francisco (Form D and TechCrunch Jan 2013); moved HQ to Las Vegas (Downtown Project) later in 2013. A cavac.at page found in search contained garbled text and embedded instructions; it was ignored and not used."
+  },
+  {
+    "id": "c0138",
+    "real_name": "Homepolish, Inc.",
+    "founded": 2012,
+    "hq": "New York, NY",
+    "sector": "Consumer / Interior Design Marketplace",
+    "entry_round_index": 0,
+    "total_funding": 20000000,
+    "total_funding_sources": [
+      "https://businessofhome.com/articles/what-s-going-on-with-homepolish",
+      "https://skift.com/2016/11/04/how-the-founder-of-homepolish-is-disrupting-the-interior-design-industry/"
+    ],
+    "rounds": [
+      {
+        "date": "2016-01",
+        "type": "Series A",
+        "amount": 20000000,
+        "post_money": 100000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Elephant (Andy Hunt)"
+        ],
+        "sources": [
+          "https://businessofhome.com/articles/what-s-going-on-with-homepolish",
+          "https://skift.com/2016/11/04/how-the-founder-of-homepolish-is-disrupting-the-interior-design-industry/",
+          "https://breezy.substack.com/p/how-a-hot-100-million-home-design",
+          "https://www.sec.gov/Archives/edgar/data/1664448/000166444816000001/primary_doc.xml"
+        ],
+        "notes": "Skift (Nov 2016): 'In January 2016, the company raised its first round of outside funding': '$20 million led by Warby Parker founder Andy Hunt' (Hunt co-founded Elephant). Business of Home (Aug 2019): 'a $20 million round of funding, led by the Boston-based firm Elephant', and 'the funding pegged the company's value at $100 million' (Santos to Forbes). Courtney Rubin's Marker story (republished on Breezy): 'In January 2016, Homepolish announced it had raised $20 million'; Elephant put in $12.5M. Form D (filed 2016-01-22): equity, first sale 2016-01-08, $16,973,311 sold of $21,500,000 offered, 6 investors, incorporated 2012; no amendment found. Amount = the reported $20M (the only Form D was filed two weeks into the round). $100M treated as post-money. The company was bootstrapped before this round (Business of Home; Skift: self-funded about 3.5 years)."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2019,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://businessofhome.com/articles/homepolish-has-collapsed-designers-are-reeling",
+        "https://breezy.substack.com/p/how-a-hot-100-million-home-design",
+        "https://businessofhome.com/articles/schumacher-bought-homepolish-here-s-what-they-re-going-to-do-with-it"
+      ],
+      "notes": "Business of Home (Sep 16, 2019): on an all-hands call Santos said 'we frankly don't have the funding left to run the business on an ongoing basis' and 'We're not continuing operations going forward'; a 2017 bank loan came due and the bank had first claim on cash. In 2020 F. Schumacher & Co. 'quietly acquired the digital assets' (Instagram and other accounts), price undisclosed: an asset purchase, not the company, so coded as a shutdown ($0) per rules v1.9."
+    },
+    "real_investors": [
+      "Elephant (Andy Hunt)",
+      "Jennifer Hyman"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2015-12",
+        "metric": "revenue",
+        "value": "on track for about $10 million in 2015",
+        "quote": "the company was due to hit $10 million in revenue that year",
+        "sources": [
+          "https://breezy.substack.com/p/how-a-hot-100-million-home-design"
+        ]
+      },
+      {
+        "date": "2015-12",
+        "metric": "locations",
+        "value": "10 locations",
+        "quote": "Homepolish was in 10 locations",
+        "sources": [
+          "https://breezy.substack.com/p/how-a-hot-100-million-home-design"
+        ]
+      },
+      {
+        "date": "2016-01",
+        "metric": "profitability",
+        "value": "profitable and self-funded for about 3.5 years before the round",
+        "quote": "profitable, growing fast",
+        "sources": [
+          "https://businessofhome.com/articles/what-s-going-on-with-homepolish",
+          "https://skift.com/2016/11/04/how-the-founder-of-homepolish-is-disrupting-the-interior-design-industry/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-05: verified. Decision for Tianyun: Press $20M vs SEC $16.97M sold (Decision 2)."
+    },
+    "research_notes": "Weak spots: (1) Amount $20M (press) vs $16,973,311 sold in the only Form D (filed Jan 22, 2016, two weeks after first sale; no amendment on EDGAR). (2) Post-money $100M is the founder's figure to Forbes as quoted by Business of Home (the Forbes article itself was not found). (3) The 2015 revenue and locations facts come from Courtney Rubin's Marker (Medium) story as republished on the Breezy Briefings Substack; the Marker page returned HTTP 403. A $5M+ entry round (≥ $5M quota). A data aggregator lists $17M at $68M; not used."
+  },
+  {
+    "id": "c0139",
+    "real_name": "Leap Transit",
+    "founded": 2013,
+    "hq": "San Francisco, CA",
+    "sector": "Transportation / Commuter Buses",
+    "entry_round_index": 0,
+    "total_funding": 2500000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2015/03/17/leap-buses/",
+      "https://www.irishtimes.com/business/lessons-in-the-demise-of-leap-1.2403698"
+    ],
+    "rounds": [
+      {
+        "date": "2015-03",
+        "type": "Seed",
+        "amount": 2500000,
+        "post_money": 12500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2015/03/17/leap-buses/",
+          "https://www.irishtimes.com/business/lessons-in-the-demise-of-leap-1.2403698",
+          "https://en.wikipedia.org/wiki/Leap_Transit"
+        ],
+        "notes": "TechCrunch (Mar 17, 2015): 'Leap is backed with $2.5 million from Andreessen Horowitz, Index Ventures, Slow Ventures and Salesforce CEO Marc Benioff.' Farhad Manjoo (NYT, via Irish Times, Oct 2015): Leap 'raised $2.5 million'. No round type, closing date or split reported; no Form D found on EDGAR (full-text search 'Leap Transit'). Under the date rules (no Form D, no earlier press report) the date is the earliest a source supports: the TechCrunch report of March 2015. The money was probably raised earlier (the company started a shuttle in May 2013 per Wikipedia), so the true round may fall in 2013-2014. Treated as one seed round. Fortune (Jun 25, 2015) instead says Leap 'has raised $100,000'; outweighed by TechCrunch, the NYT and Wikipedia. Estimate rule: 2.5M / 0.20 = 12.5M."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2015,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Leap_Transit",
+        "https://entrepreneur.com/business-news/luxury-bus-company-leap-declares-bankruptcy-auctions-buses/250711",
+        "https://www.irishtimes.com/business/lessons-in-the-demise-of-leap-1.2403698"
+      ],
+      "notes": "Leap stopped service on May 20, 2015 after a California Public Utilities Commission cease-and-desist order (Wikipedia, citing SF Examiner and SFGate) and 'officially filed for bankruptcy July 15' 2015 (Entrepreneur, Sep 16, 2015; Wikipedia: chapter 7). Its buses were auctioned (two sold for $11,100 and $12,100, per the NYT/Irish Times). No acquirer."
+    },
+    "real_investors": [
+      "Andreessen Horowitz",
+      "Index Ventures",
+      "Slow Ventures",
+      "Marc Benioff",
+      "SV Angel"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2015-03",
+        "metric": "fares",
+        "value": "$6 a ride, $5 in 20-packs; about $4 with commuter benefits",
+        "quote": "tickets cost $6 each or $5 each in 20-packs",
+        "sources": [
+          "https://techcrunch.com/2015/03/17/leap-buses/"
+        ]
+      },
+      {
+        "date": "2015-03",
+        "metric": "fleet and route",
+        "value": "four buses (one in reserve), one Marina-to-downtown line, every 10-15 minutes at commute peaks",
+        "quote": "four buses, with one held in reserve",
+        "sources": [
+          "https://techcrunch.com/2015/03/17/leap-buses/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-05: verified. Decision for Tianyun: Round was probably raised in 2014 but first reported Mar 2015 with no Form D; keep in the 2015 pool under the rule, or skip?"
+    },
+    "research_notes": "Weak spots: (1) Round date: no Form D and no report of when the $2.5M was raised; dated to the first press report (TechCrunch, Mar 2015) under the earliest-source rule, so it sits in the 2015 pool. If Tianyun prefers to treat the date as unknown, skip this company. (2) Fortune's $100,000 figure conflicts with the $2.5M reported by TechCrunch and the NYT. Bankruptcy filing showed revenue of nearly $21,000 over two months of service (NYT/Irish Times); post-entry, not a pitch fact."
+  }
+]

@@ -98,11 +98,11 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 
 ## Week 10+ — 200 more failures (Tianyun approved 2026-12-01, rules v2.1)
 Goal: a good player (beats 75% of random funds) lands near 2–3x net. Simulation (400 games per size, current rules): 300 companies → good player 3.2x, median random fund 1.5x; 400 → 2.7x / 1.2x. Added failures need entry rounds about as large as the winners' (about 40% at $5M or more); with small-round failures, "back the biggest rounds" still earns 5.8x at 300.
-- [ ] Batch 07 (20 failures, about 4 per entry year), free sources; **Tianyun reviews before more**
+- [ ] Batch 07 (20 failures, 4 per entry year) researched and verified 2026-12-05: 19 verified, 1 mismatch (Raden); 9 of 20 entry rounds ≥ $5M; one correction (Zinc, acquirer SEC price). `data/raw/batch-07.json`, review sheet `data/raw/batch-07-review.md` with 6 decisions. **Waiting for Tianyun's review and decisions; not merged into the game yet.**
 - [ ] Batches 08–16 (180 more failures)
 - [ ] Pitch cards + leak tests for the new companies
 - [ ] Re-run the balance simulation after each batch; go to 400 only if a good player is still above 3x
-- [ ] **(Tianyun)** PitchBook: how to use her account (open question 2026-12-01)
+- [x] PitchBook (2026-12-05): Tianyun shares names from her searches (screenshots; the export quota is 10 a day); names only, never cited. Saved in `data/pitchbook/` (not committed).
 
 ## Week 10 — Presentation
 - [ ] **(Tianyun)** Prepare the presentation from the logs
