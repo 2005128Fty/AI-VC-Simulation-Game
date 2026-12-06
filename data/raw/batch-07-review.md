@@ -65,7 +65,7 @@ Every record is a failure. 4 per entry year. 8 of 20 have an entry round of $5M 
 ## Decisions for Tianyun
 1. ~~Asset sales with no price~~ **Decided 2026-12-05: $0 shutdown** (rules v2.2). Recoded Jaunt here, and FlightCar, Ouya, Maple, Zesty in the game. Couple, Skurt, Triplebyte, Vessel, Drive.ai and Revolv stay at 0.5×: their sources say the company itself was acquired.
 2. ~~Press amount vs SEC amount~~ **Decided 2026-12-05: use the SEC amount** (rules v2.3). Rubica $5.6M → $1.6M (post-money est. $28M → $8M); Homepolish $20M → $16,973,311 (post-money stays the reported $100M; total funding $16.97M); Goldfinch Series B $100M → $69,708,309 (total $129.7M). Rubica and Homepolish amounts read from the Form Ds by the main session.
-3. **Bak USA post-money:** keep the estimate rule ($20M), or use the ~$8M implied by the reported 50% stake?
+3. ~~Bak USA post-money~~ **Decided 2026-12-05: keep the estimate rule ($20M)**. No change.
 4. **Raden:** keep the $3.5M seed as the entry round (the earlier angel round's size is unknown), or drop it and research a replacement?
 5. **Leap Transit:** the money was probably raised in 2014, but the first press report is Mar 2015 and there's no Form D, so the rules put it in 2015. Keep it in the 2015 pool?
 6. **Clinkle:** keep the two note offerings as separate rounds (as the SEC lists them)? Merging them would keep the 2012 entry date and raise the entry amount to about $30M.
