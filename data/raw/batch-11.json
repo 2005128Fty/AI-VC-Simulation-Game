@@ -1,0 +1,1203 @@
+[
+  {
+    "id": "c0200",
+    "real_name": "Infer, Inc. (formerly Slice Data, Inc.)",
+    "founded": 2010,
+    "hq": "Palo Alto, CA",
+    "sector": "Enterprise Software / Predictive Sales Analytics",
+    "entry_round_index": 0,
+    "total_funding": 32872742,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1571616/000157161613000002/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1571616/000157161615000001/primary_doc.xml",
+      "https://techcrunch.com/2013/04/23/infer/",
+      "https://techcrunch.com/2014/12/11/infer-25m-redpoint/"
+    ],
+    "rounds": [
+      {
+        "date": "2013-04",
+        "type": "Series A",
+        "amount": 9686816,
+        "post_money": 44030982,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Redpoint Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2013/04/23/infer/",
+          "https://www.sec.gov/Archives/edgar/data/1571616/000157161613000002/primary_doc.xml"
+        ],
+        "notes": "TechCrunch Apr 23, 2013: '$10 million in Series A funding led by Redpoint Ventures' with Andreessen Horowitz, Social+Capital Partnership, Sutter Hill Ventures and angels including Pejman Nozad; Redpoint's Satish Dharmaraj joins the board. Form D (filed May 7, 2013; INFER, INC., formerly Slice Data, Inc.; incorporated 2010 in Delaware; 395 Page Mill Road, Palo Alto): Series A Preferred, $9,952,027 offered, $9,686,816 sold, first sale Mar 13, 2013, 31 investors. Press date is within 6 months of the first sale, so 2013-04; SEC amount used (press said $10M). No earlier Form D found on EDGAR full-text search (searched 'Infer, Inc.' and 'Slice Data'), and no source mentions earlier outside funding. Post-money not reported: 9686816 / 0.22 = 44030982."
+      },
+      {
+        "date": "2014-12",
+        "type": "Series B",
+        "amount": 23185926,
+        "post_money": 128810700,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Redpoint Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/12/11/infer-25m-redpoint/",
+          "https://www.sec.gov/Archives/edgar/data/1571616/000157161615000001/primary_doc.xml"
+        ],
+        "notes": "TechCrunch Dec 11, 2014: $25 million Series B led by existing investor Redpoint Ventures; valuation not disclosed. Form D (filed Jan 26, 2015): Series B Preferred, $28,500,000 offered, $23,185,926 sold, first sale Nov 26, 2014, 13 investors; no amendment found, so the SEC amount $23,185,926 is used (press said $25M). Estimate: max(23185926/0.18 = 128810700, 44030982 + 23185926 = 67216908) = 128810700."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2017,
+      "date": "2017-10",
+      "value": 16436371,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://gzconsulting.org/2017/11/06/ignite-technologies-acquires-infer/"
+      ],
+      "notes": "Gartner-analyst blog GZ Consulting (Nov 6, 2017): ESW Capital 'completed the acquisition of predictive analytics vendor Infer', which joins ESW affiliate Ignite Technologies; 'Deal size was not disclosed.' Ignite's own release (dated Oct 23, 2017 per search results: 'ESW Capital LLC ... has completed the acquisition of Infer, Inc.'; terms not disclosed) now redirects to a 404 and could not be opened. ESW is private, so there is no acquirer SEC filing. Undisclosed price: 0.5 x total funding 32872742 = 16436371."
+    },
+    "real_investors": [
+      "Redpoint Ventures",
+      "Andreessen Horowitz",
+      "Social+Capital Partnership",
+      "Sutter Hill Ventures",
+      "Pejman Nozad"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2013-04",
+        "metric": "named customers",
+        "value": "Box, Jive, Tableau, Yammer, Zendesk",
+        "quote": "customers include Box, Jive, Tableau, Yammer and Zendesk; some signed multi-year deals",
+        "sources": [
+          "https://techcrunch.com/2013/04/23/infer/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Outcome source is a consulting blog plus a company release seen only in search results (the ignitetech.com release URL now 404s); verifier should confirm the company itself (Infer, Inc.) was acquired, which both say. (2) Total funding = sum of the two Form Ds ($32.87M); press totals were $35M (Series B coverage) and one eWEEK piece said about $50M; no Series C found. (3) Series A Form D lists 31 investors, which may include angels; no earlier round is reported. (4) A database (Dealroom, not an allowed source) lists a $100M Series B valuation; not used. Founded 2010 as Slice Data by Vik Singh (ex-Sutter Hill EIR), Yang Zhang and Chung Wu. HQ Palo Alto at entry (Form D); Mountain View at the 2017 sale."
+  },
+  {
+    "id": "c0201",
+    "real_name": "FiftyThree, Inc.",
+    "founded": 2011,
+    "hq": "New York, NY",
+    "sector": "Consumer / Creative Apps & Stylus",
+    "entry_round_index": 0,
+    "total_funding": 43885008,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1578683/000157868313000002/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1578683/000157868315000001/primary_doc.xml",
+      "https://techcrunch.com/2013/06/18/fiftythree-a16z/",
+      "https://techcrunch.com/2015/03/17/fiftythree-30m-think-kit/"
+    ],
+    "rounds": [
+      {
+        "date": "2013-06",
+        "type": "Series A",
+        "amount": 13884999,
+        "post_money": 63113632,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Andreessen Horowitz"
+        ],
+        "sources": [
+          "https://techcrunch.com/2013/06/18/fiftythree-a16z/",
+          "https://www.sec.gov/Archives/edgar/data/1578683/000157868313000002/primary_doc.xml",
+          "https://en.wikipedia.org/wiki/FiftyThree"
+        ],
+        "notes": "TechCrunch Jun 18, 2013: '$15 Million' 'Series A round of financing' led by Chris Dixon at Andreessen Horowitz, with Highline Ventures, Thrive Capital, SV Angel and Jack Dorsey; an investor's blog post is quoted saying the company 'doesn't need to raise money'. Form D (filed Jun 27, 2013; FiftyThree, Inc., incorporated 2011 in Delaware; 110 Reade Street, New York): equity, $14,999,995 offered, $13,884,999 sold, first sale Jun 17, 2013, 10 investors; no amendment found, so the SEC amount is used (press said $15M). No earlier Form D on EDGAR full-text search, and no source mentions earlier outside funding (Wikipedia: founded 2011 by four ex-Microsoft colleagues, first operating out of Petschnigg's apartment). Post-money not reported: 13884999 / 0.22 = 63113632."
+      },
+      {
+        "date": "2015-03",
+        "type": "Series B",
+        "amount": 30000009,
+        "post_money": 166666717,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "New Enterprise Associates"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/03/17/fiftythree-30m-think-kit/",
+          "https://www.sec.gov/Archives/edgar/data/1578683/000157868315000001/primary_doc.xml"
+        ],
+        "notes": "TechCrunch Mar 17, 2015: NEA led a '$30 million Series B'; valuation not given. Form D (filed Mar 26, 2015): equity, $34,000,000 offered, $30,000,009 sold, first sale Mar 18, 2015, 6 investors. Estimate: max(30000009/0.18 = 166666717, 63113632 + 30000009 = 93113641) = 166666717."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2018,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://www.highlandeurope.com/wetransfer-acquires-award-winning-creative-apps-paper-and-paste",
+        "https://en.wikipedia.org/wiki/FiftyThree"
+      ],
+      "notes": "Highland Europe (WeTransfer's investor) release, Aug 21, 2018: WeTransfer 'has acquired the Paper and Paste creative apps from FiftyThree'; FiftyThree's founders and New York and Seattle teams join WeTransfer; price not disclosed. Wikipedia: 'WeTransfer acquired FiftyThree's assets and patents'; 12 of 14 employees joined. Buyer took the apps, IP and staff with no reported price, so per rules v2.2 (asset-only sale, no price) this is a $0 shutdown in 2018. If the company itself were judged acquired, 0.5 x total funding = 21942504 (still a failure)."
+    },
+    "real_investors": [
+      "Andreessen Horowitz",
+      "Thrive Capital",
+      "Highline Ventures",
+      "SV Angel",
+      "Jack Dorsey",
+      "Ron Conway",
+      "New Enterprise Associates"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2012-10",
+        "metric": "app downloads",
+        "value": "3.3 million downloads; 25 million pages created",
+        "quote": "over 3.3 million downloads, with over 25 million pages created",
+        "sources": [
+          "https://techcrunch.com/2012/10/04/paper-by-fiftythree-now-on-apple-retail-ipads-tops-3-3m-downloads-and-190-years-spent-in-app/"
+        ]
+      },
+      {
+        "date": "2013-06",
+        "metric": "app downloads / projects",
+        "value": "8 million downloads; 80 million projects",
+        "quote": "downloaded more than 8 million times ... more than 80 million projects built on it",
+        "sources": [
+          "https://techcrunch.com/2013/06/18/fiftythree-a16z/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Outcome coded as an asset sale ($0) because WeTransfer's investor release and Wikipedia describe buying the apps, IP/patents and team; several tech headlines (tech.eu, GeekWire, 9to5Mac) say 'WeTransfer acquires FiftyThree' - verifier/Tianyun may prefer 0.5x total funding ($21.9M); both are failures. (2) GeekWire (2018, not opened, 403) reportedly said FiftyThree had raised $25M and was profitable; the two Form Ds sum to $43.9M and TechCrunch reports $15M + $30M. (3) Series A SEC amount $13.88M vs press $15M. Pre-2013 funding source unknown (app sales; investor said it 'doesn't need to raise money')."
+  },
+  {
+    "id": "c0202",
+    "real_name": "Bitium Inc.",
+    "founded": 2012,
+    "hq": "Santa Monica, CA",
+    "sector": "Enterprise Software / Identity & Access Management",
+    "entry_round_index": 0,
+    "total_funding": 14805303,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1572450/000157245013000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1572450/000157245014000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1572450/000157245016000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1572450/000157245016000002/primary_doc.xml"
+    ],
+    "rounds": [
+      {
+        "date": "2013-03",
+        "type": "Seed",
+        "amount": 2368855,
+        "post_money": 11844275,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1572450/000157245013000001/primary_doc.xml",
+          "https://techcrunch.com/2014/01/15/as-the-la-tech-scene-heats-up-accelerator-amplify-raises-8-million/"
+        ],
+        "notes": "Form D (filed Mar 27, 2013; Bitium Inc., Delaware, incorporated 2012; Manhattan Beach, CA; CEO Scott Kriz): equity only, $2,621,118 offered, $2,368,855 sold, first sale Mar 13, 2013, 22 investors. This is the earliest Form D on EDGAR full-text search. No contemporary press report of the round was found (TechCrunch, PR Newswire, socaltech searches), so the date is the SEC first-sale date. Lead not sourced. TechCrunch (Jan 15, 2014) lists Bitium among accelerator Amplify LA graduates that 'raised seed rounds'; the Amplify accelerator investment itself does not count. Post-money not reported: 2368855 / 0.20 = 11844275."
+      },
+      {
+        "date": "2014-02",
+        "type": "Series A",
+        "amount": 6476448,
+        "post_money": 29438400,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1572450/000157245014000001/primary_doc.xml"
+        ],
+        "notes": "Form D (filed Mar 11, 2014; now 2448 Main Street, Santa Monica): equity, $6,500,000 offered, $6,476,448 sold, first sale Feb 24, 2014, 12 investors; directors Scott Kriz, Erik Gustavson, Michelle Mathews, Kelly Perdew. Round type inferred (later filings are Series A-1 and A-2 Preferred); no press report found, so SEC first-sale date used. Estimate: max(6476448/0.22 = 29438400, 11844275 + 6476448) = 29438400."
+      },
+      {
+        "date": "2015-10",
+        "type": "Series A-1",
+        "amount": 2960000,
+        "post_money": 32398400,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1572450/000157245016000001/primary_doc.xml"
+        ],
+        "notes": "Form D (filed Aug 24, 2016): Series A-1 Preferred Stock, $6,000,000 offered, $2,960,000 sold, first sale Oct 8, 2015, 7 investors. No amendment found. Treated as Series A stage (dilution 0.22): max(2960000/0.22, 29438400 + 2960000) = 32398400."
+      },
+      {
+        "date": "2016-08",
+        "type": "Series A-2",
+        "amount": 3000000,
+        "post_money": 35398400,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1572450/000157245016000002/primary_doc.xml"
+        ],
+        "notes": "Form D (filed Aug 24, 2016): Series A-2 Preferred Stock, $5,000,000 offered, $3,000,000 sold, first sale Aug 8, 2016, 25 investors. No amendment found. Estimate: max(3000000/0.22, 32398400 + 3000000) = 35398400."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2017,
+      "value": 7402652,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://techcrunch.com/2017/09/26/google-cloud-acquires-cloud-identity-management-company-bitium/"
+      ],
+      "notes": "TechCrunch, Sep 26, 2017: Google Cloud 'has acquired Bitium'; price not disclosed; 'Bitium was founded in 2012.' The company itself was acquired with an undisclosed price, so value = 0.5 x total funding (14805303) = 7402652."
+    },
+    "real_investors": [
+      "Resolute.VC (Mike Hirshland)",
+      "Amplify LA (accelerator)"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) No press report of any round was found; all round dates are Form D first-sale dates and all amounts are SEC 'amount sold'. Leads are not sourced. (2) The 2013 seed Form D may include converted earlier notes; no source mentions a 2012 round, and the Amplify LA accelerator investment (TechCrunch 2014: typically about $50K) does not count. (3) Series A-1 ($2.96M of $6M) and A-2 ($3M of $5M) may have sold more later (no amendments found), so total funding may be understated, which would raise the 0.5x value. (4) Investors: Resolute.VC is listed as a portfolio company holder in TechCrunch Jul 1, 2013 (techcrunch.com/2013/07/01/send-in-your-questions-for-ask-a-vc-with-resolute-vcs-mike-hirshland/), round not stated. (5) No pre-entry pitch facts found; product: single sign-on and password management for cloud apps."
+  },
+  {
+    "id": "c0206",
+    "real_name": "Common Living Inc. (Common; formerly Porchlight Community, Inc.)",
+    "founded": 2015,
+    "hq": "New York, NY",
+    "sector": "Real Estate Tech / Co-Living",
+    "entry_round_index": 0,
+    "total_funding": 124964992,
+    "total_funding_sources": [
+      "https://techcrunch.com/2015/07/16/common-hargreaves/",
+      "https://www.sec.gov/Archives/edgar/data/1677104/000167710416000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1677104/000167710417000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1677104/000167710420000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1677104/000167710422000001/primary_doc.xml",
+      "https://inman.com/2020/09/23/bucking-co-living-downturn-common-raises-50m-round"
+    ],
+    "rounds": [
+      {
+        "date": "2015-07",
+        "type": "Series A",
+        "amount": 7350000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Maveron"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/07/16/common-hargreaves/"
+        ],
+        "notes": "TechCrunch Jul 16, 2015: 'They took $7.35 million from Maveron', with 'participation from Lowercase Capital, Slow Ventures, 500 Startups and several individual investors'; Maveron GP Jason Stoffer joined the board. No earlier funding mentioned. TechCrunch does not label the round; it is labeled Series A here because the next round (Jun 2016) was reported as the Series B (Fortune). No Form D for 2015 on EDGAR (Common Living Inc., CIK 1677104, formerly Porchlight Community, Inc., first filed in 2016; full-text search for 'Porchlight Community' finds only the 2016+ filings), so the press date is used and the press amount stands. Valuation not reported; Forge Global page returned 403. Estimate: 7,350,000 / 0.22 = 33,409,091 (no later round has a reported valuation, so no cap).",
+        "post_money": 33409091
+      },
+      {
+        "date": "2016-06",
+        "type": "Series B",
+        "amount": 15590268,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "8VC"
+        ],
+        "sources": [
+          "https://fortune.com/2016/06/15/common-co-living-space-millennials/",
+          "https://www.sec.gov/Archives/edgar/data/1677104/000167710416000001/primary_doc.xml"
+        ],
+        "notes": "Fortune Jun 15, 2016: $16 million Series B led by 8VC, with Circle Ventures, LeFrak, Solon Mack Capital, Inevitable Ventures (Ron Burkle), Wolfswood Partners and existing investors Maveron, Lowercase, Slow Ventures, Pierre Lamond; valuation not disclosed; 'just under $25 million' raised to date. Form D (filed Jun 15, 2016; New York; incorporated 2015; previous name Porchlight Community, Inc.): equity, $15,590,268 sold of $15,999,994, first sale May 31, 2016, 29 investors. Rule (b): SEC amount used. A separate Form D filed Jun 21, 2016 ($1.7M sold, debt) is excluded as debt. Estimate: max(15,590,268 / 0.18 = 86,612,600, 33,409,091 + 15,590,268) = 86,612,600.",
+        "post_money": 86612600
+      },
+      {
+        "date": "2017-12",
+        "type": "Series C",
+        "amount": 39088272,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Norwest Venture Partners"
+        ],
+        "sources": [
+          "https://technical.ly/uncategorized/coliving-gets-real-common-raising-40m-series-c.md",
+          "https://www.sec.gov/Archives/edgar/data/1677104/000167710417000001/primary_doc.xml"
+        ],
+        "notes": "Technical.ly Dec 20, 2017: $40 million Series C led by Norwest Venture Partners 'at an undisclosed valuation'. Form D (filed Dec 26, 2017): equity, $39,088,272 sold of $42,237,211, first sale Dec 18, 2017, 19 investors. Rule (b): SEC amount used. Estimate: max(39,088,272 / 0.15 = 260,588,480, 86,612,600 + 39,088,272) = 260,588,480.",
+        "post_money": 260588480
+      },
+      {
+        "date": "2020-09",
+        "type": "Series D",
+        "amount": 40214274,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Kinnevik"
+        ],
+        "sources": [
+          "https://inman.com/2020/09/23/bucking-co-living-downturn-common-raises-50m-round",
+          "https://www.sec.gov/Archives/edgar/data/1677104/000167710420000001/primary_doc.xml"
+        ],
+        "notes": "Inman Sep 23, 2020: 'a $50 million Series D funding round' led by Kinnevik with Maveron, 8VC and Norwest; 'brings Common's total funding to over $113 million'; no valuation. Form D (filed Sep 30, 2020, original, no amendment found): equity, $40,214,274 sold of $50,214,274 offered, first sale Sep 15, 2020, 21 investors. Rule (b): SEC amount ($40.2M) used instead of the press $50M. Estimate: max(40,214,274 / 0.15 = 268,095,160, 260,588,480 + 40,214,274 = 300,802,754) = 300,802,754.",
+        "post_money": 300802754
+      },
+      {
+        "date": "2022-02",
+        "type": "Series D-2",
+        "amount": 22722178,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1677104/000167710422000001/primary_doc.xml"
+        ],
+        "notes": "Form D only (filed Feb 22, 2022): equity plus options/securities on exercise, $22,722,178 sold of $30,000,000, first sale Feb 7, 2022, 49 investors. No press report found. Label 'Series D-2' is from a search-result snippet of Forge Global (page itself returned 403), so it is not sourced; Series D dilution used. The same snippet gave a $292.32M post-money, not used because the page could not be opened. Estimate: max(22,722,178 / 0.15 = 151,481,187, 300,802,754 + 22,722,178 = 323,524,932) = 323,524,932. Does not affect the game outcome (company acquired).",
+        "post_money": 323524932
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2023,
+      "date": "2023-01",
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://www.bisnow.com/news/national/multifamily/common-habyt-merge-to-form-worlds-largest-co-living-operator-117120",
+        "https://techcrunch.com/2023/10/04/habyt-42-million/",
+        "https://www.hospitalitynet.org/news/4118463.html",
+        "https://propmodo.com/?p=9316"
+      ],
+      "notes": "Bisnow Jan 10, 2023: Common and Habyt 'merging' to form a global co-living operator; no terms. TechCrunch Oct 4, 2023: Habyt acquired New York-based Common Living earlier in 2023 and 'has not disclosed how much it paid for Common'; Common had raised $150 million at a valuation of as much as $423 million. Hospitalitynet (Habyt Series C release, Oct 4, 2023): Habyt acquired Common in 2023. Propmodo Jun 11, 2024: 'Common was acquired by its European rival Habyt in January 2023' and 'operated as a subsidiary since then'; Common then filed for Chapter 7 and Habyt 'had to shut down Common'. Habyt is private (no SEC filing). The company itself was acquired at an undisclosed price, so value = 0.5 x total funding (124,964,992) = 62,482,496.",
+      "value": 62482496
+    },
+    "real_investors": [
+      "Maveron",
+      "Lowercase Capital",
+      "Slow Ventures",
+      "500 Startups",
+      "8VC",
+      "LeFrak",
+      "Inevitable Ventures (Ron Burkle)",
+      "Norwest Venture Partners",
+      "Kinnevik"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) outcome: the Jan 2023 deal was announced as a 'merger' (Bisnow), but TechCrunch, Habyt's own Oct 2023 release and Propmodo all describe Habyt acquiring Common, which then ran as a Habyt subsidiary until its Chapter 7 in 2024; coded as acquired at an undisclosed price (0.5x). (2) total funding uses SEC amounts: 7.35M (press, no Form D) + 15.59M + 39.09M + 40.21M + 22.72M = 124,964,992, vs TechCrunch 2023 '$150 million' and Inman 2020 'over $113 million' (press round sizes 7.35 + 16 + 40 + 50 = 113.35M); the 2022 Form D round is only on EDGAR. (3) entry round has no Form D, so press date and press amount; the Series A label is inferred from the next round being called Series B. (4) all post-money values are estimates (no valuation reported for any round; Forge returned 403). Founded 2015 by Brad Hargreaves (General Assembly co-founder). ★ entry >= $5M."
+  },
+  {
+    "id": "c0207",
+    "real_name": "Katerra Inc.",
+    "founded": 2015,
+    "hq": "Menlo Park, CA",
+    "sector": "Construction Tech / Off-Site Building",
+    "entry_round_index": 0,
+    "total_funding": 1240666360,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1634563/000163456315000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1634563/000163456315000002/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1634563/000164472616000004/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1634563/000116840417000008/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1634563/000163456317000005/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1634563/000163456318000002/primary_doc.xml",
+      "https://techcrunch.com/2020/12/31/after-burning-through-2-billion-katerra-gets-a-200-million-softbank-lifeline-to-escape-bankruptcy/"
+    ],
+    "rounds": [
+      {
+        "date": "2015-02",
+        "type": "Seed",
+        "amount": 995500,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1634563/000163456315000001/primary_doc.xml"
+        ],
+        "notes": "Form D (Katerra Inc., CIK 1634563, filed Feb 2015, new filing; incorporated 2015; registered office Ugland House, Grand Cayman): equity, $995,500 sold of $1,000,000 offered, first sale Feb 5, 2015, 50 investors. No press report found (company was in stealth), so the Form D first-sale date is used. This is Katerra's first Form D, so no earlier outside round. Label 'Seed' is not from a source. Valuation not reported; Forge not checked (Forge pages return 403). Estimate: 995,500 / 0.20 = 4,977,500 (cap = next reported pre-money, Series C 1,000,000,000 - 130,000,000 = 870,000,000; not binding).",
+        "post_money": 4977500
+      },
+      {
+        "date": "2015-04",
+        "type": "Series A",
+        "amount": 7400000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1634563/000163456315000002/primary_doc.xml"
+        ],
+        "notes": "Form D (filed Jun 18, 2015, new filing, no amendment found): equity, $7,400,000 sold of $13,000,000 offered, first sale Apr 30, 2015, 8 investors. No press report found. Label 'Series A' inferred (the April 2017 round was reported as the Series C). Estimate: max(7,400,000 / 0.22 = 33,636,364, 4,977,500 + 7,400,000) = 33,636,364 (cap 870,000,000 not binding).",
+        "post_money": 33636364
+      },
+      {
+        "date": "2016-01",
+        "type": "Series B",
+        "amount": 75573028,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1634563/000164472616000004/primary_doc.xml"
+        ],
+        "notes": "Form D (filed Mar 28, 2016, new filing): equity, $75,573,028 sold of $85,000,000 offered, first sale Jan 26, 2016, 14 investors; directors listed include Michael E. Marks and Fritz Wolff. No press report found. Label 'Series B' inferred. Estimate: max(75,573,028 / 0.18 = 419,850,156, 33,636,364 + 75,573,028) = 419,850,156 (cap 870,000,000 not binding).",
+        "post_money": 419850156
+      },
+      {
+        "date": "2017-04",
+        "type": "Series C",
+        "amount": 130000000,
+        "post_money": 1000000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [],
+        "sources": [
+          "https://globalventuring.com/blog/2018/01/25/softbank-helps-katerra-hammer-out-865m-series-d/",
+          "https://www.sec.gov/Archives/edgar/data/1634563/000116840417000008/primary_doc.xml"
+        ],
+        "notes": "Global Venturing (Jan 25, 2018): 'a $130m series C round in April 2017 that valued it at more than $1bn'; earlier backers Foxconn, Greenoaks Capital, Khosla Ventures, DFJ, Moore Capital Management and Paxion. Form D (filed Apr 14, 2017): equity, $130,000,000 sold of $130,000,000, first sale Mar 30, 2017, 33 investors (SEC and press amounts agree). Post-money uses the reported 'more than $1bn' as 1,000,000,000 (a lower bound)."
+      },
+      {
+        "date": "2017-12",
+        "type": "Series C extension",
+        "amount": 27798219,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1634563/000163456317000005/primary_doc.xml"
+        ],
+        "notes": "Form D only (filed Dec 27, 2017; issuer address now 2494 Sand Hill Road, Menlo Park, CA): equity, $27,798,219 sold of $30,000,000, first sale Dec 12, 2017, 30 investors. No press report found; the label is not sourced (treated as a Series C-stage round). Estimate: max(27,798,219 / 0.15 = 185,321,460, 1,000,000,000 + 27,798,219 = 1,027,798,219) = 1,027,798,219; cap = Series D reported post 3,000,000,000 - 998,899,613 = 2,001,100,387, not binding.",
+        "post_money": 1027798219
+      },
+      {
+        "date": "2018-01",
+        "type": "Series D",
+        "amount": 998899613,
+        "post_money": 3000000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "SoftBank Vision Fund"
+        ],
+        "sources": [
+          "https://www.cnbc.com/2018/01/24/katerra-raises-865-million-from-softbank-vision-fund.html",
+          "https://globalventuring.com/blog/2018/01/25/softbank-helps-katerra-hammer-out-865m-series-d/",
+          "https://www.sec.gov/Archives/edgar/data/1634563/000163456318000001/primary_doc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1634563/000163456318000002/primary_doc.xml"
+        ],
+        "notes": "CNBC Jan 24, 2018: 'Katerra raised $865 million in a series D funding round that values the construction start-up just over $3 billion'; 'The series D funding round brings Katerra's post-money valuation to more than $3 billion' (chairman Michael Marks); led by SoftBank Vision Fund. Global Venturing: also CPPIB, Tavistock, Navitas, DivcoWest, a Soros-managed fund. Form D (filed Feb 7, 2018): $755,996,028 sold, first sale Jan 23, 2018; D/A (filed Sep 20, 2018, the latest filing for this offering): $998,899,613 sold of $1,008,899,600, 56 investors. Rule (b): latest SEC amount used instead of the press $865M. Post-money uses the reported 'just over $3 billion' as 3,000,000,000."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2021,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/2021/06/01/softbank-backed-construction-giant-katerra-said-to-be-shutting-down-after-raising-billions/",
+        "https://www.enr.com/articles/51869-katerra-files-for-bankruptcy-seeks-to-reorganize-us-operations",
+        "https://techcrunch.com/2021/12/27/remembering-the-startups-we-lost-in-2021/"
+      ],
+      "notes": "TechCrunch Jun 1, 2021: Menlo Park-based Katerra 'has told employees that it will be shutting down operations' after burning through 'more than $2 billion in funding'. ENR: filed for Chapter 11 on June 7, 2021 in federal court in Houston, planning to finish current projects and then 'an orderly wind down of its business', with private sales of units such as Lord Aeck Sargent; SoftBank Vision Fund, the largest investor, 'is unlikely to receive any distribution'. The company itself was not acquired (business wound down, units and assets sold in bankruptcy), so value = 0."
+    },
+    "real_investors": [
+      "Michael Marks (co-founder)",
+      "Fritz Wolff (co-founder)",
+      "Khosla Ventures",
+      "DFJ Growth",
+      "Greenoaks Capital",
+      "Foxconn",
+      "Moore Capital Management",
+      "SoftBank Vision Fund",
+      "Canada Pension Plan Investment Board",
+      "Tavistock Group",
+      "Navitas Capital",
+      "DivcoWest",
+      "Soros Fund Management"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) entry round is Form D only ($995,500, first sale Feb 5, 2015, 50 investors); no press, label and investor identity unsourced; the 2015-2016 Form Ds give a Cayman Islands registered office (Ugland House) while press calls the company Menlo Park-based; counted as US because Katerra filed a Form D for the entry round (rule) and the operating HQ was Menlo Park. (2) Two SoftBank injections of $200M each in May 2020 and Dec 2020 (TechCrunch Dec 31, 2020) are NOT listed as rounds or counted in total funding: their form (equity vs debt) and valuation are not reported, and the Dec 2020 package also included Greensill cancelling ~$435M of debt for a 5% stake. If the verifier treats the May 2020 money as equity, it would become a 2020 round (follow-on offer) with an estimated post-money; outcome is unchanged ($0). (3) Total funding = sum of Form D amounts (1,240,666,360); press totals differ: TechCrunch 'more than $2 billion', ENR 'close to $3 billion in equity investments', Global Venturing '~$1.09bn' through the Series D. (4) Series C post-money uses 'more than $1bn' and Series D 'just over $3 billion' as round figures. (5) The Dec 2017 Form D round ($27.8M) has no press and no label. Founded 2015 by Michael Marks (ex-Flextronics CEO) and Fritz Wolff. Entry < $5M."
+  },
+  {
+    "id": "c0208",
+    "real_name": "Fasten Inc",
+    "founded": 2014,
+    "hq": "Boston, MA",
+    "sector": "Transportation / Ride-Hailing",
+    "entry_round_index": 0,
+    "total_funding": 19695075,
+    "total_funding_estimated": true,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1638110/000163811015000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1638110/000089706916001109/primary_doc.xml",
+      "https://www.wbur.org/bostonomix/2018/03/05/fasten-shut-down-boston"
+    ],
+    "rounds": [
+      {
+        "date": "2015-02",
+        "type": "Seed",
+        "amount": 9150000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Evgeny Lvov"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1638110/000163811015000001/primary_doc.xml",
+          "https://fortune.com/2015/10/05/uber-challenger-fasten/",
+          "https://en.wikipedia.org/wiki/Fasten_(company)"
+        ],
+        "notes": "Form D (Fasten Inc, CIK 1638110, filed Apr 1, 2015; 745 Atlantic Ave, Boston; incorporated 2014 in Delaware): equity, $9,150,000 sold of $9,150,000, first sale Feb 20, 2015, 6 investors; related persons Evgeny Lvov (director, majority shareholder), Roman Levitskiy and Kirill Evdakov (officers/directors, minority shareholders). First Form D for the company. Press: Fortune Oct 5, 2015 says Fasten raised 'just over $9 million' in spring 2015 (citing the Boston Herald); Wikipedia: initial round of $9.2 million, all from chairman Evgeny Lvov; WBUR Mar 2018: 'a $5 million seed round in 2015'. Rule (b): SEC amount used. The first press report (Oct 2015) is more than 6 months after the Form D first sale, so the Form D date is used. Valuation not reported; Forge not checked (403). Estimate: 9,150,000 / 0.20 = 45,750,000 (no later reported valuation, so no cap).",
+        "post_money": 45750000
+      },
+      {
+        "date": "2016-03",
+        "type": "Series A",
+        "amount": 10545075,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1638110/000089706916001109/primary_doc.xml",
+          "https://www.wbur.org/bostonomix/2018/03/05/fasten-shut-down-boston"
+        ],
+        "notes": "Form D (filed Nov 9, 2016): equity, debt, options and securities on exercise all marked; offering amount 'Indefinite'; $10,545,075 sold, first sale Mar 11, 2016, 3 investors; directors now include Charles Ryan. WBUR: 'a $10 million Series A round in 2016'; major backers Almaz Capital and UFG Private Equity. No split between debt and equity is reported, so the whole amount is treated as equity (total_funding_estimated). No press date found earlier than the Form D, so the first-sale month is used. Estimate: max(10,545,075 / 0.22 = 47,932,159, 45,750,000 + 10,545,075 = 56,295,075) = 56,295,075.",
+        "post_money": 56295075
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2018,
+      "date": "2018-03",
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://www.wbur.org/bostonomix/2018/03/05/fasten-shut-down-boston",
+        "https://en.wikipedia.org/wiki/Fasten_(company)"
+      ],
+      "notes": "WBUR (Mar 5, 2018): Fasten 'is being acquired for an undisclosed sum by the Vezet Group', a Russian ride-hailing firm that will keep using the Fasten brand in some Russian cities; U.S. operations in Boston and Austin closed and all U.S. staff were laid off. Wikipedia: acquired by Vezet Group on March 2, 2018 and shut down all U.S. operations the same day. Vezet is private (no SEC filing). The company itself was acquired at an undisclosed price, so value = 0.5 x total funding (19,695,075) = 9,847,538.",
+      "value": 9847538
+    },
+    "real_investors": [
+      "Evgeny Lvov",
+      "Almaz Capital",
+      "UFG Private Equity"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) entry round amount conflict: Form D $9,150,000 (6 investors, Feb 2015) vs press 'just over $9 million' (Fortune), '$9.2 million, all from chairman Evgeny Lvov' (Wikipedia) and '$5 million seed' (WBUR); SEC amount used. Lvov is the chairman and majority shareholder but not listed as a founder (founders per Wikipedia: Kirill Evdakov, Vlad Christoff, Roman Levitskiy), so the round is treated as an outside angel round. (2) The 2016 Form D marks both debt and equity with no split, so it is all counted as equity (total_funding_estimated). (3) Outcome: WBUR says the company was acquired by Vezet for an undisclosed sum, but Vezet shut the U.S. business and kept the brand/tech for Russia; coded as acquired at 0.5x total funding rather than an asset-only shutdown. Founders are Russian natives; HQ Boston on the entry date (Form D address and Fortune). Service launched in Boston in September 2015, after the entry round, so there are no pitch facts. ★ entry >= $5M."
+  },
+  {
+    "id": "c0209",
+    "real_name": "Neumob, Inc.",
+    "founded": 2014,
+    "hq": "Sunnyvale, CA",
+    "sector": "Enterprise / Mobile App Acceleration",
+    "entry_round_index": 0,
+    "total_funding": 15021237,
+    "total_funding_sources": [
+      "https://techcrunch.com/2015/05/13/neumob-promises-to-speed-up-your-mobile-apps-raises-2-3m-seed-round/",
+      "https://www.sec.gov/Archives/edgar/data/1653581/000165358115000001/primary_doc.xml",
+      "https://techcrunch.com/2017/11/14/cloudflare-expands-into-mobile-performance-with-neumob-acquisition/"
+    ],
+    "rounds": [
+      {
+        "date": "2015-05",
+        "type": "Seed",
+        "amount": 2300000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2015/05/13/neumob-promises-to-speed-up-your-mobile-apps-raises-2-3m-seed-round/",
+          "https://techcrunch.com/2015/10/02/mobile-app-accelerator-neumob-raises-8-5m-series-a-led-by-accel-partners/"
+        ],
+        "notes": "TechCrunch May 13, 2015: 'a $2.3 million seed round' from investors 'including Accel Partners, Shasta Ventures, Menlo Ventures and Plug and Play Ventures'; company 'founded in 2014'; no earlier funding mentioned. TechCrunch Oct 2, 2015 confirms 'a $2.3 million seed round earlier in 2015'. No separate Form D for the seed on EDGAR (Neumob, Inc., CIK 1653581, has a single Form D, filed Oct 2015), so the press date and amount are used. Instrument not reported. Valuation not reported; Forge not checked (403). Estimate: 2,300,000 / 0.20 = 11,500,000 (no later reported valuation, so no cap).",
+        "post_money": 11500000
+      },
+      {
+        "date": "2015-10",
+        "type": "Series A",
+        "amount": 12721237,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Accel Partners"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/10/02/mobile-app-accelerator-neumob-raises-8-5m-series-a-led-by-accel-partners/",
+          "https://www.sec.gov/Archives/edgar/data/1653581/000165358115000001/primary_doc.xml"
+        ],
+        "notes": "TechCrunch Oct 2, 2015: 'an $8.5 million Series A, led by Accel Partners' with Shasta Ventures, Eniac Ventures, Lightbank and private investors incl. Rob Glaser; Accel's Rich Wong joins the board. Form D (filed Oct 1, 2015, original; 440 N Wolfe Rd, Sunnyvale, CA; incorporated 2014 in Delaware): equity, $12,721,237 sold of $12,821,248, first sale Sep 16, 2015, 27 investors; related persons Jeff Kim, Jun Ho Choi, Richard Wong. Press date is within 6 months of the first sale, so 2015-10. Rule (b): SEC amount used instead of the press $8.5M (see weak spots: the Form D may include the seed converting). Estimate: max(12,721,237 / 0.22 = 57,823,805, 11,500,000 + 12,721,237 = 24,221,237) = 57,823,805.",
+        "post_money": 57823805
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2017,
+      "date": "2017-11",
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://techcrunch.com/2017/11/14/cloudflare-expands-into-mobile-performance-with-neumob-acquisition/"
+      ],
+      "notes": "TechCrunch Nov 14, 2017: Cloudflare acquired 'mobile VPN startup, Neumob' and 'did not reveal the purchase price'; the Neumob engineering team joined Cloudflare and the Neumob products went offline pending relaunch under the Cloudflare brand; Neumob had 'raised close to $11 million'. Cloudflare was private at the time; its 2019 IPO filings do not mention Neumob by name (EDGAR full-text search for 'Neumob' in S-1/10-K/10-Q returns no hits). The company itself was acquired at an undisclosed price, so value = 0.5 x total funding (15,021,237) = 7,510,618.",
+      "value": 7510618
+    },
+    "real_investors": [
+      "Accel Partners",
+      "Shasta Ventures",
+      "Menlo Ventures",
+      "Plug and Play Ventures",
+      "Eniac Ventures",
+      "Lightbank",
+      "Rob Glaser"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2015-04",
+        "metric": "Android app launch",
+        "value": "live on Google Play",
+        "quote": "quietly hit the Play Store last month",
+        "sources": [
+          "https://techcrunch.com/2015/05/13/neumob-promises-to-speed-up-your-mobile-apps-raises-2-3m-seed-round/"
+        ]
+      },
+      {
+        "date": "2015-05",
+        "metric": "measured speed-up in reviewer testing",
+        "value": "about 35% on average",
+        "quote": "about 35 percent on average",
+        "sources": [
+          "https://techcrunch.com/2015/05/13/neumob-promises-to-speed-up-your-mobile-apps-raises-2-3m-seed-round/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Series A amount: Form D $12,721,237 (27 investors) vs press $8.5M; rule (b) uses the SEC amount, but the Form D may also count the $2.3M seed converting (it is the company's only Form D), so total funding 15,021,237 may double-count part of the seed; press total is 'close to $11 million' (2.3 + 8.5 = 10.8M). Either way the outcome is a failure. (2) Seed has no Form D: press date/amount (May 2015), instrument unknown. (3) Outcome is 0.5x funding (undisclosed price); the team joined Cloudflare and the product was relaunched under Cloudflare's brand. Founding year: TechCrunch 2015 says 2014 (Form D: incorporated 2014); TechCrunch 2017 says 2015. CEO Jeff Kim, ex-Akamai/CDN background. Both rounds are in 2015; entry = seed (< $5M)."
+  },
+  {
+    "id": "c0210",
+    "real_name": "Tentrr, Inc.",
+    "founded": 2015,
+    "hq": "New York, NY",
+    "sector": "Consumer / Outdoor Travel Marketplace",
+    "entry_round_index": 0,
+    "total_funding": 26873291,
+    "total_funding_sources": [
+      "https://techcrunch.com/2018/04/11/tentrr-is-turning-private-land-into-glampgrounds-with-the-help-of-vcs/",
+      "https://www.sec.gov/Archives/edgar/data/1640292/000140508620000084/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1640292/000140508621000277/primary_doc.xml"
+    ],
+    "rounds": [
+      {
+        "date": "2015-03",
+        "type": "Seed",
+        "amount": 650998,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1640292/000164029215000001/primary_doc.xml"
+        ],
+        "notes": "Form D (Tentrr, Inc., CIK 1640292, filed Apr 22, 2015, new filing; 75 West Street, New York, NY; incorporated 2015 in Delaware): Series Seed Preferred Stock, $650,998 sold of $999,998 offered, first sale Mar 20, 2015, 7 investors; officer/director Michael D'Agostino. First Form D for the company. No press report found, so the first-sale month is used. At least $500K, so this is the entry round ($250K check fits under the 50% limit). Valuation not reported. Estimate: 650,998 / 0.20 = 3,254,990 (no later reported valuation, so no cap).",
+        "post_money": 3254990
+      },
+      {
+        "date": "2016-02",
+        "type": "Seed",
+        "amount": 2147196,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1640292/000164029216000002/primary_doc.xml"
+        ],
+        "notes": "Form D (filed Mar 16, 2016, new filing): Series Seed-2 Preferred Stock, $2,147,196 sold of $2,500,000, first sale Feb 29, 2016, 14 investors. No press report found. Estimate (seed dilution): max(2,147,196 / 0.20 = 10,735,980, 3,254,990 + 2,147,196) = 10,735,980.",
+        "post_money": 10735980
+      },
+      {
+        "date": "2018-04",
+        "type": "Series A",
+        "amount": 8000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "West"
+        ],
+        "sources": [
+          "https://techcrunch.com/2018/04/11/tentrr-is-turning-private-land-into-glampgrounds-with-the-help-of-vcs/"
+        ],
+        "notes": "TechCrunch Apr 11, 2018: 'a newly closed $8 million Series A, led by West', a San Francisco venture studio; Tentrr 'has raised $13 million to date'. No Form D for this round found on EDGAR (full-text search lists Tentrr Form Ds only for 2015, 2016, 2020 and 2021), so the press date and amount are used. Estimate: max(8,000,000 / 0.22 = 36,363,636, 10,735,980 + 8,000,000) = 36,363,636.",
+        "post_money": 36363636
+      },
+      {
+        "date": "2020-03",
+        "type": "Series B (Series 1 Preferred)",
+        "amount": 4626485,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1640292/000140508620000084/primary_doc.xml"
+        ],
+        "notes": "Form D only (filed Mar 27, 2020, original): 'Series 1 Preferred Stock and Series 1-A Preferred Stock', $4,626,485 sold of $6,000,000, first sale Mar 13, 2020, 8 investors. No press found. Labeled as the round after the Series A (Series B dilution 0.18) because the filing names it Series 1. The renaming may indicate a recapitalization, but no source says it was a down round, so the standard rule is used. Estimate: max(4,626,485 / 0.18 = 25,702,694, 36,363,636 + 4,626,485 = 40,990,121) = 40,990,121.",
+        "post_money": 40990121
+      },
+      {
+        "date": "2021-10",
+        "type": "Series C (Series 2 Preferred)",
+        "amount": 9246806,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1640292/000140508621000277/primary_doc.xml"
+        ],
+        "notes": "Form D only (filed Nov 10, 2021, original): Series 2-A, 2-B and 2-C Preferred Stock, $9,246,806 sold of $11,107,000, first sale Oct 29, 2021, 14 investors. No press found. Separate Form Ds by a Tribeca ESP Series Fund SPV ('Tentrr Bridge Note', Sep 2021; 'Tentrr Series B Preferred', Nov-Dec 2021) are SPV filings that invest in Tentrr and are not counted separately (assumed to be inside this round). Series C-stage dilution 0.15 used. Estimate: max(9,246,806 / 0.15 = 61,645,373, 40,990,121 + 9,246,806 = 50,236,927) = 61,645,373. Applied automatically after 2020 in the game.",
+        "post_money": 61645373
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2023,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tentrr"
+      ],
+      "notes": "Wikipedia: Tentrr filed for Chapter 11 in January 2023 ('demand has not kept up...causing a cash flow problem'), and a court order dated 20 December 2023 converted the case to Chapter 7 liquidation. No sale of the company is reported, so value = 0 (shutdown, 2023)."
+    },
+    "real_investors": [
+      "West (venture studio)",
+      "Tribeca Venture Partners (via Tribeca ESP SPV)"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) total funding: TechCrunch says $13M raised by Apr 2018, but the sourced rounds before then sum to only 10,798,194 (650,998 + 2,147,196 + 8,000,000); the ~$2.2M gap is not itemized, so total = 13,000,000 (press) + 4,626,485 + 9,246,806 (Form Ds) = 26,873,291. (2) The 2020 'Series 1' and 2021 'Series 2' rounds are Form D only; their labels in this record (Series B / Series C) are my mapping for the dilution rule, and the Series 1 naming may hide a down round (not sourced). (3) The outcome source is Wikipedia only (Chapter 11 Jan 2023, converted to Chapter 7 Dec 20, 2023); a verifier may want the Delaware court docket or a news report. (4) Entry round is small ($650,998, 7 investors, Form D only, no press). Tribeca Venture Partners is named only through the SPV filings and a TechCrunch tag. Founded 2015 in New York by former investment banker Michael D'Agostino. Entry < $5M."
+  },
+  {
+    "id": "c0212",
+    "real_name": "Revolar Inc.",
+    "founded": 2013,
+    "hq": "Denver, CO",
+    "sector": "Consumer / Wearables",
+    "entry_round_index": 1,
+    "total_funding": 3230000,
+    "total_funding_estimated": true,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1637485/000163748515000003/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1637485/000163748515000005/primary_doc.xml",
+      "https://businessden.com/?p=21255"
+    ],
+    "rounds": [
+      {
+        "date": "2015-04",
+        "type": "Seed",
+        "amount": 230000,
+        "post_money": 1150000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1637485/000163748515000001/primary_doc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1637485/000163748515000003/primary_doc.xml"
+        ],
+        "notes": "Context only (too small for any check). Form D filed 2015-04-27 (debt only, $202,000 sold of $260,000, 2 investors, first sale 2015-04-21); amended D/A filed 2015-06-17: 'Equity' and 'Debt' boxes both ticked, $230,000 sold, 2 investors. No split reported, so treated as equity (total_funding_estimated). Estimate rule: 230,000 / 0.20 = 1,150,000."
+      },
+      {
+        "date": "2015-11",
+        "type": "Seed",
+        "amount": 3000000,
+        "post_money": 15000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1637485/000163748515000005/primary_doc.xml"
+        ],
+        "notes": "Form D filed 2015-12-04: equity, $3,000,000 offered and sold, 5 investors, date of first sale 2015-11-19; issuer address 50 S. Steele St., Denver, CO. No press report of this round was found (TechCrunch API and web search), so the Form D first-sale month is used. Label 'Seed' is ours (first priced outside round after the Techstars Boulder 2015 accelerator investment of $118,000, which does not count). Post-money not reported. Estimate rule: max(3,000,000 / 0.20 = 15,000,000, 1,150,000 + 3,000,000) = 15,000,000."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2017,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://businessden.com/?p=21255",
+        "https://www.builtincolorado.com/articles/colorado-tech-roundup-113017"
+      ],
+      "notes": "BusinessDen (Oct 24, 2017): Revolar 'abruptly closed late last month', ceased operations Sept. 25, 2017, laid off 25 staff, hired Sherwood Partners for asset liquidation and entered insolvency under Delaware law. Built In Colorado (Nov 30, 2017): after Revolar 'suddenly shut down operations' and was 'unable to pay its debts', local investment firms Empowerment Capital and Volante Capital Advisors 'purchased all of Revolar's assets' and restarted the business; no price reported. Asset-only purchase with no price = shutdown ($0) under rules v2.2."
+    },
+    "real_investors": [
+      "Techstars",
+      "Empowerment Capital",
+      "Volante Capital Advisors"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2015-06",
+        "metric": "crowdfunding backers",
+        "value": "hundreds",
+        "quote": "a crowdfunding campaign with hundreds of backers",
+        "sources": [
+          "https://businessden.com/?p=3054"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Entry round date and amount come only from the Form D (no press found); check the Form D first-sale date 2015-11-19 and $3,000,000 equity. (2) Two later Form Ds are marked 'Debt' plus 'Option to acquire' (first sale 2016-11-01, $1,500,000 sold to 1 investor; first sale 2017-06-14, $1,000,000 sold to 2 investors). They may be convertible notes, but they may also be loans with warrants, so they are left out of the rounds and total funding (debt never counts); this is the same question that dropped MegaBots. If Tianyun counts them as notes, total funding rises to about $5.73M (press says '$6 million since launching in 2013', BusinessDen 2017). Either way the outcome is $0. (3) Outcome: the investors who bought the assets relaunched the brand (Built In Colorado, Nov 2017); coded as an asset-only sale with no price = shutdown. (4) Earlier money: BusinessDen (June 26, 2015) mentions only the $118,000 Techstars investment and a crowdfunding campaign; no earlier outside equity round was found. Product: a small wearable personal-safety button that alerts friends or family. Techstars Boulder 2015 class (Built In Colorado class list: https://www.builtincolorado.com/articles/heres-what-10-companies-techstars-boulder-2015-class-actually-do)."
+  },
+  {
+    "id": "c0213",
+    "real_name": "Loop Labs, Inc. (Notion)",
+    "founded": 2014,
+    "hq": "Denver, CO",
+    "sector": "Consumer / Smart Home",
+    "entry_round_index": 1,
+    "total_funding": 17769994,
+    "total_funding_estimated": true,
+    "total_funding_sources": [
+      "https://techcrunch.com/2016/06/02/iot-startup-notion-draws-3-2-million-in-additional-funding/",
+      "https://www.sec.gov/Archives/edgar/data/1616783/000161678317000002/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1616783/000161678319000001/primary_doc.xml"
+    ],
+    "rounds": [
+      {
+        "date": "2014-07",
+        "type": "Seed",
+        "amount": 167000,
+        "post_money": 835000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "convertible_note",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1616783/000161678314000001/primary_doc.xml"
+        ],
+        "notes": "Context only (too small for any check). Form D filed 2014-08-20 by Loop Labs, Inc. (incorporated 2014): convertible promissory notes, $167,000 sold of $500,000 offered, 6 investors, first sale 2014-07-21. No cap reported. Estimate rule: 167,000 / 0.20 = 835,000."
+      },
+      {
+        "date": "2015-05",
+        "type": "Seed",
+        "amount": 1499725,
+        "post_money": 7498625,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "convertible_note",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2015/05/26/notion-seed",
+          "https://www.sec.gov/Archives/edgar/data/1616783/000161678315000003/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (May 26, 2015): Notion, 'a TechStars Boulder alum', 'has pulled in a $2 million seed' from Draper Nexus Ventures, Gabriel Investments, Galvanize Ventures, Foundry Group Angels and TechStars; it had raised just over $280,000 on Kickstarter the year before (pre-sales, not equity). Form D filed 2015-05-28: convertible promissory notes, $1,499,725 sold of $1,500,000, 25 investors, first sale 2015-01-28. Press date (May 2015) is under 6 months after the first sale, so the date is 2015-05. SEC amount used (press says $2M). No valuation cap reported, so estimate rule: max(1,499,725 / 0.20 = 7,498,625, 835,000 + 1,499,725) = 7,498,625. No lead named."
+      },
+      {
+        "date": "2015-08",
+        "type": "Seed",
+        "amount": 150000,
+        "post_money": 7648625,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "convertible_note",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1616783/000161678315000004/primary_doc.xml"
+        ],
+        "notes": "Form D filed 2015-09-09: convertible promissory notes, $150,000 sold of $1,000,000 offered, 3 investors, first sale 2015-08-26. No press. Estimate rule: max(150,000 / 0.20 = 750,000, 7,498,625 + 150,000) = 7,648,625."
+      },
+      {
+        "date": "2016-06",
+        "type": "Seed",
+        "amount": 3200000,
+        "post_money": 16000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "XL Innovate"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/06/02/iot-startup-notion-draws-3-2-million-in-additional-funding/",
+          "https://www.sec.gov/Archives/edgar/data/1616783/000161678316000005/primary_doc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1616783/000161678316000006/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (June 2, 2016): Denver-based Notion 'closed $3.2 million in additional funding as part of the second tranche of a previous seed round from last year'; XL Innovate led with Liberty Mutual Strategic Ventures; total raised $5.7M plus Kickstarter. Form Ds: equity, first sale 2016-02-04, $199,999 sold to 1 investor (filed 2016-02-22); equity, first sale 2016-05-20, $5,602,948 sold to 48 investors (filed 2016-06-03). The May 2016 Form D figure appears to include the conversion of the 2014–2015 notes (about $1.8M) on top of new money, so the press figure of new money ($3.2M) is used; see weak spots. Estimate rule: max(3,200,000 / 0.20 = 16,000,000, 7,648,625 + 3,200,000) = 16,000,000."
+      },
+      {
+        "date": "2017-06",
+        "type": "Series A",
+        "amount": 9069994,
+        "post_money": 41227245,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Draper Nexus Ventures",
+          "TransLink Capital"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1616783/000161678317000002/primary_doc.xml",
+          "https://www.insurancejournal.com/news/national/2017/06/14/454382.htm",
+          "https://prnewswire.com/news-releases/notion-raises-10-million-to-take-smart-home-awareness-mainstream-300472836.html"
+        ],
+        "notes": "Press release / Insurance Journal (June 13–14, 2017): Notion 'secured $10 million in Series A funding' led by Draper Nexus and TransLink Capital with XL Innovate, Mesh VC and others. Form D filed 2017-06-14: equity, $9,069,994 sold of $9,999,993, 15 investors, first sale 2017-06-02. SEC amount used. Estimate rule: max(9,069,994 / 0.22 = 41,227,245, 16,000,000 + 9,069,994 = 25,069,994) = 41,227,245."
+      },
+      {
+        "date": "2019-07",
+        "type": "Series B",
+        "amount": 3000000,
+        "post_money": 44227245,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "convertible_note",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1616783/000161678319000001/primary_doc.xml"
+        ],
+        "notes": "Form D filed 2019-07-17: convertible promissory notes, $3,000,000 offered and sold, 26 investors, first sale 2019-07-03; address 1530 Blake Street, Denver. No press found. Label 'Series B' is ours (a note after the Series A). Estimate rule: max(3,000,000 / 0.18 = 16,666,667, 41,227,245 + 3,000,000) = 44,227,245."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2020,
+      "date": "2020-02",
+      "value": 8884997,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://staceyoniot.com/pepper-acquires-notion-for-connected-insurance-play/",
+        "https://corporate.comcast.com/press/releases/notion-comcast-company-grow-smart-home-program-nationwide"
+      ],
+      "notes": "Stacey on IoT (Dec 21, 2022, on Pepper buying Notion from Comcast): Comcast 'purchased Notion back in February 2020'; no price for the Comcast deal is reported. Comcast press release (Mar 15, 2022) calls it 'Notion, a Comcast Company'. Price undisclosed, so 0.5 x total funding = 0.5 x 17,769,994 = 8,884,997 (rules v1.8). Comcast's filings do not break out a deal this small."
+    },
+    "real_investors": [
+      "Techstars",
+      "Foundry Group Angels",
+      "Draper Nexus Ventures",
+      "Galvanize Ventures",
+      "XL Innovate",
+      "Liberty Mutual Strategic Ventures",
+      "TransLink Capital",
+      "Mesh VC"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2014-09",
+        "metric": "Kickstarter pre-sales",
+        "value": "just over $280,000",
+        "quote": "just over $280,000 in crowdfunding last year",
+        "sources": [
+          "https://techcrunch.com/2015/05/26/notion-seed"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Entry round is a convertible note with no reported cap: SEC amount $1,499,725 (press '$2 million seed'); post-money is the estimate rule. (2) June 2016 'second tranche' amount: press $3.2M new money vs. Form D $5,602,948 (which seems to include converted notes); press figure used, against the letter of rule (b); a verifier or Tianyun may prefer the SEC figure. (3) Total funding = press total $5.7M through June 2016 (TechCrunch) + 2017 Form D $9,069,994 + 2019 note $3,000,000 = $17,769,994 (estimated). The 2014 note ($167K) and the Feb 2016 $199,999 sale are assumed to be inside the press $5.7M. (4) Outcome: Comcast bought Notion in Feb 2020 (Stacey on IoT), price undisclosed, coded 0.5x funding; no source suggests a good price. (5) The pitch fact date 2014-09 is approximate (TechCrunch May 2015 says the Kickstarter was 'last year'; TechCrunch covered the launch Sept 22, 2014). Founded: Form D says incorporated 2014 (other sources say 2013). Product: a small multi-purpose home sensor (temperature, water leaks, doors, smoke alarms) with an app; later sold through home insurers."
+  },
+  {
+    "id": "c0214",
+    "real_name": "Sano Intelligence, Inc.",
+    "founded": 2011,
+    "hq": "San Francisco, CA",
+    "sector": "Health / Medical Devices",
+    "entry_round_index": 0,
+    "total_funding": 24092634,
+    "total_funding_sources": [
+      "https://techcrunch.com/2015/06/19/with-10-million-in-seed-sano-is-building-a-metabolic-health-tracker/",
+      "https://www.sec.gov/Archives/edgar/data/1723084/000172308418000001/primary_doc.xml",
+      "https://globalventuring.com/one-drop-sano-intelligence"
+    ],
+    "rounds": [
+      {
+        "date": "2015-06",
+        "type": "Seed",
+        "amount": 10250000,
+        "post_money": 51250000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "True Ventures",
+          "Intel Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/06/19/with-10-million-in-seed-sano-is-building-a-metabolic-health-tracker/",
+          "https://globalventuring.com/one-drop-sano-intelligence"
+        ],
+        "notes": "TechCrunch (June 19, 2015): 'Powering Sano is $10.25 million in seed funding from Fitbit backer True Ventures and Intel Capital'; the round was 'oversubscribed', with First Round, Felicis Ventures, Elevation Capital, Floodgate and Rock Health participating. Global Venturing (Apr 16, 2020) cites the same $10.3m seed round. No Form D: the company's only EDGAR filer ID (CIK 1723084) was created for its 2018 filing. Post-money not reported; estimate rule: 10,250,000 / 0.20 = 51,250,000."
+      },
+      {
+        "date": "2017-12",
+        "type": "Series A",
+        "amount": 13842634,
+        "post_money": 65092634,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1723084/000172308418000001/primary_doc.xml",
+          "https://globalventuring.com/one-drop-sano-intelligence"
+        ],
+        "notes": "Form D filed 2018-01-12: equity, $13,842,634 sold of $18,842,635 offered, 10 investors, first sale 2017-12-28. Global Venturing (2020): Fitbit invested $6m in early 2018 (taken to be part of this offering). No press report of the full round found, so the Form D date is used. Label 'Series A' is ours. Estimate rule: max(13,842,634 / 0.22 = 62,921,064, 51,250,000 + 13,842,634 = 65,092,634) = 65,092,634."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2020,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://globalventuring.com/one-drop-sano-intelligence"
+      ],
+      "notes": "Global Venturing (Apr 16, 2020): One Drop 'has bought the assets of Sano Intelligence'; terms not disclosed; 'certain Sano team members will join One Drop'. Asset-only sale with no price = shutdown ($0) under rules v2.2."
+    },
+    "real_investors": [
+      "True Ventures",
+      "Intel Capital",
+      "First Round Capital",
+      "Felicis Ventures",
+      "Floodgate",
+      "Rock Health",
+      "Fitbit"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Earlier money: founder went through Rock Health's second accelerator class (2012; TechCrunch https://techcrunch.com/2011/12/16/healthtech-accelerator-rock-health-peels-back-the-curtain-on-its-second-batch-of-startups/); accelerator money doesn't count. TechCrunch calls the $10.25M a single oversubscribed seed round, but some seed investors (First Round, Felicis, Floodgate) could have put in money before 2015 without a public report; none was found (no Form D before 2018). (2) Entry round has no SEC filing; amount and date from TechCrunch only. (3) 2017 round: Form D only; Fitbit's $6M assumed to be part of it. (4) Outcome: asset sale to One Drop with no price = $0; the MobiHealthNews and BioWorld deal stories returned 403. Entry $10.25M (>= $5M). Product at the round: a painless skin patch that continuously tracks blood glucose and other metabolic markers, sent to a phone; first product planned for early 2016; seed money to grow the team to about 20 (TechCrunch 2015)."
+  },
+  {
+    "id": "c0215",
+    "real_name": "Pillow (formerly Airenvy)",
+    "founded": 2013,
+    "hq": "San Francisco, CA",
+    "sector": "Consumer / Marketplace",
+    "entry_round_index": 0,
+    "total_funding": 16500000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2018/10/26/expedia-acquires-pillow-and-apartmentjet-to-conquer-the-short-term-rental-market/"
+    ],
+    "rounds": [
+      {
+        "date": "2015-01",
+        "type": "Seed",
+        "amount": 2650000,
+        "post_money": 13250000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Homebrew"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/01/20/pillow-2-65m/"
+        ],
+        "notes": "TechCrunch (Jan 20, 2015): Pillow 'raised $2.65 million in funding' 'led by Homebrew Ventures' with Sherpa Ventures, Boost Incubator, Tim Draper, Structure Capital, Expansion VC, Peak Ventures, Semil Shah and other angels. Round type not stated; labeled Seed (first institutional round). No Form D found (EDGAR full-text search for 'Airenvy' and 'Pillow Homes' returned nothing). Post-money not reported; estimate rule: 2,650,000 / 0.20 = 13,250,000."
+      },
+      {
+        "date": "2017-06",
+        "type": "Series A",
+        "amount": 13500000,
+        "post_money": 61363636,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Mayfield"
+        ],
+        "sources": [
+          "https://techcrunch.com/2017/06/21/pillow-residential-13-5-million/",
+          "https://techcrunch.com/2018/10/26/expedia-acquires-pillow-and-apartmentjet-to-conquer-the-short-term-rental-market/"
+        ],
+        "notes": "TechCrunch (June 21, 2017): Pillow 'has raised $13.5 million in new funding' led by Mayfield with Sterling.VC, Peak Capital Partners, Expansion VC, Veritas Investments and angels; part of it strategic. Round type not stated; label 'Series A' is ours. Estimate rule: max(13,500,000 / 0.22 = 61,363,636, 13,250,000 + 13,500,000) = 61,363,636."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2018,
+      "date": "2018-10",
+      "value": 8250000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://techcrunch.com/2018/10/26/expedia-acquires-pillow-and-apartmentjet-to-conquer-the-short-term-rental-market/"
+      ],
+      "notes": "TechCrunch (Oct 26, 2018): 'Expedia acquires Pillow and ApartmentJet'; Expedia 'declined to disclose the financial terms'; 'Employees of both companies will join Expedia'; Pillow had 'raised a total of $16.5 million in VC backing since 2013'. Price undisclosed, so 0.5 x total funding = 0.5 x 16,500,000 = 8,250,000. Expedia's filings do not break out a deal this small."
+    },
+    "real_investors": [
+      "Boost VC",
+      "Homebrew",
+      "Sherpa Ventures",
+      "Tim Draper",
+      "Structure Capital",
+      "Expansion VC",
+      "Mayfield",
+      "Sterling.VC",
+      "Veritas Investments"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2014-03",
+        "metric": "client rental revenue, first three months",
+        "value": "$200K",
+        "quote": "has earned its clients $200K in revenue during its first three months",
+        "sources": [
+          "https://techcrunch.com/2014/03/26/three-classes-in-boost-vc-is-raising-a-new-fund-with-plans-to-incubate-100-bitcoin-startups-by-2016/"
+        ]
+      },
+      {
+        "date": "2015-01",
+        "metric": "take rate",
+        "value": "15% of bookings on managed properties (live in San Francisco, Los Angeles and Napa)",
+        "quote": "takes a 15 percent cut of rentals that are booked while it's managing a property",
+        "sources": [
+          "https://techcrunch.com/2015/01/20/pillow-2-65m/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Accelerator: Airenvy is listed among the graduates of Boost VC's third batch (TechCrunch, Mar 26, 2014, https://techcrunch.com/2014/03/26/three-classes-in-boost-vc-is-raising-a-new-fund-with-plans-to-incubate-100-bitcoin-startups-by-2016/); accelerator money doesn't count. (2) Earlier money: total $16.5M 'since 2013' minus $2.65M and $13.5M leaves about $350K raised before 2015 (under $500K, so no check fits; amount and date unknown, so not listed as a round). (3) No Form D for any round; amounts from TechCrunch only. Round types not stated in the press; Seed and Series A labels are ours. (4) Outcome: TechCrunch calls it an acquisition of Pillow (employees joined Expedia), terms undisclosed, coded 0.5x funding; if a verifier finds it was only an asset or team deal, rule (a) would make it a $0 shutdown. (5) Founded 2013 is from the 'since 2013' funding line and the Boost batch timing. Product at the round: full-service management of short-term home rentals for hosts (listing, cleaning, guest handling), 15% of bookings."
+  }
+]

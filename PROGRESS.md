@@ -102,6 +102,7 @@ Goal: a good player (beats 75% of random funds) lands near 2–3x net. Simulatio
 Order (Tianyun, 2026-12-05): research and verify all 200 first, then pitch cards for all of them, then import into the game and test the difficulty with many simulated games.
 - [ ] Batches 08–16 (180 more failures), each verified by fresh agents
 - [ ] Batches 08–10 (wave 1: 41 failures, 10 lanes; 17 of 41 entry rounds ≥ $5M) researched 2026-12-06; verified 2026-12-06: 40 verified, 1 dropped (Chute); 3 corrections (42Floors and Floored dates, Origami Logic missed round). Tianyun's decisions recorded in the review sheet. Not merged into the game yet. `data/raw/batch-08.json`, `batch-09.json`, `batch-10.json`, review sheet `data/raw/batch-08-10-review.md`. Web-search limits left 19 ids empty (refill in wave 2).
+- [ ] Batches 11–12 (wave 2: 22 failures, 6 lanes; 7 of 22 entry rounds ≥ $5M) researched 2026-12-06; verification running. Review sheet `data/raw/batch-11-12-review.md`. 15 ids empty (refill in wave 3).
 - [ ] Pitch cards + leak tests for all 200 (started for batch 07, stopped 2026-12-05 to follow this order)
 - [ ] Import into the game, then simulate many games to check the difficulty (good player near 2–3x net); go to 400 only if a good player is still above 3x
 - [x] PitchBook (2026-12-05): Tianyun shares names from her searches (screenshots; the export quota is 10 a day); names only, never cited. Saved in `data/pitchbook/` (not committed).

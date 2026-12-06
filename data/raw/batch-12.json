@@ -1,0 +1,840 @@
+[
+  {
+    "id": "c0224",
+    "real_name": "D2iQ, Inc. (formerly Mesosphere, Inc.)",
+    "founded": 2013,
+    "hq": "San Francisco, CA",
+    "sector": "Enterprise Software / Cloud Infrastructure",
+    "entry_round_index": 0,
+    "total_funding": 247324951,
+    "total_funding_sources": [
+      "https://techcrunch.com/2014/06/09/mesosphere-grabs-10m-in-series-a-funding-to-transform-datacenters/",
+      "https://techcrunch.com/2014/12/07/mesosphere-releases-first-data-center-os-and-announces-36m-in-funding/",
+      "https://www.sec.gov/Archives/edgar/data/1670252/000167025216000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1670252/000167025218000003/primary_doc.xml",
+      "https://techcrunch.com/2018/05/07/mesosphere-hauls-in-125-m-series-d-investment/"
+    ],
+    "rounds": [
+      {
+        "date": "2013-06",
+        "type": "Seed",
+        "amount": 2250000,
+        "post_money": 11250000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "date_estimated": true,
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2014/06/09/mesosphere-grabs-10m-in-series-a-funding-to-transform-datacenters/",
+          "https://www.datacenterknowledge.com/archives/2014/06/09/mesosphere-raises-10-5m-commercialize-twitter-fail-whale-killer-mesos/"
+        ],
+        "notes": "TechCrunch (Jun 9, 2014): Mesosphere had 'seed funding a year ago of $2.25M from Andreessen Horowitz, Kleiner Perkins, Foundation Capital and SV Angel'; a correction adds that Crunchfund was also a seed investor. No contemporary press report and no Form D for the seed (Mesosphere, Inc.'s EDGAR CIK 1670252 starts in 2016), so the date is the earliest a source supports ('a year ago' from June 2014 = about June 2013), with date_estimated. No earlier outside round is mentioned (founded 2013 by ex-Twitter/Airbnb engineers Florian Leibert and Tobias Knaup). Post-money not reported: 2,250,000 / 0.20 = 11,250,000 (below the cap from the next reported round, Series B pre-money 145M)."
+      },
+      {
+        "date": "2014-06",
+        "type": "Series A",
+        "amount": 10500000,
+        "post_money": 47727273,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Andreessen Horowitz"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/06/09/mesosphere-grabs-10m-in-series-a-funding-to-transform-datacenters/"
+        ],
+        "notes": "TechCrunch (Jun 9, 2014): 'announced $10.5M in Series A funding today', led by Andreessen Horowitz with Data Collective and Fuel Capital. No Form D found. Post-money not reported: max(10,500,000 / 0.22 = 47,727,273, 11,250,000 + 10,500,000 = 21,750,000) = 47,727,273; cap = next reported round's pre-money (Series B 181M - 36M = 145M), so no cap applies."
+      },
+      {
+        "date": "2014-12",
+        "type": "Series B",
+        "amount": 36000000,
+        "post_money": 181000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Khosla Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/12/07/mesosphere-releases-first-data-center-os-and-announces-36m-in-funding/",
+          "https://news.crunchbase.com/business/mesosphere-raises-125m-ipo-level-haul-data-center-tech"
+        ],
+        "notes": "TechCrunch (Dec 7, 2014): '$36M in Series B funding', 'led by new investor Khosla Ventures' with Andreessen Horowitz, Fuel Capital, SV Angel and others; 'brings the total investment to-date to $50M'. Crunchbase News (May 2018, citing PitchBook): 'Mesosphere was worth $181 million at the time of its Series B.' No Form D found for this round."
+      },
+      {
+        "date": "2016-03",
+        "type": "Series C",
+        "amount": 73574954,
+        "post_money": 600000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Hewlett Packard Enterprise"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/03/24/mesosphere-raises-73-5m-series-c-led-by-hpe-with-microsoft-as-strategic-investor/",
+          "https://www.sec.gov/Archives/edgar/data/1670252/000167025216000001/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (Mar 24, 2016): 'raised a $73.5 million Series C funding round', 'led by Hewlett Packard Enterprise (HPE)', with Andreessen Horowitz, Khosla Ventures, Fuel Capital, A Capital, Triangle Peak and Microsoft; the company 'was raising this round ... at a $600 million valuation'. Form D (Mesosphere, Inc., San Francisco, inc. 2013): equity, first sale Mar 16, 2016, $73,574,954 sold of $85,774,929 offered; rule (b): SEC amount used. The $600M is a reported valuation for the round (pre vs post not stated; treated as post-money)."
+      },
+      {
+        "date": "2018-05",
+        "type": "Series D",
+        "amount": 124999997,
+        "post_money": 725000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "T. Rowe Price Associates",
+          "Koch Disruptive Technologies"
+        ],
+        "sources": [
+          "https://techcrunch.com/2018/05/07/mesosphere-hauls-in-125-m-series-d-investment/",
+          "https://datacenterknowledge.com/startups/125-million-richer-mesosphere-tackles-big-data-edge",
+          "https://www.sec.gov/Archives/edgar/data/1670252/000167025218000003/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (May 7, 2018): '$125 million for their Series D round', led by T. Rowe Price Associates and Koch Disruptive Technologies. Data Center Knowledge: 'placing a value of $725 million' on the company (total funding $251M). Form D/A: equity, first sale May 4, 2018, $124,999,997 sold; rule (b): SEC amount used."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2023,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://ground.news/article/andreessen-backed-startup-that-rejected-150m-sale-to-microsoft-shuts-down",
+        "https://www.nutanix.com/blog/acquisition-of-d2iq-platform"
+      ],
+      "notes": "The Information (Dec 8, 2023, summarized by Ground News): 'D2iQ, formerly known as Mesosphere, is shutting down.' Nutanix blog (Jan 25, 2024): Nutanix 'has acquired D2iQ's Kubernetes Platform (DKP)' and gained 'the team behind DKP and DC/OS'; no price disclosed. No Nutanix SEC filing mentions D2iQ (EDGAR full-text search). The buyer took the platform and team only, with no price, so rule (a) codes it as a shutdown ($0). Mesosphere renamed itself D2iQ in Aug 2019 (TechCrunch, Aug 5, 2019)."
+    },
+    "real_investors": [
+      "Andreessen Horowitz",
+      "Kleiner Perkins",
+      "Foundation Capital",
+      "SV Angel",
+      "CrunchFund",
+      "Data Collective",
+      "Fuel Capital",
+      "Khosla Ventures",
+      "Hewlett Packard Enterprise",
+      "Microsoft",
+      "T. Rowe Price",
+      "Koch Disruptive Technologies",
+      "Two Sigma Ventures",
+      "Qatar Investment Authority"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) entry date: no contemporary report or Form D for the $2.25M seed; dated 2013-06 (estimated) from TechCrunch June 2014 'a year ago' (any 2013 month keeps it in the 2013 pool); (2) Series C post-money uses TechCrunch's '$600 million valuation' for the round (pre vs post not stated); (3) outcome: shutdown reported by The Information via a Ground News summary (The Information itself is paywalled), and Nutanix bought only the platform with no price, so $0 under rule (a); (4) total funding is the sum of rounds with SEC amounts (247.3M); press totals say 'almost $250 million' (TechCrunch) and $251M (Data Center Knowledge). Not a YC company (not in the yc-oss list). Forge Global pages returned 403. Entry < $5M."
+  },
+  {
+    "id": "c0225",
+    "real_name": "Engagio, Inc.",
+    "founded": 2015,
+    "hq": "San Mateo, CA",
+    "sector": "Enterprise Software / Marketing Technology",
+    "entry_round_index": 0,
+    "total_funding": 32000000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2015/04/08/marketo-founder-raises-10m-for-engagio-his-b2b-sequel/",
+      "https://techcrunch.com/2016/08/09/co-founder-of-marketo-raises-22-million-for-his-new-marketing-startup-engagio/",
+      "https://fortune.com/2016/08/09/marketo-jon-miller-engagio/",
+      "https://techcrunch.com/2020/06/16/demandbase-acquires-engagio/"
+    ],
+    "rounds": [
+      {
+        "date": "2015-04",
+        "type": "Series A",
+        "amount": 10000000,
+        "post_money": 45454545,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "FirstMark Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/04/08/marketo-founder-raises-10m-for-engagio-his-b2b-sequel/",
+          "https://fortune.com/2016/08/09/marketo-jon-miller-engagio/"
+        ],
+        "notes": "TechCrunch (Apr 8, 2015): FirstMark Capital is 'leading a $10 million Series A in the company', which 'is not even in beta yet'. Fortune (Aug 9, 2016): FirstMark 'led Engagio's $10 million Series A'. No earlier round is reported, and no Form D exists on EDGAR under 'Engagio' (full-text search and company search both empty), so the press date is used. Post-money not reported: 10,000,000 / 0.22 = 45,454,545 (no later valuation is reported, so no cap)."
+      },
+      {
+        "date": "2016-08",
+        "type": "Series B",
+        "amount": 22000000,
+        "post_money": 122222222,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Norwest Venture Partners"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/08/09/co-founder-of-marketo-raises-22-million-for-his-new-marketing-startup-engagio/",
+          "https://fortune.com/2016/08/09/marketo-jon-miller-engagio/"
+        ],
+        "notes": "TechCrunch (Aug 9, 2016): 'The Series B round, led by Norwest Venture Partners, with participation from FirstMark Capital and Storm Ventures', $22 million. Fortune: 'Miller isn't disclosing the valuation.' Estimate: max(22,000,000 / 0.18 = 122,222,222, 45,454,545 + 22,000,000 = 67,454,545) = 122,222,222."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2020,
+      "date": "2020-06",
+      "value": 16000000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://techcrunch.com/2020/06/16/demandbase-acquires-engagio/"
+      ],
+      "notes": "TechCrunch (Jun 16, 2020): 'Demandbase acquiring Engagio'; 'The financial terms were not disclosed'; 'Engagio had previously raised $32.5 million'; co-founders Jon Miller and Brian Babcock became Demandbase's CPO and CTO. Demandbase is private (no SEC filing). The company itself was acquired at an undisclosed price, so 0.5 x 32,000,000 = 16,000,000."
+    },
+    "real_investors": [
+      "FirstMark Capital",
+      "Norwest Venture Partners",
+      "Storm Ventures"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) total funding: the two sourced rounds sum to $32.0M, while TechCrunch (2020) says 'previously raised $32.5 million'; the extra $0.5M is not sourced (some aggregators list a $540K 2012 seed, but that belongs to an unrelated earlier startup also called Engagio, a social-inbox app acquired by Influitive in 2013, TechCrunch Feb 5, 2013), so $32.0M is used (0.5x = $16.0M; with $32.5M it would be $16.25M, still a failure); (2) no Form D found, so round dates are press dates; (3) outcome uses 0.5x total funding (undisclosed price). Founded about early 2015 (Fortune Aug 2016: 'founded about 18 months ago'). Pre-launch at the Series A ('not even in beta yet'), so the card should be pitch_time (no traction). HQ San Mateo per TechCrunch Aug 2016. Founder Jon Miller co-founded Marketo (keep out of the card). ★ entry >= $5M."
+  },
+  {
+    "id": "c0226",
+    "real_name": "Players Tribune, Inc. (The Players' Tribune)",
+    "founded": 2014,
+    "hq": "New York, NY",
+    "sector": "Media / Digital Sports Publishing",
+    "entry_round_index": 0,
+    "total_funding": 58000000,
+    "total_funding_sources": [
+      "https://globalventuring.com/blog/2019/11/22/players-tribune-minute-media/?format=md",
+      "https://en.wikipedia.org/wiki/The_Players%27_Tribune"
+    ],
+    "rounds": [
+      {
+        "date": "2014-07",
+        "type": "Series A",
+        "amount": 3000000,
+        "post_money": 13636364,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Legendary Entertainment (Thomas Tull)"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1613734/000161373414000001/primary_doc.xml",
+          "https://techcrunch.com/2015/06/15/derek-jeters-players-club-raises-9-5-million-led-by-nea/"
+        ],
+        "notes": "Form D (Players Tribune, Inc., New York, NY; Delaware, inc. 2014): equity, first sale Jul 2, 2014, $3,000,000 sold of $3,000,000, 1 investor; directors Derek Jeter and Thomas Tull (Legendary). TechCrunch (Jun 15, 2015): the company raised '$3 million in its first outside financing' less than a year earlier; 'Previous investors, including the entertainment conglomerate Legendary' joined the next round. No contemporary press report of this round found, so the Form D first-sale date is used. Labeled Series A because the later rounds are reported as Series B (Wikipedia, Dealroom) and Series C (Global Venturing). Post-money not reported: 3,000,000 / 0.22 = 13,636,364 (below the cap from the next reported pre-money, Series C ~$100M)."
+      },
+      {
+        "date": "2015-06",
+        "type": "Series B",
+        "amount": 9500000,
+        "post_money": 52777778,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "New Enterprise Associates"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/06/15/derek-jeters-players-club-raises-9-5-million-led-by-nea/",
+          "https://www.sec.gov/Archives/edgar/data/1613734/000161373415000001/primary_doc.xml",
+          "https://en.wikipedia.org/wiki/The_Players%27_Tribune"
+        ],
+        "notes": "TechCrunch (Jun 15, 2015): 'has closed on $9.5 million of a planned $15 million round', led by NEA, with Legendary participating. Form D: equity, first sale May 29, 2015, $9,500,000 sold of $15,000,000 offered, 4 investors (Jon Sakoda of NEA a director). Wikipedia: on Oct 27, 2015 'another $5.5 million in equities was made available to additional investors' (Kobe Bryant, GenTrust athletes); no Form D amendment was filed, so the round is recorded at the SEC amount ($9.5M, rule b). Estimate: max(9,500,000 / 0.18 = 52,777,778, 13,636,364 + 9,500,000 = 23,136,364) = 52,777,778; cap = Series C pre-money ~100M, so no cap applies."
+      },
+      {
+        "date": "2017-01",
+        "type": "Series C",
+        "amount": 40000000,
+        "post_money": 140000000,
+        "post_money_estimated": false,
+        "post_money_basis": "pre_plus_amount",
+        "leads": [
+          "IVP"
+        ],
+        "sources": [
+          "https://globalventuring.com/blog/2019/11/22/players-tribune-minute-media/?format=md",
+          "https://en.wikipedia.org/wiki/The_Players%27_Tribune"
+        ],
+        "notes": "Global Venturing (Nov 22, 2019): 'most recently pulling in $40m through an early 2017 series C round led by IVP and backed by Alphabet subsidiary GV, New Enterprise Associates (NEA), GenTrust and various private investors'; reported pre-money valuation 'about $100m'. Wikipedia: on Jan 19, 2017 it 'had raised an additional $40 million in funding, bringing the total amount raised to $58 million'. Post = 100M + 40M = 140M. No Form D found for this round."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2019,
+      "date": "2019-11",
+      "value": 29000000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://globalventuring.com/blog/2019/11/22/players-tribune-minute-media/?format=md",
+        "https://en.wikipedia.org/wiki/The_Players%27_Tribune"
+      ],
+      "notes": "Global Venturing (Nov 22, 2019): The Players' Tribune was sold 'in an acquisition of undisclosed size by digital media and technology company Minute Media'. Wikipedia: announced November 2019 that it 'would be acquired by Minute Media'; Derek Jeter joined Minute Media's board. Minute Media is private (no SEC filing). The company itself was acquired at an undisclosed price, so 0.5 x 58,000,000 = 29,000,000."
+    },
+    "real_investors": [
+      "Legendary Entertainment (Thomas Tull)",
+      "New Enterprise Associates",
+      "IVP",
+      "GV",
+      "GenTrust",
+      "Kobe Bryant"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) entry round dated by the Form D (Jul 2014) because no contemporary press report was found; TechCrunch 2015 confirms '$3 million in its first outside financing' less than a year before June 2015; (2) Series B recorded at the SEC amount ($9.5M) although Wikipedia reports a further $5.5M offered in Oct 2015 (no Form D amendment); total funding uses the press total of $58M (3 + 9.5 + 5.5 + 40), so the rounds sum to $52.5M; with $52.5M the outcome would be $26.25M, still a failure; (3) round labels (A/B/C) follow Wikipedia/Dealroom/Global Venturing; (4) outcome uses 0.5x total funding (undisclosed price). Launched Oct 1, 2014 (pre-launch at the entry round, so the card should be pitch_time). Founder is a famous athlete: keep names out of the card. Entry < $5M."
+  },
+  {
+    "id": "c0227",
+    "real_name": "Luma Home, Inc.",
+    "founded": 2014,
+    "hq": "Atlanta, GA",
+    "sector": "Consumer Hardware / Home Wi-Fi",
+    "entry_round_index": 0,
+    "total_funding": 21950000,
+    "total_funding_sources": [
+      "https://globalventuring.com/blog/2016/04/12/amazon-helps-transmit-12-5m-to-luma/?format=md",
+      "https://www.sec.gov/Archives/edgar/data/1676540/000167654016000002/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1676540/000167654016000001/primary_doc.xml",
+      "https://techcrunch.com/2018/01/12/even-the-most-interesting-man-in-the-world-couldnt-make-luma-work-as-standalone-company/"
+    ],
+    "rounds": [
+      {
+        "date": "2015-11",
+        "type": "Seed",
+        "amount": 2500000,
+        "post_money": 12500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Felicis Ventures"
+        ],
+        "sources": [
+          "https://globalventuring.com/blog/2016/04/12/amazon-helps-transmit-12-5m-to-luma/?format=md",
+          "https://techcrunch.com/2016/09/14/luma-nabs-another-9-5-million-in-series-a-funding-from-andreessen-horowitz-and-gv/",
+          "https://techcrunch.com/2015/11/06/luma-quite-improbably-makes-wi-fi-setup-fun/"
+        ],
+        "notes": "Global Venturing (Apr 12, 2016): 'a $2.5m seed round in November 2015 featuring Felicis, Base, BIP, Relay and Webb Investment Network'. TechCrunch (Sep 14, 2016) correction: 'we were taking into account a $2.5 million seed round'. CONFLICT: TechCrunch (Nov 6, 2015) wrote 'Luma has raised $3.5 million led by Felicis Ventures' (Base Ventures, BIP Capital, Relay Ventures, Meraki co-founder Hans Robertson, Jed York), and TechCrunch (Apr 7, 2016) repeated '$3.5 million seed'. $2.5M is used because TechCrunch later corrected itself to $2.5M and the reported $22M total (TechCrunch 2018) = 2.5 + 12.5 + 7. No Form D for the seed (Luma Home's EDGAR CIK 1676540 starts in 2016), so the first press report (Nov 2015) dates it. Post-money not reported: 2,500,000 / 0.20 = 12,500,000."
+      },
+      {
+        "date": "2016-04",
+        "type": "Series A",
+        "amount": 12500000,
+        "post_money": 56818182,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Accel Partners",
+          "Amazon Alexa Fund"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/04/07/with-12-5-million-in-funding-including-from-amazon-the-slick-luma-router-looks-like-fierce-competition/",
+          "https://www.sec.gov/Archives/edgar/data/1676540/000167654016000002/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (Apr 7, 2016): 'Luma has just closed on $12.5 million in Series A funding' from Accel Partners, 'co-led, notably, by retail giant Amazon'; 30,000 pre-orders; routers ship in June. Form D (Luma Home, Inc., Atlanta; Delaware, inc. 2014): equity, first sale Feb 23, 2016, $12,500,000 sold, 17 investors (press date is less than 6 months later, so press date used). Estimate: max(12,500,000 / 0.22 = 56,818,182, 12,500,000 + 12,500,000 = 25,000,000) = 56,818,182."
+      },
+      {
+        "date": "2016-09",
+        "type": "Series B",
+        "amount": 6950000,
+        "post_money": 63768182,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "convertible_note",
+        "leads": [
+          "Andreessen Horowitz",
+          "GV"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/09/14/luma-nabs-another-9-5-million-in-series-a-funding-from-andreessen-horowitz-and-gv/",
+          "https://www.sec.gov/Archives/edgar/data/1676540/000167654016000001/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (Sep 14, 2016): Luma 'has added $7 million in funding to its coffers from Andreessen Horowitz and GV'; correction: 'the new funding is a convertible note into the Series B'. Form D (filed Oct 6, 2016): first sale May 27, 2016, $6,950,000 sold of $7,000,000 offered; rule (b): SEC amount used. Press date is less than 6 months after the first sale, so 2016-09. No cap reported, so the estimate rule applies: max(6,950,000 / 0.18 = 38,611,111, 56,818,182 + 6,950,000 = 63,768,182) = 63,768,182. Labeled Series B because the note converts into the Series B."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2018,
+      "date": "2018-01",
+      "value": 10975000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://techcrunch.com/2018/01/12/even-the-most-interesting-man-in-the-world-couldnt-make-luma-work-as-standalone-company/",
+        "https://globalventuring.com/blog/2018/01/16/luma-takes-acquisition-route-to-newell/?format=md"
+      ],
+      "notes": "TechCrunch (Jan 12, 2018): Luma 'has been acquired by First Alert, a maker of smoke and carbon monoxide detectors' (a Newell Brands subsidiary); 'Terms of the deal aren't being disclosed'; Luma 'had attracted $22 million from investors'. Global Venturing (Jan 16, 2018): acquired by Newell Brands 'for an undisclosed sum' (per Axios); the Atlanta Business Chronicle reported the deal 'to have been sized at more than $10m' (a lower bound only). The company itself was acquired at an undisclosed price, so 0.5 x 21,950,000 = 10,975,000 (consistent with 'more than $10m')."
+    },
+    "real_investors": [
+      "Felicis Ventures",
+      "Relay Ventures",
+      "Base Ventures",
+      "BIP Capital",
+      "Webb Investment Network",
+      "Accel Partners",
+      "Amazon Alexa Fund",
+      "500 Startups",
+      "Andreessen Horowitz",
+      "GV"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) seed amount conflict: $2.5M (Global Venturing; TechCrunch Sep 2016 correction; consistent with the $22M total) vs $3.5M (TechCrunch Nov 2015 and Apr 2016); $2.5M used, no Form D to settle it (with $3.5M the post-money estimate would be $17.5M, still a 2015 entry); (2) outcome uses 0.5x total funding (undisclosed); Global Venturing cites an Atlanta Business Chronicle figure of 'more than $10m' (lower bound; the Chronicle itself is paywalled and was not opened); (3) the $7M 2016 money is a convertible note into a Series B that was never priced publicly. Product was in pre-order at the seed (Nov 2015: 'available now for pre-order', ships 2016), so the card should be pitch_time-style (no traction). Founders previously built two email/web security companies (keep names out). Entry < $5M."
+  },
+  {
+    "id": "c0228",
+    "real_name": "Electric Objects Inc.",
+    "founded": 2013,
+    "hq": "New York, NY",
+    "sector": "Consumer Hardware / Digital Art Displays",
+    "entry_round_index": 0,
+    "total_funding": 8126341,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1606340/000160634014000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1606340/000160634015000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1606340/000160634016000002/primary_doc.xml"
+    ],
+    "rounds": [
+      {
+        "date": "2014-04",
+        "type": "Seed",
+        "amount": 1703348,
+        "post_money": 8516740,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "RRE Ventures",
+          "First Round Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/04/30/electric-objects-funding/",
+          "https://www.sec.gov/Archives/edgar/data/1606340/000160634014000001/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (Apr 30, 2014): Jake Levine 'has raised $1.7 million in seed funding'; 'The funding was led by RRE Ventures and First Round Capital', with SV Angel, Dennis Crowley, Matt Witheiler and returning investors such as Betaworks. Form D (Electric Objects Inc., New York; Delaware, inc. 2013): Series Seed Preferred, first sale Apr 11, 2014, $1,703,348 sold, 15 investors; rule (b): SEC amount used. 'Returning investors such as Betaworks' suggests Betaworks backed the idea earlier (the company was incubated at Betaworks), but no earlier outside round is reported and this is the company's first Form D. Post-money not reported: 1,703,348 / 0.20 = 8,516,740."
+      },
+      {
+        "date": "2015-08",
+        "type": "Series A",
+        "amount": 4999994,
+        "post_money": 22727245,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1606340/000160634015000001/primary_doc.xml"
+        ],
+        "notes": "Form D (filed Sep 8, 2015): Series A Preferred Stock, first sale Aug 28, 2015, $4,999,994 sold, 17 investors. No press report of this round found, so the Form D first-sale date is used. Estimate: max(4,999,994 / 0.22 = 22,727,245, 8,516,740 + 4,999,994 = 13,516,734) = 22,727,245."
+      },
+      {
+        "date": "2016-08",
+        "type": "Series A",
+        "amount": 1422999,
+        "post_money": 24150244,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1606340/000160634016000002/primary_doc.xml"
+        ],
+        "notes": "Form D (filed Sep 14, 2016): Series A Preferred Stock, first sale Aug 24, 2016, $1,422,999 sold of $2,500,002 offered, 11 investors (Charles Birnbaum of Bessemer a director). A separate offering a year after the first Series A Form D, so listed as a Series A extension round. No press report found. Estimate: max(1,422,999 / 0.22 = 6,468,177, 22,727,245 + 1,422,999 = 24,150,244) = 24,150,244."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2017,
+      "date": "2017-06",
+      "value": 4063171,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://adafruitdaily.com/2018/04/23/looking-back-at-electric-objects-a-postmortem-of-a-hardware-startup-makerbusiness"
+      ],
+      "notes": "Adafruit (Apr 23, 2018): 'in 2017, they closed up the hardware business and GIPHY acquired the rest of the company.' Search results also show founder Jake Levine's Medium post ('After four years, we have decided to shut down the Electric Objects hardware business'; medium.com returned 403) and a Verge Circuit Breaker headline (Jun 27, 2017) saying the company shut its display business and sold its app to Giphy (theverge.com could not be fetched). No price was reported; Giphy was private. Coded as the company acquired at an undisclosed price: 0.5 x 8,126,341 = 4,063,171 (rounded). If Tianyun reads it as an app/asset-only sale, rule (a) gives a $0 shutdown instead; it is a failure either way."
+    },
+    "real_investors": [
+      "RRE Ventures",
+      "First Round Capital",
+      "SV Angel",
+      "Betaworks",
+      "Dennis Crowley",
+      "Bessemer Venture Partners (Charles Birnbaum)"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) outcome: Adafruit says Giphy 'acquired the rest of the company' (coded acquired, 0.5x funding), but the Verge headline (not fetchable) says it 'sold its app to Giphy', which would make it an asset sale = $0 shutdown under rule (a); failure either way; (2) Series A rounds have no press coverage, so they rely on Form Ds only; Bessemer's role is inferred from the director listed on the 2016 Form D (Charles Birnbaum), not from a press report; (3) Kickstarter pre-orders ($787,612 per search results, 2014) are customer pre-sales, not equity, so not counted. Pre-product at the seed (TechCrunch: display 'probably' 23 inches, crowdfunding planned), so the card should be pitch_time. Founder previously ran a well-known news site at a NYC startup studio (keep out of the card). Entry < $5M."
+  },
+  {
+    "id": "c0230",
+    "real_name": "AltspaceVR, Inc.",
+    "founded": 2013,
+    "hq": "Redwood City, CA",
+    "sector": "Consumer / Virtual Reality",
+    "entry_round_index": 0,
+    "total_funding": 15700000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2015/07/29/pay-per-virtual-reality/",
+      "https://techcrunch.com/2017/10/03/microsoft-acquires-social-virtual-reality-app-altspacevr/"
+    ],
+    "rounds": [
+      {
+        "date": "2014-07",
+        "type": "Seed",
+        "amount": 5200000,
+        "post_money": 26000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://roadtovr.com/altspace-investment-venture-capital-2-5-million-google-ventures-formation-8-shared-vr-browsing-environment/",
+          "https://www.prnewswire.com/news-releases/altspacevr-raises-52m-seed-round-to-build-social-platform-for-virtual-reality-274726141.html"
+        ],
+        "notes": "Seed raised in closings. Road to VR (Jul 10, 2014): Altspace (formerly Qualia3D, in stealth since early 2013) 'raised $2.5 million in venture capital' from Google Ventures, Formation 8, Dolby Family Ventures, Lux Capital, Rothenberg Ventures and others, about 25 investors in the seed round. Company press release (PR Newswire, Sep 11, 2014, Redwood City): 'AltspaceVR Raises $5.2M Seed Round' (Dolby Family Ventures, Formation 8, Google Ventures, Lux Capital, Foundation Capital, Rothenberg Ventures, SV Angel, Haystack Fund, Tencent, Raine Ventures, Promus Ventures, Western Technology Investment and others). Date = first announcement (Jul 2014); amount = final reported total $5.2M. No Form D found on EDGAR (company search 'altspace' and full-text search return nothing). TechCrunch's Jul 2015 total ($15.7M) minus the $10.3M Series A implies $5.4M for 2014; $5.2M (the round's own announcement) is used. Western Technology Investment is mainly a venture-debt lender; no split of debt vs equity was reported, so the whole round is treated as equity. No lead named. Post-money not reported; Forge page returned 403. Estimate rule: 5,200,000 / 0.20 = 26,000,000."
+      },
+      {
+        "date": "2015-07",
+        "type": "Series A",
+        "amount": 10300000,
+        "post_money": 46818182,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Comcast Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/07/29/pay-per-virtual-reality/"
+        ],
+        "notes": "TechCrunch (Jul 29, 2015): 'VR Chat Room AltspaceVR Raises $10.3M'; new investor Comcast Ventures, returning Tencent, Dolby Family Ventures, Raine Ventures, Lux Capital, Western Technology Investments, Maven Ventures, Promus Ventures, Streamlined Ventures and Rothenberg Ventures; total raised $15.7M; valuation not disclosed. Labeled Series A (TechCrunch does not name the series; Comcast Ventures was the only new investor, so listed as lead). Estimate rule: max(10,300,000 / 0.22 = 46,818,182, 26,000,000 + 10,300,000 = 36,300,000) = 46,818,182."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2017,
+      "date": "2017-10",
+      "value": 7850000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://techcrunch.com/2017/10/03/microsoft-acquires-social-virtual-reality-app-altspacevr/"
+      ],
+      "notes": "TechCrunch (Oct 3, 2017): Microsoft acquired AltspaceVR for an undisclosed amount; AltspaceVR had raised 'more than $15 million'. In July 2017 the company had announced it was shutting down after a funding round fell through, laid off a significant number of staff and kept the service running with a skeleton crew before Microsoft stepped in. Sources say the company itself was acquired, so the undisclosed-price rule applies: 0.5 x 15,700,000 = 7,850,000."
+    },
+    "real_investors": [
+      "Formation 8",
+      "Google Ventures",
+      "Lux Capital",
+      "Dolby Family Ventures",
+      "Foundation Capital",
+      "Tencent",
+      "Comcast Ventures",
+      "Rothenberg Ventures",
+      "SV Angel"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Seed amount: $5.2M per the Sep 2014 release vs $5.4M implied by TechCrunch's 2015 total ($15.7M - $10.3M); $5.2M used. (2) No Form D found, so no SEC amount check. (3) Western Technology Investment (venture-debt lender) was in the seed; no debt/equity split reported. (4) Microsoft price undisclosed (0.5x rule). Product was pre-launch at the seed (preview shown Sep 11, 2014), so a pitch card may need pitch_time. Lane: w2-pb-B (free sources, after the PitchBook slice ran dry)."
+  },
+  {
+    "id": "c0231",
+    "real_name": "Bond Street Marketplace, Inc.",
+    "founded": 2013,
+    "hq": "New York, NY",
+    "sector": "Fintech / Lending",
+    "entry_round_index": 0,
+    "total_funding": 10753456,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1600550/000160055014000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1600550/000160055015000001/primary_doc.xml",
+      "https://fortune.com/2015/06/18/online-lending-small-business"
+    ],
+    "rounds": [
+      {
+        "date": "2014-02",
+        "type": "Seed",
+        "amount": 1500000,
+        "post_money": 7500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1600550/000160055014000001/primary_doc.xml"
+        ],
+        "notes": "Form D (filed Feb 20, 2014; Bond Street Marketplace, Inc., incorporated in Delaware 2013, New York, NY): equity, $1,500,000 sold of $1,500,000 offered, 12 accredited investors, first sale 2014-02-10; officers David Haber and E. Peyton Sherwood. No contemporary press report of the seed found (a later interview with the founder mentions a $1.5M seed), so the Form D first-sale date is used. This is the earliest Form D under the CIK (only two filings). Post-money not reported. Estimate rule: 1,500,000 / 0.20 = 7,500,000."
+      },
+      {
+        "date": "2015-06",
+        "type": "Series A",
+        "amount": 9253456,
+        "post_money": 42061164,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Spark Capital"
+        ],
+        "sources": [
+          "https://fortune.com/2015/06/18/online-lending-small-business",
+          "https://www.sec.gov/Archives/edgar/data/1600550/000160055015000001/primary_doc.xml"
+        ],
+        "notes": "Fortune (Jun 18, 2015): Bond Street 'has raised $10 million in funding and $100 million in debt financing'; Spark Capital led, with Homebrew, Founder Collective, Collaborative Fund, Slow Ventures and others; the $100M is a Jefferies commitment to buy loans (debt, excluded). Form D (filed Apr 22, 2015): equity, $9,253,456 sold of $10,003,457 offered, 7 investors, first sale 2015-04-07; directors include Mo Koyfman (Spark) and Satya Patel (Homebrew). SEC amount used (press $10M). Press date is under 6 months after the first sale, so 2015-06. No later Form D under this CIK. Estimate rule: max(9,253,456 / 0.22 = 42,061,164, 7,500,000 + 9,253,456 = 16,753,456) = 42,061,164."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2017,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://www.heyfuturenexus.com/goldman-poaches-bond-street-employees-company-stops-lending/"
+      ],
+      "notes": "LendIt/Future Nexus (Sep 14, 2017), citing the WSJ and deBanked: Goldman Sachs hired Bond Street's 'engineers, product developers, and risk and marketing specialists' for its consumer bank rather than acquiring the company or its assets, and 'Bond Street has stopped making new loans.' No price. Team joined another company with no reported price = shutdown ($0) under the rules."
+    },
+    "real_investors": [
+      "Spark Capital",
+      "Homebrew",
+      "Founder Collective",
+      "Collaborative Fund",
+      "Slow Ventures"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Seed date from Form D first sale (no contemporary press found). (2) Outcome: the only source opened is a LendIt/Future Nexus write-up of WSJ/deBanked reports (Homebrew's 2017 post 404'd); a verifier may want a second source. Fast Company describes Goldman as having hired Bond Street's employees. (3) Entry round under $5M. Fortune's June 2015 traction (credit applications growing 35% month over month) is after the entry round, so not a pitch fact. Lane: w2-pb-B (free sources)."
+  },
+  {
+    "id": "c0232",
+    "real_name": "GawkBox, Inc. (formerly Discovry, Inc.)",
+    "founded": 2016,
+    "hq": "Seattle, WA",
+    "sector": "Media / Live Streaming",
+    "entry_round_index": 0,
+    "total_funding": 4406996,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1693096/000169309616000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1693096/000169309617000002/primary_doc.xml",
+      "https://www.failory.com/interview/gawkbox"
+    ],
+    "rounds": [
+      {
+        "date": "2016-12",
+        "type": "Seed",
+        "amount": 685000,
+        "post_money": 3425000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1693096/000169309616000001/primary_doc.xml",
+          "https://www.failory.com/interview/gawkbox"
+        ],
+        "notes": "Form D (filed Dec 29, 2016; issuer Discovry, Inc., a Washington corporation incorporated 2016, Seattle, WA; officers Christopher Brownridge and Andrew Allison): equity, $685,000 sold of $700,000 offered, 4 accredited investors, first sale 2016-12-15. No contemporary press report found, so the Form D first-sale date is used. Founder interview (Failory): self-funded before this round; 'Round 1: ~$700k in December 2016', led by London Venture Partners. GamesBeat (Aug 2017) instead says AdColony co-founder Jonathan Zweig led an earlier round; leads left empty because sources disagree. SEC amount used. Estimate rule: 685,000 / 0.20 = 3,425,000."
+      },
+      {
+        "date": "2017-08",
+        "type": "Series A",
+        "amount": 3721996,
+        "post_money": 16918164,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Madrona Venture Group"
+        ],
+        "sources": [
+          "https://gamesbeat.com/gawkbox-raises-3-7-million-to-let-fans-tip-streamers-by-engaging-with-mobile-apps/",
+          "https://www.sec.gov/Archives/edgar/data/1693096/000169309617000002/primary_doc.xml"
+        ],
+        "notes": "GamesBeat (Aug 10, 2017): GawkBox (Seattle) raised $3.7 million led by Madrona Venture Group with London Venture Partners and former Supercell CMO Erlend Christoffersen; about 20,000 streamers signed up. The company's Business Wire release that day is titled as a Series A. Form D (filed Aug 14, 2017; GawkBox, Inc., formerly Discovry): equity, $3,721,996 sold, 9 investors, first sale 2017-08-02. SEC amount used. Estimate rule: max(3,721,996 / 0.22 = 16,918,164, 3,425,000 + 3,721,996 = 7,146,996) = 16,918,164."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2019,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://www.failory.com/interview/gawkbox"
+      ],
+      "notes": "Founder interview (Failory): the board decided to close the company on July 3, 2019, after 'more than 3 years', $4.4M raised, about 500k users and over $1M lifetime revenue; no asset sale mentioned. The company's own post 'The End of the GawkBox Adventure' (Medium) returned 403 and was not opened."
+    },
+    "real_investors": [
+      "Madrona Venture Group",
+      "London Venture Partners",
+      "Jonathan Zweig"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Entry round is Form D only (no press); amount $685K just above the $500K floor. (2) Shutdown sourced only to a founder interview on Failory (a post-mortem collection); the company's Medium farewell post was blocked (403). (3) Seed lead conflict (London Venture Partners per founder vs Jonathan Zweig per GamesBeat). The product launched in spring 2017, after the entry round, so the card needs pitch_time. Total funding $4,406,996 matches the reported $4.4M. Lane: w2-pb-B (Failory lists, after the PitchBook slice ran dry)."
+  },
+  {
+    "id": "c0233",
+    "real_name": "Halo Neuro Inc. (Halo Neuroscience)",
+    "founded": 2013,
+    "hq": "San Francisco, CA",
+    "sector": "Health / Consumer Neurotech",
+    "entry_round_index": 0,
+    "total_funding": 27863819,
+    "total_funding_estimated": true,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1581082/000158108214000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1581082/000158108216000006/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1581082/000158108218000001/primary_doc.xml"
+    ],
+    "rounds": [
+      {
+        "date": "2013-07",
+        "type": "Seed",
+        "amount": 767000,
+        "post_money": 3835000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Andreessen Horowitz",
+          "SoftTech VC"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1581082/000158108213000001/primary_doc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1581082/000158108214000001/primary_doc.xml",
+          "https://techcrunch.com/2014/05/01/halo-the-brain-improving-wearable-raises-1-5-million/"
+        ],
+        "notes": "Form D (filed Aug 15, 2013; Halo Neuro Inc., Delaware 2013, 33 W. 17th St, New York, NY): debt, $300,000 sold of $1,500,000 offered, 2 investors, first sale 2013-07-26. Form D/A (Feb 20, 2014, same offering): debt, $767,000 sold of $5,000,000 offered, 14 investors. No later amendment. TechCrunch (May 1, 2014): Halo 'raises $1.5 million' in a round led by Marc Andreessen of Andreessen Horowitz and Jeff Clavier of SoftTech VC; pre-launch, funds for IP and FDA safety work. The press date is more than 6 months after the Form D first sale, so the date is 2013-07. SEC amount used ($767,000, latest amendment; press $1.5M). The Form D marks only 'debt'; the press treats it as an equity-style seed round, so it is assumed to be convertible notes (not confirmed). Post-money not reported. Estimate rule: 767,000 / 0.20 = 3,835,000."
+      },
+      {
+        "date": "2016-02",
+        "type": "Series A",
+        "amount": 9158580,
+        "post_money": 41629909,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Lux Capital"
+        ],
+        "sources": [
+          "http://medcitynews.com/2016/02/365959/",
+          "https://www.sec.gov/Archives/edgar/data/1581082/000158108216000006/primary_doc.xml"
+        ],
+        "notes": "MedCity News (Feb 10, 2016): $9 million Series A led by Lux Capital with Andreessen Horowitz, Jazz Venture Partners, SoftTech Ventures and Xfund. Form D (filed Mar 9, 2016; now 735 Market St, San Francisco): equity, $9,158,580 sold of $11,040,635 offered, 24 investors, first sale 2015-09-02. Press date is within 6 months of the first sale, so 2016-02. SEC amount used. Estimate rule: max(9,158,580 / 0.22 = 41,629,909, 3,835,000 + 9,158,580 = 12,993,580) = 41,629,909."
+      },
+      {
+        "date": "2018-01",
+        "type": "Series B",
+        "amount": 17938239,
+        "post_money": 99656883,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "TPG"
+        ],
+        "sources": [
+          "https://www.biospace.com/bay-area-s-halo-neuroscience-scores-13m-series-b",
+          "https://www.sec.gov/Archives/edgar/data/1581082/000158108218000001/primary_doc.xml"
+        ],
+        "notes": "Company release via BioSpace (Jan 30, 2018): '$13M Series B' led by TPG with existing investors Lux Capital, JAZZ Venture Partners and Xfund; HQ San Francisco; founded 2013; Halo Sport launched 2016. Form D (filed May 31, 2018): equity and debt, $17,938,239 sold of $19,845,360 offered, 28 investors, first sale 2017-11-16. SEC amount used (press $13M); the Form D mixes equity and debt with no split, so the whole amount is treated as equity (total_funding_estimated). Estimate rule: max(17,938,239 / 0.18 = 99,656,883, 41,629,909 + 17,938,239 = 59,568,148) = 99,656,883."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2021,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://www.medicaldevice-network.com/deals-analysis/flow-halo/"
+      ],
+      "notes": "Medical Device Network (Feb 10, 2021): Flow Neuroscience announced on Feb 5, 2021 that it had taken over Halo's 'technology, R&D and patents' for an undisclosed sum; Halo's website said its product line had been discontinued. Asset-only sale with no price = shutdown ($0) under rules v2.2. Some headlines (MobiHealthNews, 403, not opened) say Flow 'buys' Halo; the opened source describes an asset purchase."
+    },
+    "real_investors": [
+      "Andreessen Horowitz",
+      "SoftTech VC",
+      "Lux Capital",
+      "Jazz Venture Partners",
+      "Xfund",
+      "TPG"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Entry round: Form D marks only 'debt' (assumed convertible seed notes because TechCrunch reports it as a $1.5M round led by Andreessen and Clavier); if a verifier treats it as plain debt, the entry would become the 2016 Series A ($9.16M). (2) Entry amount SEC $767K vs press $1.5M (SEC used per rule b); date 2013-07 because the press came 9 months after the first sale. (3) Series B Form D $17.94M (equity and debt) vs press $13M. (4) Total funding: sum of Form Ds $27.86M; databases say $24.9M-$29.6M; a later Series B extension may exist (one aggregator mentions $20M B, $29M total) but no Form D or opened source supports it. (5) Outcome: asset sale vs company purchase wording differs by outlet. HQ at the entry round was New York (Form D address); moved to San Francisco by 2016. Pre-launch at the seed, so the card needs pitch_time. Lane: w2-pb-B."
+  },
+  {
+    "id": "c0234",
+    "real_name": "Lexumo, Inc.",
+    "founded": 2015,
+    "hq": "Cambridge, MA",
+    "sector": "Enterprise / Cybersecurity",
+    "entry_round_index": 0,
+    "total_funding": 4885131,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1661885/000166188516000001/primary_doc.xml",
+      "https://www.nbcboston.com/news/local/a_look_back_at_5_boston_startups_that_shut_down_and_why/1954158/"
+    ],
+    "rounds": [
+      {
+        "date": "2016-02",
+        "type": "Seed",
+        "amount": 4885131,
+        "post_money": 24425655,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://vcpost.com/articles/115504/20160202/lexumo-accomplice-dfj-venture-capital-406-ventures.htm",
+          "https://www.sec.gov/Archives/edgar/data/1661885/000166188516000001/primary_doc.xml"
+        ],
+        "notes": "VC Post (Feb 2, 2016): Lexumo, founded in Massachusetts in March 2015, received $4.89 million in seed funding 'on Monday' (Feb 1, 2016) from Accomplice, DFJ Venture Capital and .406 Ventures (other reports, not opened, name Draper Laboratory rather than DFJ; Lexumo spun out of Draper). Form D (filed Feb 1, 2016; Lexumo, Inc., Massachusetts corporation incorporated 2015, 1035 Cambridge St, Cambridge, MA): equity, $4,885,131 sold, 3 investors, first sale 2016-01-15; directors include Jeffrey Fagnan (Accomplice) and Maria Cirino (.406 Ventures). The only Form D under this CIK. SEC amount used. No lead named. Estimate rule: 4,885,131 / 0.20 = 24,425,655."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2017,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://www.nbcboston.com/news/local/a_look_back_at_5_boston_startups_that_shut_down_and_why/1954158/"
+      ],
+      "notes": "NBC Boston / BostInno look-back: Lexumo, an IoT security startup spun out of Draper Laboratory that launched in 2015 and raised $4.9 million from investors including Accomplice and .406 Ventures, shut down in late 2017; the former CEO cited a product that was not yet functional, competitors with a big lead and onerous Draper licensing terms. No asset sale mentioned. Xconomy's shutdown story ('Lexumo... Calls It Quits', Sept 2017 per search snippet) could not be opened (certificate error)."
+    },
+    "real_investors": [
+      "Accomplice",
+      ".406 Ventures",
+      "Draper Laboratory"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Only one round; amount $4.885M is just under the $5M mark. (2) Outcome sourced to one opened article (NBC Boston look-back) that says 'late 2017'; Xconomy's dedicated shutdown story was not openable. (3) Investor list conflict: DFJ (VC Post) vs Draper Laboratory (other reports). Lane: w2-pb-B (free sources)."
+  }
+]
