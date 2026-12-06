@@ -507,3 +507,9 @@
 - **What I did:** Tianyun decided to drop MegaBots (c0136), because both Form Ds tick only "Debt" and no source says the notes were convertible. Moved the record to `logs/dropped/c0136-megabots.json`. Batch 07 now has 19 records (3 in 2016); the missing 2016 failure will come from a later batch. Validation: 0 errors, mix rule ok.
 - **What went wrong:** nothing.
 - **Tianyun's time:**
+
+## 2026-12-06 — Batches 08–10 (wave 1 of the remaining failures)
+- **What I did:** 10 research agents (one entry year and one lane each) wrote 41 failure records; combined into batches 08–10 (no duplicates, 0 validation errors). 4 fresh verifiers checked the game-driving numbers and every weak spot. Applied 3 corrections and Tianyun's decisions: Chute dropped (debt-only Form D, like MegaBots); Oyster, Origami Logic and Bitglass kept at failure values; Optimus Ride keeps its 2016 entry; Gigster, Fixed and Zirx kept. Result: 40 verified failures, 16 of them with entry rounds ≥ $5M.
+- **What went wrong:** the web-search cap (about 200 per agent turn) stopped several lanes early, leaving 19 ids empty; then the 5-hour usage limit stopped five agents, and the computer sleeping stopped one verifier. Verifiers found 2 wrong dates and 1 missed round.
+- **How it was fixed:** resumed each stopped agent with SendMessage (fresh budget); kept the computer awake while agents run; corrections logged in `logs/errors.md`. Empty ids are refilled in wave 2.
+- **Tianyun's time:**

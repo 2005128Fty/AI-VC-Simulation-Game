@@ -128,8 +128,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) entry round has no press report; amount and date are from the Jan 2013 Form D ($1,225,001 sold of $2.5M offered; no amendment found); (2) the Oct 2013 round has no series label; (3) the Apr 2014 round and the 2017 Series C rely on Wikipedia (citing CNN and WSJ) (WSJ is paywalled); (4) total funding = sum of Form Ds ($300,000 2012 + 2013-2016 rounds) + $21M 2017 = 53025934; Nieman Lab says $60M, Wikipedia $52M as of Apr 2017; (5) Bustle bought 'what's left of the company' at a reported price, so the reported-price rule (upper bound) is used, not the asset-sale $0 rule. Founded 2011 as PolicyMic by Chris Altchek and Jake Horowitz (Wikipedia). No pre-entry business metrics found (the comScore figures in TechCrunch are from Sept 2013, after the entry round)."
   },
@@ -249,8 +249,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) the Jul 2013 Form D ($9.91M) is larger than the press Series A ($6.85M); if the $1M seed converted into it, total funding double-counts up to $1M; (2) the Series B post-money ($71.6M) comes from an ambiguous Grocery Dive sentence; if a verifier reads it differently, switch the Series B to the estimate rule and drop the cap on the Series A-1 (A-1 would be 50978113); (3) the 2018 $40M round has no Form D and no series label; (4) outcome uses the asset-sale rule (Target bought technology assets; Deliv wound down). Total funding = $1M + SEC amounts + $40M = 81890802, consistent with TechCrunch's 'more than $80 million'. No pre-entry metrics (trials only)."
   },
@@ -319,8 +319,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) no Form D found, so round amounts and dates are press figures; (2) the exit was an all-stock merger into private Brickstream with no value disclosed, coded as an undisclosed-price acquisition (0.5x); Nomi holders received equity in the combined company, whose later value is unknown. Team: CEO was a chief technical architect at a large enterprise-software company; co-founders came from a social-marketing software company sold to a large tech firm (TechCrunch Feb 2013). No pre-entry business metrics (pilots only)."
   },
@@ -339,7 +339,7 @@
     ],
     "rounds": [
       {
-        "date": "2013-04",
+        "date": "2013-01",
         "type": "Seed",
         "amount": 1000000,
         "post_money": 5000000,
@@ -348,7 +348,8 @@
         "leads": [],
         "sources": [
           "https://techcrunch.com/2013/04/29/floored-generates-customizable-3d-models-for-real-estate/",
-          "https://techcrunch.com/2013/12/19/floored-raises-5-26-million-to-make-more-3d-scans-for-real-estate-with-its-kinect-like-sensors/"
+          "https://techcrunch.com/2013/12/19/floored-raises-5-26-million-to-make-more-3d-scans-for-real-estate-with-its-kinect-like-sensors/",
+          "https://www.vcpost.com/articles/20015/20131219/nycs-floored-secures-5-3m-series-round-develop-3d-modeling.htm"
         ],
         "notes": "TechCrunch Apr 29, 2013 (TechCrunch Disrupt NY 2013): the New York-based startup 'has raised $1 million' from Lerer Ventures, Brooklyn Bridge Ventures, Felicis Ventures, Two Sigma Ventures, Red Swan Ventures and two angels. TechCrunch Dec 19, 2013: 'Previously, the company had raised $1 million in seed funding.' No Form D for the seed (only one Form D under this CIK, for the Dec 2013 round; company incorporated 2012 as Lofty, Inc.), so the first press report (2013-04) is used. Post-money not reported: 1000000 / 0.20 = 5000000."
       },
@@ -391,8 +392,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. Correction (wrong date): entry 2013-04 -> 2013-01, seed close announced in January 2013 per VC Post (Dec 2013)."
     },
     "research_notes": "WEAK SPOTS: (1) the $1M seed has no Form D; its date is the first press report (Apr 2013) and it may have closed in 2012 (company incorporated 2012); if a source shows a 2012 close, the entry year would be 2012; (2) Form D Series A ($6.40M) is higher than the press figure ($5.26M); total funding 7395726 vs Crunchbase-cited $7.36M; (3) acquisition price undisclosed, so 0.5x. Customers at the Series A included several large commercial landlords and brokerages (TechCrunch Dec 2013); no dated pre-seed metrics, so no pitch_facts."
   },
@@ -496,8 +497,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed. Tianyun 2026-12-06: keep; entry amount may include YC's standard deal (not broken out)."
     },
     "research_notes": "WEAK SPOTS: (1) Outcome coding: TechCrunch's headline says Fixed 'gets acquired by a law firm', but the body says the deal is 'for the technology, not the talent', so it is coded as a technology-only sale = $0 shutdown under rules v2.2. If Tianyun reads it as the company being acquired, it becomes acquired / funding_0_5x = 925,000 (still a failure). (2) Entry amount $1.2M may include YC's standard S14 investment (YC is listed among the backers); without it the outside money is still over $500K. No Form D found, so press amount used. (3) Total funding = 1.2M + 0.65M = 1.85M (TechCrunch rounds it to $1.8M). (4) Founded 2013 is from archive.org captures of getfixed.me (live Oct 2013), not a stated founding date. Mobile app (YC S14) that contests parking tickets for a 25% success fee; San Francisco HQ and debut market (TechCrunch 2014). Mark Cuban named as an investor only in the 2016 article."
   },
@@ -547,8 +548,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Amount: VentureBeat says 'just under $2.5 million'; 2,500,000 is used (no Form D to give the exact figure). (2) Round date is the VentureBeat report (Nov 2014); no Form D, so no first-sale date. (3) YC is among the listed investors; 'new funding since graduating' should exclude YC's standard deal. Founded 2014 by Tristan Zier (former Deloitte CPA, operations at an on-demand cleaning startup) and Yan Lhert (software developer) (VentureBeat, TechCrunch 2014). Free tax and expense tools for independent contractors, paid for by commissions on health insurance sales; insurance in 47 states (VentureBeat). Users included contractors for ride-sharing and delivery apps; no user count reported, so no pitch_facts."
   },
@@ -602,7 +603,7 @@
         "date": "2014-12",
         "metric": "customer companies",
         "value": "more than 600",
-        "quote": "more than 600 customer companies",
+        "quote": "over 600 companies signed up as customers",
         "sources": [
           "https://techcrunch.com/2014/12/11/framed-data-seed/"
         ]
@@ -611,7 +612,7 @@
         "date": "2014-12",
         "metric": "events processed per month",
         "value": "about 2 billion",
-        "quote": "about 2 billion events to be processed each month",
+        "quote": "an aggregate of 2 billion events to process each month",
         "sources": [
           "https://techcrunch.com/2014/12/11/framed-data-seed/"
         ]
@@ -619,8 +620,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. Pitch-fact quotes changed to the source's exact wording."
     },
     "research_notes": "WEAK SPOTS: (1) Earlier money: investors include Innovation Works and the NYU Innovation Fund, which often back companies early; no source reports a separate earlier round or its size, and Square's 2016 article says the company 'previously raised $2 million in seed financing' in total. (2) Founded year 2013 is not sourced (the company was in YC Winter 2014, which began Jan 2014). (3) HQ San Francisco from YC's directory (yc-oss mirror lists San Francisco); the 2014 article does not state HQ. (4) Pitch-fact quotes are paraphrase-level from the Dec 2014 article (same date as the entry round). Product: machine-learning service that predicts which SaaS users will churn and which will upgrade, for companies without in-house data science (TechCrunch 2014). Founder Thomson Nguyen."
   },
@@ -709,8 +710,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Lane exception: found while screening 2014 TechCrunch funding stories, not from an accelerator cohort; co-founder David Tisch was formerly Techstars NY managing director, but the company itself was not an accelerator company. Check it isn't in another agent's lane (claimed in claims.txt before research). (2) Outcome coding: the ShopRunner article headline says 'ShopRunner acquires Spring', but the Compass article says Compass took a portion and 'the rest of Spring's assets' went to ShopRunner; coded as an asset sale = $0 shutdown. If Tianyun reads it as a company acquisition, it becomes acquired / funding_0_5x = 52,500,000 (still a failure). (3) Total funding $105M is TechCrunch's figure ('Backed with $105 million'; the other article says 'more than $100 million'); the listed rounds add to 97.5M, so about $7.5M of rounds between 2015 and 2017 were not found. (4) 2017 post-money is 'nearly $152 million' (PitchBook via TechCrunch). Entry round in stealth (pitch-time card): mobile shopping app with exclusive brand partnerships, 26 full-time staff including 14 engineers; CEO plus co-founder/chairman who ran a seed fund, CTO formerly at a large search company (TechCrunch 2014). Entry round >= $5M."
   },
@@ -767,8 +768,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Outcome price $15M comes from TechCrunch's report of Razer's IPO filing; the filing was not read directly. Deal was described by Razer as a purchase of 'the majority of the assets', paid in Razer shares. (2) Total funding: TechCrunch (Jan 2017) says 'Nextbit had raised $18 million in funding' plus $1.36M on Kickstarter (pre-sales, excluded). Dentsu Ventures invested 'an undisclosed sum' in Sep 2015 (Global Venturing, https://globalventuring.com/blog/2015/09/15/nextbit-picks-up-dentsu-funding/?format=md); not listed as a round because the amount is unknown. The $18M reported total is used. Failure holds either way ($15M < $17.76M SEC Series A alone). (3) Entry round amount uses the SEC figure ($17.76M) rather than the press $18M. HQ San Francisco per the Form D. Pre-product at the round, so no pitch_facts. Team: founders led Android carrier/OEM partnerships and Android power management at a large search company; the CEO previously sold a mobile-device-management startup to a handset maker (TechCrunch)."
   },
@@ -877,8 +878,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Entry amount uses the Form D ($8.0M sold of $9.0M, filed Mar 2014) instead of the press $9.7M (rules v2.3); later closings may not have been filed. (2) Shutdown is coded from an asset/IP sale to Deere with no price plus Wikipedia's 'dissolved'; no formal wind-down announcement was found. (3) Series D was paid in tranches 'subject to certain conditions' (PYMNTS); the full $121M is assumed received. Total funding = 8M + 25M + 30M + 121M = 184M (TechCrunch: 'around $186 million', using the press $9.7M Series A). (4) No Form Ds found for rounds after 2014 (later rounds use press amounts). Founded 2013 (Wikipedia; Form D incorporation 2013). Pre-product at the entry round (Series A funded the move to a working prototype), so no pitch_facts. Team per press release: CEO previously ran a mobile speech-recognition company sold to a large speech-tech firm; CTO founded a wireless company whose technology underpinned LTE, sold to a large chipmaker; design lead was CTO of an optics company."
   },
@@ -950,8 +951,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed. Tianyun 2026-12-06: keep $23.3M (net of cash acquired, flagged estimate; gross not disclosed)."
     },
     "research_notes": "WEAK SPOTS: (1) Outcome value is KAR's purchase price NET of cash acquired ($23.3M); the gross price is not disclosed (brief says use gross), so flagged estimated. (2) BMW i Ventures invested an undisclosed amount in Sep 2015 (TechCrunch, https://techcrunch.com/2015/09/02/on-demand-parking-startup-zirx-gets-funding-from-bmws-venture-arm-eyes-integration-in-bmw-cars/); not listed as a round, so total funding (sum of the two sourced rounds, 36,555,631) is a floor; TechCrunch 2018 says 'over $36.4 million'. (3) Entry-round entity match (Grab A Bucket, Inc. = ZIRX) rests on the CEO and the two board members named by TechCrunch. (4) Series A label inferred. Company dropped its consumer valet service in Feb 2016 and relaunched as Stratim (B2B fleet services) in Nov 2017. No pre-entry metrics in the funding article, so no pitch_facts."
   },
@@ -1056,8 +1057,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Acquisition is sourced to one trade article (destinationCRM); the Bizzabo press release (GlobeNewswire) and others returned 403. Check that the company itself, not only its technology, was acquired. (2) Total funding = sum of the four Form Ds (39,781,621); a later round without a Form D may exist (third-party databases list ~$44M over five rounds; not used as a source). (3) 2017 round has no press source and no series label. (4) Series B post-money is TechCrunch's sourced but approximate 'around $100 million' valuation, treated as post-money (could be pre-money). Entry seed $2.1M is under $5M. Product in closed beta at the seed (no usage numbers), so no pitch_facts. HQ New York per Form D and TechCrunch."
   },
@@ -1170,8 +1171,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Entry round structure: the April 2014 $4M closing has no Form D and is counted with the October Series A closing as one $14.0M round (both sources call it one $14M Series A). If Tianyun prefers to treat the April $4M as a separate seed (entry 2014-04, $4M), the entry round changes; still 2014 either way. (2) Total funding = $4M + five Form D amounts = 73,686,354; SiliconANGLE (citing Crunchbase) says $50M, which is below the SEC filings, so the SEC sum is used. (3) Rounds after 2014 use Form D first-sale dates and amounts; press dates not looked up (web search budget ran out). The 2017 round label is not sourced. (4) Founded: VentureBeat says founded January 2014; the Form D lists Delaware incorporation in 2013. Leak note: founder previously co-founded an enterprise-mobility company (not checked in detail). Product in private beta at the round, no metrics, so no pitch_facts. HQ Mountain View per the 2014 Form D (later Palo Alto)."
   },
@@ -1224,8 +1225,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Outcome coding: Cross River's release describes buying the 'platform' and 'members of the team' (asset sale -> $0 shutdown under rule (a)), but the founders' YC profiles say Seed 'exited to' / was 'sold to' Cross River Bank; if the verifier reads it as a company acquisition, value would be 0.5 x 5.2M = 2.6M (funding_0_5x) - still a failure either way. (2) Entry amount rests on Crunchbase News ('some $5 million'); the company's own Oct 2015 Medium post could not be opened. (3) Total funding $5.2M is Crunchbase data cited by Crunchbase News; the extra ~$0.2M over the $5M round is presumably YC's standard deal, but no source breaks it out, and no source mentions an earlier angel round. YC W15 company (YC's deal not counted). Founded 2014 by two former employees of a consumer online-banking startup; launched a banking API in Feb 2015 (TechCrunch, Feb 17, 2015: https://techcrunch.com/2015/02/17/yc-backed-seed-wants-to-reinvent-business-banking), accepting business users case by case; no pre-entry user numbers found, so no pitch_facts. Entry round $5M (>= $5M)."
   },
@@ -1312,8 +1313,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed. Tianyun 2026-12-06: keep; entry amount may include YC's standard deal (not broken out)."
     },
     "research_notes": "WEAK SPOTS: (1) The $2.5M seed figure includes Y Combinator's money ('from the accelerator, Greylock...'); YC's share is not broken out, so the entry amount may overstate the outside round by roughly YC's standard deal. (2) Total funding $32.5M is as of Aug 2017 (TechCrunch); no later round before the 2021 sale was found (a Jan 2019 TechCrunch headline in the TC archive calls it '$32M-funded', not opened). (3) Acquisition price undisclosed; distressed per the buyer's own release. YC S15 company. Founded by two engineers (one a former growth/product lead at a large social-gaming company) about a year before Dec 2015 (TechCrunch), so founded 2014. Launched Jul 22, 2015; entry round dated to the launch-day report. Post-entry metrics (US$1M booked within two weeks of launch, 300+ customers by Dec 2015) are after the entry date, so no pitch_facts. Entry round $2.5M (< $5M)."
   }

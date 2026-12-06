@@ -17,16 +17,16 @@ Research: 10 agents, one entry year and one discovery lane each (a YC/accelerato
 
 | id | Company | Entry round | Outcome | Total funding |
 |---|---|---|---|---|
-| c0140 | 42Floors | 2012-11 Series A $5.0M ★ | acquired 2018 (Knotel), 0.5× = $8.68M | $17.4M |
+| c0140 | 42Floors | 2012-09 Series A $5.0M ★ | acquired 2018 (Knotel), 0.5× = $8.68M | $17.4M |
 | c0141 | SendHub | 2012-04 Seed $2.0M | acquired 2016 (Cameo Global), 0.5× = $5.0M | $10.0M |
-| c0142 | Chute | 2012-07 Seed notes $2.68M (Form D, "debt" box) | acquired 2018 (ESW Capital), 0.5× = $8.40M | $16.8M |
+| ~~c0142~~ | ~~Chute~~ dropped 2026-12-06 | 2012-07 Seed notes $2.68M (Form D, "debt" box) | acquired 2018 (ESW Capital), 0.5× = $8.40M | $16.8M |
 | c0143 | MyVR | 2012-09 Seed $1.4M | acquired 2021 (Guesty), 0.5× = $3.75M | $7.5M |
 | c0144 | Ubooly | 2012-09 Seed $1.80M (Form D/A) | acquired 2014 (Cartwheel Kids), 0.5× = $1.41M | $2.83M |
 | c0146 | Oyster (ebooks) | 2012-10 Seed $3.0M | shutdown 2015 (team to Google) | $17.0M |
 | c0147 | Electric Imp | 2012-05 Series A $7.9M ★ | acquired 2019 (Twilio), 0.5× = $21.95M | $43.9M |
 | c0148 | Threadflip | 2012-04 Seed $1.6M | shutdown 2016 (founders to Le Tote) | $21.1M |
 | c0149 | Silvercar | 2012-03 Series A $11.53M ★ (Form D date) | acquired 2017 (Audi), 0.5× = $27.19M | $54.4M |
-| c0150 | Origami Logic | 2012-11 Series A $7.96M ★ (Form D) | acquired 2019 (Intuit), 0.5× = $23.98M | $48.0M |
+| c0150 | Origami Logic | 2012-11 Series A $7.96M ★ (Form D) | acquired 2019 (Intuit), 0.5× = $31.58M | $63.2M |
 | c0152 | Meta (AR glasses) | 2013-02 Seed notes $3.4M (Form D) | shutdown 2019 (lender foreclosure) | $83.1M |
 | c0153 | Buttercoin | 2013-08 Seed $1.6M | shutdown 2015 | $1.6M |
 | c0158 | Bitglass | 2013-02 Series A $10.02M ★ (Form D date) | acquired 2021 (Forcepoint), 0.5× = $74.54M | $149.1M |
@@ -34,7 +34,7 @@ Research: 10 agents, one entry year and one discovery lane each (a YC/accelerato
 | c0160 | Mic | 2013-01 Seed $1.23M (Form D) | acquired 2018 (Bustle), upper bound $5.0M | $53.0M |
 | c0161 | Deliv | 2013-03 Seed $1.0M | shutdown 2020 (Target bought technology) | $81.9M |
 | c0162 | Nomi | 2013-02 Seed $3.0M | acquired 2014 (all-stock merger, Brickstream), 0.5× = $6.5M | $13.0M |
-| c0163 | Floored | 2013-04 Seed $1.0M | acquired 2017 (CBRE), 0.5× = $3.7M | $7.4M |
+| c0163 | Floored | 2013-01 Seed $1.0M | acquired 2017 (CBRE), 0.5× = $3.7M | $7.4M |
 | c0164 | Fixed | 2014-07 Seed $1.2M | shutdown 2016 (law firm bought technology) | $1.85M |
 | c0165 | Zen99 | 2014-11 Seed $2.5M | shutdown 2015 | $2.5M |
 | c0166 | Framed Data | 2014-12 Seed $2.0M | shutdown 2016 (team to Square) | $2.0M |
@@ -110,8 +110,21 @@ Research: 10 agents, one entry year and one discovery lane each (a YC/accelerato
 - **Abundant Robotics:** seed amount from later reports.
 - **Optimus Ride:** an Oct 2015 Form D for $500K ticks only "Debt". Ignored under the rules (debt-only Form D), so the 2016 seed is the entry. Look for any source saying the 2015 money was a convertible note.
 
-## Decisions for Tianyun
-(filled in after verification)
+## Verification (fresh agents, 2026-12-06)
+- **4 verifiers, 41 records:** 37 verified at first pass, 4 needed Tianyun's decision (Chute, Oyster, Origami Logic, Bitglass). After her decisions: **40 verified, 1 dropped (Chute)**. All 40 are failures.
+- **Corrections (logged in `logs/errors.md`):**
+  - c0140 42Floors: entry 2012-11 → **2012-09** (first report PandoDaily, per TechCrunch). Two pitch facts dated 2012-11 removed.
+  - c0163 Floored: entry 2013-04 → **2013-01** (VC Post: seed close announced in January).
+  - c0150 Origami Logic: missed Jan 2018 $15.2M round added (Calcalist); total $63.2M; value **$31.58M** (0.5×). Intuit announced the deal 2019-05-28.
+  - c0149 Silvercar: Skift (2018) added as the source that Audi completed the purchase in 2017.
+  - c0166 Framed Data: pitch-fact quotes changed to the source's exact wording.
+- **Weak spots resolved:** Vera is one $14M Series A first announced Nov 2014 (no April announcement found). Spring, Seed, Light, Framed Data: asset or team-only deals, $0 confirmed. Reflect, x.ai, Progressly: the company itself was acquired (0.5× stands). Honest Dollar's Form D names the notes as convertible; no Goldman price found. Electric Imp's 2019 exit year matches Twilio's proxy. Ubooly's May 2012 money ($298K) is under $500K, so the September seed is the entry.
+
+## Decisions for Tianyun (decided 2026-12-06)
+1. ~~Chute~~ **Drop** (debt-only Form D seed, same as MegaBots). Moved to `logs/dropped/c0142-chute.json`.
+2. ~~Oyster, Origami Logic, Bitglass~~ **Keep at failure values.** Oyster: Fortune's unnamed sources put a Google IP-plus-team deal at $10–25M and say investors got a return; kept as a $0 shutdown. Origami Logic: an unnamed source says Intuit paid "not much more than" total funding; kept at 0.5×. Bitglass: Forrester analysts estimated $200–300M; kept at 0.5×. (No official price for any of them.)
+3. ~~Optimus Ride~~ **Keep the 2016 entry** (the Oct 2015 debt-only Form D is ignored).
+4. ~~Gigster, Fixed, Zirx~~ **Keep as is** (entry amounts may include YC's standard deal; Zirx's price is net of cash acquired, flagged estimate).
 
 ## Skipped (so later batches don't re-check)
 - Entry round not in the lane's year: Coin (2014), BloomThat, Apptimize, One Month (2014 seeds), WayUp (2014), Primary Data, Wildcard, RadPad (2013), Edyn, Doblet, Rocketrip, Le Tote, TerrAvion, Replenish, Sproutling, MadeSolid, Bitnet, NextVR, Scaled Inference, Peloton Technology, Life On Air, SOLS, MatterFab, Happy Home, Rylo, Reali, Fungible, DeepScale, Knotel, Domio, Fuzzy, Mindstrong, Pixvana, Operator, Nucleus, Modsy, Katerra, Cure Forward (2014 Form D), Virool, Amiato (2013), Tempo AI, Curious, Bluebox, MobileSpaces, Highfive, littleBits, Speakaboos, Breakthrough, Hall, Ionic Security, Leap Motion, Snapguide, InfoArmy, Retrofit, CloudVelox, Motif, Viddy, Dot & Bo

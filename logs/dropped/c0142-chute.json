@@ -1,0 +1,108 @@
+{
+  "id": "c0142",
+  "real_name": "Chute Corp",
+  "founded": 2011,
+  "hq": "San Francisco, CA",
+  "sector": "Marketing Tech / User-Generated Content",
+  "entry_round_index": 0,
+  "total_funding": 16805357,
+  "total_funding_sources": [
+    "https://www.sec.gov/Archives/edgar/data/1527061/000152706113000001/primary_doc.xml",
+    "https://www.sec.gov/Archives/edgar/data/1527061/000152706113000002/primary_doc.xml",
+    "https://www.sec.gov/Archives/edgar/data/1527061/000152706114000001/primary_doc.xml",
+    "https://www.sec.gov/Archives/edgar/data/1527061/000152706117000002/primary_doc.xml",
+    "https://siliconangle.com/2017/03/30/chute-raises-4-1m-user-generated-content-platform-enterprise",
+    "https://thelettertwo.com/2018/06/26/user-generated-marketing-service-chute-acquired-by-private-equity-firm-esw-capital/"
+  ],
+  "rounds": [
+    {
+      "date": "2012-07",
+      "type": "Seed",
+      "amount": 2681080,
+      "post_money": 13405400,
+      "post_money_estimated": true,
+      "post_money_basis": "estimate_rule",
+      "instrument": "convertible_note",
+      "leads": [
+        "Freestyle Capital"
+      ],
+      "sources": [
+        "https://techcrunch.com/2012/07/24/chute-seed-round/",
+        "https://www.sec.gov/Archives/edgar/data/1527061/000152706113000001/primary_doc.xml"
+      ],
+      "notes": "TechCrunch Jul 24, 2012: YC-backed Chute took '$2.7 million in seed funding'; 'Freestyle Capital led Chute's first raise', with Battery Ventures, USVP, Salesforce.com and angels. Form D (filed late, Mar 26, 2013; CIK 1527061; San Francisco; incorporated 2011): $2,681,080 sold of $3,000,000 offered, first sale Apr 16, 2012, 22 investors, security type 'debt' (a seed note; treated as a convertible note, as in batch 02). This is the company's first Form D, and no earlier outside round is mentioned. Rule (b): SEC amount $2,681,080 used (press $2.7M). Press date is 3 months after first sale, so 2012-07. No valuation cap reported: 2,681,080 / 0.20 = 13,405,400."
+    },
+    {
+      "date": "2013-05",
+      "type": "Series A",
+      "amount": 7071997,
+      "post_money": 32145441,
+      "post_money_estimated": true,
+      "post_money_basis": "estimate_rule",
+      "leads": [
+        "Foundry Group"
+      ],
+      "sources": [
+        "https://techcrunch.com/2013/05/07/chute-series-a/",
+        "https://www.sec.gov/Archives/edgar/data/1527061/000152706113000002/primary_doc.xml"
+      ],
+      "notes": "TechCrunch May 7, 2013: '$7 million in Series A Funding' led by Foundry Group with Freestyle Capital and USVP; 'previously raised a $2.7 million seed round'. Form D: equity, $7,071,997 sold, first sale Apr 22, 2013, 4 investors. Rule (b): SEC amount used. Estimate: max(7,071,997 / 0.22 = 32,145,441, 13,405,400 + 7,071,997 = 20,477,397) = 32,145,441."
+    },
+    {
+      "date": "2014-11",
+      "type": "Series A extension",
+      "amount": 2999997,
+      "post_money": 35145438,
+      "post_money_estimated": true,
+      "post_money_basis": "estimate_rule",
+      "leads": [],
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1527061/000152706114000001/primary_doc.xml"
+      ],
+      "notes": "Form D (filed Dec 3, 2014): equity, $2,999,997 sold, first sale Nov 18, 2014, 4 investors. No press report found, so the Form D first-sale date is used. The series label is not sourced; it sits between the Series A and the 2017 Series B, so the Series A dilution is used. Estimate: max(2,999,997 / 0.22 = 13,636,350, 32,145,441 + 2,999,997 = 35,145,438) = 35,145,438."
+    },
+    {
+      "date": "2017-03",
+      "type": "Series B",
+      "amount": 4052283,
+      "post_money": 39197721,
+      "post_money_estimated": true,
+      "post_money_basis": "estimate_rule",
+      "leads": [
+        "Foundry Group"
+      ],
+      "sources": [
+        "https://siliconangle.com/2017/03/30/chute-raises-4-1m-user-generated-content-platform-enterprise",
+        "https://www.sec.gov/Archives/edgar/data/1527061/000152706117000002/primary_doc.xml"
+      ],
+      "notes": "SiliconAngle Mar 30, 2017: 'a $4.1 million Series B funding round' led by Foundry Group with Salesforce Ventures and USVP; 'more than $16 million' raised in total. Form D (filed Jan 27, 2017): Series B preferred, $4,052,283 sold, first sale Jan 13, 2017, 10 investors. Press date within 6 months, so 2017-03; SEC amount used (rule b). Estimate: max(4,052,283 / 0.18 = 22,512,683, 35,145,438 + 4,052,283 = 39,197,721) = 39,197,721."
+    }
+  ],
+  "outcome": {
+    "type": "acquired",
+    "year": 2018,
+    "date": "2018-06",
+    "value": 8402679,
+    "value_basis": "funding_0_5x",
+    "estimated": true,
+    "sources": [
+      "https://thelettertwo.com/2018/06/26/user-generated-marketing-service-chute-acquired-by-private-equity-firm-esw-capital/"
+    ],
+    "notes": "The Letter Two (Jun 26, 2018): private equity firm ESW Capital acquired Chute, which becomes 'an Ignite Technologies company'; 'Financial terms of the deal weren't disclosed'; Chute had raised '$16 million'. ESW is private (no SEC filing). Company acquired, price undisclosed: 0.5 x 16,805,357 = 8,402,679."
+  },
+  "real_investors": [
+    "Y Combinator",
+    "Freestyle Capital",
+    "Battery Ventures",
+    "U.S. Venture Partners",
+    "Salesforce",
+    "Foundry Group",
+    "Salesforce Ventures"
+  ],
+  "pitch_card": null,
+  "verification": {
+    "status": "mismatch",
+    "notes": "Fresh verifier 2026-12-06. Pending Tianyun: entry Form D ticks only Debt; no source says convertible (MegaBots pattern). Tianyun 2026-12-06: dropped (debt-only Form D seed, same as MegaBots)."
+  },
+  "research_notes": "WEAK SPOTS: (1) the 2012 seed Form D marks 'debt' only; it is treated as a convertible seed note because TechCrunch calls it seed funding from VCs (Freestyle, Battery, USVP) and it was the company's first raise; (2) the Nov 2014 $3M equity round is known only from its Form D (no press, label not sourced); (3) total funding is the sum of the four Form D amounts ($16,805,357; press says 'more than $16 million'); (4) outcome uses 0.5x total funding (undisclosed price). YC W12. HQ San Francisco (all Form Ds). No pre-entry business metrics found (product in beta at the seed; only customer names, which would identify it)."
+}

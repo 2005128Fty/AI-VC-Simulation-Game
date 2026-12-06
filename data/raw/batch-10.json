@@ -111,8 +111,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Seed date: the first press report of the $5.5M seed is LABJ Dec 3, 2015 (the same article as the Series A), so both rounds are dated 2015-12; the Form D first sale is 2015-07-16. (2) Seed label: the press calls it a seed; the Form D calls the stock 'Series A Preferred' and the next round 'Series A-1'. (4) Outcome coded as asset sale = $0; Axios article not opened (403). (5) 2017 round label 'Series C' is ours. Entry $5.55M seed (>= $5M by SEC amount). Founders: CEO a former business-development executive at a consumer-products startup; executive chairman a serial e-commerce founder; COO a former discount-retail strategist (LABJ). Business: online/mobile dollar store, most items about $2. Total funding = sum of the four Form D amounts (77.55M); Global Venturing says 'more than $77m'."
   },
@@ -175,8 +175,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Both rounds are sourced only by Form D (stealth company, no press); round labels come from CB Insights' listing, which is not a citable source. (2) Total funding = sum of the two Form D amounts (24.15M); The Information (paywalled, not opened) reportedly said 'more than $24 million'. (3) Outcome year 2018 rests on The Information's 'closed late last year', relayed by SiliconANGLE and VentureBeat. (4) real_investors not sourced on a public page: Speiser (Form D CEO/director) is a Sutter Hill partner and Dharmaraj (2016 director) a Redpoint partner; verifier may drop this list. Founders: three former search engineers at a large internet company (SiliconANGLE). Product: an 'interest search engine' app that surfaced news and videos on topics users followed. No pre-entry metrics (stealth), so no pitch_facts. Entry under $5M."
   },
@@ -221,8 +221,8 @@
     "real_investors": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Round known only from the Form D (2 investors, not named; no leads). (2) HQ from the Form D address (Berkeley). Founder: former VP of product at a large social network (TechCrunch). Product: an app for hosting public group text conversations that an audience can follow; launched officially April 2016, after the round, so no pre-entry metrics. Entry under $5M."
   },
@@ -276,8 +276,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Outcome: acquisition by a major bank about a year after launch, price undisclosed; coded with the 0.5x rule (a failure). No source found suggesting a good price, but the verifier should look (a reported price would change the value and could make this a non-failure). (2) Outcome month not sourced (TechCrunch says it was announced at SXSW 2016, i.e. about March 2016). (3) Entry is convertible notes with no reported cap. Founders: a design-and-development agency co-founder and a former retirement-plan adviser (TechCrunch). Product: payroll-linked Simple IRA/SEP plans for small businesses, $10 per employee per month, low-fee ETFs; public beta at the round. No pre-entry metrics reported, so no pitch_facts. Entry under $5M."
   },
@@ -362,8 +362,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) the shutdown source is the company's own Medium post, read via the blog's RSS feed because medium.com post pages return 403 to automated fetches; (2) no Form D found, so the round date is the first press report (HIT Consultant, Dec 13, 2016) and the amount is the press figure; (3) total funding = the $2.2M seed only (YC's standard deal excluded, per batch-07 precedent). YC S16 (yc-oss mirror lists it Inactive). Founders met at Yale (Wikipedia, citing MobiHealthNews). Product: patients enter where they received care and e-sign, and the company obtains, digitizes and summarizes their records (HIT Consultant). The blog feed shows posts back to 2015, so the company operated before YC; no pre-YC outside round was found in any source opened. Failure under the mix rule (shutdown, $0)."
   },
@@ -419,8 +419,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) acquired vs asset sale: Silicon Florist and the GeekWire headline (GeekWire returned 403, not opened) say Puppet acquired Reflect, but SiliconAngle phrases it as Puppet acquiring 'Reflect's products and its team'; coded as a company acquisition (0.5x funding). If the verifier reads it as an asset-only sale, rules v2.2 make it a $0 shutdown (still a failure); (2) no Form D found, so amount and date are from TechCrunch; (3) total funding = the $2.5M seed only (the only round any source mentions; Techstars Seattle accelerator money excluded, though Techstars is also listed as a seed participant). Lane: Techstars Seattle alumnus (2016 accelerator-alumni part of the 2016-YC lane). Team: CEO spent six years in data visualization, was the first hire at a cloud-cost startup where he ran design, and was a design partner at a design studio (TechCrunch). Product at the round: 'visualization as a service' for embedding dashboards in web and mobile apps, drag-and-drop, with an API; in private beta with select partners, public beta planned for the following winter. No numeric pre-entry metrics, so pitch_facts is empty. Failure under the mix rule (exit value $1.25M < $2.5M funding)."
   },
@@ -494,8 +494,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) post-money $258M comes from a 2019 TechCrunch article's phrase 'Series A valuation' (read as post-money; if it were pre-money the post would be $315.5M); (2) SEC amount $57.5M used over press $58M (rule v2.3); (3) outcome is a lender-run asset sale with no reported price, coded as a $0 shutdown under rules v2.2; no source names the final buyer. Earlier history: ODG was a 1999 design firm that sold a block of wearable-computing patents to Microsoft in 2014 (TechCrunch); the 2016 Series A was its first outside funding. TechCrunch 2019 also reports an $8M loan from a Chinese firm in 2018 (debt, excluded from rounds and total funding). Total funding = the one equity round (SEC amount). Mix rule: shutdown, failure."
   },
@@ -583,8 +583,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) entry round date: no Form D and no 2016 press; only the year 2016 is sourced (Wikipedia citing Bloomberg), month 01 is a placeholder; (2) the seed may have been raised in more than one closing (database listings, not opened as sources, show April and May 2016 entries); amount $7M is consistent across VentureBeat, the press release arithmetic and Wikipedia; (3) Series B final size undisclosed ('at least $60M'); total funding = 7 + 25 + 60 = 92M is a floor; (4) Nvidia price undisclosed, so the 0.5x rule applies; no source suggests a price. Founded early 2016 in Palo Alto by former Google Maps engineers (VentureBeat). In stealth until May 2017, so no pre-entry metrics; a pitch card would need pitch_time. Mix rule: 46M < 92M, failure."
   },
@@ -636,8 +636,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Box's 10-K words it as the Progressly team joining Box; if a verifier reads this as a team-only hire (no company purchase), the outcome becomes a $0 shutdown (still a failure); TechCrunch says Box acquired the company; (2) Box's 10-Q for the quarter ended Jul 31, 2018 (EDGAR full-text hit for 'Progressly') reports only aggregate acquisition amounts (about $0.5M cash, $1.1M stock, $0.9M contingent, for this and another deal); the page could not be read in full here; (3) founded year 2013 is the Form D incorporation year (TechCrunch 2016 says 'roughly two year old'). No pre-entry metrics reported. Mix rule: 3.0M < 6.0M, failure."
   },
@@ -688,8 +688,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) no Form D found, so the round amount and date rest on TechCrunch alone; an earlier unreported seed is possible but no source mentions one; (2) founded year 2015 is approximate: no source states it; the company's GitHub organization was created May 20, 2015 (api.github.com/orgs/attic-labs); (3) total funding = the one known round; (4) price undisclosed, 0.5x rule. Team: co-founders came from browser and web-standards engineering at a large search company (TechCrunch). No pre-entry metrics (product launched with the round). Mix rule: 4.05M < 8.1M, failure."
   },
@@ -782,8 +782,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) seed amount ($2M) was undisclosed at the time and comes from later reports (TechCrunch 2017, The Robot Report 2021); no Form D; (2) seed dated to Aug 2016, the first press report that it had closed; (3) founded: The Robot Report says 2016, TechCrunch (Aug 2016) says co-founded 'about a year ago'; 2016 used; (4) HQ Menlo Park (at SRI) on the entry date, later Hayward. Total funding = 2M + 10M = 12M (matches The Robot Report's ~$12M). Mix rule: shutdown, failure."
   },
@@ -884,8 +884,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed. Tianyun 2026-12-06: keep the 2016 entry (the Oct 2015 debt-only Form D is ignored)."
     },
     "research_notes": "WEAK SPOTS: (1) DECISION FLAG: EDGAR shows an earlier Form D (signed Oct 20, 2015; Miami address) marked DEBT only, $500,000 sold of $1,500,000, 1 investor. Under the rules a debt-only Form D is ignored, so the Oct 2016 seed is the entry round. But the company's later 'debt' Form D (2017) was convertible notes that converted into the Series A, so the 2015 filing may also be a convertible note (possibly the $1M gap between the $5.25M press seed and the $4.25M seed Form D). If Tianyun counts it as a note round, the entry would be a $500K note in Oct 2015 (2015 pool); (2) all three amounts use SEC figures per rule v2.3 (press: $5.25M, $18M, $50M); total funding = 42,977,581 by SEC sums vs 'more than $73m' in Global Venturing; (3) Series A and B dated to Form D first sale (press articles not opened). HQ Cambridge MA on the entry date (Form D), later Boston. Mix rule: shutdown, failure."
   }
