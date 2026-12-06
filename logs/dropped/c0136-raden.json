@@ -1,0 +1,59 @@
+[
+  {
+    "id": "c0136",
+    "real_name": "Raden",
+    "founded": 2014,
+    "hq": "New York, NY",
+    "sector": "Consumer / Travel Hardware",
+    "entry_round_index": 0,
+    "total_funding": 3500000,
+    "total_funding_sources": [
+      "https://www.prweb.com/releases/raden_launches_design_forward_app_connected_luggage_to_provide_a_superior_end_to_end_travel_experience_announces_3_5m_seed_round/prweb13279103.htm",
+      "https://fortune.com/2017/02/17/raden-smart-luggage/"
+    ],
+    "rounds": [
+      {
+        "date": "2016-03",
+        "type": "Seed",
+        "amount": 3500000,
+        "post_money": 17500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "First Round Capital",
+          "Lerer Hippeau Ventures"
+        ],
+        "sources": [
+          "https://www.prweb.com/releases/raden_launches_design_forward_app_connected_luggage_to_provide_a_superior_end_to_end_travel_experience_announces_3_5m_seed_round/prweb13279103.htm",
+          "https://fortune.com/2017/02/17/raden-smart-luggage/"
+        ],
+        "notes": "Press release (PRWeb, New York, 2016-03-29): $3.5M seed round led by First Round Capital and Lerer Hippeau Ventures, with Silas Chou, Pritzker Group, Kal Vepuri and Rachel Zoe. Fortune (2017-02-17): 'Raden raised $3.5 million in venture capital from First Round Capital and Lerer Hippeau Ventures.' No Form D found on EDGAR under the name Raden, so the date is the first press report (2016-03). No valuation reported. Estimate rule: 3.5M / 0.20 = 17.5M."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2018,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://www.engadget.com/2018/05/17/smart-luggage-company-raden-shuts-down-airline-regulations/",
+        "https://www.buzzfeednews.com/article/leticiamiranda/this-smart-luggage-company-is-going-out-of-business"
+      ],
+      "notes": "Engadget (2018-05-17) quotes Raden's website: 'Raden is no longer in operation.' BuzzFeed News (2018-05-17): Raden was forced to shut down after airlines required passengers to remove and check the lithium batteries; Stage Fund bought Raden's debt for less than $2M and planned a full acquisition within 60 days. No completed acquisition was found, so it is coded as a shutdown ($0)."
+    },
+    "real_investors": [
+      "First Round Capital",
+      "Lerer Hippeau Ventures",
+      "Pritzker Group",
+      "Silas Chou",
+      "Kal Vepuri",
+      "Rachel Zoe"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "mismatch",
+      "notes": "Dropped 2026-12-05 (Tianyun, batch 07 decision 4): an earlier angel round of unknown size (Fortune, Mar 2016) may be the real entry round. Kept here for reference only."
+    },
+    "research_notes": "Weak spots: (1) Round date: a Business Insider India copy (Apr 2016) says the seed round closed in June 2015; the first press report is the 2016-03-29 release and no Form D was found, so 2016-03 is used. If a 2015 Form D exists, the entry year would move to 2015. (2) Outcome: BuzzFeed reports Stage Fund bought Raden's debt (under $2M) and planned to acquire the business; no completed acquisition found. If one is found, the rule would be the lower of the $2M upper limit and 0.5x funding ($1.75M). (3) Total funding $3.5M is the only round found. (4) Founded 2014 is inferred: the release says nearly two years in stealth before the March 2016 launch, and Fortune (Feb 2017) says the founder started 'three years ago'. Entry round below $5M. Product launched with the round (pre-launch at the round)."
+  }
+]
