@@ -1,0 +1,892 @@
+[
+  {
+    "id": "c0182",
+    "real_name": "Hollar Inc.",
+    "founded": 2015,
+    "hq": "Santa Monica, CA",
+    "sector": "Consumer / E-commerce",
+    "entry_round_index": 0,
+    "total_funding": 77550000,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1649563/000164956315000002/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1649563/000164956315000004/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1649563/000164956316000008/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1649563/000164956317000001/primary_doc.xml",
+      "https://globalventuring.com/hollar-five-below-for-acquisition"
+    ],
+    "rounds": [
+      {
+        "date": "2015-12",
+        "type": "Seed",
+        "amount": 5550000,
+        "post_money": 27750000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://labusinessjournal.com/technology/hollar-raises-12-million-few-months-after-seed-rou/",
+          "https://www.sec.gov/Archives/edgar/data/1649563/000164956315000001/primary_doc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1649563/000164956315000002/primary_doc.xml"
+        ],
+        "notes": "LA Business Journal (Dec 3, 2015): Hollar 'closed a $12 million Series A round just four months after raising a $5.5 million seed round'; HQ Santa Monica. This is the first press report of the seed found, so the date is 2015-12 (Form D first sale Jul 16, 2015 is less than 6 months earlier). Form D (filed Aug 3, 2015; incorporated 2015): equity, 'Series A Preferred Stock', $5,300,000 sold to 10 investors, first sale 2015-07-16; amended Dec 1, 2015 (D/A): $5,550,000 sold to 12 investors. SEC amount used (press says $5.5M). The press calls it the seed round, so labeled Seed (the company's preferred-stock series name is 'Series A'). No earlier Form D under this CIK. Post-money not reported; Forge page returned 403. Estimate rule: 5,550,000 / 0.20 = 27,750,000."
+      },
+      {
+        "date": "2015-12",
+        "type": "Series A",
+        "amount": 12000012,
+        "post_money": 54545509,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Index Ventures"
+        ],
+        "sources": [
+          "https://labusinessjournal.com/technology/hollar-raises-12-million-few-months-after-seed-rou/",
+          "https://www.sec.gov/Archives/edgar/data/1649563/000164956315000003/primary_doc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1649563/000164956315000004/primary_doc.xml"
+        ],
+        "notes": "LA Business Journal (Dec 3, 2015): $12 million Series A led by Index Ventures with Lightspeed Venture Partners, Pritzker Group Venture Capital, Forerunner Ventures and BAM Ventures. Form D (filed Dec 2, 2015; D/A Dec 8, 2015): 'Series A-1 Preferred Stock', $12,000,012 sold to 11 investors, first sale 2015-11-25. SEC amount used. Estimate rule: max(12,000,012 / 0.22 = 54,545,509, 27,750,000 + 12,000,012 = 39,750,012) = 54,545,509. A separate Form D (filed Feb 9, 2016) for a $25,000 warrant to buy Series A-1 stock is not counted."
+      },
+      {
+        "date": "2016-11",
+        "type": "Series B",
+        "amount": 29999993,
+        "post_money": 166666628,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Kleiner Perkins Caufield & Byers"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/11/03/hollar-snags-another-30-million-for-its-fast-growing-dollar-store-app",
+          "https://www.sec.gov/Archives/edgar/data/1649563/000164956316000008/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (Nov 3, 2016): $30 million Series B led by KPCB with Comcast Ventures and Greycroft plus existing investors; total raised $47.5M; valuation not disclosed. Form D (filed Nov 21, 2016): equity, $29,999,993 sold, first sale 2016-10-28. SEC amount used. Estimate rule: max(29,999,993 / 0.18 = 166,666,628, 54,545,509 + 29,999,993 = 84,545,502) = 166,666,628."
+      },
+      {
+        "date": "2017-11",
+        "type": "Series C",
+        "amount": 29999995,
+        "post_money": 199999967,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1649563/000164956317000001/primary_doc.xml",
+          "https://globalventuring.com/hollar-five-below-for-acquisition"
+        ],
+        "notes": "Form D (filed Dec 12, 2017): equity, $29,999,995 sold of $40,331,760 offered, 8 investors, first sale 2017-11-27. No press announcement found, so the Form D first-sale date is used. Global Venturing (Feb 2020): 'a further $30m from unnamed investors in 2017, according to a regulatory filing'. Label 'Series C' is ours (no source names the series). Estimate rule: max(29,999,995 / 0.15 = 199,999,967, 166,666,628 + 29,999,995 = 196,666,623) = 199,999,967."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2020,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://globalventuring.com/hollar-five-below-for-acquisition",
+        "https://socaltech.com/hollar_no_more_as_five_below_rebrands_site/s-0080044.html"
+      ],
+      "notes": "Global Venturing (Feb 14, 2020): Five Below 'has acquired the assets of Hollar'; price not disclosed by either company; Hollar's website and app were expected to close and some employees join Five Below. Axios (Feb 11, 2020, not opened: 403) had reported Hollar was expected to wind down. Asset-only sale with no price = shutdown ($0) under rules v2.2. Five Below's FY2020 10-K mentions only 're-launch of our e-commerce website on the Hollar platform', with no price."
+    },
+    "real_investors": [
+      "Index Ventures",
+      "Lightspeed Venture Partners",
+      "Kleiner Perkins",
+      "Forerunner Ventures",
+      "Pritzker Group Venture Capital",
+      "Comcast Ventures",
+      "Greycroft"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2015-12",
+        "metric": "employees",
+        "value": "30",
+        "quote": "The 30-person company plans to launch an app in the next couple of weeks",
+        "sources": [
+          "https://labusinessjournal.com/technology/hollar-raises-12-million-few-months-after-seed-rou/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Seed date: the first press report of the $5.5M seed is LABJ Dec 3, 2015 (the same article as the Series A), so both rounds are dated 2015-12; the Form D first sale is 2015-07-16. (2) Seed label: the press calls it a seed; the Form D calls the stock 'Series A Preferred' and the next round 'Series A-1'. (4) Outcome coded as asset sale = $0; Axios article not opened (403). (5) 2017 round label 'Series C' is ours. Entry $5.55M seed (>= $5M by SEC amount). Founders: CEO a former business-development executive at a consumer-products startup; executive chairman a serial e-commerce founder; COO a former discount-retail strategist (LABJ). Business: online/mobile dollar store, most items about $2. Total funding = sum of the four Form D amounts (77.55M); Global Venturing says 'more than $77m'."
+  },
+  {
+    "id": "c0183",
+    "real_name": "Laserlike, Inc.",
+    "founded": 2015,
+    "hq": "Palo Alto, CA",
+    "sector": "Consumer Internet / Search & Discovery",
+    "entry_round_index": 0,
+    "total_funding": 24149984,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1649543/000164954315000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1649543/000164954316000004/primary_doc.xml"
+    ],
+    "rounds": [
+      {
+        "date": "2015-09",
+        "type": "Series A",
+        "amount": 4175000,
+        "post_money": 18977273,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1649543/000164954315000001/primary_doc.xml"
+        ],
+        "notes": "Form D (filed Sep 18, 2015; Delaware, incorporated 2015; address 755 Page Mill Road, Palo Alto): equity, $4,175,000 sold of $5,000,000 offered, 22 investors, first sale 2015-09-09. Related persons: Michael L. Speiser (President/CEO, director), co-founders Srinivasan Venkatachary and Anand Shukla, director Rene Bonvanie. The company was in stealth and no press report of the round was found, so the Form D first-sale date is used. First Form D under this CIK. Label 'Series A' follows CB Insights' listing (secondary; the Form D gives no series name). Post-money not reported. Estimate rule: 4,175,000 / 0.22 = 18,977,273."
+      },
+      {
+        "date": "2016-11",
+        "type": "Series B",
+        "amount": 19974984,
+        "post_money": 110972133,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1649543/000164954316000004/primary_doc.xml"
+        ],
+        "notes": "Form D (filed Dec 14, 2016; address Mountain View, CA): equity, $19,974,984 sold of $20,955,263 offered, 20 investors, first sale 2016-11-23; new director Satish Dharmaraj. No press report found; Form D first-sale date used. Label 'Series B' follows CB Insights' listing (secondary). Estimate rule: max(19,974,984 / 0.18 = 110,972,133, 18,977,273 + 19,974,984 = 38,952,257) = 110,972,133."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2018,
+      "value": 12074992,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://siliconangle.com/2019/03/13/apple-reveals-acquired-ai-startup-called-laserlike-last-year-aiming-improve-siri/",
+        "https://www.macrumors.com/2019/03/13/apple-acquires-machine-learning-startup-laserlike/",
+        "https://venturebeat.com/ai/apple-bought-laserlike-an-ml-startup-that-might-make-siri-smarter"
+      ],
+      "notes": "SiliconANGLE and VentureBeat (Mar 13, 2019), citing The Information: Apple acquired Laserlike and 'the acquisition closed late last year' (2018); price not disclosed. MacRumors: Apple acquired the 'four-year-old' startup 'last year'; the team joined Apple's AI group; its app is no longer available. The company itself was acquired at an undisclosed price, so 0.5 x 24,149,984 = 12,074,992. Apple did not file a price."
+    },
+    "real_investors": [
+      "Sutter Hill Ventures",
+      "Redpoint Ventures"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Both rounds are sourced only by Form D (stealth company, no press); round labels come from CB Insights' listing, which is not a citable source. (2) Total funding = sum of the two Form D amounts (24.15M); The Information (paywalled, not opened) reportedly said 'more than $24 million'. (3) Outcome year 2018 rests on The Information's 'closed late last year', relayed by SiliconANGLE and VentureBeat. (4) real_investors not sourced on a public page: Speiser (Form D CEO/director) is a Sutter Hill partner and Dharmaraj (2016 director) a Redpoint partner; verifier may drop this list. Founders: three former search engineers at a large internet company (SiliconANGLE). Product: an 'interest search engine' app that surfaced news and videos on topics users followed. No pre-entry metrics (stealth), so no pitch_facts. Entry under $5M."
+  },
+  {
+    "id": "c0184",
+    "real_name": "Talkshow Industries, Inc.",
+    "founded": 2015,
+    "hq": "Berkeley, CA",
+    "sector": "Consumer Internet / Social Media",
+    "entry_round_index": 0,
+    "total_funding": 2349999,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1656163/000165616315000001/primary_doc.xml",
+      "https://techcrunch.com/2016/11/01/its-curtains-for-talkshow-launched-by-former-twitter-vp-michael-sippey/"
+    ],
+    "rounds": [
+      {
+        "date": "2015-10",
+        "type": "Series A",
+        "amount": 2349999,
+        "post_money": 10681814,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1656163/000165616315000001/primary_doc.xml",
+          "https://techcrunch.com/2016/11/01/its-curtains-for-talkshow-launched-by-former-twitter-vp-michael-sippey/"
+        ],
+        "notes": "Form D (filed Oct 20, 2015; Delaware, incorporated 2015; address Berkeley, CA; executive officer Michael Sippey): 'Series A Convertible Preferred Stock', $2,349,999 sold of $2,499,999 offered, 2 investors, first sale 2015-10-09. TechCrunch (Nov 1, 2016): the company 'appears to have raised $2.3 million last year' per this Form D and never publicly announced outside funding, so the Form D first-sale date is used. Only Form D under this CIK. Post-money not reported. Estimate rule: 2,349,999 / 0.22 = 10,681,814."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2016,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/2016/11/01/its-curtains-for-talkshow-launched-by-former-twitter-vp-michael-sippey/"
+      ],
+      "notes": "TechCrunch (Nov 1, 2016): Talkshow removed from the App Store immediately; shows became read-only Nov 8 and the service shut down completely on Dec 1, 2016. No sale reported."
+    },
+    "real_investors": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Round known only from the Form D (2 investors, not named; no leads). (2) HQ from the Form D address (Berkeley). Founder: former VP of product at a large social network (TechCrunch). Product: an app for hosting public group text conversations that an audience can follow; launched officially April 2016, after the round, so no pre-entry metrics. Entry under $5M."
+  },
+  {
+    "id": "c0185",
+    "real_name": "Honest Dollar, Inc.",
+    "founded": 2014,
+    "hq": "Austin, TX",
+    "sector": "Fintech / Retirement Plans",
+    "entry_round_index": 0,
+    "total_funding": 3000000,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1637184/000163718415000002/primary_doc.xml",
+      "https://techcrunch.com/2015/03/15/honest-dollar/"
+    ],
+    "rounds": [
+      {
+        "date": "2015-03",
+        "type": "Seed",
+        "amount": 3000000,
+        "post_money": 15000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "convertible_note",
+        "leads": [
+          "Expansive Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/03/15/honest-dollar/",
+          "https://www.sec.gov/Archives/edgar/data/1637184/000163718415000001/primary_doc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1637184/000163718415000002/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (Mar 15, 2015): Austin-based Honest Dollar raised a '$3 million' seed round led by Expansive Ventures with Formation 8, Core Innovation Capital and Mint's founder. Form D (filed Mar 20, 2015; Delaware, incorporated 2014; Austin address): 'Subordinated Convertible Promissory Notes', $2,675,000 sold of $3,000,000, 9 investors, first sale 2015-01-20; amended Oct 5, 2015 (D/A): $3,000,000 sold to 16 investors. SEC amount (latest amendment) used; it equals the press figure. Press date is within 6 months of first sale, so 2015-03. Convertible notes, counted as a round under the rules; no valuation cap reported, so estimate rule: 3,000,000 / 0.20 = 15,000,000. Only Form D filings under this CIK (no earlier round found)."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2016,
+      "value": 1500000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://techcrunch.com/2016/09/04/william-hurley-on-honest-dollars-sale-to-goldman-sachs/"
+      ],
+      "notes": "TechCrunch (Sep 4, 2016): Honest Dollar 'won' SXSW 'this year by announcing its acquisition by Goldman Sachs', 'only one year after its launch'; the whole company was acquired; no price given. Goldman did not file a price. Undisclosed price: 0.5 x 3,000,000 = 1,500,000."
+    },
+    "real_investors": [
+      "Expansive Ventures",
+      "Formation 8",
+      "Core Innovation Capital"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Outcome: acquisition by a major bank about a year after launch, price undisclosed; coded with the 0.5x rule (a failure). No source found suggesting a good price, but the verifier should look (a reported price would change the value and could make this a non-failure). (2) Outcome month not sourced (TechCrunch says it was announced at SXSW 2016, i.e. about March 2016). (3) Entry is convertible notes with no reported cap. Founders: a design-and-development agency co-founder and a former retirement-plan adviser (TechCrunch). Product: payroll-linked Simple IRA/SEP plans for small businesses, $10 per employee per month, low-fee ETFs; public beta at the round. No pre-entry metrics reported, so no pitch_facts. Entry under $5M."
+  },
+  {
+    "id": "c0188",
+    "real_name": "PatientBank",
+    "founded": 2015,
+    "hq": "San Francisco, CA",
+    "sector": "Healthcare / Health IT",
+    "entry_round_index": 0,
+    "total_funding": 2200000,
+    "total_funding_sources": [
+      "https://hitconsultant.net/2016/12/13/patientbank-lands-2-2m-f/",
+      "https://medcitynews.com/2016/12/patientbank-medical-records-retrieval/"
+    ],
+    "rounds": [
+      {
+        "date": "2016-12",
+        "type": "Seed",
+        "amount": 2200000,
+        "post_money": 11000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "General Catalyst",
+          "Khosla Ventures"
+        ],
+        "sources": [
+          "https://hitconsultant.net/2016/12/13/patientbank-lands-2-2m-f/",
+          "https://medcitynews.com/2016/12/patientbank-medical-records-retrieval/"
+        ],
+        "notes": "HIT Consultant (Dec 13, 2016): PatientBank, a Y Combinator-backed startup, 'has raised $2.2 million seed funding', co-led by General Catalyst and Khosla Ventures with participation from SV Angel, Spectrum 28 and Data Collective; the team 'was accepted into the Y Combinator S16 batch'. MedCity News (Dec 16, 2016) gives the same amount and investors (plus angels), HQ San Francisco. No earlier outside round reported (YC's standard deal excluded as an accelerator deal). No Form D found on EDGAR full-text search for 'PatientBank' or company search 'patient bank'. Post-money not reported: 2.2M / 0.20 = 11,000,000."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2018,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://medium.com/feed/patientbank-blog",
+        "https://medium.com/patientbank-blog/saying-goodbye-to-patientbank-7456247851b6"
+      ],
+      "notes": "Company blog post 'Saying goodbye to PatientBank' (Jan 4, 2018): 'We are no longer accepting new medical record requests and are closing down the entire product on January 12, 2018.' Users had until 5pm PT on January 12, 2018 to download their records. No acquisition mentioned. The post page itself returns 403 to automated fetches (Cloudflare); its text was read through the blog's public RSS feed (first URL)."
+    },
+    "real_investors": [
+      "General Catalyst",
+      "Khosla Ventures",
+      "SV Angel",
+      "Spectrum 28",
+      "Data Collective",
+      "Y Combinator"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2016-12",
+        "metric": "medical record requests completed",
+        "value": "over 11,000",
+        "quote": "over 11,000 request for medical records",
+        "sources": [
+          "https://hitconsultant.net/2016/12/13/patientbank-lands-2-2m-f/"
+        ]
+      },
+      {
+        "date": "2016-12",
+        "metric": "hospitals records obtained from",
+        "value": "over 2,500",
+        "quote": "over 2,500 hospitals",
+        "sources": [
+          "https://hitconsultant.net/2016/12/13/patientbank-lands-2-2m-f/"
+        ]
+      },
+      {
+        "date": "2016-12",
+        "metric": "price",
+        "value": "$30 processing fee per medical record",
+        "quote": "a processing fee of $30 for each medical record",
+        "sources": [
+          "https://hitconsultant.net/2016/12/13/patientbank-lands-2-2m-f/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) the shutdown source is the company's own Medium post, read via the blog's RSS feed because medium.com post pages return 403 to automated fetches; (2) no Form D found, so the round date is the first press report (HIT Consultant, Dec 13, 2016) and the amount is the press figure; (3) total funding = the $2.2M seed only (YC's standard deal excluded, per batch-07 precedent). YC S16 (yc-oss mirror lists it Inactive). Founders met at Yale (Wikipedia, citing MobiHealthNews). Product: patients enter where they received care and e-sign, and the company obtains, digitizes and summarizes their records (HIT Consultant). The blog feed shows posts back to 2015, so the company operated before YC; no pre-YC outside round was found in any source opened. Failure under the mix rule (shutdown, $0)."
+  },
+  {
+    "id": "c0189",
+    "real_name": "Reflect Technologies (Reflect)",
+    "founded": 2015,
+    "hq": "Portland, OR",
+    "sector": "Enterprise Software / Data Visualization",
+    "entry_round_index": 0,
+    "total_funding": 2500000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2016/07/26/data-visualization-service-reflect-raises-2-5m-seed-round-led-by-dfj/",
+      "https://siliconangle.com/2018/06/07/devops-automation-firm-puppet-acquires-reflect-data-visualization-tools"
+    ],
+    "rounds": [
+      {
+        "date": "2016-07",
+        "type": "Seed",
+        "amount": 2500000,
+        "post_money": 12500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Draper Fisher Jurvetson"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/07/26/data-visualization-service-reflect-raises-2-5m-seed-round-led-by-dfj/"
+        ],
+        "notes": "TechCrunch (Jul 26, 2016): Portland-based Reflect raised an oversubscribed '$2.5 million' seed round led by Draper Fisher Jurvetson, with Founders' Co-Op, Liquid 2 Ventures, Techstars, Stanford University and angels including Ilya Sukhar and Alex Payne. No earlier funding mentioned. SiliconAngle (Jun 7, 2018) confirms Reflect 'previously raised $2.5 million in a seed capital funding round in 2016'. No Form D found on EDGAR full-text search ('Reflect Technologies'; 'Reflect' + 'Portland', 2015-2017). Post-money not reported: 2.5M / 0.20 = 12,500,000."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2018,
+      "date": "2018-06",
+      "value": 1250000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://siliconflorist.com/2018/06/07/portland-startup-reflect-acquired-by-portland-mainstay-puppet/",
+        "https://siliconangle.com/2018/06/07/devops-automation-firm-puppet-acquires-reflect-data-visualization-tools"
+      ],
+      "notes": "Silicon Florist (Jun 7, 2018): Puppet acquired Reflect; 'Terms of the deal were not disclosed'; 'Reflect is an alum of Techstars Seattle'; founder: 'We started Reflect three years ago.' SiliconAngle (Jun 7, 2018): Puppet will acquire 'both Reflect's products and its team of less than 10 people'; terms 'were not disclosed'. Puppet was privately held, so no SEC filing price. Sources describe the company as acquired, so the undisclosed-price rule applies: 0.5 x 2,500,000 = 1,250,000."
+    },
+    "real_investors": [
+      "Draper Fisher Jurvetson",
+      "Founders' Co-Op",
+      "Liquid 2 Ventures",
+      "Techstars",
+      "Stanford University"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) acquired vs asset sale: Silicon Florist and the GeekWire headline (GeekWire returned 403, not opened) say Puppet acquired Reflect, but SiliconAngle phrases it as Puppet acquiring 'Reflect's products and its team'; coded as a company acquisition (0.5x funding). If the verifier reads it as an asset-only sale, rules v2.2 make it a $0 shutdown (still a failure); (2) no Form D found, so amount and date are from TechCrunch; (3) total funding = the $2.5M seed only (the only round any source mentions; Techstars Seattle accelerator money excluded, though Techstars is also listed as a seed participant). Lane: Techstars Seattle alumnus (2016 accelerator-alumni part of the 2016-YC lane). Team: CEO spent six years in data visualization, was the first hire at a cloud-cost startup where he ran design, and was a design partner at a design studio (TechCrunch). Product at the round: 'visualization as a service' for embedding dashboards in web and mobile apps, drag-and-drop, with an API; in private beta with select partners, public beta planned for the following winter. No numeric pre-entry metrics, so pitch_facts is empty. Failure under the mix rule (exit value $1.25M < $2.5M funding)."
+  },
+  {
+    "id": "c0194",
+    "real_name": "Osterhout Group, Inc. (Osterhout Design Group, ODG)",
+    "founded": 1999,
+    "hq": "San Francisco, CA",
+    "sector": "Hardware / AR Smart Glasses",
+    "entry_round_index": 0,
+    "total_funding": 57500000,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1691200/000169120016000001/primary_doc.xml",
+      "https://techcrunch.com/2016/12/01/smartglasses-maker-odg-scores-58m-in-series-a-led-by-21st-century-fox/",
+      "https://techcrunch.com/2019/01/10/an-ar-glasses-pioneer-collapses/"
+    ],
+    "rounds": [
+      {
+        "date": "2016-12",
+        "type": "Series A",
+        "amount": 57500000,
+        "post_money": 258000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "21st Century Fox"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/12/01/smartglasses-maker-odg-scores-58m-in-series-a-led-by-21st-century-fox/",
+          "https://www.sec.gov/Archives/edgar/data/1691200/000169120016000001/primary_doc.xml",
+          "https://techcrunch.com/2019/01/10/an-ar-glasses-pioneer-collapses/"
+        ],
+        "notes": "TechCrunch Dec 1, 2016: ODG 'closed a $58 million Series A led by 21st Century Fox' with Shenzhen O-film Tech and Vanfund Urban Investment & Development plus individual investors; 'the company's first bout of outside funding' (founded 1999, HQ San Francisco). Form D (Osterhout Group, Inc., CIK 1691200, 153 Townsend St, San Francisco; signed Dec 5, 2016): equity, $57,500,000 sold of $100,000,000 offered, first sale Nov 28, 2016, 7 investors; it is the only Form D under this CIK. Rule v2.3: the SEC amount ($57.5M) is used instead of the press $58M. Press date is within 6 months of first sale, so 2016-12. Post-money: TechCrunch Jan 10, 2019 cites a '$258 million Series A valuation'; read as post-money ($258M = $200M pre + $58M). Forge Global not checked (pages return 403 to this agent)."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2019,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/2019/01/10/an-ar-glasses-pioneer-collapses/",
+        "https://next.reality.news/news/odgs-remning-inventory-physical-assets-become-avlable-purchase-via-auction-0193474/"
+      ],
+      "notes": "TechCrunch (Jan 10, 2019): ODG 'falls apart as acquisition offers dissipate'; it had burned through its funding by early 2018, shrank to a skeleton crew, and Hilco Streambank was running a sale of its assets (107 issued patents, 83 pending applications) the following week. No whole-company sale happened: Magic Leap signed a letter of intent in late 2018 (final proposed price $35M per a source) but the deal fell through, and Facebook, Razer and Lenovo talks also failed. Next Reality: the story of ODG 'has come to an end'; its remaining inventory and physical assets were auctioned by Heritage Global Partners. Asset-only sale with no reported price, so a $0 shutdown under rules v2.2 (year 2019)."
+    },
+    "real_investors": [
+      "21st Century Fox",
+      "Shenzhen O-film Tech Co.",
+      "Vanfund Urban Investment & Development Co."
+    ],
+    "pitch_facts": [
+      {
+        "date": "2016-12",
+        "metric": "product price and market",
+        "value": "latest headset model priced at $2,750; sold for hands-free enterprise uses (checklists, notifications); consumer products planned",
+        "quote": "costs $2,750",
+        "sources": [
+          "https://techcrunch.com/2016/12/01/smartglasses-maker-odg-scores-58m-in-series-a-led-by-21st-century-fox/"
+        ]
+      },
+      {
+        "date": "2016-12",
+        "metric": "prior investment",
+        "value": "company had spent tens of millions of dollars over about eight years on smart glasses before raising outside money",
+        "quote": "tens of millions of dollars",
+        "sources": [
+          "https://techcrunch.com/2016/12/01/smartglasses-maker-odg-scores-58m-in-series-a-led-by-21st-century-fox/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) post-money $258M comes from a 2019 TechCrunch article's phrase 'Series A valuation' (read as post-money; if it were pre-money the post would be $315.5M); (2) SEC amount $57.5M used over press $58M (rule v2.3); (3) outcome is a lender-run asset sale with no reported price, coded as a $0 shutdown under rules v2.2; no source names the final buyer. Earlier history: ODG was a 1999 design firm that sold a block of wearable-computing patents to Microsoft in 2014 (TechCrunch); the 2016 Series A was its first outside funding. TechCrunch 2019 also reports an $8M loan from a Chinese firm in 2018 (debt, excluded from rounds and total funding). Total funding = the one equity round (SEC amount). Mix rule: shutdown, failure."
+  },
+  {
+    "id": "c0195",
+    "real_name": "DeepMap, Inc.",
+    "founded": 2016,
+    "hq": "Palo Alto, CA",
+    "sector": "Autonomous Vehicles / HD Mapping Software",
+    "entry_round_index": 0,
+    "total_funding": 92000000,
+    "total_funding_sources": [
+      "https://rss.globenewswire.com/news-release/2017/05/04/1052969/0/en/DeepMap-Announces-32-Million-Investment-from-Accel-Andreessen-Horowitz-and-GSR-Ventures-to-Map-the-Future-of-Self-Driving-Vehicles.html",
+      "https://techcrunch.com/2018/11/01/deepmap-a-maker-of-hd-maps-for-self-driving-raised-at-least-60m-at-a-450m-valuation/"
+    ],
+    "rounds": [
+      {
+        "date": "2016-01",
+        "type": "Seed",
+        "amount": 7000000,
+        "post_money": 35000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "date_estimated": true,
+        "leads": [
+          "Andreessen Horowitz"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/DeepMap",
+          "https://venturebeat.com/business/founded-by-former-google-and-apple-engineers-deepmap-is-building-maps-for-self-driving-cars",
+          "https://rss.globenewswire.com/news-release/2017/05/04/1052969/0/en/DeepMap-Announces-32-Million-Investment-from-Accel-Andreessen-Horowitz-and-GSR-Ventures-to-Map-the-Future-of-Self-Driving-Vehicles.html"
+        ],
+        "notes": "Wikipedia (citing Bloomberg, May 4, 2017): 'Also in 2016, the company raised $7 million in initial funding.' VentureBeat (May 4, 2017): founded 'early last year' (2016); seed investor GSR Ventures 'had previously invested about $7 million'; total raised since inception $32M. Press release (May 4, 2017): the $25M Series A 'brings the company's total raise to $32 million', so the pre-A seed was $7M (consistent). The company was in stealth: no contemporary press report and no Form D found (EDGAR full-text search for 'DeepMap' returns no Form D), so the round is dated to the earliest supported year, 2016, month 01 as a placeholder (date_estimated). Post-money not reported: 7M / 0.20 = 35,000,000. Forge Global not checked (403)."
+      },
+      {
+        "date": "2017-05",
+        "type": "Series A",
+        "amount": 25000000,
+        "post_money": 113636364,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Accel"
+        ],
+        "sources": [
+          "https://rss.globenewswire.com/news-release/2017/05/04/1052969/0/en/DeepMap-Announces-32-Million-Investment-from-Accel-Andreessen-Horowitz-and-GSR-Ventures-to-Map-the-Future-of-Self-Driving-Vehicles.html",
+          "https://venturebeat.com/business/founded-by-former-google-and-apple-engineers-deepmap-is-building-maps-for-self-driving-cars"
+        ],
+        "notes": "Press release May 4, 2017 (Palo Alto): '$25 million Series A round led by Accel' with seed investors Andreessen Horowitz and GSR Ventures. Estimate: max(25M / 0.22 = 113,636,364, 35M + 25M = 60M) = 113,636,364; below the cap (next reported pre-money = 450M - 60M = 390M)."
+      },
+      {
+        "date": "2018-11",
+        "type": "Series B",
+        "amount": 60000000,
+        "post_money": 450000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2018/11/01/deepmap-a-maker-of-hd-maps-for-self-driving-raised-at-least-60m-at-a-450m-valuation/"
+        ],
+        "notes": "TechCrunch Nov 1, 2018: DeepMap filed papers in July for a '$60 million Series B round'; investors include Generation Investment Management, Andreessen Horowitz, Accel, GSR Ventures, Robert Bosch Venture Capital and Nvidia; PitchBook 'notes that the round puts the valuation of DeepMap at $450 million post-money' (the body also mentions 'at least $475 million' if Generation's money is included; the final size was not disclosed). $60M and $450M post used."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2021,
+      "date": "2021-06",
+      "value": 46000000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://techcrunch.com/2021/06/10/nvidia-acquires-hi-def-mapping-startup-deepmap-to-bolster-av-technology/",
+        "https://en.wikipedia.org/wiki/DeepMap"
+      ],
+      "notes": "TechCrunch (Jun 10, 2021): Nvidia is acquiring DeepMap, expected to close in Q3 2021; terms not disclosed. The company itself was acquired, price undisclosed, so 0.5 x total funding = 0.5 x 92,000,000 = 46,000,000 (rules v1.8)."
+    },
+    "real_investors": [
+      "Andreessen Horowitz",
+      "GSR Ventures",
+      "Accel",
+      "Generation Investment Management",
+      "Robert Bosch Venture Capital",
+      "Nvidia"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) entry round date: no Form D and no 2016 press; only the year 2016 is sourced (Wikipedia citing Bloomberg), month 01 is a placeholder; (2) the seed may have been raised in more than one closing (database listings, not opened as sources, show April and May 2016 entries); amount $7M is consistent across VentureBeat, the press release arithmetic and Wikipedia; (3) Series B final size undisclosed ('at least $60M'); total funding = 7 + 25 + 60 = 92M is a floor; (4) Nvidia price undisclosed, so the 0.5x rule applies; no source suggests a price. Founded early 2016 in Palo Alto by former Google Maps engineers (VentureBeat). In stealth until May 2017, so no pre-entry metrics; a pitch card would need pitch_time. Mix rule: 46M < 92M, failure."
+  },
+  {
+    "id": "c0196",
+    "real_name": "Progressly, Inc.",
+    "founded": 2013,
+    "hq": "Redwood City, CA",
+    "sector": "Enterprise Software / Workflow Automation",
+    "entry_round_index": 0,
+    "total_funding": 5998853,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1679654/000167965416000001/primary_doc.xml",
+      "https://techcrunch.com/2018/06/01/box-acquires-progressly-to-expand-workflow-options/"
+    ],
+    "rounds": [
+      {
+        "date": "2016-09",
+        "type": "Series A",
+        "amount": 5998853,
+        "post_money": 27267514,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "8VC"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/09/20/business-process-platform-progressly-nabs-ruslan-belkin-and-announces-6m-series-a-from-8vc/",
+          "https://www.sec.gov/Archives/edgar/data/1679654/000167965416000001/primary_doc.xml"
+        ],
+        "notes": "TechCrunch Sep 20, 2016: Progressly 'formally announced' a '$6 million Series A from 8VC' (roughly two years old; platform for enterprise action plans and process analytics). Form D (Progressly, Inc., CIK 1679654, Redwood City; incorporated in California 2013; signed Jul 22, 2016): Series A preferred, $5,998,853 sold of $6,998,853 offered, first sale Jul 12, 2016, 14 investors; the only Form D under this CIK. Rule v2.3: SEC amount used. Press date within 6 months of first sale, so 2016-09. No earlier outside round found. Post-money not reported: 5,998,853 / 0.22 = 27,267,514. Forge Global not checked (403)."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2018,
+      "date": "2018-06",
+      "value": 2999426,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://techcrunch.com/2018/06/01/box-acquires-progressly-to-expand-workflow-options/",
+        "https://www.sec.gov/Archives/edgar/data/1372612/000156459019008669/box-10k_20190131.htm"
+      ],
+      "notes": "TechCrunch (Jun 1, 2018): 'Box acquires Progressly'; all 12 employees join Box; purchase price not disclosed; the company 'has raised $6 million, according to data on Crunchbase.' Box's FY2019 10-K mentions only that 'the team from Progressly, a workflow automations company, joined us in May 2018' and gives no deal price. Company acquired with undisclosed price: 0.5 x 5,998,853 = 2,999,427 (rules v1.8)."
+    },
+    "real_investors": [
+      "8VC"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Box's 10-K words it as the Progressly team joining Box; if a verifier reads this as a team-only hire (no company purchase), the outcome becomes a $0 shutdown (still a failure); TechCrunch says Box acquired the company; (2) Box's 10-Q for the quarter ended Jul 31, 2018 (EDGAR full-text hit for 'Progressly') reports only aggregate acquisition amounts (about $0.5M cash, $1.1M stock, $0.9M contingent, for this and another deal); the page could not be read in full here; (3) founded year 2013 is the Form D incorporation year (TechCrunch 2016 says 'roughly two year old'). No pre-entry metrics reported. Mix rule: 3.0M < 6.0M, failure."
+  },
+  {
+    "id": "c0197",
+    "real_name": "Attic Labs, Inc.",
+    "founded": 2015,
+    "hq": "San Francisco, CA",
+    "sector": "Enterprise Software / Databases",
+    "entry_round_index": 0,
+    "total_funding": 8100000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2016/08/02/attic-labs-noms-noms/",
+      "https://techcrunch.com/2018/01/08/salesforce-acquires-attic-labs-the-startup-behind-decentralized-database-noms/"
+    ],
+    "rounds": [
+      {
+        "date": "2016-08",
+        "type": "Series A",
+        "amount": 8100000,
+        "post_money": 36818182,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Greylock Partners"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/08/02/attic-labs-noms-noms/"
+        ],
+        "notes": "TechCrunch Aug 2, 2016: Attic Labs (San Francisco) raised an '$8.1 million Series A round led by Greylock', with Harrison Metal and several angels; launched its decentralized database the same day. No earlier round mentioned. No Form D found (EDGAR company search and full-text search for 'Attic Labs' return only Salesforce subsidiary lists). Post-money not reported: 8.1M / 0.22 = 36,818,182. Forge Global not checked (403)."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2018,
+      "date": "2018-01",
+      "value": 4050000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://techcrunch.com/2018/01/08/salesforce-acquires-attic-labs-the-startup-behind-decentralized-database-noms/"
+      ],
+      "notes": "TechCrunch (Jan 8, 2018): Attic Labs 'is being acquired by Salesforce'; 'Terms of the deal, Salesforce's first acquisition of 2018, were undisclosed'; the team joins Quip; the database stays open source with 'no immediate plans for additional work'. Company acquired, price undisclosed: 0.5 x 8,100,000 = 4,050,000 (rules v1.8). Attic Labs appears in Salesforce's 10-K subsidiary lists (Exhibit 21), which give no price."
+    },
+    "real_investors": [
+      "Greylock Partners",
+      "Harrison Metal"
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) no Form D found, so the round amount and date rest on TechCrunch alone; an earlier unreported seed is possible but no source mentions one; (2) founded year 2015 is approximate: no source states it; the company's GitHub organization was created May 20, 2015 (api.github.com/orgs/attic-labs); (3) total funding = the one known round; (4) price undisclosed, 0.5x rule. Team: co-founders came from browser and web-standards engineering at a large search company (TechCrunch). No pre-entry metrics (product launched with the round). Mix rule: 4.05M < 8.1M, failure."
+  },
+  {
+    "id": "c0198",
+    "real_name": "Abundant Robotics, Inc.",
+    "founded": 2016,
+    "hq": "Menlo Park, CA",
+    "sector": "Robotics / Agriculture",
+    "entry_round_index": 0,
+    "total_funding": 12000000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2017/05/03/abundant-robotics-rakes-in-10-million-for-apple-harvesting-robots/",
+      "https://www.therobotreport.com/abundant-robotics-shuts-down-fruit-harvesting-business/",
+      "https://www.therobotreport.com/wavemaker-labs-acquires-ip-from-agtech-startup-abundant-robotics/"
+    ],
+    "rounds": [
+      {
+        "date": "2016-08",
+        "type": "Seed",
+        "amount": 2000000,
+        "post_money": 10000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "SRI Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/08/10/abundant-robotics-spins-out-of-sri-to-bring-apple-picking-robots-to-the-farm/",
+          "https://techcrunch.com/2017/05/03/abundant-robotics-rakes-in-10-million-for-apple-harvesting-robots/",
+          "https://www.therobotreport.com/abundant-robotics-shuts-down-fruit-harvesting-business/"
+        ],
+        "notes": "TechCrunch Aug 10, 2016: Abundant spun out of SRI (team based at SRI in Menlo Park) and 'closed an equity seed round in addition to its grant funding' (non-dilutive grants from the Washington Tree Fruit Research Commission, not a round); amount undisclosed at the time. TechCrunch May 3, 2017: 'Abundant Robotics had raised $2 million in seed funding'; The Robot Report (Jul 6, 2021): '$2 million from SRI Ventures in 2016'. Dated to the first press report of the closed seed, 2016-08. No Form D found on EDGAR. Post-money not reported: 2M / 0.20 = 10,000,000. The round is above $500K, so it is the entry round."
+      },
+      {
+        "date": "2017-05",
+        "type": "Series A",
+        "amount": 10000000,
+        "post_money": 45454545,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "GV"
+        ],
+        "sources": [
+          "https://techcrunch.com/2017/05/03/abundant-robotics-rakes-in-10-million-for-apple-harvesting-robots/"
+        ],
+        "notes": "TechCrunch May 3, 2017: 'GV (formerly Google Ventures) is leading a $10 million investment', with BayWa AG and Tellus Partners, plus earlier backers Yamaha Motor Company, KPCB Edge and Comet Labs. Estimate: max(10M / 0.22 = 45,454,545, 10M + 10M = 20M) = 45,454,545."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2021,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://www.therobotreport.com/abundant-robotics-shuts-down-fruit-harvesting-business/",
+        "https://www.therobotreport.com/wavemaker-labs-acquires-ip-from-agtech-startup-abundant-robotics/"
+      ],
+      "notes": "The Robot Report (Jul 6, 2021): Hayward-based Abundant Robotics shut down and put its 'intellectual property and assets' up for sale on Jun 29, 2021 after failing to raise another round. The Robot Report (Oct 6, 2021): Wavemaker Labs acquired the IP only, hired no employees, terms undisclosed. Asset-only sale with no price: $0 shutdown (rules v2.2), year 2021."
+    },
+    "real_investors": [
+      "SRI Ventures",
+      "GV",
+      "BayWa AG",
+      "Tellus Partners",
+      "Yamaha Motor Company",
+      "KPCB Edge",
+      "Comet Labs"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2016-08",
+        "metric": "field trials",
+        "value": "field trials with orchards in Washington state and in Australia; robot designed to remove one fruit per second",
+        "quote": "remove one fruit per second",
+        "sources": [
+          "https://techcrunch.com/2016/08/10/abundant-robotics-spins-out-of-sri-to-bring-apple-picking-robots-to-the-farm/"
+        ]
+      },
+      {
+        "date": "2016-08",
+        "metric": "team size",
+        "value": "8 people",
+        "quote": "8-person team",
+        "sources": [
+          "https://techcrunch.com/2016/08/10/abundant-robotics-spins-out-of-sri-to-bring-apple-picking-robots-to-the-farm/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) seed amount ($2M) was undisclosed at the time and comes from later reports (TechCrunch 2017, The Robot Report 2021); no Form D; (2) seed dated to Aug 2016, the first press report that it had closed; (3) founded: The Robot Report says 2016, TechCrunch (Aug 2016) says co-founded 'about a year ago'; 2016 used; (4) HQ Menlo Park (at SRI) on the entry date, later Hayward. Total funding = 2M + 10M = 12M (matches The Robot Report's ~$12M). Mix rule: shutdown, failure."
+  },
+  {
+    "id": "c0199",
+    "real_name": "Optimus Ride Inc.",
+    "founded": 2015,
+    "hq": "Cambridge, MA",
+    "sector": "Autonomous Vehicles / Self-Driving Shuttles",
+    "entry_round_index": 0,
+    "total_funding": 42977581,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1656170/000165617016000003/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1656170/000165617017000003/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1656170/000165617019000002/primary_doc.xml",
+      "https://globalventuring.com/university/exits-january-12-2022/?format=md"
+    ],
+    "rounds": [
+      {
+        "date": "2016-10",
+        "type": "Seed",
+        "amount": 4249997,
+        "post_money": 21249985,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "NextView Ventures",
+          "FirstMark Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2016/10/11/self-driving-tech-startup-optimus-ride-raises-5-25m-seed-round/",
+          "https://www.sec.gov/Archives/edgar/data/1656170/000165617016000003/primary_doc.xml",
+          "https://globalventuring.com/blog/2016/10/13/nvidia-catches-optimus-ride-for-5-3m-seed-round/?format=md"
+        ],
+        "notes": "TechCrunch Oct 11, 2016: MIT spinoff Optimus Ride raised '$5.25 million in seed funding' led by NextView Ventures and FirstMark Capital, with Greycroft, Morado Venture Partners, Haystack, UJ Ventures, Joi Ito and Nvidia. Form D (signed Oct 7, 2016; 485 Massachusetts Ave, Cambridge MA): equity, $4,249,997 sold of $4,249,997, first sale Oct 3, 2016, 10 investors. Rule v2.3: SEC amount $4,249,997 used instead of press $5.25M (the $1M gap may be converted notes; see weak spots). Press date within 6 months, so 2016-10. Post-money not reported: 4,249,997 / 0.20 = 21,249,985. Forge Global returned 403."
+      },
+      {
+        "date": "2017-10",
+        "type": "Series A",
+        "amount": 18017603,
+        "post_money": 81898195,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1656170/000165617017000003/primary_doc.xml",
+          "https://globalventuring.com/university/exits-january-12-2022/?format=md",
+          "https://www.technologyreview.com/2019/02/27/239503/wont-you-be-my-neighborhood-autonomous-vehicle/"
+        ],
+        "notes": "Form D (signed Nov 6, 2017; Boston): equity, $18,017,603 sold, including $2,017,611 of converted principal and interest on convertible promissory notes (the notes were filed on a debt Form D, first sale May 30, 2017, $1,082,500 sold at filing); first sale Oct 27, 2017, 16 investors. Global Venturing (Jan 2022): Series A of $18m in 2017; MIT Technology Review (Feb 2019): '$23.25 million in two rounds' (5.25 + 18). No press article with the exact date was opened, so dated to the Form D first sale (2017-10). Lead not identified in opened sources (F-Prime invested in 2017 per MIT Technology Review). Estimate: max(18,017,603 / 0.22 = 81,898,195, 21,249,985 + 18,017,603 = 39,267,588) = 81,898,195."
+      },
+      {
+        "date": "2019-04",
+        "type": "Series B",
+        "amount": 20709981,
+        "post_money": 115055450,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1656170/000165617019000002/primary_doc.xml",
+          "https://globalventuring.com/university/exits-january-12-2022/?format=md"
+        ],
+        "notes": "Form D (signed Apr 22, 2019; Boston): equity, $20,709,981 sold of $60,000,004 offered, first sale Apr 5, 2019, 13 investors; no later amendment on EDGAR. Global Venturing (Jan 2022): a '$50m' Series B with Energize Ventures, Emerson Collective, FM Capital, Greycroft and FirstMark. Rule v2.3: the SEC amount ($20.7M) is used; the press $50M is noted. No press date located, so dated to the first sale. Estimate: max(20,709,981 / 0.18 = 115,055,450, 81,898,195 + 20,709,981 = 102,608,176) = 115,055,450."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2022,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/?p=2256216",
+        "https://globalventuring.com/university/exits-january-12-2022/?format=md"
+      ],
+      "notes": "TechCrunch (Jan 11, 2022), 'Magna acquires tech, hires engineers of autonomous vehicle startup Optimus Ride': 'Magna has acquired the technology, IP and assets of Optimus Ride' and hired 120+ employees; the startup 'will cease its operations'; the CEO is not joining; terms not disclosed. Global Venturing: Magna bought the 'underlying technology and intellectual property' and the company is 'winding down'. Asset-only sale with no price: $0 shutdown (rules v2.2), year 2022."
+    },
+    "real_investors": [
+      "NextView Ventures",
+      "FirstMark Capital",
+      "Greycroft",
+      "Nvidia",
+      "F-Prime Capital",
+      "Energize Ventures",
+      "Emerson Collective",
+      "FM Capital"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2016-09",
+        "metric": "pilot",
+        "value": "first test of its self-driving platform at a school campus in September 2016",
+        "quote": "September test at Perkins School for the Blind",
+        "sources": [
+          "https://techcrunch.com/2016/10/11/self-driving-tech-startup-optimus-ride-raises-5-25m-seed-round/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) DECISION FLAG: EDGAR shows an earlier Form D (signed Oct 20, 2015; Miami address) marked DEBT only, $500,000 sold of $1,500,000, 1 investor. Under the rules a debt-only Form D is ignored, so the Oct 2016 seed is the entry round. But the company's later 'debt' Form D (2017) was convertible notes that converted into the Series A, so the 2015 filing may also be a convertible note (possibly the $1M gap between the $5.25M press seed and the $4.25M seed Form D). If Tianyun counts it as a note round, the entry would be a $500K note in Oct 2015 (2015 pool); (2) all three amounts use SEC figures per rule v2.3 (press: $5.25M, $18M, $50M); total funding = 42,977,581 by SEC sums vs 'more than $73m' in Global Venturing; (3) Series A and B dated to Form D first sale (press articles not opened). HQ Cambridge MA on the entry date (Form D), later Boston. Mix rule: shutdown, failure."
+  }
+]
