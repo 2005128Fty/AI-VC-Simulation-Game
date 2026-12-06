@@ -99,9 +99,10 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 ## Week 10+ — 200 more failures (Tianyun approved 2026-12-01, rules v2.1)
 Goal: a good player (beats 75% of random funds) lands near 2–3x net. Simulation (400 games per size, current rules): 300 companies → good player 3.2x, median random fund 1.5x; 400 → 2.7x / 1.2x. Added failures need entry rounds about as large as the winners' (about 40% at $5M or more); with small-round failures, "back the biggest rounds" still earns 5.8x at 300.
 - [ ] Batch 07 (20 failures, 4 per entry year) researched and verified 2026-12-05: 19 verified, 1 mismatch (Raden); 9 of 20 entry rounds ≥ $5M; one correction (Zinc, acquirer SEC price). `data/raw/batch-07.json`, review sheet `data/raw/batch-07-review.md` with 6 decisions. Decision 1 done 2026-12-05 (asset-only sale with no price = $0 shutdown, rules v2.2; Jaunt, FlightCar, Ouya, Maple, Zesty recoded; game re-exported). Decision 2 done 2026-12-05 (press vs SEC amount: use SEC, rules v2.3; Rubica, Homepolish, Goldfinch updated). Decisions 3–6 done 2026-12-05 (Bak USA keeps the $20M estimate; Raden dropped, replacement in research; Leap stays in 2015; Clinkle keeps two rounds). **Waiting for the Raden replacement and Tianyun's full review; not merged into the game yet.** Open question: audit the first 100 for press-vs-SEC differences (e.g. Hello's 2015 round: $40M press vs $21.1M Form D).
-- [ ] Batches 08–16 (180 more failures)
-- [ ] Pitch cards + leak tests for the new companies
-- [ ] Re-run the balance simulation after each batch; go to 400 only if a good player is still above 3x
+Order (Tianyun, 2026-12-05): research and verify all 200 first, then pitch cards for all of them, then import into the game and test the difficulty with many simulated games.
+- [ ] Batches 08–16 (180 more failures), each verified by fresh agents
+- [ ] Pitch cards + leak tests for all 200 (started for batch 07, stopped 2026-12-05 to follow this order)
+- [ ] Import into the game, then simulate many games to check the difficulty (good player near 2–3x net); go to 400 only if a good player is still above 3x
 - [x] PitchBook (2026-12-05): Tianyun shares names from her searches (screenshots; the export quota is 10 a day); names only, never cited. Saved in `data/pitchbook/` (not committed).
 
 ## Week 10 — Presentation
