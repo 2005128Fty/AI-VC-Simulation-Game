@@ -107,7 +107,7 @@ Rounds after 2020, including the IPO raise, are applied automatically with amoun
 - **Debt and equity mixed with no reported split:** treat the whole round as equity and flag it (`total_funding_estimated: true`).
 - **Post-money reported only as a range:** use the midpoint and flag it as an estimate (`post_money_basis: "range_midpoint"`).
 - **Convertible note or SAFE:** use the valuation cap as the post-money if it's reported (`post_money_basis: "valuation_cap"`); otherwise use the post-money rule above. Flag both as estimates.
-- **Product shut down and the team joined another company, with no reported price:** a shutdown ($0). The 0.5× rule below applies only when sources say the company itself was acquired. If an outcome can't be sourced at all, skip the company.
+- **Product shut down and the team joined another company, with no reported price:** a shutdown ($0). **Buyer took only the assets, technology or platform (with or without staff), no reported price:** also a shutdown ($0) (Tianyun, 2026-12-05). The 0.5× rule below applies only when sources say the company itself was acquired. If an outcome can't be sourced at all, skip the company.
 - **Acquisition price:** use the acquirer's SEC filing when there is one (the gross consideration, excluding retention, not net of cash acquired). If the price is undisclosed, use 0.5× total funding (`value_basis: "funding_0_5x"`; a failure), because big exits are usually announced. If sources suggest a good outcome, use the reported range. If sources give only an upper limit ("less than $10M"), use the lower of that limit and 0.5× total funding (`"upper_bound"`).
 - **Round amount not reported:** it may be worked out from reported totals when the totals and the other rounds are sourced (`"amount_estimated": true`).
 - **Missing round between entry and exit:** use the same post-money rule for that stage.
@@ -402,7 +402,7 @@ Do not edit `logs/spotcheck.csv`. Tianyun fills it in.
 
 Do not change these without Tianyun's approval:
 - Still-private companies: last post-money valuation, with a 50% haircut if the last round was before 2022
-- Acquisition price: the acquirer's SEC filing when there is one; if undisclosed, 0.5× total funding (or a lower reported upper limit; a reported range if sources suggest a good outcome)
+- Acquisition price: the acquirer's SEC filing when there is one; if undisclosed, 0.5× total funding (or a lower reported upper limit; a reported range if sources suggest a good outcome). An asset-only sale with no price is a $0 shutdown (2026-12-05)
 - Round dates: the first press report, or the SEC first-sale date if there was no press report or the press date is more than 6 months later
 - Entry round: the first institutional round, or the next round if no check size fits the first (round under $500K)
 - Estimated post-money: max(amount ÷ dilution, previous post-money + amount), unless a source says it was a down round; capped at the next reported round's pre-money unless that round was a reported down round

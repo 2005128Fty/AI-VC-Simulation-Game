@@ -1145,17 +1145,16 @@
       }
     ],
     "outcome": {
-      "type": "acquired",
+      "type": "shutdown",
       "year": 2019,
       "date": "2019-09",
-      "value": 50824997.5,
-      "value_basis": "funding_0_5x",
-      "estimated": true,
+      "value": 0,
+      "estimated": false,
       "sources": [
         "https://techcrunch.com/2019/09/30/verizon-picks-up-the-assets-of-disney-backed-vr-startup-jaunt/",
         "https://globalventuring.com/blog/2019/10/01/verizon-takes-jaunt-in-asset-deal/?format=md"
       ],
-      "notes": "TechCrunch (Sep 30, 2019): Verizon bought Jaunt's technology assets, not the company; 'We don't have a price tag on the deal'; Jaunt had laid off a 'significant portion' of staff in Oct 2018 and auctioned office furniture. Global Venturing (Oct 1, 2019): an asset deal, price not disclosed.  No Verizon SEC filing with a price was checked; the verifier may want to confirm none exists. Undisclosed price: 0.5 x total funding (101,649,995) = 50,824,997.5 (rules v1.8 undisclosed asset sale, as for Zesty and Ouya). A failure."
+      "notes": "Rules v2.2 (Tianyun, 2026-12-05): sources say the buyer took only the assets/technology/platform (some staff at most), not the company, and no price was reported, so this is a shutdown ($0). Was acquired at 0.5x total funding. (Old value $50.82M.) TechCrunch (Sep 30, 2019): Verizon bought Jaunt's technology assets, not the company; 'We don't have a price tag on the deal'; Jaunt had laid off a 'significant portion' of staff in Oct 2018 and auctioned office furniture. Global Venturing (Oct 1, 2019): an asset deal, price not disclosed.  No Verizon SEC filing with a price was checked; the verifier may want to confirm none exists. Undisclosed price: 0.5 x total funding (101,649,995) = 50,824,997.5 (rules v1.8 undisclosed asset sale, as for Zesty and Ouya). A failure."
     },
     "real_investors": [
       "Redpoint Ventures",

@@ -489,3 +489,9 @@
 - **How it was fixed:** duplicates replaced by agents with exclusive source lanes; the two lost records re-written to an exact path and the batch rebuilt; Zinc corrected from the 424B3 paragraph. All logged in `logs/errors.md`.
 - **Open:** 6 decisions for Tianyun in the review sheet (asset-sale rule conflict, press vs SEC amounts, Bak USA, Raden, Leap, Clinkle). Not merged into the game until she reviews.
 - **Tianyun's time:**
+
+## 2026-12-05 — Asset-only sales are $0 shutdowns (rules v2.2)
+- **Task:** Tianyun's decision on the conflict between rules v1.8 (undisclosed asset sales at 0.5×) and v1.9 (0.5× only when the company itself was acquired): an asset-only sale with no price is a $0 shutdown.
+- **What I did:** rules v2.2 (Unclear outcomes, valuation table, changelog) and CLAUDE.md sections 3 and 11. Checked all 19 undisclosed-price acquisitions: 5 were asset-only by their sources and were recoded to shutdown $0 (FlightCar $20.36M, Ouya $12.5M, Maple $13.0M, Zesty $10.35M in the game; Jaunt $50.82M in batch 07), in companies.json and the raw batch files. Couple, Skurt, Triplebyte, Vessel, Drive.ai, Revolv stay at 0.5× (sources say the company was acquired). Re-exported game/data.js; validation 0 errors (same 5 warnings as before); 33 tests pass.
+- **What went wrong:** nothing. Note: Ouya's buyer said its investors "cashed out" (no amounts); under the rule it is still $0.
+- **Tianyun's time:**

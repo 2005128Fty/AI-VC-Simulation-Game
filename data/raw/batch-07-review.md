@@ -17,7 +17,7 @@ Every record is a failure. 4 per entry year. 9 of 20 have an entry round of $5M 
 | c0128 | Luxe | 2014-10 Seed $5.5M ★ | shutdown 2017 (Volvo bought assets only) | free sources |
 | c0129 | RealtyShares | 2014-04 Seed $1.9M | shutdown 2018 (assets sold 2019) | PitchBook list |
 | c0130 | Rubica | 2016-08 Seed $5.6M ★ (Form D date) | shutdown 2020 | free sources |
-| c0131 | Jaunt | 2014-04 Series A $6.8M ★ | acquired 2019 by Verizon (assets), undisclosed → 0.5× = $50.82M | free sources |
+| c0131 | Jaunt | 2014-04 Series A $6.8M ★ | shutdown 2019 (Verizon bought assets only; rules v2.2) | free sources |
 | c0132 | Closetbox | 2015-08 Seed $1.82M (Form D date) | shutdown 2022 (Chapter 7) | PitchBook list |
 | c0133 | Bak USA | 2015-05 Seed $4.0M | shutdown 2018 | PitchBook list |
 | c0134 | Goldfinch Bio | 2016-12 Series A $55M ★ | shutdown 2023 | free sources |
@@ -63,9 +63,7 @@ Every record is a failure. 4 per entry year. 9 of 20 have an entry round of $5M 
 - Balance re-run (400 games, current rules): with these 20 added, a good player (beats 75% of random funds) goes from 9.8x to **8.9x** net, the median random fund from 7.1x to 5.8x, and "back the biggest rounds" from 15.4x to 12.9x. On track for the 300-company projection (about 3x).
 
 ## Decisions for Tianyun
-1. **Asset sales with no price (rules conflict).** Rules v1.8 (decision 1) says undisclosed "acquisitions and asset sales" use 0.5× total funding. Rules v1.9 (decision 7) says 0.5× only when the company itself was acquired; team-only deals are $0. The game data already mixes both: FlightCar (Mercedes bought the technology) and Triplebyte (Karat bought the core products) are at 0.5×, while SpoonRocket (iFood bought the technology) is $0. In this batch, Luxe and RealtyShares are $0 and Jaunt is 0.5× ($50.8M).
-   - **(a)** Asset-only sale with no price → shutdown $0 (the company wasn't bought; buyers of failed startups' assets usually pay little, and creditors are paid first). Recode Jaunt, FlightCar, Triplebyte.
-   - **(b)** Asset-only sale with no price → 0.5× total funding. Recode Luxe, RealtyShares, SpoonRocket.
+1. ~~Asset sales with no price~~ **Decided 2026-12-05: $0 shutdown** (rules v2.2). Recoded Jaunt here, and FlightCar, Ouya, Maple, Zesty in the game. Couple, Skurt, Triplebyte, Vessel, Drive.ai and Revolv stay at 0.5×: their sources say the company itself was acquired.
 2. **Press amount vs SEC amount sold.** Rubica: press $5.6M invested (closed Jan 2017) vs Form D $1.6M sold. Homepolish: press $20M vs Form D $16.97M. (Goldfinch's $100M vs $69.7M is a later round, not game-driving.) The researchers used the press figures. Keep them, or use the SEC figure?
 3. **Bak USA post-money:** keep the estimate rule ($20M), or use the ~$8M implied by the reported 50% stake?
 4. **Raden:** keep the $3.5M seed as the entry round (the earlier angel round's size is unknown), or drop it and research a replacement?

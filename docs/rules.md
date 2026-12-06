@@ -1,6 +1,6 @@
 # Power Law — Game Rules
 
-> **Status: v2.1 — APPROVED by Tianyun on 2026-12-01** (v2.1 raises the target to 300 companies by adding 200 failures; v2.0 added the 5-new-deals-a-year cap, decision 16a, 2026-11-22).
+> **Status: v2.2 — APPROVED by Tianyun on 2026-12-05** (v2.2: an asset-only sale with no price is a $0 shutdown; v2.1 raised the target to 300 companies by adding 200 failures, 2026-12-01; v2.0 added the 5-new-deals-a-year cap, decision 16a, 2026-11-22).
 > Every rule here comes from CLAUDE.md or from Tianyun's answers (see section 9). Any change needs her approval and a new version number.
 > Tianyun owns this file. Claude may not change it after approval without asking.
 
@@ -128,7 +128,7 @@ These come from CLAUDE.md sections 3 and 11. Every estimated number is flagged i
 | Missing number | Rule |
 |---|---|
 | Lock-up end price (lock-up has ended) | Use the IPO price instead (`value_basis = ipo_price`) |
-| Acquisition price (undisclosed) | Big exits are usually announced, so an undisclosed price usually means a small one. Use **0.5× total funding**, which counts as a failure. If sources suggest a good outcome, use the reported range instead. If sources give only an upper limit (for example "less than $10M"), use the **lower** of that limit and 0.5× total funding. (Rules v1.8; was 1.0× total funding.) |
+| Acquisition price (undisclosed) | Only when sources say **the company itself** was acquired (v2.2; an asset-only sale is a $0 shutdown, see Unclear outcomes). Big exits are usually announced, so an undisclosed price usually means a small one. Use **0.5× total funding**, which counts as a failure. If sources suggest a good outcome, use the reported range instead. If sources give only an upper limit (for example "less than $10M"), use the **lower** of that limit and 0.5× total funding. (Rules v1.8; was 1.0× total funding.) |
 | Round amount (not reported) | It may be worked out from reported totals, if the totals and the other rounds are all sourced. Flag it as an estimate. |
 | Still-private value | Last post-money. Apply a 50% haircut if the last round was before 2022, and no haircut if it was in 2022 or later. |
 | Post-money of a round | `max(amount ÷ standard dilution, previous round's post-money + amount)`, with standard dilution of seed 20%, Series A 22%, Series B 18%, Series C and later 15%. The second term means an estimated round is never a down round (its pre-money can't be below the previous post-money) unless a source says it was a down round. Then only `amount ÷ standard dilution` is used, and the source is cited. **Cap (v1.9):** an estimated post-money can't be higher than the **next reported round's pre-money** (its reported post-money minus its amount), unless that next round was a reported down round. So the estimate = `min(max(...), next reported pre-money)`. *Example:* Drive.ai's June 2017 Series B is capped at $185M because the Sept 2017 round was reported at $200M post ($15M raised). |
@@ -150,7 +150,8 @@ A company counts as US if its HQ was in the US **on the entry round's date**. If
 ### Unclear outcomes (v1.9)
 
 - If the product shut down and the team joined another company with **no reported price**, code it as a **shutdown ($0)**. *Examples:* Phhhoto, Doorman.
-- Use the 0.5× undisclosed-price rule only when sources say **the company itself was acquired**.
+- **(v2.2)** If the buyer bought only the company's **assets, technology or platform** (with or without some staff) and no price was reported, code it as a **shutdown ($0)**. The company wasn't bought, and creditors are paid first from an asset sale. *Examples:* FlightCar, Ouya, Maple, Zesty, Jaunt, Luxe, RealtyShares, SpoonRocket.
+- Use the 0.5× undisclosed-price rule only when sources say **the company itself was acquired**. *Examples:* Couple, Skurt, Triplebyte, Vessel, Drive.ai.
 - If a company's outcome can't be sourced at all, skip it. *Example:* Sixa.
 
 ### Round dates
@@ -250,6 +251,12 @@ For each portfolio company, the reveal shows the real name, the outcome, the fun
 ## 9. Decisions log
 
 Tianyun's answers are listed below. Open: the rest of decision 16 (game balance, see `docs/decision-16-balance.md`).
+
+### Changed in v2.1 → v2.2
+
+| # | Topic | Decision |
+|---|---|---|
+| 1 | Asset-only sale, no price | A **shutdown ($0)**, not 0.5× total funding (Tianyun, 2026-12-05). Replaces the "asset sales" part of v1.8 decision 1. 0.5× stays for undisclosed acquisitions of the company itself. Recoded: FlightCar, Ouya, Maple, Zesty (in the game) and Jaunt (batch 07). |
 
 ### Changed in v2.0 → v2.1
 
@@ -366,6 +373,7 @@ Tianyun's answers are listed below. Open: the rest of decision 16 (game balance,
 ---
 
 ## Changelog
+- v2.2 (2026-12-05): an asset-only sale with no reported price is a $0 shutdown (approved by Tianyun).
 - v2.1 (2026-12-01): target raised to 300 companies (the first 100 plus 200 failures), approved by Tianyun.
 - v1.9 (2026-10-27): US HQ at entry; product-shutdown coding; debt ignored; multi-closing round amounts; pre-IPO notes as a round; estimate cap at the next reported pre-money; earliest supported date.
 - v1.8 (2026-10-27): undisclosed acquisitions at 0.5× total funding (or a lower upper limit); the SEC date is used when the press date is more than 6 months later; derived round amounts allowed (flagged).

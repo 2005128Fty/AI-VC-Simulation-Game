@@ -427,19 +427,18 @@
       }
     ],
     "outcome": {
-      "type": "acquired",
+      "type": "shutdown",
       "year": 2017,
       "date": "2017-05",
-      "value": 13000000,
-      "estimated": true,
-      "value_basis": "funding_0_5x",
+      "value": 0,
+      "estimated": false,
       "sources": [
         "https://www.uktech.news/news/deliveroo-acquires-new-york-based-food-delivery-firm-maple-20170509",
         "https://pymnts.com/?p=370415",
         "https://techcrunch.com/2017/05/08/maple-shuts-down/",
         "https://agfundernews.com/lewis-clark-invests-prepped-food-delivery-startup-territory-nycs-maple-shuts"
       ],
-      "notes": "DECISION FLAG: outcome is ambiguous. PYMNTS (2017-05-09): Maple 'was acquired by Deliveroo' for 'an undisclosed sum'; AgFunder: 'Deliveroo is understood to be buying the technology platform and taking on some of Maple's employees'. TechCrunch (2017-05-08): Maple 'is ceasing operations in New York and teaming up with Deliveroo'; some team members join Deliveroo, 'our technology will be used' by Deliveroo; no price. Recorded as acquired with the undisclosed-price rule 0.5 x $26M = $13M (failure under the mix rule either way). If Tianyun prefers to call this a shutdown, change type to shutdown (value 0)."
+      "notes": "Rules v2.2 (Tianyun, 2026-12-05): sources say the buyer took only the assets/technology/platform (some staff at most), not the company, and no price was reported, so this is a shutdown ($0). Was acquired at 0.5x total funding. (Old value $13.00M.) DECISION FLAG: outcome is ambiguous. PYMNTS (2017-05-09): Maple 'was acquired by Deliveroo' for 'an undisclosed sum'; AgFunder: 'Deliveroo is understood to be buying the technology platform and taking on some of Maple's employees'. TechCrunch (2017-05-08): Maple 'is ceasing operations in New York and teaming up with Deliveroo'; some team members join Deliveroo, 'our technology will be used' by Deliveroo; no price. Recorded as acquired with the undisclosed-price rule 0.5 x $26M = $13M (failure under the mix rule either way). If Tianyun prefers to call this a shutdown, change type to shutdown (value 0)."
     },
     "real_investors": [
       "Thrive Capital",
@@ -546,16 +545,15 @@
       }
     ],
     "outcome": {
-      "type": "acquired",
+      "type": "shutdown",
       "year": 2018,
       "date": "2018-04",
-      "value": 10350000,
-      "estimated": true,
-      "value_basis": "funding_0_5x",
+      "value": 0,
+      "estimated": false,
       "sources": [
         "https://techcrunch.com/2018/04/19/square-acquires-corporate-catering-startup-zesty/"
       ],
-      "notes": "TechCrunch (2018-04-19): Square 'has acquired elements of corporate catering startup Zesty' (assets, to strengthen Caviar for Teams); 'Neither company disclosed financial terms'; Zesty had raised $20.7M. EDGAR full-text search found no Square filing giving a price. Undisclosed price: 0.5 x $20.7M = $10.35M (rules v1.8). An asset sale below total funding is a failure under the mix rule."
+      "notes": "Rules v2.2 (Tianyun, 2026-12-05): sources say the buyer took only the assets/technology/platform (some staff at most), not the company, and no price was reported, so this is a shutdown ($0). Was acquired at 0.5x total funding. (Old value $10.35M.) TechCrunch (2018-04-19): Square 'has acquired elements of corporate catering startup Zesty' (assets, to strengthen Caviar for Teams); 'Neither company disclosed financial terms'; Zesty had raised $20.7M. EDGAR full-text search found no Square filing giving a price. Undisclosed price: 0.5 x $20.7M = $10.35M (rules v1.8). An asset sale below total funding is a failure under the mix rule."
     },
     "real_investors": [
       "Y Combinator",

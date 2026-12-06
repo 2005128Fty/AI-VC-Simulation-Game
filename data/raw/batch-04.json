@@ -954,17 +954,16 @@
       }
     ],
     "outcome": {
-      "type": "acquired",
+      "type": "shutdown",
       "year": 2015,
       "date": "2015-06",
-      "value": 12500000,
-      "estimated": true,
-      "value_basis": "funding_0_5x",
+      "value": 0,
+      "estimated": false,
       "sources": [
         "https://techcrunch.com/2015/07/27/razer-confirms-ouya-acquisition/",
         "https://techcrunch.com/2015/06/10/android-game-console-maker-ouya-in-talks-to-be-acquired-by-razer/"
       ],
-      "notes": "Razer acquired Ouya's software assets and acqui-hired the technical and developer-relations teams (not the hardware); Razer says it closed June 12, 2015 (TechCrunch 2015-07-27). Price never disclosed ('couldn't learn the terms'); Razer CEO called it 'an all-cash deal' and said Ouya's VC investors 'cashed out' (no amounts). Undisclosed price: 0.5 x total_funding ($25M equity) = $12.5M per rules v1.8. Fortune (2015-04-28) had reported Ouya needed to find a buyer quickly after failing to renegotiate its debt."
+      "notes": "Rules v2.2 (Tianyun, 2026-12-05): sources say the buyer took only the assets/technology/platform (some staff at most), not the company, and no price was reported, so this is a shutdown ($0). Was acquired at 0.5x total funding. (Old value $12.50M.) Razer acquired Ouya's software assets and acqui-hired the technical and developer-relations teams (not the hardware); Razer says it closed June 12, 2015 (TechCrunch 2015-07-27). Price never disclosed ('couldn't learn the terms'); Razer CEO called it 'an all-cash deal' and said Ouya's VC investors 'cashed out' (no amounts). Undisclosed price: 0.5 x total_funding ($25M equity) = $12.5M per rules v1.8. Fortune (2015-04-28) had reported Ouya needed to find a buyer quickly after failing to renegotiate its debt."
     },
     "real_investors": [
       "Kleiner Perkins Caufield & Byers",

@@ -217,15 +217,14 @@
       }
     ],
     "outcome": {
-      "type": "acquired",
+      "type": "shutdown",
       "year": 2016,
-      "value": 20359304,
-      "value_basis": "funding_0_5x",
-      "estimated": true,
+      "value": 0,
+      "estimated": false,
       "sources": [
         "https://www.autorentalnews.com/news/flightcar-ceases-operations"
       ],
-      "notes": "Rules v1.8 (2026-10-27): the price was never disclosed, so the value is 0.5x total funding (counts as a failure); was 1.0x. Mercedes-Benz R&D North America bought FlightCar's technology platform in 2016; 'The price for the acquisition is unknown at this time' (no price ever disclosed). Was coded as a shutdown pending Tianyun's decision 1. Earlier notes: Auto Rental News (July 15, 2016): FlightCar closed its airport locations and stopped taking reservations. Its technology platform was sold to Mercedes-Benz Research & Development North America; the price is not disclosed. Treated as a shutdown (value 0) with an undisclosed asset sale, not an acquisition at 1.0x funding. Flag for Tianyun if she prefers the asset-sale route."
+      "notes": "Rules v2.2 (Tianyun, 2026-12-05): sources say the buyer took only the assets/technology/platform (some staff at most), not the company, and no price was reported, so this is a shutdown ($0). Was acquired at 0.5x total funding. (Old value $20.36M.) Rules v1.8 (2026-10-27): the price was never disclosed, so the value is 0.5x total funding (counts as a failure); was 1.0x. Mercedes-Benz R&D North America bought FlightCar's technology platform in 2016; 'The price for the acquisition is unknown at this time' (no price ever disclosed). Was coded as a shutdown pending Tianyun's decision 1. Earlier notes: Auto Rental News (July 15, 2016): FlightCar closed its airport locations and stopped taking reservations. Its technology platform was sold to Mercedes-Benz Research & Development North America; the price is not disclosed. Treated as a shutdown (value 0) with an undisclosed asset sale, not an acquisition at 1.0x funding. Flag for Tianyun if she prefers the asset-sale route."
     },
     "real_investors": [
       "General Catalyst",
