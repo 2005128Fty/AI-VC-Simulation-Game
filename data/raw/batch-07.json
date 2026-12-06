@@ -1020,18 +1020,19 @@
       {
         "date": "2016-08",
         "type": "Seed",
-        "amount": 5600000,
-        "post_money": 28000000,
+        "amount": 1600000,
+        "post_money": 8000000,
         "post_money_estimated": true,
         "post_money_basis": "estimate_rule",
         "leads": [],
         "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1682774/000168277416000004/primary_doc.xml",
           "https://www.sec.gov/Archives/edgar/data/1682774/000168277416000001/primary_doc.xml",
           "https://www.sec.gov/Archives/edgar/data/1682774/000168277416000004/primary_doc.xml",
           "https://www.prweb.com/releases/rubicaseedseries/may2017/prweb14326805.htm",
           "https://grahamwalker.com/blog/female-founder-feature-frances-dewing-rubica"
         ],
-        "notes": "Date: SEC Form D (filed 2016-08-22 as Cadir Idris, Inc., Kirkland WA) gives date of first sale 2016-08-18; the first press report (PRWeb release, San Francisco, May 16, 2017) is more than 6 months later, so the SEC date is used (rules v1.8). Amount: PRWeb says investors 'have invested $5.6 million' (Lerer Hippeau, Slow Ventures, Upfront, Expa; no lead named); Graham & Walker (Oct 29, 2018) says Rubica 'closed on $5.6M of investment on January 4, 2017'. AMOUNT QUESTION FOR TIANYUN: the original Form D (Aug 2016) shows $1.6M offered and sold (2 investors); the D/A (filed 2016-12-23, now as Rubica, Inc.) raises the offering to $5.6M but still shows only $1.6M sold, $4.0M remaining (3 investors). No later amendment exists. The multi-closing rule says to use the final SEC total ($1.6M), but the last SEC figure predates the Jan 4, 2017 close, so the press/close total of $5.6M (which matches the D/A offering size) is used. Form D ticks both equity and debt, so part may have been convertible notes; no instrument terms found. Forge Global page (forgeglobal.com/rubica_stock/) returned HTTP 403; no valuation found. Estimate rule: 5.6M / 0.20 = 28M; no later reported pre-money to cap it. If $1.6M were used instead: post = 8M, entry still fits a check."
+        "notes": "Tianyun 2026-12-05 (rules v2.3): when the press amount and the SEC Form D amount sold differ, use the SEC amount. Form D/A (filed 2016-12-23): offering $5,600,000, $1,600,000 sold, $4,000,000 remaining; the original Form D (2016-08-22) shows $1,600,000 sold; no later amendment (the 2018 Form D is a new $15M offering with $0 sold). Amount = $1.6M (was the press $5.6M). Estimate rule: 1.6M / 0.20 = 8.0M. Date: SEC Form D (filed 2016-08-22 as Cadir Idris, Inc., Kirkland WA) gives date of first sale 2016-08-18; the first press report (PRWeb release, San Francisco, May 16, 2017) is more than 6 months later, so the SEC date is used (rules v1.8). Amount: PRWeb says investors 'have invested $5.6 million' (Lerer Hippeau, Slow Ventures, Upfront, Expa; no lead named); Graham & Walker (Oct 29, 2018) says Rubica 'closed on $5.6M of investment on January 4, 2017'. AMOUNT QUESTION FOR TIANYUN: the original Form D (Aug 2016) shows $1.6M offered and sold (2 investors); the D/A (filed 2016-12-23, now as Rubica, Inc.) raises the offering to $5.6M but still shows only $1.6M sold, $4.0M remaining (3 investors). No later amendment exists. The multi-closing rule says to use the final SEC total ($1.6M), but the last SEC figure predates the Jan 4, 2017 close, so the press/close total of $5.6M (which matches the D/A offering size) is used. Form D ticks both equity and debt, so part may have been convertible notes; no instrument terms found. Forge Global page (forgeglobal.com/rubica_stock/) returned HTTP 403; no valuation found. Estimate rule: 5.6M / 0.20 = 28M; no later reported pre-money to cap it. If $1.6M were used instead: post = 8M, entry still fits a check."
       }
     ],
     "outcome": {
@@ -1370,7 +1371,7 @@
     "hq": "Cambridge, MA",
     "sector": "Biotech / Kidney Disease Therapeutics",
     "entry_round_index": 0,
-    "total_funding": 160000000,
+    "total_funding": 129708309,
     "total_funding_sources": [
       "https://globalventuring.com/blog/2020/07/01/goldfinch-bio-holds-on-to-100m/?format=md",
       "https://medcitynews.com/2016/12/third-rock-invests-55m-kidney-renaissance-startup/",
@@ -1412,8 +1413,8 @@
       {
         "date": "2020-06",
         "type": "Series B",
-        "amount": 100000000,
-        "post_money": 555555556,
+        "amount": 69708309,
+        "post_money": 387268383,
         "post_money_estimated": true,
         "post_money_basis": "estimate_rule",
         "leads": [
@@ -1423,7 +1424,7 @@
           "https://globalventuring.com/blog/2020/07/01/goldfinch-bio-holds-on-to-100m/?format=md",
           "https://www.sec.gov/Archives/edgar/data/1693198/000169319820000001/primary_doc.xml"
         ],
-        "notes": "Global Venturing (Jul 1, 2020): oversubscribed $100M Series B led by Eventide Asset Management with Wellington, Ally Bridge, Casdin, Irving Investors, Yonjin Capital, Schroder Adveq, BlackRock-managed funds and Gilead; total funding $160M. Form D (filed Jul 14, 2020): equity, $69,708,309 sold, 26 investors, first sale Jun 29, 2020, offering amount 'Indefinite'; no amendment found. WEAK SPOT: the several-closings rule says to use the final SEC total, but the only Form D looks like a first-closing report and every news source says $100M closed; $100M is used, consistent with the $160M total. Estimate rule: max(100M / 0.18 = 555.56M, 255M + 100M) = 555.56M."
+        "notes": "Tianyun 2026-12-05 (rules v2.3): when the press amount and the SEC Form D amount sold differ, use the SEC amount. Form D (filed Jul 14, 2020): $69,708,309 sold, no amendment found; amount = that (was the press $100M). Estimate rule: max(69,708,309 / 0.18 = 387268383, 255000000 + 69,708,309) = 387268383. Global Venturing (Jul 1, 2020): oversubscribed $100M Series B led by Eventide Asset Management with Wellington, Ally Bridge, Casdin, Irving Investors, Yonjin Capital, Schroder Adveq, BlackRock-managed funds and Gilead; total funding $160M. Form D (filed Jul 14, 2020): equity, $69,708,309 sold, 26 investors, first sale Jun 29, 2020, offering amount 'Indefinite'; no amendment found. WEAK SPOT: the several-closings rule says to use the final SEC total, but the only Form D looks like a first-closing report and every news source says $100M closed; $100M is used, consistent with the $160M total. Estimate rule: max(100M / 0.18 = 555.56M, 255M + 100M) = 555.56M."
       }
     ],
     "outcome": {
@@ -1720,8 +1721,9 @@
     "hq": "New York, NY",
     "sector": "Consumer / Interior Design Marketplace",
     "entry_round_index": 0,
-    "total_funding": 20000000,
+    "total_funding": 16973311,
     "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1664448/000166444816000001/primary_doc.xml",
       "https://businessofhome.com/articles/what-s-going-on-with-homepolish",
       "https://skift.com/2016/11/04/how-the-founder-of-homepolish-is-disrupting-the-interior-design-industry/"
     ],
@@ -1729,7 +1731,7 @@
       {
         "date": "2016-01",
         "type": "Series A",
-        "amount": 20000000,
+        "amount": 16973311,
         "post_money": 100000000,
         "post_money_estimated": false,
         "post_money_basis": "reported",
@@ -1737,12 +1739,13 @@
           "Elephant (Andy Hunt)"
         ],
         "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1664448/000166444816000001/primary_doc.xml",
           "https://businessofhome.com/articles/what-s-going-on-with-homepolish",
           "https://skift.com/2016/11/04/how-the-founder-of-homepolish-is-disrupting-the-interior-design-industry/",
           "https://breezy.substack.com/p/how-a-hot-100-million-home-design",
           "https://www.sec.gov/Archives/edgar/data/1664448/000166444816000001/primary_doc.xml"
         ],
-        "notes": "Skift (Nov 2016): 'In January 2016, the company raised its first round of outside funding': '$20 million led by Warby Parker founder Andy Hunt' (Hunt co-founded Elephant). Business of Home (Aug 2019): 'a $20 million round of funding, led by the Boston-based firm Elephant', and 'the funding pegged the company's value at $100 million' (Santos to Forbes). Courtney Rubin's Marker story (republished on Breezy): 'In January 2016, Homepolish announced it had raised $20 million'; Elephant put in $12.5M. Form D (filed 2016-01-22): equity, first sale 2016-01-08, $16,973,311 sold of $21,500,000 offered, 6 investors, incorporated 2012; no amendment found. Amount = the reported $20M (the only Form D was filed two weeks into the round). $100M treated as post-money. The company was bootstrapped before this round (Business of Home; Skift: self-funded about 3.5 years)."
+        "notes": "Tianyun 2026-12-05 (rules v2.3): when the press amount and the SEC Form D amount sold differ, use the SEC amount. Form D (filed 2016-01-22): $16,973,311 sold of $21,500,000 offered; no amendment. Amount = $16,973,311 (was the press $20M). Post-money stays the reported $100M (the founder said the round valued the company at $100M). Skift (Nov 2016): 'In January 2016, the company raised its first round of outside funding': '$20 million led by Warby Parker founder Andy Hunt' (Hunt co-founded Elephant). Business of Home (Aug 2019): 'a $20 million round of funding, led by the Boston-based firm Elephant', and 'the funding pegged the company's value at $100 million' (Santos to Forbes). Courtney Rubin's Marker story (republished on Breezy): 'In January 2016, Homepolish announced it had raised $20 million'; Elephant put in $12.5M. Form D (filed 2016-01-22): equity, first sale 2016-01-08, $16,973,311 sold of $21,500,000 offered, 6 investors, incorporated 2012; no amendment found. Amount = the reported $20M (the only Form D was filed two weeks into the round). $100M treated as post-money. The company was bootstrapped before this round (Business of Home; Skift: self-funded about 3.5 years)."
       }
     ],
     "outcome": {

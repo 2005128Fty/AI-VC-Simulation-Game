@@ -1,6 +1,6 @@
 # Power Law — Game Rules
 
-> **Status: v2.2 — APPROVED by Tianyun on 2026-12-05** (v2.2: an asset-only sale with no price is a $0 shutdown; v2.1 raised the target to 300 companies by adding 200 failures, 2026-12-01; v2.0 added the 5-new-deals-a-year cap, decision 16a, 2026-11-22).
+> **Status: v2.3 — APPROVED by Tianyun on 2026-12-05** (v2.3: when the press and SEC amounts differ, use the SEC amount; v2.2: an asset-only sale with no price is a $0 shutdown; v2.1 raised the target to 300 companies by adding 200 failures, 2026-12-01; v2.0 added the 5-new-deals-a-year cap, decision 16a, 2026-11-22).
 > Every rule here comes from CLAUDE.md or from Tianyun's answers (see section 9). Any change needs her approval and a new version number.
 > Tianyun owns this file. Claude may not change it after approval without asking.
 
@@ -141,6 +141,7 @@ These come from CLAUDE.md sections 3 and 11. Every estimated number is flagged i
 
 - **Only equity rounds, convertible notes, and SAFEs count.** Debt (venture loans, credit lines) is ignored for the entry round, the round list, and total funding.
 - If a round mixed debt and equity and the split isn't reported, treat the whole round as equity and flag it as an estimate (`total_funding_estimated: true`). *Example:* Pebble's 2015–16 raise.
+- **(v2.3) Press amount vs SEC amount:** if a round's press amount and the amount sold in its SEC Form D (the latest filing or amendment for that round) differ, use the **SEC amount**, and note the press figure. *Examples:* Rubica $1.6M (press $5.6M), Homepolish $16.97M (press $20M).
 - **A round raised in several closings:** the amount is the **final total from the SEC filings or IPO prospectus**; the date is the **first announcement** (subject to the round-date rule below). *Examples:* Root's Series A = $5.0M (424B4), dated by its first announcement; Coursera's Series A = $22.2M, dated April 2012.
 
 ### US companies (v1.9)
@@ -251,6 +252,12 @@ For each portfolio company, the reveal shows the real name, the outcome, the fun
 ## 9. Decisions log
 
 Tianyun's answers are listed below. Open: the rest of decision 16 (game balance, see `docs/decision-16-balance.md`).
+
+### Changed in v2.2 → v2.3
+
+| # | Topic | Decision |
+|---|---|---|
+| 1 | Press amount vs SEC amount sold | Use the SEC Form D amount sold (latest filing or amendment for the round), Tianyun 2026-12-05. Applied in batch 07: Rubica, Homepolish, Goldfinch's Series B. |
 
 ### Changed in v2.1 → v2.2
 
@@ -373,6 +380,7 @@ Tianyun's answers are listed below. Open: the rest of decision 16 (game balance,
 ---
 
 ## Changelog
+- v2.3 (2026-12-05): when a round's press amount and its SEC Form D amount sold differ, use the SEC amount (approved by Tianyun).
 - v2.2 (2026-12-05): an asset-only sale with no reported price is a $0 shutdown (approved by Tianyun).
 - v2.1 (2026-12-01): target raised to 300 companies (the first 100 plus 200 failures), approved by Tianyun.
 - v1.9 (2026-10-27): US HQ at entry; product-shutdown coding; debt ignored; multi-closing round amounts; pre-IPO notes as a round; estimate cap at the next reported pre-money; earliest supported date.

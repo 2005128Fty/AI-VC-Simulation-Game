@@ -495,3 +495,10 @@
 - **What I did:** rules v2.2 (Unclear outcomes, valuation table, changelog) and CLAUDE.md sections 3 and 11. Checked all 19 undisclosed-price acquisitions: 5 were asset-only by their sources and were recoded to shutdown $0 (FlightCar $20.36M, Ouya $12.5M, Maple $13.0M, Zesty $10.35M in the game; Jaunt $50.82M in batch 07), in companies.json and the raw batch files. Couple, Skurt, Triplebyte, Vessel, Drive.ai, Revolv stay at 0.5× (sources say the company was acquired). Re-exported game/data.js; validation 0 errors (same 5 warnings as before); 33 tests pass.
 - **What went wrong:** nothing. Note: Ouya's buyer said its investors "cashed out" (no amounts); under the rule it is still $0.
 - **Tianyun's time:**
+
+## 2026-12-05 — Press vs SEC amounts: use the SEC amount (rules v2.3)
+- **Task:** Tianyun's decision 2 for batch 07.
+- **What I did:** rules v2.3 and CLAUDE.md section 3. Read the Form Ds myself in the built-in browser: Rubica's D/A ($1,600,000 sold of $5.6M offered; no later amendment) and Homepolish's Form D ($16,973,311 sold of $21.5M). Updated Rubica (entry $1.6M, estimated post-money $8M), Homepolish (entry $16,973,311, post-money stays the reported $100M, total funding $16.97M) and Goldfinch's Series B ($69,708,309 from the researcher's Form D reading; not game-driving). Validation 0 errors.
+- **What went wrong:** SEC started returning 502 errors to my requests while I checked Goldfinch's 2020 Form D, so I stopped (no bypassing); that figure stays as read by the researcher and verifier.
+- **Open:** the first 100 companies were researched under the old practice; some may use a press amount above the Form D amount (e.g. Hello's 2015 round). Asked Tianyun whether to audit them.
+- **Tianyun's time:**

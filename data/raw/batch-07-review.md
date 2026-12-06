@@ -2,7 +2,7 @@
 
 Research: 4 agents (brief v3 + `logs/research-brief-failures.md` v4, rules v2.1). Candidates: Tianyun's PitchBook names (names only) plus free sources. Verification: fresh agents using `logs/verify-brief.md`.
 
-Every record is a failure. 4 per entry year. 9 of 20 have an entry round of $5M or more (marked ★).
+Every record is a failure. 4 per entry year. 8 of 20 have an entry round of $5M or more (marked ★; Rubica dropped below after decision 2).
 
 | id | Company | Entry round | Outcome | Found via |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ Every record is a failure. 4 per entry year. 9 of 20 have an entry round of $5M 
 | c0127 | Juicero | 2013-09 Seed $4.0M (Form D date) | shutdown 2017 | free sources |
 | c0128 | Luxe | 2014-10 Seed $5.5M ★ | shutdown 2017 (Volvo bought assets only) | free sources |
 | c0129 | RealtyShares | 2014-04 Seed $1.9M | shutdown 2018 (assets sold 2019) | PitchBook list |
-| c0130 | Rubica | 2016-08 Seed $5.6M ★ (Form D date) | shutdown 2020 | free sources |
+| c0130 | Rubica | 2016-08 Seed $1.6M (Form D date and amount) | shutdown 2020 | free sources |
 | c0131 | Jaunt | 2014-04 Series A $6.8M ★ | shutdown 2019 (Verizon bought assets only; rules v2.2) | free sources |
 | c0132 | Closetbox | 2015-08 Seed $1.82M (Form D date) | shutdown 2022 (Chapter 7) | PitchBook list |
 | c0133 | Bak USA | 2015-05 Seed $4.0M | shutdown 2018 | PitchBook list |
@@ -24,7 +24,7 @@ Every record is a failure. 4 per entry year. 9 of 20 have an entry round of $5M 
 | c0135 | Clinkle | 2012-06 Seed notes $7.9M ★ (Form D date) | shutdown 2016 | free sources |
 | c0136 | Raden | 2016-03 Seed $3.5M | shutdown 2018 | free sources |
 | c0137 | Zirtual | 2013-01 Series A $2.0M | acquired 2015 by Startups.co, undisclosed → 0.5× = $2.28M | free sources |
-| c0138 | Homepolish | 2016-01 Series A $20M at $100M post ★ | shutdown 2019 | PitchBook list |
+| c0138 | Homepolish | 2016-01 Series A $16.97M at $100M post ★ (Form D amount) | shutdown 2019 | PitchBook list |
 | c0139 | Leap Transit | 2015-03 Seed $2.5M | shutdown 2015 (Chapter 7) | free sources |
 
 ## Weak spots for the verifiers
@@ -64,7 +64,7 @@ Every record is a failure. 4 per entry year. 9 of 20 have an entry round of $5M 
 
 ## Decisions for Tianyun
 1. ~~Asset sales with no price~~ **Decided 2026-12-05: $0 shutdown** (rules v2.2). Recoded Jaunt here, and FlightCar, Ouya, Maple, Zesty in the game. Couple, Skurt, Triplebyte, Vessel, Drive.ai and Revolv stay at 0.5×: their sources say the company itself was acquired.
-2. **Press amount vs SEC amount sold.** Rubica: press $5.6M invested (closed Jan 2017) vs Form D $1.6M sold. Homepolish: press $20M vs Form D $16.97M. (Goldfinch's $100M vs $69.7M is a later round, not game-driving.) The researchers used the press figures. Keep them, or use the SEC figure?
+2. ~~Press amount vs SEC amount~~ **Decided 2026-12-05: use the SEC amount** (rules v2.3). Rubica $5.6M → $1.6M (post-money est. $28M → $8M); Homepolish $20M → $16,973,311 (post-money stays the reported $100M; total funding $16.97M); Goldfinch Series B $100M → $69,708,309 (total $129.7M). Rubica and Homepolish amounts read from the Form Ds by the main session.
 3. **Bak USA post-money:** keep the estimate rule ($20M), or use the ~$8M implied by the reported 50% stake?
 4. **Raden:** keep the $3.5M seed as the entry round (the earlier angel round's size is unknown), or drop it and research a replacement?
 5. **Leap Transit:** the money was probably raised in 2014, but the first press report is Mar 2015 and there's no Form D, so the rules put it in 2015. Keep it in the 2015 pool?
