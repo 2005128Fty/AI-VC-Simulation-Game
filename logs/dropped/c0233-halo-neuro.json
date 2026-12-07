@@ -1,0 +1,92 @@
+{
+  "id": "c0233",
+  "real_name": "Halo Neuro Inc. (Halo Neuroscience)",
+  "founded": 2013,
+  "hq": "San Francisco, CA",
+  "sector": "Health / Consumer Neurotech",
+  "entry_round_index": 0,
+  "total_funding": 27863819,
+  "total_funding_estimated": true,
+  "total_funding_sources": [
+    "https://www.sec.gov/Archives/edgar/data/1581082/000158108214000001/primary_doc.xml",
+    "https://www.sec.gov/Archives/edgar/data/1581082/000158108216000006/primary_doc.xml",
+    "https://www.sec.gov/Archives/edgar/data/1581082/000158108218000001/primary_doc.xml"
+  ],
+  "rounds": [
+    {
+      "date": "2013-07",
+      "type": "Seed",
+      "amount": 767000,
+      "post_money": 3835000,
+      "post_money_estimated": true,
+      "post_money_basis": "estimate_rule",
+      "leads": [
+        "Andreessen Horowitz",
+        "SoftTech VC"
+      ],
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1581082/000158108213000001/primary_doc.xml",
+        "https://www.sec.gov/Archives/edgar/data/1581082/000158108214000001/primary_doc.xml",
+        "https://techcrunch.com/2014/05/01/halo-the-brain-improving-wearable-raises-1-5-million/"
+      ],
+      "notes": "Form D (filed Aug 15, 2013; Halo Neuro Inc., Delaware 2013, 33 W. 17th St, New York, NY): debt, $300,000 sold of $1,500,000 offered, 2 investors, first sale 2013-07-26. Form D/A (Feb 20, 2014, same offering): debt, $767,000 sold of $5,000,000 offered, 14 investors. No later amendment. TechCrunch (May 1, 2014): Halo 'raises $1.5 million' in a round led by Marc Andreessen of Andreessen Horowitz and Jeff Clavier of SoftTech VC; pre-launch, funds for IP and FDA safety work. The press date is more than 6 months after the Form D first sale, so the date is 2013-07. SEC amount used ($767,000, latest amendment; press $1.5M). The Form D marks only 'debt'; the press treats it as an equity-style seed round, so it is assumed to be convertible notes (not confirmed). Post-money not reported. Estimate rule: 767,000 / 0.20 = 3,835,000."
+    },
+    {
+      "date": "2016-02",
+      "type": "Series A",
+      "amount": 9158580,
+      "post_money": 41629909,
+      "post_money_estimated": true,
+      "post_money_basis": "estimate_rule",
+      "leads": [
+        "Lux Capital"
+      ],
+      "sources": [
+        "http://medcitynews.com/2016/02/365959/",
+        "https://www.sec.gov/Archives/edgar/data/1581082/000158108216000006/primary_doc.xml"
+      ],
+      "notes": "MedCity News (Feb 10, 2016): $9 million Series A led by Lux Capital with Andreessen Horowitz, Jazz Venture Partners, SoftTech Ventures and Xfund. Form D (filed Mar 9, 2016; now 735 Market St, San Francisco): equity, $9,158,580 sold of $11,040,635 offered, 24 investors, first sale 2015-09-02. Press date is within 6 months of the first sale, so 2016-02. SEC amount used. Estimate rule: max(9,158,580 / 0.22 = 41,629,909, 3,835,000 + 9,158,580 = 12,993,580) = 41,629,909."
+    },
+    {
+      "date": "2018-01",
+      "type": "Series B",
+      "amount": 17938239,
+      "post_money": 99656883,
+      "post_money_estimated": true,
+      "post_money_basis": "estimate_rule",
+      "leads": [
+        "TPG"
+      ],
+      "sources": [
+        "https://www.biospace.com/bay-area-s-halo-neuroscience-scores-13m-series-b",
+        "https://www.sec.gov/Archives/edgar/data/1581082/000158108218000001/primary_doc.xml"
+      ],
+      "notes": "Company release via BioSpace (Jan 30, 2018): '$13M Series B' led by TPG with existing investors Lux Capital, JAZZ Venture Partners and Xfund; HQ San Francisco; founded 2013; Halo Sport launched 2016. Form D (filed May 31, 2018): equity and debt, $17,938,239 sold of $19,845,360 offered, 28 investors, first sale 2017-11-16. SEC amount used (press $13M); the Form D mixes equity and debt with no split, so the whole amount is treated as equity (total_funding_estimated). Estimate rule: max(17,938,239 / 0.18 = 99,656,883, 41,629,909 + 17,938,239 = 59,568,148) = 99,656,883."
+    }
+  ],
+  "outcome": {
+    "type": "shutdown",
+    "year": 2021,
+    "value": 0,
+    "estimated": false,
+    "sources": [
+      "https://www.medicaldevice-network.com/deals-analysis/flow-halo/"
+    ],
+    "notes": "Medical Device Network (Feb 10, 2021): Flow Neuroscience announced on Feb 5, 2021 that it had taken over Halo's 'technology, R&D and patents' for an undisclosed sum; Halo's website said its product line had been discontinued. Asset-only sale with no price = shutdown ($0) under rules v2.2. Some headlines (MobiHealthNews, 403, not opened) say Flow 'buys' Halo; the opened source describes an asset purchase."
+  },
+  "real_investors": [
+    "Andreessen Horowitz",
+    "SoftTech VC",
+    "Lux Capital",
+    "Jazz Venture Partners",
+    "Xfund",
+    "TPG"
+  ],
+  "pitch_facts": [],
+  "pitch_card": null,
+  "verification": {
+    "status": "mismatch",
+    "notes": "Fresh verifier 2026-12-06. Both 2013 seed Form Ds tick only Debt; no source says convertible. Tianyun 2026-12-06: dropped (same as Chute and MegaBots)."
+  },
+  "research_notes": "WEAK SPOTS: (1) Entry round: Form D marks only 'debt' (assumed convertible seed notes because TechCrunch reports it as a $1.5M round led by Andreessen and Clavier); if a verifier treats it as plain debt, the entry would become the 2016 Series A ($9.16M). (2) Entry amount SEC $767K vs press $1.5M (SEC used per rule b); date 2013-07 because the press came 9 months after the first sale. (3) Series B Form D $17.94M (equity and debt) vs press $13M. (4) Total funding: sum of Form Ds $27.86M; databases say $24.9M-$29.6M; a later Series B extension may exist (one aggregator mentions $20M B, $29M total) but no Form D or opened source supports it. (5) Outcome: asset sale vs company purchase wording differs by outlet. HQ at the entry round was New York (Form D address); moved to San Francisco by 2016. Pre-launch at the seed, so the card needs pitch_time. Lane: w2-pb-B."
+}

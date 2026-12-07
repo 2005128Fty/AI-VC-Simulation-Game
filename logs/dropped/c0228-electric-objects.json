@@ -1,0 +1,86 @@
+{
+  "id": "c0228",
+  "real_name": "Electric Objects Inc.",
+  "founded": 2013,
+  "hq": "New York, NY",
+  "sector": "Consumer Hardware / Digital Art Displays",
+  "entry_round_index": 0,
+  "total_funding": 8126341,
+  "total_funding_sources": [
+    "https://www.sec.gov/Archives/edgar/data/1606340/000160634014000001/primary_doc.xml",
+    "https://www.sec.gov/Archives/edgar/data/1606340/000160634015000001/primary_doc.xml",
+    "https://www.sec.gov/Archives/edgar/data/1606340/000160634016000002/primary_doc.xml"
+  ],
+  "rounds": [
+    {
+      "date": "2014-04",
+      "type": "Seed",
+      "amount": 1703348,
+      "post_money": 8516740,
+      "post_money_estimated": true,
+      "post_money_basis": "estimate_rule",
+      "leads": [
+        "RRE Ventures",
+        "First Round Capital"
+      ],
+      "sources": [
+        "https://techcrunch.com/2014/04/30/electric-objects-funding/",
+        "https://www.sec.gov/Archives/edgar/data/1606340/000160634014000001/primary_doc.xml"
+      ],
+      "notes": "TechCrunch (Apr 30, 2014): Jake Levine 'has raised $1.7 million in seed funding'; 'The funding was led by RRE Ventures and First Round Capital', with SV Angel, Dennis Crowley, Matt Witheiler and returning investors such as Betaworks. Form D (Electric Objects Inc., New York; Delaware, inc. 2013): Series Seed Preferred, first sale Apr 11, 2014, $1,703,348 sold, 15 investors; rule (b): SEC amount used. 'Returning investors such as Betaworks' suggests Betaworks backed the idea earlier (the company was incubated at Betaworks), but no earlier outside round is reported and this is the company's first Form D. Post-money not reported: 1,703,348 / 0.20 = 8,516,740."
+    },
+    {
+      "date": "2015-08",
+      "type": "Series A",
+      "amount": 4999994,
+      "post_money": 22727245,
+      "post_money_estimated": true,
+      "post_money_basis": "estimate_rule",
+      "leads": [],
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1606340/000160634015000001/primary_doc.xml"
+      ],
+      "notes": "Form D (filed Sep 8, 2015): Series A Preferred Stock, first sale Aug 28, 2015, $4,999,994 sold, 17 investors. No press report of this round found, so the Form D first-sale date is used. Estimate: max(4,999,994 / 0.22 = 22,727,245, 8,516,740 + 4,999,994 = 13,516,734) = 22,727,245."
+    },
+    {
+      "date": "2016-08",
+      "type": "Series A",
+      "amount": 1422999,
+      "post_money": 24150244,
+      "post_money_estimated": true,
+      "post_money_basis": "estimate_rule",
+      "leads": [],
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1606340/000160634016000002/primary_doc.xml"
+      ],
+      "notes": "Form D (filed Sep 14, 2016): Series A Preferred Stock, first sale Aug 24, 2016, $1,422,999 sold of $2,500,002 offered, 11 investors (Charles Birnbaum of Bessemer a director). A separate offering a year after the first Series A Form D, so listed as a Series A extension round. No press report found. Estimate: max(1,422,999 / 0.22 = 6,468,177, 22,727,245 + 1,422,999 = 24,150,244) = 24,150,244."
+    }
+  ],
+  "outcome": {
+    "type": "acquired",
+    "year": 2017,
+    "date": "2017-06",
+    "value": 4063171,
+    "value_basis": "funding_0_5x",
+    "estimated": true,
+    "sources": [
+      "https://adafruitdaily.com/2018/04/23/looking-back-at-electric-objects-a-postmortem-of-a-hardware-startup-makerbusiness"
+    ],
+    "notes": "Adafruit (Apr 23, 2018): 'in 2017, they closed up the hardware business and GIPHY acquired the rest of the company.' Search results also show founder Jake Levine's Medium post ('After four years, we have decided to shut down the Electric Objects hardware business'; medium.com returned 403) and a Verge Circuit Breaker headline (Jun 27, 2017) saying the company shut its display business and sold its app to Giphy (theverge.com could not be fetched). No price was reported; Giphy was private. Coded as the company acquired at an undisclosed price: 0.5 x 8,126,341 = 4,063,171 (rounded). If Tianyun reads it as an app/asset-only sale, rule (a) gives a $0 shutdown instead; it is a failure either way."
+  },
+  "real_investors": [
+    "RRE Ventures",
+    "First Round Capital",
+    "SV Angel",
+    "Betaworks",
+    "Dennis Crowley",
+    "Bessemer Venture Partners (Charles Birnbaum)"
+  ],
+  "pitch_facts": [],
+  "pitch_card": null,
+  "verification": {
+    "status": "mismatch",
+    "notes": "Fresh verifier 2026-12-06. Founder's post: only the app was acquired by Giphy, hardware business shut down; and TechCrunch names investors (Betaworks and angels) who were in before the seed, amount and date unknown. Dropped under rule (c) (earlier round of unknown size; Raden precedent)."
+  },
+  "research_notes": "WEAK SPOTS: (1) outcome: Adafruit says Giphy 'acquired the rest of the company' (coded acquired, 0.5x funding), but the Verge headline (not fetchable) says it 'sold its app to Giphy', which would make it an asset sale = $0 shutdown under rule (a); failure either way; (2) Series A rounds have no press coverage, so they rely on Form Ds only; Bessemer's role is inferred from the director listed on the 2016 Form D (Charles Birnbaum), not from a press report; (3) Kickstarter pre-orders ($787,612 per search results, 2014) are customer pre-sales, not equity, so not counted. Pre-product at the seed (TechCrunch: display 'probably' 23 inches, crowdfunding planned), so the card should be pitch_time. Founder previously ran a well-known news site at a NYC startup studio (keep out of the card). Entry < $5M."
+}

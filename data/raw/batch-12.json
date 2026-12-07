@@ -103,7 +103,9 @@
       "estimated": false,
       "sources": [
         "https://ground.news/article/andreessen-backed-startup-that-rejected-150m-sale-to-microsoft-shuts-down",
-        "https://www.nutanix.com/blog/acquisition-of-d2iq-platform"
+        "https://www.nutanix.com/blog/acquisition-of-d2iq-platform",
+        "https://techcrunch.com/2024/05/01/a-comprehensive-archive-of-2023-tech-layoffs/",
+        "https://blog.softiron.com/insights/nutanix-has-a-day-2-problem/"
       ],
       "notes": "The Information (Dec 8, 2023, summarized by Ground News): 'D2iQ, formerly known as Mesosphere, is shutting down.' Nutanix blog (Jan 25, 2024): Nutanix 'has acquired D2iQ's Kubernetes Platform (DKP)' and gained 'the team behind DKP and DC/OS'; no price disclosed. No Nutanix SEC filing mentions D2iQ (EDGAR full-text search). The buyer took the platform and team only, with no price, so rule (a) codes it as a shutdown ($0). Mesosphere renamed itself D2iQ in Aug 2019 (TechCrunch, Aug 5, 2019)."
     },
@@ -126,8 +128,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed. Second outcome sources added."
     },
     "research_notes": "WEAK SPOTS: (1) entry date: no contemporary report or Form D for the $2.25M seed; dated 2013-06 (estimated) from TechCrunch June 2014 'a year ago' (any 2013 month keeps it in the 2013 pool); (2) Series C post-money uses TechCrunch's '$600 million valuation' for the round (pre vs post not stated); (3) outcome: shutdown reported by The Information via a Ground News summary (The Information itself is paywalled), and Nutanix bought only the platform with no price, so $0 under rule (a); (4) total funding is the sum of rounds with SEC amounts (247.3M); press totals say 'almost $250 million' (TechCrunch) and $251M (Data Center Knowledge). Not a YC company (not in the yc-oss list). Forge Global pages returned 403. Entry < $5M."
   },
@@ -199,8 +201,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) total funding: the two sourced rounds sum to $32.0M, while TechCrunch (2020) says 'previously raised $32.5 million'; the extra $0.5M is not sourced (some aggregators list a $540K 2012 seed, but that belongs to an unrelated earlier startup also called Engagio, a social-inbox app acquired by Influitive in 2013, TechCrunch Feb 5, 2013), so $32.0M is used (0.5x = $16.0M; with $32.5M it would be $16.25M, still a failure); (2) no Form D found, so round dates are press dates; (3) outcome uses 0.5x total funding (undisclosed price). Founded about early 2015 (Fortune Aug 2016: 'founded about 18 months ago'). Pre-launch at the Series A ('not even in beta yet'), so the card should be pitch_time (no traction). HQ San Mateo per TechCrunch Aug 2016. Founder Jon Miller co-founded Marketo (keep out of the card). ★ entry >= $5M."
   },
@@ -291,8 +293,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) entry round dated by the Form D (Jul 2014) because no contemporary press report was found; TechCrunch 2015 confirms '$3 million in its first outside financing' less than a year before June 2015; (2) Series B recorded at the SEC amount ($9.5M) although Wikipedia reports a further $5.5M offered in Oct 2015 (no Form D amendment); total funding uses the press total of $58M (3 + 9.5 + 5.5 + 40), so the rounds sum to $52.5M; with $52.5M the outcome would be $26.25M, still a failure; (3) round labels (A/B/C) follow Wikipedia/Dealroom/Global Venturing; (4) outcome uses 0.5x total funding (undisclosed price). Launched Oct 1, 2014 (pre-launch at the entry round, so the card should be pitch_time). Founder is a famous athlete: keep names out of the card. Entry < $5M."
   },
@@ -392,96 +394,10 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. Seed $2.5M kept: TechCrunch's later correction and Global Venturing say $2.5M (earlier TechCrunch articles said $3.5M)."
     },
     "research_notes": "WEAK SPOTS: (1) seed amount conflict: $2.5M (Global Venturing; TechCrunch Sep 2016 correction; consistent with the $22M total) vs $3.5M (TechCrunch Nov 2015 and Apr 2016); $2.5M used, no Form D to settle it (with $3.5M the post-money estimate would be $17.5M, still a 2015 entry); (2) outcome uses 0.5x total funding (undisclosed); Global Venturing cites an Atlanta Business Chronicle figure of 'more than $10m' (lower bound; the Chronicle itself is paywalled and was not opened); (3) the $7M 2016 money is a convertible note into a Series B that was never priced publicly. Product was in pre-order at the seed (Nov 2015: 'available now for pre-order', ships 2016), so the card should be pitch_time-style (no traction). Founders previously built two email/web security companies (keep names out). Entry < $5M."
-  },
-  {
-    "id": "c0228",
-    "real_name": "Electric Objects Inc.",
-    "founded": 2013,
-    "hq": "New York, NY",
-    "sector": "Consumer Hardware / Digital Art Displays",
-    "entry_round_index": 0,
-    "total_funding": 8126341,
-    "total_funding_sources": [
-      "https://www.sec.gov/Archives/edgar/data/1606340/000160634014000001/primary_doc.xml",
-      "https://www.sec.gov/Archives/edgar/data/1606340/000160634015000001/primary_doc.xml",
-      "https://www.sec.gov/Archives/edgar/data/1606340/000160634016000002/primary_doc.xml"
-    ],
-    "rounds": [
-      {
-        "date": "2014-04",
-        "type": "Seed",
-        "amount": 1703348,
-        "post_money": 8516740,
-        "post_money_estimated": true,
-        "post_money_basis": "estimate_rule",
-        "leads": [
-          "RRE Ventures",
-          "First Round Capital"
-        ],
-        "sources": [
-          "https://techcrunch.com/2014/04/30/electric-objects-funding/",
-          "https://www.sec.gov/Archives/edgar/data/1606340/000160634014000001/primary_doc.xml"
-        ],
-        "notes": "TechCrunch (Apr 30, 2014): Jake Levine 'has raised $1.7 million in seed funding'; 'The funding was led by RRE Ventures and First Round Capital', with SV Angel, Dennis Crowley, Matt Witheiler and returning investors such as Betaworks. Form D (Electric Objects Inc., New York; Delaware, inc. 2013): Series Seed Preferred, first sale Apr 11, 2014, $1,703,348 sold, 15 investors; rule (b): SEC amount used. 'Returning investors such as Betaworks' suggests Betaworks backed the idea earlier (the company was incubated at Betaworks), but no earlier outside round is reported and this is the company's first Form D. Post-money not reported: 1,703,348 / 0.20 = 8,516,740."
-      },
-      {
-        "date": "2015-08",
-        "type": "Series A",
-        "amount": 4999994,
-        "post_money": 22727245,
-        "post_money_estimated": true,
-        "post_money_basis": "estimate_rule",
-        "leads": [],
-        "sources": [
-          "https://www.sec.gov/Archives/edgar/data/1606340/000160634015000001/primary_doc.xml"
-        ],
-        "notes": "Form D (filed Sep 8, 2015): Series A Preferred Stock, first sale Aug 28, 2015, $4,999,994 sold, 17 investors. No press report of this round found, so the Form D first-sale date is used. Estimate: max(4,999,994 / 0.22 = 22,727,245, 8,516,740 + 4,999,994 = 13,516,734) = 22,727,245."
-      },
-      {
-        "date": "2016-08",
-        "type": "Series A",
-        "amount": 1422999,
-        "post_money": 24150244,
-        "post_money_estimated": true,
-        "post_money_basis": "estimate_rule",
-        "leads": [],
-        "sources": [
-          "https://www.sec.gov/Archives/edgar/data/1606340/000160634016000002/primary_doc.xml"
-        ],
-        "notes": "Form D (filed Sep 14, 2016): Series A Preferred Stock, first sale Aug 24, 2016, $1,422,999 sold of $2,500,002 offered, 11 investors (Charles Birnbaum of Bessemer a director). A separate offering a year after the first Series A Form D, so listed as a Series A extension round. No press report found. Estimate: max(1,422,999 / 0.22 = 6,468,177, 22,727,245 + 1,422,999 = 24,150,244) = 24,150,244."
-      }
-    ],
-    "outcome": {
-      "type": "acquired",
-      "year": 2017,
-      "date": "2017-06",
-      "value": 4063171,
-      "value_basis": "funding_0_5x",
-      "estimated": true,
-      "sources": [
-        "https://adafruitdaily.com/2018/04/23/looking-back-at-electric-objects-a-postmortem-of-a-hardware-startup-makerbusiness"
-      ],
-      "notes": "Adafruit (Apr 23, 2018): 'in 2017, they closed up the hardware business and GIPHY acquired the rest of the company.' Search results also show founder Jake Levine's Medium post ('After four years, we have decided to shut down the Electric Objects hardware business'; medium.com returned 403) and a Verge Circuit Breaker headline (Jun 27, 2017) saying the company shut its display business and sold its app to Giphy (theverge.com could not be fetched). No price was reported; Giphy was private. Coded as the company acquired at an undisclosed price: 0.5 x 8,126,341 = 4,063,171 (rounded). If Tianyun reads it as an app/asset-only sale, rule (a) gives a $0 shutdown instead; it is a failure either way."
-    },
-    "real_investors": [
-      "RRE Ventures",
-      "First Round Capital",
-      "SV Angel",
-      "Betaworks",
-      "Dennis Crowley",
-      "Bessemer Venture Partners (Charles Birnbaum)"
-    ],
-    "pitch_facts": [],
-    "pitch_card": null,
-    "verification": {
-      "status": "unverified",
-      "notes": ""
-    },
-    "research_notes": "WEAK SPOTS: (1) outcome: Adafruit says Giphy 'acquired the rest of the company' (coded acquired, 0.5x funding), but the Verge headline (not fetchable) says it 'sold its app to Giphy', which would make it an asset sale = $0 shutdown under rule (a); failure either way; (2) Series A rounds have no press coverage, so they rely on Form Ds only; Bessemer's role is inferred from the director listed on the 2016 Form D (Charles Birnbaum), not from a press report; (3) Kickstarter pre-orders ($787,612 per search results, 2014) are customer pre-sales, not equity, so not counted. Pre-product at the seed (TechCrunch: display 'probably' 23 inches, crowdfunding planned), so the card should be pitch_time. Founder previously ran a well-known news site at a NYC startup studio (keep out of the card). Entry < $5M."
   },
   {
     "id": "c0230",
@@ -552,8 +468,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Seed amount: $5.2M per the Sep 2014 release vs $5.4M implied by TechCrunch's 2015 total ($15.7M - $10.3M); $5.2M used. (2) No Form D found, so no SEC amount check. (3) Western Technology Investment (venture-debt lender) was in the seed; no debt/equity split reported. (4) Microsoft price undisclosed (0.5x rule). Product was pre-launch at the seed (preview shown Sep 11, 2014), so a pitch card may need pitch_time. Lane: w2-pb-B (free sources, after the PitchBook slice ran dry)."
   },
@@ -607,7 +523,8 @@
       "value": 0,
       "estimated": false,
       "sources": [
-        "https://www.heyfuturenexus.com/goldman-poaches-bond-street-employees-company-stops-lending/"
+        "https://www.heyfuturenexus.com/goldman-poaches-bond-street-employees-company-stops-lending/",
+        "https://debanked.com/2017/09/bond-street-has-stopped-lending/"
       ],
       "notes": "LendIt/Future Nexus (Sep 14, 2017), citing the WSJ and deBanked: Goldman Sachs hired Bond Street's 'engineers, product developers, and risk and marketing specialists' for its consumer bank rather than acquiring the company or its assets, and 'Bond Street has stopped making new loans.' No price. Team joined another company with no reported price = shutdown ($0) under the rules."
     },
@@ -621,8 +538,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed. Second outcome sources added."
     },
     "research_notes": "WEAK SPOTS: (1) Seed date from Form D first sale (no contemporary press found). (2) Outcome: the only source opened is a LendIt/Future Nexus write-up of WSJ/deBanked reports (Homebrew's 2017 post 404'd); a verifier may want a second source. Fast Company describes Goldman as having hired Bond Street's employees. (3) Entry round under $5M. Fortune's June 2015 traction (credit applications growing 35% month over month) is after the entry round, so not a pitch fact. Lane: w2-pb-B (free sources)."
   },
@@ -677,7 +594,8 @@
       "value": 0,
       "estimated": false,
       "sources": [
-        "https://www.failory.com/interview/gawkbox"
+        "https://www.failory.com/interview/gawkbox",
+        "https://medium.com/gawkbox/the-end-of-the-gawkbox-adventure-fd16175997e1"
       ],
       "notes": "Founder interview (Failory): the board decided to close the company on July 3, 2019, after 'more than 3 years', $4.4M raised, about 500k users and over $1M lifetime revenue; no asset sale mentioned. The company's own post 'The End of the GawkBox Adventure' (Medium) returned 403 and was not opened."
     },
@@ -689,102 +607,10 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed. Second outcome sources added."
     },
     "research_notes": "WEAK SPOTS: (1) Entry round is Form D only (no press); amount $685K just above the $500K floor. (2) Shutdown sourced only to a founder interview on Failory (a post-mortem collection); the company's Medium farewell post was blocked (403). (3) Seed lead conflict (London Venture Partners per founder vs Jonathan Zweig per GamesBeat). The product launched in spring 2017, after the entry round, so the card needs pitch_time. Total funding $4,406,996 matches the reported $4.4M. Lane: w2-pb-B (Failory lists, after the PitchBook slice ran dry)."
-  },
-  {
-    "id": "c0233",
-    "real_name": "Halo Neuro Inc. (Halo Neuroscience)",
-    "founded": 2013,
-    "hq": "San Francisco, CA",
-    "sector": "Health / Consumer Neurotech",
-    "entry_round_index": 0,
-    "total_funding": 27863819,
-    "total_funding_estimated": true,
-    "total_funding_sources": [
-      "https://www.sec.gov/Archives/edgar/data/1581082/000158108214000001/primary_doc.xml",
-      "https://www.sec.gov/Archives/edgar/data/1581082/000158108216000006/primary_doc.xml",
-      "https://www.sec.gov/Archives/edgar/data/1581082/000158108218000001/primary_doc.xml"
-    ],
-    "rounds": [
-      {
-        "date": "2013-07",
-        "type": "Seed",
-        "amount": 767000,
-        "post_money": 3835000,
-        "post_money_estimated": true,
-        "post_money_basis": "estimate_rule",
-        "leads": [
-          "Andreessen Horowitz",
-          "SoftTech VC"
-        ],
-        "sources": [
-          "https://www.sec.gov/Archives/edgar/data/1581082/000158108213000001/primary_doc.xml",
-          "https://www.sec.gov/Archives/edgar/data/1581082/000158108214000001/primary_doc.xml",
-          "https://techcrunch.com/2014/05/01/halo-the-brain-improving-wearable-raises-1-5-million/"
-        ],
-        "notes": "Form D (filed Aug 15, 2013; Halo Neuro Inc., Delaware 2013, 33 W. 17th St, New York, NY): debt, $300,000 sold of $1,500,000 offered, 2 investors, first sale 2013-07-26. Form D/A (Feb 20, 2014, same offering): debt, $767,000 sold of $5,000,000 offered, 14 investors. No later amendment. TechCrunch (May 1, 2014): Halo 'raises $1.5 million' in a round led by Marc Andreessen of Andreessen Horowitz and Jeff Clavier of SoftTech VC; pre-launch, funds for IP and FDA safety work. The press date is more than 6 months after the Form D first sale, so the date is 2013-07. SEC amount used ($767,000, latest amendment; press $1.5M). The Form D marks only 'debt'; the press treats it as an equity-style seed round, so it is assumed to be convertible notes (not confirmed). Post-money not reported. Estimate rule: 767,000 / 0.20 = 3,835,000."
-      },
-      {
-        "date": "2016-02",
-        "type": "Series A",
-        "amount": 9158580,
-        "post_money": 41629909,
-        "post_money_estimated": true,
-        "post_money_basis": "estimate_rule",
-        "leads": [
-          "Lux Capital"
-        ],
-        "sources": [
-          "http://medcitynews.com/2016/02/365959/",
-          "https://www.sec.gov/Archives/edgar/data/1581082/000158108216000006/primary_doc.xml"
-        ],
-        "notes": "MedCity News (Feb 10, 2016): $9 million Series A led by Lux Capital with Andreessen Horowitz, Jazz Venture Partners, SoftTech Ventures and Xfund. Form D (filed Mar 9, 2016; now 735 Market St, San Francisco): equity, $9,158,580 sold of $11,040,635 offered, 24 investors, first sale 2015-09-02. Press date is within 6 months of the first sale, so 2016-02. SEC amount used. Estimate rule: max(9,158,580 / 0.22 = 41,629,909, 3,835,000 + 9,158,580 = 12,993,580) = 41,629,909."
-      },
-      {
-        "date": "2018-01",
-        "type": "Series B",
-        "amount": 17938239,
-        "post_money": 99656883,
-        "post_money_estimated": true,
-        "post_money_basis": "estimate_rule",
-        "leads": [
-          "TPG"
-        ],
-        "sources": [
-          "https://www.biospace.com/bay-area-s-halo-neuroscience-scores-13m-series-b",
-          "https://www.sec.gov/Archives/edgar/data/1581082/000158108218000001/primary_doc.xml"
-        ],
-        "notes": "Company release via BioSpace (Jan 30, 2018): '$13M Series B' led by TPG with existing investors Lux Capital, JAZZ Venture Partners and Xfund; HQ San Francisco; founded 2013; Halo Sport launched 2016. Form D (filed May 31, 2018): equity and debt, $17,938,239 sold of $19,845,360 offered, 28 investors, first sale 2017-11-16. SEC amount used (press $13M); the Form D mixes equity and debt with no split, so the whole amount is treated as equity (total_funding_estimated). Estimate rule: max(17,938,239 / 0.18 = 99,656,883, 41,629,909 + 17,938,239 = 59,568,148) = 99,656,883."
-      }
-    ],
-    "outcome": {
-      "type": "shutdown",
-      "year": 2021,
-      "value": 0,
-      "estimated": false,
-      "sources": [
-        "https://www.medicaldevice-network.com/deals-analysis/flow-halo/"
-      ],
-      "notes": "Medical Device Network (Feb 10, 2021): Flow Neuroscience announced on Feb 5, 2021 that it had taken over Halo's 'technology, R&D and patents' for an undisclosed sum; Halo's website said its product line had been discontinued. Asset-only sale with no price = shutdown ($0) under rules v2.2. Some headlines (MobiHealthNews, 403, not opened) say Flow 'buys' Halo; the opened source describes an asset purchase."
-    },
-    "real_investors": [
-      "Andreessen Horowitz",
-      "SoftTech VC",
-      "Lux Capital",
-      "Jazz Venture Partners",
-      "Xfund",
-      "TPG"
-    ],
-    "pitch_facts": [],
-    "pitch_card": null,
-    "verification": {
-      "status": "unverified",
-      "notes": ""
-    },
-    "research_notes": "WEAK SPOTS: (1) Entry round: Form D marks only 'debt' (assumed convertible seed notes because TechCrunch reports it as a $1.5M round led by Andreessen and Clavier); if a verifier treats it as plain debt, the entry would become the 2016 Series A ($9.16M). (2) Entry amount SEC $767K vs press $1.5M (SEC used per rule b); date 2013-07 because the press came 9 months after the first sale. (3) Series B Form D $17.94M (equity and debt) vs press $13M. (4) Total funding: sum of Form Ds $27.86M; databases say $24.9M-$29.6M; a later Series B extension may exist (one aggregator mentions $20M B, $29M total) but no Form D or opened source supports it. (5) Outcome: asset sale vs company purchase wording differs by outlet. HQ at the entry round was New York (Form D address); moved to San Francisco by 2016. Pre-launch at the seed, so the card needs pitch_time. Lane: w2-pb-B."
   },
   {
     "id": "c0234",
@@ -832,8 +658,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Only one round; amount $4.885M is just under the $5M mark. (2) Outcome sourced to one opened article (NBC Boston look-back) that says 'late 2017'; Xconomy's dedicated shutdown story was not openable. (3) Investor list conflict: DFJ (VC Post) vs Draper Laboratory (other reports). Lane: w2-pb-B (free sources)."
   }

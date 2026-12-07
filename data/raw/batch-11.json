@@ -79,8 +79,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Outcome source is a consulting blog plus a company release seen only in search results (the ignitetech.com release URL now 404s); verifier should confirm the company itself (Infer, Inc.) was acquired, which both say. (2) Total funding = sum of the two Form Ds ($32.87M); press totals were $35M (Series B coverage) and one eWEEK piece said about $50M; no Series C found. (3) Series A Form D lists 31 investors, which may include angels; no earlier round is reported. (4) A database (Dealroom, not an allowed source) lists a $100M Series B valuation; not used. Founded 2010 as Slice Data by Vik Singh (ex-Sutter Hill EIR), Yang Zhang and Chung Wu. HQ Palo Alto at entry (Form D); Mountain View at the 2017 sale."
   },
@@ -175,8 +175,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. Asset sale confirmed (apps, IP and team to WeTransfer) -> $0."
     },
     "research_notes": "WEAK SPOTS: (1) Outcome coded as an asset sale ($0) because WeTransfer's investor release and Wikipedia describe buying the apps, IP/patents and team; several tech headlines (tech.eu, GeekWire, 9to5Mac) say 'WeTransfer acquires FiftyThree' - verifier/Tianyun may prefer 0.5x total funding ($21.9M); both are failures. (2) GeekWire (2018, not opened, 403) reportedly said FiftyThree had raised $25M and was profitable; the two Form Ds sum to $43.9M and TechCrunch reports $15M + $30M. (3) Series A SEC amount $13.88M vs press $15M. Pre-2013 funding source unknown (app sales; investor said it 'doesn't need to raise money')."
   },
@@ -196,16 +196,19 @@
     ],
     "rounds": [
       {
-        "date": "2013-03",
+        "date": "2013-04",
         "type": "Seed",
         "amount": 2368855,
         "post_money": 11844275,
         "post_money_estimated": true,
         "post_money_basis": "estimate_rule",
-        "leads": [],
+        "leads": [
+          "Resolute.VC"
+        ],
         "sources": [
           "https://www.sec.gov/Archives/edgar/data/1572450/000157245013000001/primary_doc.xml",
-          "https://techcrunch.com/2014/01/15/as-the-la-tech-scene-heats-up-accelerator-amplify-raises-8-million/"
+          "https://techcrunch.com/2014/01/15/as-the-la-tech-scene-heats-up-accelerator-amplify-raises-8-million/",
+          "https://thenextweb.com/news/bitium-raises-2-4-million-as-it-launches-a-saas-operating-system-for-the-enterprise"
         ],
         "notes": "Form D (filed Mar 27, 2013; Bitium Inc., Delaware, incorporated 2012; Manhattan Beach, CA; CEO Scott Kriz): equity only, $2,621,118 offered, $2,368,855 sold, first sale Mar 13, 2013, 22 investors. This is the earliest Form D on EDGAR full-text search. No contemporary press report of the round was found (TechCrunch, PR Newswire, socaltech searches), so the date is the SEC first-sale date. Lead not sourced. TechCrunch (Jan 15, 2014) lists Bitium among accelerator Amplify LA graduates that 'raised seed rounds'; the Amplify accelerator investment itself does not count. Post-money not reported: 2368855 / 0.20 = 11844275."
       },
@@ -267,8 +270,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. Correction (wrong date): entry 2013-03 -> 2013-04 (The Next Web, 2013-04-17, within 6 months of the Form D first sale); lead Resolute.VC. CB Insights (not an allowed source) lists an Aug 2012 note of unknown size, matching the timing of the accelerator note. Tianyun 2026-12-06: keep."
     },
     "research_notes": "WEAK SPOTS: (1) No press report of any round was found; all round dates are Form D first-sale dates and all amounts are SEC 'amount sold'. Leads are not sourced. (2) The 2013 seed Form D may include converted earlier notes; no source mentions a 2012 round, and the Amplify LA accelerator investment (TechCrunch 2014: typically about $50K) does not count. (3) Series A-1 ($2.96M of $6M) and A-2 ($3M of $5M) may have sold more later (no amendments found), so total funding may be understated, which would raise the 0.5x value. (4) Investors: Resolute.VC is listed as a portfolio company holder in TechCrunch Jul 1, 2013 (techcrunch.com/2013/07/01/send-in-your-questions-for-ask-a-vc-with-resolute-vcs-mike-hirshland/), round not stated. (5) No pre-entry pitch facts found; product: single sign-on and password management for cloud apps."
   },
@@ -395,8 +398,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) outcome: the Jan 2023 deal was announced as a 'merger' (Bisnow), but TechCrunch, Habyt's own Oct 2023 release and Propmodo all describe Habyt acquiring Common, which then ran as a Habyt subsidiary until its Chapter 7 in 2024; coded as acquired at an undisclosed price (0.5x). (2) total funding uses SEC amounts: 7.35M (press, no Form D) + 15.59M + 39.09M + 40.21M + 22.72M = 124,964,992, vs TechCrunch 2023 '$150 million' and Inman 2020 'over $113 million' (press round sizes 7.35 + 16 + 40 + 50 = 113.35M); the 2022 Form D round is only on EDGAR. (3) entry round has no Form D, so press date and press amount; the Series A label is inferred from the next round being called Series B. (4) all post-money values are estimates (no valuation reported for any round; Forge returned 403). Founded 2015 by Brad Hargreaves (General Assembly co-founder). ★ entry >= $5M."
   },
@@ -533,8 +536,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) entry round is Form D only ($995,500, first sale Feb 5, 2015, 50 investors); no press, label and investor identity unsourced; the 2015-2016 Form Ds give a Cayman Islands registered office (Ugland House) while press calls the company Menlo Park-based; counted as US because Katerra filed a Form D for the entry round (rule) and the operating HQ was Menlo Park. (2) Two SoftBank injections of $200M each in May 2020 and Dec 2020 (TechCrunch Dec 31, 2020) are NOT listed as rounds or counted in total funding: their form (equity vs debt) and valuation are not reported, and the Dec 2020 package also included Greensill cancelling ~$435M of debt for a 5% stake. If the verifier treats the May 2020 money as equity, it would become a 2020 round (follow-on offer) with an estimated post-money; outcome is unchanged ($0). (3) Total funding = sum of Form D amounts (1,240,666,360); press totals differ: TechCrunch 'more than $2 billion', ENR 'close to $3 billion in equity investments', Global Venturing '~$1.09bn' through the Series D. (4) Series C post-money uses 'more than $1bn' and Series D 'just over $3 billion' as round figures. (5) The Dec 2017 Form D round ($27.8M) has no press and no label. Founded 2015 by Michael Marks (ex-Flextronics CEO) and Fritz Wolff. Entry < $5M."
   },
@@ -606,8 +609,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. Entry round came entirely from chairman and majority shareholder Evgeny Lvov (not a founder), counted as an outside angel round. Majority ownership implies a real post-money of about $18M or less vs the $45.75M estimate. Tianyun 2026-12-06: keep the estimate-rule post-money."
     },
     "research_notes": "WEAK SPOTS: (1) entry round amount conflict: Form D $9,150,000 (6 investors, Feb 2015) vs press 'just over $9 million' (Fortune), '$9.2 million, all from chairman Evgeny Lvov' (Wikipedia) and '$5 million seed' (WBUR); SEC amount used. Lvov is the chairman and majority shareholder but not listed as a founder (founders per Wikipedia: Kirill Evdakov, Vlad Christoff, Roman Levitskiy), so the round is treated as an outside angel round. (2) The 2016 Form D marks both debt and equity with no split, so it is all counted as equity (total_funding_estimated). (3) Outcome: WBUR says the company was acquired by Vezet for an undisclosed sum, but Vezet shut the U.S. business and kept the brand/tech for Russia; coded as acquired at 0.5x total funding rather than an asset-only shutdown. Founders are Russian natives; HQ Boston on the entry date (Form D address and Fortune). Service launched in Boston in September 2015, after the entry round, so there are no pitch facts. ★ entry >= $5M."
   },
@@ -699,8 +702,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Series A amount: Form D $12,721,237 (27 investors) vs press $8.5M; rule (b) uses the SEC amount, but the Form D may also count the $2.3M seed converting (it is the company's only Form D), so total funding 15,021,237 may double-count part of the seed; press total is 'close to $11 million' (2.3 + 8.5 = 10.8M). Either way the outcome is a failure. (2) Seed has no Form D: press date/amount (May 2015), instrument unknown. (3) Outcome is 0.5x funding (undisclosed price); the team joined Cloudflare and the product was relaunched under Cloudflare's brand. Founding year: TechCrunch 2015 says 2014 (Form D: incorporated 2014); TechCrunch 2017 says 2015. CEO Jeff Kim, ex-Akamai/CDN background. Both rounds are in 2015; entry = seed (< $5M)."
   },
@@ -792,7 +795,9 @@
       "value": 0,
       "estimated": false,
       "sources": [
-        "https://en.wikipedia.org/wiki/Tentrr"
+        "https://en.wikipedia.org/wiki/Tentrr",
+        "https://www.inforuptcy.com/browse-filings/delaware-bankruptcy-court/1:23-bk-10000/bankruptcy-case-tentrr-inc",
+        "https://ohweekly.substack.com/p/4-lessons-learned-from-the-rise-and"
       ],
       "notes": "Wikipedia: Tentrr filed for Chapter 11 in January 2023 ('demand has not kept up...causing a cash flow problem'), and a court order dated 20 December 2023 converted the case to Chapter 7 liquidation. No sale of the company is reported, so value = 0 (shutdown, 2023)."
     },
@@ -803,8 +808,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed. Second outcome sources added."
     },
     "research_notes": "WEAK SPOTS: (1) total funding: TechCrunch says $13M raised by Apr 2018, but the sourced rounds before then sum to only 10,798,194 (650,998 + 2,147,196 + 8,000,000); the ~$2.2M gap is not itemized, so total = 13,000,000 (press) + 4,626,485 + 9,246,806 (Form Ds) = 26,873,291. (2) The 2020 'Series 1' and 2021 'Series 2' rounds are Form D only; their labels in this record (Series B / Series C) are my mapping for the dilution rule, and the Series 1 naming may hide a down round (not sourced). (3) The outcome source is Wikipedia only (Chapter 11 Jan 2023, converted to Chapter 7 Dec 20, 2023); a verifier may want the Delaware court docket or a news report. (4) Entry round is small ($650,998, 7 investors, Form D only, no press). Tribeca Venture Partners is named only through the SPV filings and a TechCrunch tag. Founded 2015 in New York by former investment banker Michael D'Agostino. Entry < $5M."
   },
@@ -880,8 +885,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Entry round date and amount come only from the Form D (no press found); check the Form D first-sale date 2015-11-19 and $3,000,000 equity. (2) Two later Form Ds are marked 'Debt' plus 'Option to acquire' (first sale 2016-11-01, $1,500,000 sold to 1 investor; first sale 2017-06-14, $1,000,000 sold to 2 investors). They may be convertible notes, but they may also be loans with warrants, so they are left out of the rounds and total funding (debt never counts); this is the same question that dropped MegaBots. If Tianyun counts them as notes, total funding rises to about $5.73M (press says '$6 million since launching in 2013', BusinessDen 2017). Either way the outcome is $0. (3) Outcome: the investors who bought the assets relaunched the brand (Built In Colorado, Nov 2017); coded as an asset-only sale with no price = shutdown. (4) Earlier money: BusinessDen (June 26, 2015) mentions only the $118,000 Techstars investment and a crowdfunding campaign; no earlier outside equity round was found. Product: a small wearable personal-safety button that alerts friends or family. Techstars Boulder 2015 class (Built In Colorado class list: https://www.builtincolorado.com/articles/heres-what-10-companies-techstars-boulder-2015-class-actually-do)."
   },
@@ -1029,82 +1034,10 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. TechCrunch calls the Jun 2016 money the 'second tranche' of the 2015 seed (separate Form D 13 months later). Tianyun 2026-12-06: keep it as its own round."
     },
     "research_notes": "WEAK SPOTS: (1) Entry round is a convertible note with no reported cap: SEC amount $1,499,725 (press '$2 million seed'); post-money is the estimate rule. (2) June 2016 'second tranche' amount: press $3.2M new money vs. Form D $5,602,948 (which seems to include converted notes); press figure used, against the letter of rule (b); a verifier or Tianyun may prefer the SEC figure. (3) Total funding = press total $5.7M through June 2016 (TechCrunch) + 2017 Form D $9,069,994 + 2019 note $3,000,000 = $17,769,994 (estimated). The 2014 note ($167K) and the Feb 2016 $199,999 sale are assumed to be inside the press $5.7M. (4) Outcome: Comcast bought Notion in Feb 2020 (Stacey on IoT), price undisclosed, coded 0.5x funding; no source suggests a good price. (5) The pitch fact date 2014-09 is approximate (TechCrunch May 2015 says the Kickstarter was 'last year'; TechCrunch covered the launch Sept 22, 2014). Founded: Form D says incorporated 2014 (other sources say 2013). Product: a small multi-purpose home sensor (temperature, water leaks, doors, smoke alarms) with an app; later sold through home insurers."
-  },
-  {
-    "id": "c0214",
-    "real_name": "Sano Intelligence, Inc.",
-    "founded": 2011,
-    "hq": "San Francisco, CA",
-    "sector": "Health / Medical Devices",
-    "entry_round_index": 0,
-    "total_funding": 24092634,
-    "total_funding_sources": [
-      "https://techcrunch.com/2015/06/19/with-10-million-in-seed-sano-is-building-a-metabolic-health-tracker/",
-      "https://www.sec.gov/Archives/edgar/data/1723084/000172308418000001/primary_doc.xml",
-      "https://globalventuring.com/one-drop-sano-intelligence"
-    ],
-    "rounds": [
-      {
-        "date": "2015-06",
-        "type": "Seed",
-        "amount": 10250000,
-        "post_money": 51250000,
-        "post_money_estimated": true,
-        "post_money_basis": "estimate_rule",
-        "leads": [
-          "True Ventures",
-          "Intel Capital"
-        ],
-        "sources": [
-          "https://techcrunch.com/2015/06/19/with-10-million-in-seed-sano-is-building-a-metabolic-health-tracker/",
-          "https://globalventuring.com/one-drop-sano-intelligence"
-        ],
-        "notes": "TechCrunch (June 19, 2015): 'Powering Sano is $10.25 million in seed funding from Fitbit backer True Ventures and Intel Capital'; the round was 'oversubscribed', with First Round, Felicis Ventures, Elevation Capital, Floodgate and Rock Health participating. Global Venturing (Apr 16, 2020) cites the same $10.3m seed round. No Form D: the company's only EDGAR filer ID (CIK 1723084) was created for its 2018 filing. Post-money not reported; estimate rule: 10,250,000 / 0.20 = 51,250,000."
-      },
-      {
-        "date": "2017-12",
-        "type": "Series A",
-        "amount": 13842634,
-        "post_money": 65092634,
-        "post_money_estimated": true,
-        "post_money_basis": "estimate_rule",
-        "leads": [],
-        "sources": [
-          "https://www.sec.gov/Archives/edgar/data/1723084/000172308418000001/primary_doc.xml",
-          "https://globalventuring.com/one-drop-sano-intelligence"
-        ],
-        "notes": "Form D filed 2018-01-12: equity, $13,842,634 sold of $18,842,635 offered, 10 investors, first sale 2017-12-28. Global Venturing (2020): Fitbit invested $6m in early 2018 (taken to be part of this offering). No press report of the full round found, so the Form D date is used. Label 'Series A' is ours. Estimate rule: max(13,842,634 / 0.22 = 62,921,064, 51,250,000 + 13,842,634 = 65,092,634) = 65,092,634."
-      }
-    ],
-    "outcome": {
-      "type": "shutdown",
-      "year": 2020,
-      "value": 0,
-      "estimated": false,
-      "sources": [
-        "https://globalventuring.com/one-drop-sano-intelligence"
-      ],
-      "notes": "Global Venturing (Apr 16, 2020): One Drop 'has bought the assets of Sano Intelligence'; terms not disclosed; 'certain Sano team members will join One Drop'. Asset-only sale with no price = shutdown ($0) under rules v2.2."
-    },
-    "real_investors": [
-      "True Ventures",
-      "Intel Capital",
-      "First Round Capital",
-      "Felicis Ventures",
-      "Floodgate",
-      "Rock Health",
-      "Fitbit"
-    ],
-    "pitch_card": null,
-    "verification": {
-      "status": "unverified",
-      "notes": ""
-    },
-    "research_notes": "WEAK SPOTS: (1) Earlier money: founder went through Rock Health's second accelerator class (2012; TechCrunch https://techcrunch.com/2011/12/16/healthtech-accelerator-rock-health-peels-back-the-curtain-on-its-second-batch-of-startups/); accelerator money doesn't count. TechCrunch calls the $10.25M a single oversubscribed seed round, but some seed investors (First Round, Felicis, Floodgate) could have put in money before 2015 without a public report; none was found (no Form D before 2018). (2) Entry round has no SEC filing; amount and date from TechCrunch only. (3) 2017 round: Form D only; Fitbit's $6M assumed to be part of it. (4) Outcome: asset sale to One Drop with no price = $0; the MobiHealthNews and BioWorld deal stories returned 403. Entry $10.25M (>= $5M). Product at the round: a painless skin patch that continuously tracks blood glucose and other metabolic markers, sent to a phone; first product planned for early 2016; seed money to grow the team to about 20 (TechCrunch 2015)."
   },
   {
     "id": "c0215",
@@ -1195,8 +1128,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Accelerator: Airenvy is listed among the graduates of Boost VC's third batch (TechCrunch, Mar 26, 2014, https://techcrunch.com/2014/03/26/three-classes-in-boost-vc-is-raising-a-new-fund-with-plans-to-incubate-100-bitcoin-startups-by-2016/); accelerator money doesn't count. (2) Earlier money: total $16.5M 'since 2013' minus $2.65M and $13.5M leaves about $350K raised before 2015 (under $500K, so no check fits; amount and date unknown, so not listed as a round). (3) No Form D for any round; amounts from TechCrunch only. Round types not stated in the press; Seed and Series A labels are ours. (4) Outcome: TechCrunch calls it an acquisition of Pillow (employees joined Expedia), terms undisclosed, coded 0.5x funding; if a verifier finds it was only an asset or team deal, rule (a) would make it a $0 shutdown. (5) Founded 2013 is from the 'since 2013' funding line and the Boost batch timing. Product at the round: full-service management of short-term home rentals for hosts (listing, cleaning, guest handling), 15% of bookings."
   }

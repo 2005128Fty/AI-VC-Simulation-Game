@@ -1,0 +1,72 @@
+{
+  "id": "c0214",
+  "real_name": "Sano Intelligence, Inc.",
+  "founded": 2011,
+  "hq": "San Francisco, CA",
+  "sector": "Health / Medical Devices",
+  "entry_round_index": 0,
+  "total_funding": 24092634,
+  "total_funding_sources": [
+    "https://techcrunch.com/2015/06/19/with-10-million-in-seed-sano-is-building-a-metabolic-health-tracker/",
+    "https://www.sec.gov/Archives/edgar/data/1723084/000172308418000001/primary_doc.xml",
+    "https://globalventuring.com/one-drop-sano-intelligence"
+  ],
+  "rounds": [
+    {
+      "date": "2015-06",
+      "type": "Seed",
+      "amount": 10250000,
+      "post_money": 51250000,
+      "post_money_estimated": true,
+      "post_money_basis": "estimate_rule",
+      "leads": [
+        "True Ventures",
+        "Intel Capital"
+      ],
+      "sources": [
+        "https://techcrunch.com/2015/06/19/with-10-million-in-seed-sano-is-building-a-metabolic-health-tracker/",
+        "https://globalventuring.com/one-drop-sano-intelligence"
+      ],
+      "notes": "TechCrunch (June 19, 2015): 'Powering Sano is $10.25 million in seed funding from Fitbit backer True Ventures and Intel Capital'; the round was 'oversubscribed', with First Round, Felicis Ventures, Elevation Capital, Floodgate and Rock Health participating. Global Venturing (Apr 16, 2020) cites the same $10.3m seed round. No Form D: the company's only EDGAR filer ID (CIK 1723084) was created for its 2018 filing. Post-money not reported; estimate rule: 10,250,000 / 0.20 = 51,250,000."
+    },
+    {
+      "date": "2017-12",
+      "type": "Series A",
+      "amount": 13842634,
+      "post_money": 65092634,
+      "post_money_estimated": true,
+      "post_money_basis": "estimate_rule",
+      "leads": [],
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1723084/000172308418000001/primary_doc.xml",
+        "https://globalventuring.com/one-drop-sano-intelligence"
+      ],
+      "notes": "Form D filed 2018-01-12: equity, $13,842,634 sold of $18,842,635 offered, 10 investors, first sale 2017-12-28. Global Venturing (2020): Fitbit invested $6m in early 2018 (taken to be part of this offering). No press report of the full round found, so the Form D date is used. Label 'Series A' is ours. Estimate rule: max(13,842,634 / 0.22 = 62,921,064, 51,250,000 + 13,842,634 = 65,092,634) = 65,092,634."
+    }
+  ],
+  "outcome": {
+    "type": "shutdown",
+    "year": 2020,
+    "value": 0,
+    "estimated": false,
+    "sources": [
+      "https://globalventuring.com/one-drop-sano-intelligence"
+    ],
+    "notes": "Global Venturing (Apr 16, 2020): One Drop 'has bought the assets of Sano Intelligence'; terms not disclosed; 'certain Sano team members will join One Drop'. Asset-only sale with no price = shutdown ($0) under rules v2.2."
+  },
+  "real_investors": [
+    "True Ventures",
+    "Intel Capital",
+    "First Round Capital",
+    "Felicis Ventures",
+    "Floodgate",
+    "Rock Health",
+    "Fitbit"
+  ],
+  "pitch_card": null,
+  "verification": {
+    "status": "mismatch",
+    "notes": "Fresh verifier 2026-12-06. Seedtable and Wellfound (not allowed sources) list a $3.75M round in Jul 2012; no allowed source confirms or rules it out. Tianyun 2026-12-06: dropped (possible earlier round of known size would change the entry year)."
+  },
+  "research_notes": "WEAK SPOTS: (1) Earlier money: founder went through Rock Health's second accelerator class (2012; TechCrunch https://techcrunch.com/2011/12/16/healthtech-accelerator-rock-health-peels-back-the-curtain-on-its-second-batch-of-startups/); accelerator money doesn't count. TechCrunch calls the $10.25M a single oversubscribed seed round, but some seed investors (First Round, Felicis, Floodgate) could have put in money before 2015 without a public report; none was found (no Form D before 2018). (2) Entry round has no SEC filing; amount and date from TechCrunch only. (3) 2017 round: Form D only; Fitbit's $6M assumed to be part of it. (4) Outcome: asset sale to One Drop with no price = $0; the MobiHealthNews and BioWorld deal stories returned 403. Entry $10.25M (>= $5M). Product at the round: a painless skin patch that continuously tracks blood glucose and other metabolic markers, sent to a phone; first product planned for early 2016; seed money to grow the team to about 20 (TechCrunch 2015)."
+}

@@ -513,3 +513,9 @@
 - **What went wrong:** the web-search cap (about 200 per agent turn) stopped several lanes early, leaving 19 ids empty; then the 5-hour usage limit stopped five agents, and the computer sleeping stopped one verifier. Verifiers found 2 wrong dates and 1 missed round.
 - **How it was fixed:** resumed each stopped agent with SendMessage (fresh budget); kept the computer awake while agents run; corrections logged in `logs/errors.md`. Empty ids are refilled in wave 2.
 - **Tianyun's time:**
+
+## 2026-12-06 — Batches 11–12 (wave 2 of the remaining failures)
+- **What I did:** 6 research agents (2013 and 2015 well-funded failures, 2015 and 2016 non-YC accelerators, two slices of Tianyun's unscreened PitchBook names) wrote 22 failure records; combined into batches 11–12 (no duplicates, 0 validation errors). 2 fresh verifiers checked them. Applied Tianyun's decisions (Halo and Sano dropped; Bitium, Fasten, Notion kept), dropped Electric Objects under rule (c), corrected Bitium's date, and added second outcome sources for four records. Result: 19 verified failures, 6 with entry rounds ≥ $5M.
+- **What went wrong:** the 2016 accelerator lane found nothing (portfolio pages don't mark closed companies; GeekWire blocks automated access); most PitchBook names were old companies or had no public data. The web-search cap again left ids empty.
+- **How it was fixed:** wave 3 will use outcome-first sources (shutdown news checked against Form Ds) instead of accelerator lists.
+- **Tianyun's time:**
