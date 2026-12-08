@@ -87,8 +87,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) outcome: HyTrust and early press (TechCrunch, The Register July 11) called it an acquisition of DataGravity; The Register (July 18) and the liquidator's own statement say only assets were sold and the common stock is worthless. Coded as an asset sale = shutdown $0 under rule (a). If a verifier judged it a company acquisition, it would be 0.5x total funding = $46.0M (still a failure). (2) Series A: no Form D; amount from Fortune Term Sheet (June 22, 2012) and TechCrunch's $42M total after the B; The Register once called it a seed round, Fortune says Series A. (3) all post-money values are estimates (no reported valuations; Forge not checked, its pages returned 403 to earlier agents). (4) total funding 92,000,014 = sum of rounds with SEC amounts for B and C; Fortune and TechCrunch say $92 million. Founded April 2012 (Wikipedia, citing TechRepublic), stealth at the entry round (no product until 2014), so no pitch_facts; a card would describe the plan and the EqualLogic founders' roles without naming them. Entry >= $5M."
   },
@@ -181,8 +181,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) entry date: only the year 2012 is sourced (stealth, no Form D); recorded 2012-01 with date_estimated even though the company was established in Feb 2012. (2) Series A amount $7M comes from 'raised $7 million to date' (VentureBeat) and 'Last year, PernixData raised $7 million' (TechCrunch); the press release calls it Series A. (3) outcome value uses the Nutanix 10-K consideration transferred ($23.007M) including $2.4M contingent consideration at fair value; a verifier may prefer the share value alone. (4) no Form D for any round; all post-money values are estimates. Note on claims: w3-2013-A had claimed PernixData and screened it out because its Series A was in 2012; picked up here for the 2012 pool. Stealth at the entry round (launched Feb 2013), so no pitch_facts. Entry >= $5M."
   },
@@ -276,8 +276,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) entry amount: press says $10M; the Form D says $11,405,770 with both equity and debt ticked. The ~$1.4M gap may be convertible notes that converted into the Series A; no source reports an earlier outside round, but if one existed before Aug 2012 (company incorporated 2011) it would be an earlier outside round of unknown size (rule c). Coded as one round, SEC amount, all treated as equity. (2) Series B $25M has no Form D; press amount used. (3) total funding: sum of rounds = 66,433,388 (The Register: '$65m in three rounds', 'almost $67m'); TechTarget says 'more than $76 million'. The extra ~$10M is unexplained (possibly debt), not included. (4) US check: the 2012 Form D gives a San Jose, CA address and the 2013 profile gives a Sunnyvale HQ, with engineering in Vancouver, BC. (5) claims: w2-2013-big claimed Coho Data and listed its outcome as not sourced (batch-11-12 review); picked up here because the entry round is Aug 2012. All post-money values are estimates. Stealth at the entry round (launched Oct 2013), so no pitch_facts. Entry >= $5M."
   },
@@ -348,8 +348,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) outcome: Lookout's own release says it acquired 'the technology assets' (coded as asset sale = shutdown $0, rule a), but SecurityWeek (Apr 8, 2016) wrote that Bluebox 'agreed to be acquired by Lookout'. If a verifier judged it a company acquisition, it would be 0.5x total funding = $13.75M (still a failure). (2) no Form D for either round; amounts are press amounts. TechCrunch 2012 does not name the round type; Fortune and TechCrunch 2014 call it Series A. (3) founded 2012 per SecurityWeek's acquisition article (founded in 2012 by Adam Ely and Caleb Sima); not checked against a second source. (4) total funding $27.5M from TechCrunch 2014; no later round found before the 2016 sale. (5) claims: a 2013 lane screened Bluebox out because its entry round was in 2012 (batch-08-10 review); picked up here. All post-money values are estimates. Stealth at the entry round (team of eight, beta planned), so no pitch_facts. Entry >= $5M."
   },
@@ -414,8 +414,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) entry round is the $1.5M seed (Form D, May 2012); no contemporary press for either round, so both dates are Form D first-sale months. (2) investors are not named in any source: Form D related persons include Forest Baskett and Greg Papadopoulos (NEA partners), but no source says NEA invested, so real_investors and leads are empty. (3) outcome: EMC's 10-Q says it acquired all outstanding stock (company acquisition, so 0.5x rule, not the asset-sale rule); The Register (Oct 1, 2015) called it largely an acquihire. (4) total funding 11.5M = the two Form D amounts sold; SiliconANGLE agrees ($10M plus $1.5M seed); The Register mentions only the $1.5M round. (5) HQ Menlo Park at the entry round (Form D), later Mountain View. Entry under $5M. All post-money values are estimates. Stealth throughout, so no pitch_facts."
   },
@@ -508,8 +508,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) total funding 19,484,683 = the three Form D amounts sold; the press says about $20M ($6M + $4.5M + $10M); the Series C Form D shows $8.91M sold of $10M, and no amendment was found, so later closings (if any) are missing. (2) Series B date from the Form D (no 2013 press found); lead named only by Global Venturing ('provided by Foundation Medical'). (3) outcome: undisclosed price, 0.5x rule; no acquirer filing (Welltok private). (4) HQ: Concord, MA on the 2012 Form D; Fortune says Boston-based; later Burlington, MA. (5) founded 2011 per the Form D year of incorporation; no earlier Form D or reported earlier round. All post-money values are estimates. Entry >= $5M. Found via the 2012 Fortune Term Sheet deal lists. No pitch_facts collected."
   },
@@ -520,7 +520,7 @@
     "hq": "Palo Alto, CA",
     "sector": "Education / Adaptive Learning for Kids",
     "entry_round_index": 0,
-    "total_funding": 31831542,
+    "total_funding": 20855296,
     "total_funding_estimated": false,
     "total_funding_sources": [
       "https://www.sec.gov/Archives/edgar/data/1590154/000159015413000001/primary_doc.xml",
@@ -550,7 +550,7 @@
         "date": "2013-11",
         "type": "Series B",
         "amount": 11381542,
-        "post_money": 30900000,
+        "post_money": 63230789,
         "post_money_estimated": true,
         "post_money_basis": "estimate_rule",
         "leads": [
@@ -560,15 +560,15 @@
           "https://www.sec.gov/Archives/edgar/data/1590154/000159015413000002/primary_doc.xml",
           "https://globalventuring.com/university/mcgraw-hill-caps-kidaptive-purchase/"
         ],
-        "notes": "Press (TechCrunch, EdSurge, Business Wire, Nov 14, 2013, seen in search results; Global Corporate Venturing 2021 opened): $10.1M Series B led by Formation 8 with Menlo Ventures, Stanford-StartX Fund, NewSchools Venture Fund and Prana Studios. Form D (filed Nov 19, 2013): Series B Preferred, $11,381,542 offered and sold, first sale Nov 4, 2013, 21 investors; SEC amount used (rules v2.3; press said $10.1M). Post-money not reported. Estimate rule: max(11381542 / 0.18 = 63230789, 6136364 + 11381542 = 17517906) = 63230789, capped at the next reported round's pre-money (Series C: $50,000,000 post - $19,100,000 = $30,900,000), so 30900000."
+        "notes": "Press (TechCrunch, EdSurge, Business Wire, Nov 14, 2013, seen in search results; Global Corporate Venturing 2021 opened): $10.1M Series B led by Formation 8 with Menlo Ventures, Stanford-StartX Fund, NewSchools Venture Fund and Prana Studios. Form D (filed Nov 19, 2013): Series B Preferred, $11,381,542 offered and sold, first sale Nov 4, 2013, 21 investors; SEC amount used (rules v2.3; press said $10.1M). Post-money not reported. Estimate rule: max(11381542 / 0.18 = 63230789, 6136364 + 11381542 = 17517906) = 63230789, capped at the next reported round's pre-money (Series C: $50,000,000 post - $19,100,000 = $30,900,000), so 30900000. Verification: cap removed after the Series C post-money changed; estimate-rule value 63,230,789."
       },
       {
         "date": "2016-02",
         "type": "Series C",
-        "amount": 19100000,
-        "post_money": 50000000,
-        "post_money_estimated": false,
-        "post_money_basis": "reported",
+        "amount": 8123754,
+        "post_money": 71354543,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
         "leads": [
           "Formation 8",
           "Woongjin ThinkBig"
@@ -576,16 +576,17 @@
         "sources": [
           "https://www.sec.gov/Archives/edgar/data/1590154/000159015416000003/primary_doc.xml",
           "https://techcrunch.com/2018/02/20/edtech-company-kidaptive-raises-19-1-million-for-its-adaptive-learning-platform/",
-          "https://www.edsurge.com/news/2018-02-21-with-eyes-on-asia-kidaptive-raises-19-1m-to-grow-its-invisible-adaptive-learning-platform"
+          "https://www.edsurge.com/news/2018-02-21-with-eyes-on-asia-kidaptive-raises-19-1m-to-grow-its-invisible-adaptive-learning-platform",
+          "https://www.sec.gov/Archives/edgar/data/1590154/000159015416000003/primary_doc.xml"
         ],
-        "notes": "Raised in closings. Form D (filed Jan 12, 2016): equity, $20,120,274 offered, $8,123,754 sold, first sale Dec 18, 2015, 4 investors; 'Total offering includes the amount from conversion of convertible notes to Series C Preferred Stock.' No amendment found. EdSurge reported 'Kidaptive Raises $8.12M in Series C funding' on Feb 12, 2016 (URL dated 2016-02-12 in search results; page now returns 404), so date = 2016-02 (within 6 months of the first sale). Final total: TechCrunch Feb 20, 2018: 'closed on $19.1 million in Series C funding' led by Formation 8 and Woongjin ThinkBig; EdSurge Feb 21, 2018: total raised 'about $31 million', which only adds up if the $8.12M first closing is part of the $19.1M (1.35 + 10.1 + 19.1 = 30.55). Amount = $19.1M final total (no Form D amendment records it). Post-money: EdSurge (citing The Korea Herald) says Woongjin 'invested $5 million for a 10 percent stake', so post-money = 5000000 / 0.10 = 50000000 (implied by the reported stake)."
+        "notes": "Raised in closings. Form D (filed Jan 12, 2016): equity, $20,120,274 offered, $8,123,754 sold, first sale Dec 18, 2015, 4 investors; 'Total offering includes the amount from conversion of convertible notes to Series C Preferred Stock.' No amendment found. EdSurge reported 'Kidaptive Raises $8.12M in Series C funding' on Feb 12, 2016 (URL dated 2016-02-12 in search results; page now returns 404), so date = 2016-02 (within 6 months of the first sale). Final total: TechCrunch Feb 20, 2018: 'closed on $19.1 million in Series C funding' led by Formation 8 and Woongjin ThinkBig; EdSurge Feb 21, 2018: total raised 'about $31 million', which only adds up if the $8.12M first closing is part of the $19.1M (1.35 + 10.1 + 19.1 = 30.55). Amount = $19.1M final total (no Form D amendment records it). Post-money: EdSurge (citing The Korea Herald) says Woongjin 'invested $5 million for a 10 percent stake', so post-money = 5000000 / 0.10 = 50000000 (implied by the reported stake). Verification: SEC amount $8,123,754 (only Series C Form D, no amendment; press total $19.1M not used, rule b). Post-money by estimate rule (the $50M was implied from an investor's stake, not reported)."
       }
     ],
     "outcome": {
       "type": "acquired",
       "year": 2021,
       "date": "2021-03",
-      "value": 15915771,
+      "value": 10427648,
       "value_basis": "funding_0_5x",
       "estimated": true,
       "sources": [
@@ -606,8 +607,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. Corrections (bad source): Series C amount 19.1M -> 8,123,754 (SEC, rule b); Series C and B post-money by estimate rule; total funding 20,855,296; value 0.5x = 10,427,648."
     },
     "research_notes": "WEAK SPOTS: (1) Series C was raised in closings: Form D shows only the $8.12M first closing (Dec 2015, includes converted notes of unknown size); the $19.1M final total comes from 2018 press, not an SEC filing, and the first-closing press (EdSurge Feb 2016) could not be opened (404). Check that the 2018 $19.1M includes the 2016 closing (EdSurge's ~$31M total says yes). (2) Series C post-money of $50M is implied by Woongjin's '$5 million for a 10 percent stake' (EdSurge citing The Korea Herald), not stated as a valuation; it also caps the Series B estimate. (3) Entry round: press (Oct 2012) called it an undisclosed seed; the Form D (filed late, Oct 2013) calls it Series A/AA preferred, $1.35M, first sale July 2012. (4) No funding after Feb 2018 was found; GCV gives ~$30.5M total as of 2018. (5) McGraw Hill price undisclosed; no source suggests a good outcome. Founded 2011 by P.J. Gunsagar (Prana Studios) and Dylan Arena (Stanford); HQ Palo Alto at entry (Form D), later Mountain View and Redwood City."
   },
@@ -694,8 +695,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) No Form D on EDGAR for any round, so every amount and date rests on press (TechCrunch 2012, VentureBeat 2013, Data Center Knowledge 2014). (2) No funding found after the June 2014 Series C, although the company ran until 2021; CB Insights (not an allowed source) counts 5 rounds, so a later round or debt may be missing. Total funding $27.5M is the 2014 'total raised to date'. (3) HPE price undisclosed; no source suggests a good outcome. (4) Entry round has no series label in TechCrunch; later coverage calls the 2013 round Series B, implying the 2012 round was the Series A. Founded 2011 (company's 2013 press release, seen in search results) by ex-VMware executives John Blumenthal and Irfan Ahmad; HQ Mountain View, CA."
   },
@@ -803,8 +804,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Entry seed amount ($1.5M) is worked out from TechCrunch's $31.5M total minus the $9M Series A and $21M Series B; the seed itself was reported as undisclosed. No Form D exists on EDGAR for any ClearStory round. (2) A July 2016 round of about $10.5M appears only in a Solutions Review snippet seen in search results (page returned 403), so it is NOT in the round list or total; if confirmed, add it (total would be ~$57M; still a failure). (3) The 2018 Series C is 'nearly $15 Million' (press approximation). (4) Total funding $46.5M = 1.5 + 9 + 21 + 15 (flagged estimated). Outcome is firm: Alteryx 10-Q gives $19.6M for 100% of the equity, well below funding. Founded 2011 by Sharmila Shahani-Mulligan (CEO); HQ Palo Alto at entry (The Next Web), later Menlo Park."
   },
@@ -933,8 +934,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Entry round rests on the Form D alone ($2.0M Series A, first sale June 2012); no 2012 press was found (stealth). (2) A 2019 Sompo investment (Wikipedia: total funding 'just over $114 million'; its source, Asia Insurance Post, now 404s) has no amount or Form D, so it is NOT in the rounds; total_funding is the SEC sum of six Form Ds ($76.05M), below press totals (~$90M after 2017, ~$114M after 2019). With a $0 outcome this changes no proceeds, only one missing follow-on offer. (3) Series C: SEC $20.67M (includes $7.47M of converted notes) vs press $25.5M; Form D date (May 2015) used because the press came 11 months later. (4) Outcome: Digital Insurance says Travelers bought 'Trov's technologies' and hired most staff; coded asset sale $0 per rule (a). Lead passed on by another lane (w3-2013-B had claimed Trov). Founded 2012 by Scott Walchek; HQ San Ramon at entry (Form D), later Danville and San Francisco."
   },
@@ -988,8 +989,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Entry amount: press says a $10M Series A; the only Form D shows $5M sold of a $10M offering (first sale Oct 26, 2012) with no amendment. SEC amount $5M used per rule; if the final close was $10M, total funding and the 0.5x value double. (2) Total funding: only $5M of equity is sourced; a 2015 Form D is debt only ($4M, excluded). CB Insights (not an allowed source) lists $14.68M over 4 rounds, so later equity of unknown size may exist; it would not change the entry year. (3) Outcome: Fiserv's price for CardFree is not disclosed; the 10-Q gives only a $76M aggregate for four deals, so the exit might not have been a failure, but no source says so; coded 0.5x per rule. (4) HQ: press says San Francisco at entry; the 2012 Form D lists a Scottsdale, AZ address; the 2015 Form D lists San Francisco; later Sausalito, CA. US either way. Founders: team behind early large coffee-chain mobile payment apps (CEO Jon Squire)."
   },
@@ -1112,8 +1113,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Entry amount $3M comes from an unnamed source in 2012 press, repeated as fact by Tubefilter in 2014; no Form D found. Entry is under $5M. (2) Totals disagree: rounds sum to $55M, but the company said $43M to date in Jan 2016 (rounds then sum to $45M) and Tubefilter said $52M in 2020; one round may be overstated by about $2-3M. (3) All post-money values are estimates; the 2018 round followed 30% layoffs and was likely a down round, but no source says so, so the no-down-round estimate ($190M) stands. Wikipedia's uncited '$85 million valuation' and '$7 million' sale price are not used. (4) The 2018 round has no reported label; typed 'Series D' only for dilution. (5) Latido price undisclosed: 0.5x = $27.5M, likely far above the real price if Wikipedia's uncited $7M is right; still a failure either way. HQ Los Angeles (Santa Monica in 2016)."
   },
@@ -1195,8 +1196,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) outcome: coded shutdown ($0) because Ring hired the staff with no reported price; later, Ring paid ADT a reported $25M to settle ADT's lawsuit over Zonoff's IP (Inquirer, Feb 2018). That settlement is below total funding either way, so the record is a failure, but a verifier may want to confirm the coding; (2) Series B Form D has both Equity and Debt boxes ticked and CE Pro heard (unconfirmed) that ADT's money was debt; no split reported, so the whole $31.8M is counted as equity (total_funding_estimated); (3) Zonoff spun out of BuLogics in 2011; no source mentions outside money before the 2013 Series A, and the Jan 2013 Form D is its first. Entry < $5M. Not a YC company. Inquirer says 'nearly $40 million' raised in total (SEC sum 35.6M)."
   },
@@ -1289,8 +1290,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) outcome coding: Fortune quotes Pinterest saying it took no URX assets or technology (team only), but Global Venturing and others call it an acquisition for an undisclosed sum, and a Dow Jones report (cited secondhand) said the deal was mostly stock. Coded as a team-only shutdown ($0); if treated as an acquisition it would be 0.5x funding = $7.55M, still a failure; (2) no Form D for either round, so amounts are press figures (seed $3.1M + Series A $12M = $15.1M; press says '$15 million'); (3) seed date: first press report is TechCrunch Oct 16, 2013; YC lists URX in the Summer 2013 batch (TechCrunch 2013 said Summer 2012); either way the seed is the first outside round after YC and falls in 2013. YC's standard investment is not counted. Entry < $5M."
   },
@@ -1419,8 +1420,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Series A: Form D shows $4,119,998 sold (first sale Dec 2015) but Fortune reported $6.13M in Aug 2016; rule (b) SEC amount used and dated to the Form D month; (2) 2017 $8M round has no Form D and no stated type (labelled Series A-2); (3) total funding = sum of rounds with SEC amounts ($54.62M) vs VentureBeat's '$58 million' (difference is mostly the Series A press vs SEC gap); (4) outcome: Harver deal price undisclosed (0.5x rule); Harver release only via ETS's site and an M&A listing (mergr). Founders: neuroscientists Frida Polli and Julie Yoo (Harvard/MIT). Entry < $5M."
   },
@@ -1551,8 +1552,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) entry seed has no Form D; date and amount from The Next Web (Jan 28, 2013) and TechCrunch's 2014 recap; (2) the Jan 2016 Form D ($825K sold of $6M) has no press report and its type label is assumed; (3) Series C uses the SEC amount ($16.0M) vs TechCrunch's $22M (rule b); (4) outcome: Bushel price undisclosed (0.5x rule). Screened earlier by w3-2012-B, which found the entry is 2013 (no 2012 outside round). YC W12 alum (YC's deal excluded). Agrisight Inc. incorporated 2011 (Form D). Entry < $5M."
   }

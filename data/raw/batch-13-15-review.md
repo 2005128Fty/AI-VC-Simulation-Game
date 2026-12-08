@@ -64,5 +64,13 @@ Every record's `research_notes` starts with a **WEAK SPOTS:** list; check every 
 - **Nom, Tentrr-style single sources:** Nom's shutdown has one source (VentureBeat 2018); find a second if you can.
 - **PernixData:** price from Nutanix's SEC filing ($23.0M); check it's the gross consideration for the company.
 
-## Decisions for Tianyun
-(filled in after verification)
+## Verification (fresh agents, 2026-12-07)
+- **4 verifiers, 41 records:** after corrections and Tianyun's decisions, **40 verified, 1 dropped (Natero)**. All 40 are failures.
+- **Corrections (logged in `logs/errors.md`):** Kidaptive (SEC amount for the Series C, estimate-rule post-money, value $10.43M); Freight Farms (entry 2013-12, Series A/B labels); Snowball (team-only deal → $0); Kurbo (entry is the May 2014 $1.8M seed notes, no longer ≥ $5M); READY Robotics (reported $32.5M and $70M valuations); Finrise (documented loans subtracted, entry $4.96M, no longer ≥ $5M).
+- **Dropped:** Natero (a summary of Freshworks' S-1 puts the price near $8M cash plus $1.9M contingent, above its $3.33M funding).
+- **Confirmed:** asset or team-only deals for DataGravity, Bluebox, Trōv, Zonoff, URX, Pattern, Bold, Butter.ai, Embodied, Vector; company acquisitions for Graphite and Mighty AI; PernixData's $23.0M is Nutanix's gross price (retention excluded); ClearStory's $19.6M from Alteryx's 10-Q.
+
+## Decisions for Tianyun (decided 2026-12-07)
+1. ~~Rec Room~~ **Keep** (the entry Form D ticks Debt plus Security to be Acquired, the usual convertible-note filing).
+2. ~~Finrise~~ **Subtract the documented loans** ($439,924 from two lender 10-Qs): entry $4.96M.
+3. Applied under existing rules (no new decision): Kidaptive uses the SEC amount (rule b); Snowball is a team-only shutdown; Kurbo's entry is its earlier seed; Natero dropped (sources suggest a good price); Kurbo keeps WW's SEC price for the assets ($3.06M; a failure either way).

@@ -519,3 +519,9 @@
 - **What went wrong:** the 2016 accelerator lane found nothing (portfolio pages don't mark closed companies; GeekWire blocks automated access); most PitchBook names were old companies or had no public data. The web-search cap again left ids empty.
 - **How it was fixed:** wave 3 will use outcome-first sources (shutdown news checked against Form Ds) instead of accelerator lists.
 - **Tianyun's time:**
+
+## 2026-12-07 — Batches 13–15 (wave 3 of the remaining failures)
+- **What I did:** 10 research agents in outcome-first lanes (two per entry year: failures reported 2014–2018 and 2019–2025) wrote 41 failure records; combined into batches 13–15 (no duplicates, 0 validation errors). 4 fresh verifiers checked them. Applied 6 corrections, dropped Natero, and Tianyun's decisions (Rec Room kept; Finrise's documented loans subtracted). Result: 40 verified failures.
+- **What went wrong:** the 5-hour usage limit stopped four agents mid-run; the web-search cap again stopped most lanes after 1–3 records; well-known failures with large rounds are getting scarce. I over-counted wave 3 in two progress messages (said 46; it was 41).
+- **How it was fixed:** resumed stopped agents after the reset; counted records from the files instead of adding up reports.
+- **Tianyun's time:**

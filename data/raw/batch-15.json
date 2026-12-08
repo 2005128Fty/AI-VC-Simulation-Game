@@ -116,8 +116,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Insider money: co-founder Joshua Kushner runs Thrive Capital, which co-led the entry round; outside investors (General Catalyst, SL Green, named angels; 28 investors on the Form D) also invested, so it is treated like the Fasten precedent, but Tianyun may want to check. (2) Entry amount uses the Form D amount sold ($17,306,000) instead of the press $18.3M (rule b). (3) Total funding = 17,306,000 + 50M + 65M = 132,306,000; TechCrunch 2023 says 'more than $133 million in debt and venture funding' (press total uses $18.3M). No Form D found for the B or C (the many Cadre fund Form Ds are property-level offerings, not company equity). (4) Undisclosed acquisition price; The Information's ~$100M figure is an unnamed-source estimate, so 0.5x funding is used (still a failure either way). (5) Forge Global not checked (403 for agents). Founders: Ryan Williams, Joshua Kushner, Jared Kushner (pitch card must avoid these names and any decodable family/political reference)."
   },
@@ -209,8 +209,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) BuzzFeed (Aug 17, 2015) reports a second 2015 investment from First Round Capital of undisclosed size; it is after the entry round but its amount is unknown, so it is not in the round list (no reported total lets it be worked out). (2) Total funding = 20,000,000, the sum of the two sourced rounds, which matches TechCrunch 2019's 'more than $20 million' as a lower bound; the real total is a bit higher, so the 0.5x outcome ($10M) is slightly low. Either way it is a failure. A 2020 PPP loan is debt and excluded. (3) Outcome is a 2026 acquisition (Sofico, June 2026), outside lane B's 2019-2025 window; no other lane covers 2026, so no duplicate risk, but Tianyun may want to confirm 2026 outcomes are fine. Deal closing not confirmed by the article. (4) Company pivoted in 2018 from a consumer plug-in device to enterprise vehicle data. Founder: Mark (Mahmoud) Haidar."
   },
@@ -278,8 +278,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Outcome coded $0 shutdown because TechCrunch frames it as a team acquisition ('acquires the team behind Pattern') with the service ended; if a verifier finds a source saying Workday bought the company itself, it becomes 0.5 x 2.5M = 1.25M (still a failure). (2) No Form D found, so the round date and amount are the press figures (TechCrunch May 2016). (3) Founded year 2015 is inferred from 'a year-old' startup in May 2016 (TechCrunch Aug 2017 says 'two-year-old'). Product: a 'workspace' / productivity suite for salespeople with follow-up prompts, aimed at mid-size businesses; pricing not disclosed at the round. Mix rule: shutdown, failure."
   },
@@ -329,8 +329,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Date judgment: Form D first sale Dec 28, 2015 vs first press report Jun 7, 2016 (about 5 months 10 days later, so the press date is used and the company is in the 2016 pool; if a verifier counts it as over 6 months, it would move to 2015). (2) SEC amount $1.2M (Sep 2016 amendment) vs press $1M. (3) Acqui-hire coded as $0 shutdown (no price; the product shut down). Founder is a co-founder of an earlier anonymous-app company that is already in the game (Secret, Inc.); the pitch card must not hint at it. Product at the round: long-form writing platform for work, in free private beta, Slack 'Discuss' button, writing 'assistants'; plans per-use monthly pricing. No traction metrics reported before the round. Mix rule: shutdown, failure."
   },
@@ -380,8 +380,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Outcome: TechCrunch's headline says 'Box acquires Butter.ai', but SiliconANGLE says Box is not buying the entire company (team and talent only) and no price was given, so it is coded $0 shutdown; if a verifier treats it as an acquisition of the company, value = 0.5 x 3.3M = 1.65M (still a failure). (2) Total funding $3.3M is TechCrunch 2018 ('raised $3.3 million over two seed rounds', investors include Slack and General Catalyst); VentureBeat Sep 2017 says 'about $3 million'. The second seed round (about $0.3M, probably the July 2016 Slack Fund money) has no sourced date or amount, so it is not listed as a round. (3) No Form D found, so the entry round is the press figure. (4) Founded year 2016 is inferred (in stealth at the July 2016 seed; launched September 2017); no source gives an incorporation year. HQ: VentureBeat Sep 2017 says the seven-person team is based at All Turtles offices in San Francisco. Pre-launch at the round, so a pitch card needs pitch_time; no pre-round metrics. Mix rule: shutdown, failure."
   },
@@ -392,7 +392,7 @@
     "hq": "Burlingame, CA",
     "sector": "Fintech / Healthcare Patient Financing",
     "entry_round_index": 0,
-    "total_funding": 5400000,
+    "total_funding": 4960076,
     "total_funding_estimated": true,
     "total_funding_sources": [
       "https://techcrunch.com/2016/10/19/finrise-just-raised-5-4-million-to-lend-money-to-people-at-doctors-offices/"
@@ -401,8 +401,8 @@
       {
         "date": "2016-10",
         "type": "Seed",
-        "amount": 5400000,
-        "post_money": 27000000,
+        "amount": 4960076,
+        "post_money": 24800380,
         "post_money_estimated": true,
         "post_money_basis": "estimate_rule",
         "leads": [
@@ -413,13 +413,13 @@
           "https://fintech.global/?p=4570",
           "https://www.sec.gov/Archives/edgar/data/1642862/000164286216000026/vll810q93016.htm"
         ],
-        "notes": "TechCrunch Oct 19, 2016 ('Finrise just raised $5.4 million to lend money to people at doctor's offices'): the 'year-old, Burlingame-based startup' 'has raised $5.4 million in debt and seed equity funding' from Mayfield, NFX Guild, WTI and angels (including Sam Hodges and Matt Humphrey); co-founded 'late last year' (2015). Fintech Global: round led by Mayfield. No split between debt and equity is reported, so the whole $5.4M is treated as equity (total_funding_estimated). The debt part is at least partly a WTI venture loan: Venture Lending & Leasing VIII's 10-Q for Sep 30, 2016 lists a 'Finrise, Inc.' loan at $219,962 (par, maturity 09/01/2019). No Form D found (EDGAR full-text search 'Finrise' forms D: 0 hits). No earlier funding mentioned. Forge Global page returned 403. Post-money not reported: 5.4M / 0.20 = 27,000,000."
+        "notes": "TechCrunch Oct 19, 2016 ('Finrise just raised $5.4 million to lend money to people at doctor's offices'): the 'year-old, Burlingame-based startup' 'has raised $5.4 million in debt and seed equity funding' from Mayfield, NFX Guild, WTI and angels (including Sam Hodges and Matt Humphrey); co-founded 'late last year' (2015). Fintech Global: round led by Mayfield. No split between debt and equity is reported, so the whole $5.4M is treated as equity (total_funding_estimated). The debt part is at least partly a WTI venture loan: Venture Lending & Leasing VIII's 10-Q for Sep 30, 2016 lists a 'Finrise, Inc.' loan at $219,962 (par, maturity 09/01/2019). No Form D found (EDGAR full-text search 'Finrise' forms D: 0 hits). No earlier funding mentioned. Forge Global page returned 403. Post-money not reported: 5.4M / 0.20 = 27,000,000. Verification + Tianyun 2026-12-07: two WTI lender 10-Qs show $219,962 loans each (Sep 2016), $439,924 of debt inside the $5.4M Form D; debt removed: 5,400,000 - 439,924 = 4,960,076. Estimate rule /0.20 = 24,800,380."
       }
     ],
     "outcome": {
       "type": "acquired",
       "year": 2017,
-      "value": 2700000,
+      "value": 2480038,
       "value_basis": "funding_0_5x",
       "estimated": true,
       "sources": [
@@ -454,8 +454,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. Tianyun 2026-12-07: subtract the documented loans: entry 5.4M -> 4,960,076; total funding 4,960,076; value 0.5x = 2,480,038."
     },
     "research_notes": "WEAK SPOTS: (1) Entry amount $5.4M is debt plus seed equity with no split (no Form D); counted wholly as equity per the mixed-round rule, so the ★ (>= $5M) status rests on this; true equity is probably lower (WTI loan of at least $219,962 outstanding Sep 2016, and the company lends from its own balance sheet). (2) Outcome source is a Wag! SEC proxy biography ('acquired by Wag!'), with no deal announcement found; year 2017 inferred from the founders' tenures (CB Insights says July 2017). Undisclosed price, coded 0.5x. Founders later ran Wag! (Smallwood became CEO), so a verifier should check whether the 'acquisition' was really a team move (would make it a $0 shutdown) or paid in Wag! stock that later did well (would mean skipping). (3) TechCrunch quote about 160,000 people is the founder's claim on the round date. Product at the round: point-of-care consumer financing for elective health care, launched first for veterinary clinics (Oct 2016), with booking and payments tools; 10 employees; no partnerships signed yet. Founders previously worked at a home-services marketplace bought by a big-box retailer. ★ entry >= $5M (mixed debt/equity)."
   },
@@ -519,8 +519,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) No Form D found, so the round date and amount are the press figures (TechCrunch Feb 2016, $4M); total funding $4.1M is from Crunchbase News / TechCrunch 2018 and the extra ~$0.1M is unexplained. (2) Outcome: undisclosed price, coded 0.5x total funding; the whole team and product went to G2 Crowd, so a verifier could argue it was a good outcome, but no source says so. (3) Founded year 2015 is approximate: no allowed source states it (database profiles say 2015); the earliest archived product site is Jul 4, 2015 (http://web.archive.org/web/20150704164635/http://siftery.com:80/; 2014 snapshots are blank); HQ San Francisco from Crunchbase News (Nov 2017, 'a San Francisco-based startup'); offices also in Bangalore and Kiev in 2018. Product at the round: a public database where companies list the software tools they use, with recommendations based on similar companies' stacks, negotiated vendor discounts for members, and internal visibility of which teams use which tools. Founder started it after his previous 15-person company used more than 60 services. Not >= $5M."
   },
@@ -660,8 +660,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) total funding is the sum of six Form D amounts sold (62.2M); press totals conflict: LA TechWatch said $41.7M after the Apr 2020 round (SEC sum to then: 28.8M, so the 2018 round likely closed more than the $12.4M on its only Form D, consistent with a '$22M' headline), and Gizmodo (citing PitchBook) said '$19 million to date'; (2) round labels after the seed rounds (Series A-D) are inferred, not reported; all post-moneys are estimate_rule; (3) the 2017 seed Form D ticks only 'Option to Acquire' (instrument unknown); not the entry round, so it doesn't change the entry. Entry = Aug/Oct 2016 equity seed of $3.79M (< $5M). Not a YC company. Founded 2016 in Pasadena (TechCrunch 2020 says 'Founded in Los Angeles in early 2016'). Outcome: shutdown Dec 2024 after a lead investor pulled out of a round; no sale of the company found."
   },
@@ -741,8 +741,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) entry amount: press said $5M total for the 'super seed' (founder's update) vs the Form D's $2.5M sold; rule (b) uses $2.5M; (2) total funding = sum of company Form Ds (3,875,003) vs '$6.4 million' (MedCity 2019 citing Crunchbase); the gap may be unfiled closings; shutdown, so it doesn't change the game value; (3) the two 2018 rounds are labeled 'Seed' by assumption. Founder Michael Laskoff previously founded AbleTo (keep out of the card). Entry < $5M. Not YC."
   },
@@ -856,8 +856,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) entry round: $1M angel seed (Apr 2016) from TechCrunch only, no Form D; SpaceNews wording is 'more than $1 million'; any amount from $500K up keeps it as the 2016 entry; (2) outcome coding: Chapter 11 with bankruptcy asset sales that had prices (GalacticSky to Lockheed, $2.5M/$4.25M reported; launch assets to an unnamed bidder); coded shutdown because the company itself was not bought and proceeds went to creditors; Tianyun may prefer a different treatment, but it is a failure either way; later a revived 'Vector' (new CEO, 2020) and a 2026 Phantom Space purchase of 'Vector's assets' for an 'eight-figure sum' (Wikipedia citing Payload) concern the launch assets after the bankruptcy sale, not the original shareholders; (3) total funding = the two Form Ds (27.18M + 67.07M = 94.25M), flagged estimated: the Series A Form D likely includes the converted 2.25M seed money and 4.5M bridge, so the seed rounds are not added again (listed rounds add to 96.5M); Inc. and TechCrunch put the total near $90M; (4) both Form Ds tick Equity and Debt (convertible notes), treated as equity. HQ Tucson per Form D and Wikipedia. Entry < $5M. Not YC."
   },
@@ -915,34 +915,36 @@
         "date": "2018-04",
         "type": "Series A",
         "amount": 15000000,
-        "post_money": 68181818,
-        "post_money_estimated": true,
-        "post_money_basis": "estimate_rule",
+        "post_money": 32500000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Drive Capital"
         ],
         "sources": [
           "https://venturebeat.com/ai/why-ready-robotics-moved-its-hq-from-baltimore-to-ohio",
           "https://globalventuring.com/university/ready-robotics-tees-up-23m/",
-          "https://www.therobotreport.com/ready-robotics-maker-of-forgeos-shuts-down/"
+          "https://www.therobotreport.com/ready-robotics-maker-of-forgeos-shuts-down/",
+          "https://forbesjapan.com/articles/detail/32680"
         ],
-        "notes": "VentureBeat (Apr 23, 2018): READY raised '$15 million' in a round 'that the company had not previously disclosed', closed in December, led by Drive Capital with RRE Ventures and Eniac Ventures; Drive asked the company to move its HQ to Columbus, Ohio. No Form D found on EDGAR. First press report Apr 2018 (within 6 months of the December close), so dated 2018-04. The Robot Report (2024) calls it a '$15 million Series A (2017)'. Post-money not reported: max(15,000,000 / 0.22 = 68,181,818, 10,793,240 + 15,000,000 = 25,793,240) = 68,181,818."
+        "notes": "VentureBeat (Apr 23, 2018): READY raised '$15 million' in a round 'that the company had not previously disclosed', closed in December, led by Drive Capital with RRE Ventures and Eniac Ventures; Drive asked the company to move its HQ to Columbus, Ohio. No Form D found on EDGAR. First press report Apr 2018 (within 6 months of the December close), so dated 2018-04. The Robot Report (2024) calls it a '$15 million Series A (2017)'. Post-money not reported: max(15,000,000 / 0.22 = 68,181,818, 10,793,240 + 15,000,000 = 25,793,240) = 68,181,818. Verification: Forbes (2020-03-26, citing PitchBook) reports the valuation; treated as post-money."
       },
       {
         "date": "2020-02",
         "type": "Series B",
         "amount": 23000000,
-        "post_money": 127777778,
-        "post_money_estimated": true,
-        "post_money_basis": "estimate_rule",
+        "post_money": 70000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
         "leads": [
           "Canaan Partners"
         ],
         "sources": [
           "https://globalventuring.com/university/ready-robotics-tees-up-23m/",
-          "https://www.therobotreport.com/ready-robotics-maker-of-forgeos-shuts-down/"
+          "https://www.therobotreport.com/ready-robotics-maker-of-forgeos-shuts-down/",
+          "https://forbesjapan.com/articles/detail/32680"
         ],
-        "notes": "Global Venturing (Feb 26, 2020): '$23m round' led by Canaan Partners with RRE Ventures, Eniac Ventures and Drive Capital; The Robot Report: '$23 million Series B (2020)'. Global Venturing also says Forbes 'pegged the valuation at $42m'; that equals the funding total to date (1.5 + 2 + 15 + 23 = 41.5M) and would imply a deep down round, so it is treated as a likely misreading and not used as a post-money (Forbes not opened; see WEAK SPOTS). No Form D found. Post-money: max(23,000,000 / 0.18 = 127,777,778, 68,181,818 + 23,000,000 = 91,181,818) = 127,777,778."
+        "notes": "Global Venturing (Feb 26, 2020): '$23m round' led by Canaan Partners with RRE Ventures, Eniac Ventures and Drive Capital; The Robot Report: '$23 million Series B (2020)'. Global Venturing also says Forbes 'pegged the valuation at $42m'; that equals the funding total to date (1.5 + 2 + 15 + 23 = 41.5M) and would imply a deep down round, so it is treated as a likely misreading and not used as a post-money (Forbes not opened; see WEAK SPOTS). No Form D found. Post-money: max(23,000,000 / 0.18 = 127,777,778, 68,181,818 + 23,000,000 = 91,181,818) = 127,777,778. Verification: Forbes (2020-03-26, citing PitchBook) reports the valuation; treated as post-money."
       }
     ],
     "outcome": {
@@ -967,8 +969,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. Correction: Series A and B post-money now reported ($32.5M, $70M, Forbes citing PitchBook); the $42M figure was total funding. Value stays $0."
     },
     "research_notes": "WEAK SPOTS: (1) Series B post-money: Global Venturing says Forbes 'pegged the valuation at $42m' for the $23M round; I treated this as the funding total (41.5M) misread as a valuation and used estimate_rule; if a verifier finds Forbes really reported a $42M post-money, the Series B becomes 'reported' and the Series A estimate must be capped at its pre-money ($19M); (2) total funding is a floor (41.76M, flagged estimated): The Robot Report (citing Crunchbase) mentions a 2022 round led by NVIDIA and a Rockwell Automation investment, amounts undisclosed, so those rounds are missing from the list (shutdown, so the game value is $0 either way); (3) the Robot Report says the seed was '$3.5 million' (= the two 2016 Form Ds combined) and that READY was founded 'in Columbus, Ohio'; Form Ds and VentureBeat show Baltimore HQ until the 2018 move; (4) no Form D for the Series A or B. Entry < $5M. Not YC."
   },
@@ -1057,8 +1059,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) total funding (9.5M) is sourced only through the Jan 2017 round; no later Form D exists for SABH's Big Adventure Inc. (CIK 1693009) and no later round was found, but a 2017-2020 raise can't be ruled out (search budget ran out); it sets the 0.5x value; (2) the entry round ($3M, May 2016) has no Form D; amount from MCV and Pocket Gamer; Boost VC (an accelerator) is listed among its investors, and whether Spaces had an earlier Boost accelerator deal wasn't checked (accelerator money never counts as the entry anyway); (3) legal entity name 'SABH's Big Adventure Inc.' is matched to Spaces through the related persons (founders, Comcast's Michael Yang) and 'c/o Spaces Inc.' addresses on the Form D. Founders are ex-DreamWorks Animation (keep out of the card). Entry < $5M. Not YC."
   },
@@ -1201,8 +1203,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Fresh verifier 2026-12-07. Tianyun 2026-12-07: keep; the entry Form D ticks Debt plus Security to be Acquired (convertible-note filing), not debt-only."
     },
     "research_notes": "WEAK SPOTS: (1) lane timing: the failure was reported in 2026, after lane B's 2019-2025 window (no other lane covers 2026); (2) entry round is the Mar 2016 $815K note round, known only from the Form D/A (Debt + Security to be Acquired ticked; no source uses the words 'convertible note'); not debt-only, so the Chute/MegaBots/Halo rule doesn't apply, but Tianyun may want to confirm; entry < $5M; (3) Series B amount is worked out (29M total - 5M), and TechCrunch's same article also says '$24M over two rounds'; (4) the Feb 2017 $5M may include the converted 2016 notes, so total funding (294M) leaves the notes out and is flagged estimated; (5) 2021 valuations are treated as post-money (not stated); labels D and E are assumed. Not YC. Founders are ex-Microsoft HoloLens (keep out of the card)."
   }

@@ -1,0 +1,55 @@
+{
+  "id": "c0275",
+  "real_name": "Natero, Inc.",
+  "founded": 2012,
+  "hq": "Palo Alto, CA",
+  "sector": "Enterprise Software / Customer Success Analytics",
+  "entry_round_index": 0,
+  "total_funding": 3334176,
+  "total_funding_sources": [
+    "https://www.sec.gov/Archives/edgar/data/1604543/000160454314000001/primary_doc.xml",
+    "https://techcrunch.com/2019/05/21/freshworks-acquires-customer-success-service-natero/"
+  ],
+  "total_funding_notes": "Form D Series A sold $3,334,176. TechCrunch (May 21, 2019): 'Ahead of today's acquisition, Natero had raised a total of $3.3 million', so the Series A is the only outside round. EDGAR has no other Natero Form D.",
+  "rounds": [
+    {
+      "date": "2014-03",
+      "type": "Series A",
+      "amount": 3334176,
+      "post_money": 15155345,
+      "post_money_estimated": true,
+      "post_money_basis": "estimate_rule",
+      "leads": [
+        "Merus Capital"
+      ],
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1604543/000160454314000001/primary_doc.xml",
+        "https://www.prnewswire.com/news-releases/freshworks-acquires-natero-a-leader-in-customer-success-cloud-software-300853853.html"
+      ],
+      "notes": "Form D (Natero, Inc., 460 S. California Ave, Palo Alto; Delaware, inc. 2012; filed Apr 4, 2014): equity, 'Sale and issuance of Series A Preferred Stock', first sale Mar 28, 2014, $3,334,176 sold of $3,434,176 offered, 7 investors. No press report of the round found, so the date is the SEC first sale. Lead from the Freshworks release (May 21, 2019): 'The company received backing from lead investor, Merus Capital, and others.' Post-money not reported: 3,334,176 / 0.22 = 15,155,345."
+    }
+  ],
+  "outcome": {
+    "type": "acquired",
+    "year": 2019,
+    "value": 1667088,
+    "value_basis": "funding_0_5x",
+    "estimated": true,
+    "sources": [
+      "https://www.prnewswire.com/news-releases/freshworks-acquires-natero-a-leader-in-customer-success-cloud-software-300853853.html",
+      "https://techcrunch.com/2019/05/21/freshworks-acquires-customer-success-service-natero/",
+      "https://www.sec.gov/Archives/edgar/data/1544522/000162828021022036/frsh-20210930.htm"
+    ],
+    "notes": "Freshworks release (PR Newswire, May 21, 2019): Freshworks 'announced it has acquired Natero, Inc.'; no terms. TechCrunch (May 21, 2019): 'The two companies did not disclose the acquisition price'; Natero will continue as a standalone product. The company itself was acquired, price undisclosed, so value = 0.5 x 3,334,176 = 1,667,088 (funding_0_5x). Freshworks 10-Q (Q3 2021), Note 5: 'In connection with the acquisition of Natero, Inc., the Company recognized a liability ... for the estimated fair value of the contingent consideration'; no purchase price stated there. No source found that suggests investors did well."
+  },
+  "real_investors": [
+    "Merus Capital"
+  ],
+  "pitch_facts": [],
+  "pitch_card": null,
+  "verification": {
+    "status": "unsupported",
+    "notes": "Fresh verifier 2026-12-07. Unsupported: a search summary of Freshworks' S-1 gives $8.0M cash + $1.9M contingent for Natero (above $3.33M total funding). Dropped per the brief (sources suggest investors did well)."
+  },
+  "research_notes": "WEAK SPOTS: (1) Acquisition price: Freshworks (public since 2021) is the acquirer, and its S-1 (Aug 2021) financial-statement notes for 2019 may state the Natero purchase consideration; I could not read that far (the fetch tool stops at about 346K characters of the S-1 and 10-K; the FY2021 10-K note R16 covers only 2020 deals). The Q3 2021 10-Q confirms an earnout (contingent consideration) but no price. If the S-1 gives a price above $3.33M, this is not a failure and should be dropped. (2) Entry round date is the SEC first sale (no press report of the round found). (3) Dealroom (not allowed) says YC 2012 and names a16z and Salesforce as investors; YC's standard deal never counts, and TechCrunch's $3.3M total matches the Form D, so no earlier outside round appears. Only Merus Capital is named in an allowed source. (4) No pitch facts from before the round were found. (5) Post-money is an estimate. Entry < $5M."
+}
