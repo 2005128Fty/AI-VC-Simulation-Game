@@ -1,0 +1,508 @@
+[
+  {
+    "id": "c0342",
+    "real_name": "Scaled Inference, Inc.",
+    "founded": 2014,
+    "hq": "Palo Alto, CA",
+    "sector": "Enterprise / AI Platform",
+    "entry_round_index": 0,
+    "total_funding": 17600000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2019/12/26/startups-lost-in-2019/",
+      "https://www.sec.gov/Archives/edgar/data/1626148/000162614814000001/primary_doc.xml"
+    ],
+    "rounds": [
+      {
+        "date": "2014-11",
+        "type": "Series A",
+        "amount": 13669748,
+        "post_money": 62135218,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Khosla Ventures"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1626148/000162614814000001/primary_doc.xml",
+          "https://techcrunch.com/2014/11/14/scaled-inference-lands-8m-from-khosla-to-build-a-cloud-based-ai-platform-for-all/",
+          "https://globalventuring.com/scaled-inference-computes-8m"
+        ],
+        "notes": "Form D (Scaled Inference, Inc., Delaware, incorporated 2014, 555 Bryant St. #461, Palo Alto): equity only, date of first sale 2014-10-14, total offering $13,669,748, all sold, 15 investors; the only Form D the company filed. TechCrunch (Nov 14, 2014): '$8M Series A led by Khosla Ventures', bringing the total to $13.6M, after 'a seed round earlier in 2014' from angels plus Tencent and Felicis. Global Venturing (Nov 19, 2014) calls the earlier money a '$5.6m series A' from Tencent, Amplify Partners and Felicis Ventures. The single Form D covers both tranches ($5.6M + $8M = $13.6M) with one first-sale date (2014-10-14), so the two are treated as one round, and the SEC amount is used (rule b). Dated to the first press report of the round, 2014-11 (TechCrunch), which is within 6 months of the Form D first sale. Post-money not reported in any source opened: 13,669,748 / 0.22 = 62,135,218 (no later reported round, so no cap)."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2019,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://techcrunch.com/2019/12/26/startups-lost-in-2019/"
+      ],
+      "notes": "TechCrunch (Dec 26, 2019, 'Remembering the startups we lost in 2019'): Scaled Inference 'was forced to call it quits recently'; former CEO Olcan Sercinoglu blamed 'a lack of funding due to insufficient commercial traction' and said 'We were working on various options until the last minute and retained the team as long as we could, but it did not work out.' No sale or acqui-hire is mentioned. Total raised $17.6M."
+    },
+    "real_investors": [
+      "Khosla Ventures",
+      "Tencent",
+      "Felicis Ventures",
+      "Amplify Partners"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Entry round structure: press describes a ~$5.6M first tranche 'earlier in 2014' (TechCrunch calls it a seed, Global Venturing a Series A) and an $8M Khosla-led Series A in Nov 2014, but the only Form D reports one equity offering of $13,669,748 with first sale 2014-10-14, so both are coded as one 2014 round at the SEC amount. If a verifier finds a separate earlier sale, split it into two 2014 rounds (entry year unchanged). (2) Total funding $17.6M (TechCrunch 2019) exceeds the listed $13.67M by about $3.9M; that later money (date, type and amount) was not found in any opened source and no other Form D exists, so it is not listed as a round. (3) A search-result snippet mentioned a ~$60M valuation, but the page could not be opened (Owler/WSJ, timed out), so the estimate rule is used (it gives $62.1M). (4) Shutdown year from a single source (TechCrunch's 2019 year-end list). (5) Name appeared on the batch-08-10 skip list only because its entry year (2014) did not fit that lane's year. Founders Olcan Sercinoglu and Dmitry Lepikhin, ex-Google engineers (pitch card must not name them or Google)."
+  },
+  {
+    "id": "c0343",
+    "real_name": "StackEngine",
+    "founded": 2014,
+    "hq": "Austin, TX",
+    "sector": "Enterprise / Developer Tools",
+    "entry_round_index": 0,
+    "total_funding": 4500000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2015/12/22/oracle-stackengine-acquisition-part-of-expanding-cloud-strategy/",
+      "https://www.siliconhillsnews.com/2015/12/20/oracle-acquires-austin-based-stackengine/"
+    ],
+    "rounds": [
+      {
+        "date": "2014-10",
+        "type": "Seed",
+        "amount": 1000000,
+        "post_money": 5000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Silverton Partners",
+          "LiveOak Venture Partners"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/10/01/stackengine-emerges-from-stealth-to-add-operational-layer-for-docker/",
+          "https://www.siliconhillsnews.com/2014/10/02/stackengine-launches-in-austin-and-raises-1-million-in-funding/"
+        ],
+        "notes": "TechCrunch (Oct 1, 2014): StackEngine emerged from stealth with a $1M seed round from Silverton Partners and LiveOak Venture Partners; it had been self-funded for several months before (founders' own money, not an outside round). Silicon Hills News (Oct 2, 2014) confirms '$1 million in seed funding'. No Form D found on EDGAR (company search and full-text search for 'StackEngine' return only Oracle's S-8). Post-money not reported: 1,000,000 / 0.20 = 5,000,000; the next round's pre-money is not reported, so no cap."
+      },
+      {
+        "date": "2015-06",
+        "type": "Series A",
+        "amount": 3500000,
+        "post_money": 15909091,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.siliconhillsnews.com/2015/12/20/oracle-acquires-austin-based-stackengine/",
+          "https://techcrunch.com/2015/12/22/oracle-stackengine-acquisition-part-of-expanding-cloud-strategy/"
+        ],
+        "notes": "Silicon Hills News (Dec 20, 2015): StackEngine 'raised a $3.5 million Series A' announced in June 2015, after the $1M seed. TechCrunch (Dec 22, 2015): the company 'had received $4.5 million over a couple of rounds of investment' (1M + 3.5M). Investors in this round not found. No Form D found. Estimate: max(3,500,000 / 0.22 = 15,909,091, 5,000,000 + 3,500,000 = 8,500,000) = 15,909,091."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2015,
+      "date": "2015-12",
+      "value": 2250000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://techcrunch.com/2015/12/22/oracle-stackengine-acquisition-part-of-expanding-cloud-strategy/",
+        "https://www.siliconhillsnews.com/2015/12/20/oracle-acquires-austin-based-stackengine/",
+        "https://www.theregister.com/2015/12/22/oracle_stackengine_buyout/",
+        "https://fortune.com/2015/12/23/oracle-cloud-boss-docker/"
+      ],
+      "notes": "Oracle closed its purchase of StackEngine on Friday Dec 18, 2015; all employees (a five-person team per The Register) joined Oracle's Public Cloud group. Silicon Hills News: 'The financial terms of the deal were not disclosed.' The Register: Oracle disclosed in an SEC filing that it had taken over StackEngine and 'the share option obligations of the firm'; Fortune, citing Business Insider, says Oracle paid about $1.3 million to take over employees' stock options. That figure (Oracle S-8, filed 2015-12-18) covers assumed employee options, not the price for the company, so it is not used. The company itself was acquired (Oracle took over the company and its option obligations), so the undisclosed-price rule applies: 0.5 x 4,500,000 = 2,250,000."
+    },
+    "real_investors": [
+      "Silverton Partners",
+      "LiveOak Venture Partners"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Small entry round ($1M seed), no Form D for either round; amounts from press only. (2) Series A investors not found; date (June 2015) only from Silicon Hills' Dec 2015 recap. (3) Oracle's S-8 (accession 0001193125-15-407860) registers assumed options (~$1.3M per Business Insider via Fortune); it does not state a purchase price, so the 0.5x rule is used. If a verifier finds the purchase price in an Oracle filing, use it. (4) Founding year 2014 rests on Silicon Hills calling it 'a year old' startup in Dec 2015 and TechCrunch saying it self-funded for several months before the Oct 2014 seed. Founders Bob Quillin, Eric Anderson and Robert Gordon (ex-CopperEgg, Hyper9, VMware); pitch card must not name these companies."
+  },
+  {
+    "id": "c0344",
+    "real_name": "Apptimize, Inc.",
+    "founded": 2013,
+    "hq": "Menlo Park, CA",
+    "sector": "Enterprise / Mobile Developer Tools",
+    "entry_round_index": 0,
+    "total_funding": 18500000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2016/08/02/apptimize-pulls-in-12-4-million-to-help-companies-deploy-apps-faster/",
+      "https://techcrunch.com/2019/08/27/airship-acquires-apptimize/"
+    ],
+    "rounds": [
+      {
+        "date": "2014-01",
+        "type": "Seed",
+        "amount": 2100000,
+        "post_money": 10500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Merus Capital",
+          "Google Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/01/22/apptimize-seed-funding-visual-editor/"
+        ],
+        "notes": "TechCrunch (Jan 22, 2014): Apptimize 'raised $2.1 million in seed funding' from Merus Capital, Google Ventures, Oliver Jung and Tom Moss's AngelList syndicate, with about 30 investors in all (Andreessen Horowitz, Start Fund, Maverick and others); the round closed shortly after the company's August 2013 accelerator demo day but was first reported on Jan 22, 2014. No Form D found for this round (the company's only Form D is the 2016 Series B), so the date is the first press report. The accelerator's standard investment is not part of the entry round. Post-money not reported: 2,100,000 / 0.20 = 10,500,000; the next round's pre-money is not reported, so no cap."
+      },
+      {
+        "date": "2015-02",
+        "type": "Series A",
+        "amount": 4000000,
+        "post_money": 18181818,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Costanoa Venture Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/02/17/apptimize-series-a/"
+        ],
+        "notes": "TechCrunch (Feb 17, 2015): '$4 million Series A' led by Costanoa Venture Capital, bringing the total to $6.1 million. No Form D found. Estimate: max(4,000,000 / 0.22 = 18,181,818, 10,500,000 + 4,000,000 = 14,500,000) = 18,181,818."
+      },
+      {
+        "date": "2016-08",
+        "type": "Series B",
+        "amount": 12399993,
+        "post_money": 68888850,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "U.S. Venture Partners"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1681687/000168168716000001/primary_doc.xml",
+          "https://techcrunch.com/2016/08/02/apptimize-pulls-in-12-4-million-to-help-companies-deploy-apps-faster/"
+        ],
+        "notes": "Form D (Apptimize, Inc., incorporated 2013, Menlo Park): equity only, date of first sale 2016-07-22, offering $12,399,995, sold $12,399,993, 8 investors. TechCrunch (Aug 2, 2016): $12.4M Series B led by USVP with Glynn Capital, Goldcrest Investments, Western Technology Investments, Ken Ross and Twin Gables; total raised $18.5M. SEC amount used (rule b). Estimate: max(12,399,993 / 0.18 = 68,888,850, 18,181,818 + 12,399,993 = 30,581,811) = 68,888,850."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2019,
+      "date": "2019-08",
+      "value": 9250000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://techcrunch.com/2019/08/27/airship-acquires-apptimize/"
+      ],
+      "notes": "TechCrunch (Aug 27, 2019): Airship acquired Apptimize; 'The financial terms of the acquisition were not disclosed.' Airship took 19 team members, a little under two-thirds of the staff. Airship is private, so there is no acquirer SEC filing. The company itself was acquired, so the undisclosed-price rule applies: 0.5 x 18,500,000 = 9,250,000."
+    },
+    "real_investors": [
+      "Merus Capital",
+      "Google Ventures",
+      "Andreessen Horowitz",
+      "Costanoa Venture Capital",
+      "U.S. Venture Partners",
+      "Glynn Capital Management"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Entry date: the $2.1M seed closed shortly after the Aug 2013 demo day but was first reported in Jan 2014 and no Form D exists, so it is dated 2014-01 (first press report). If a verifier finds a Form D with a first sale before 2013-07-22, the entry would move to 2013. (2) The seed investor list includes 'Start Fund' (the note every accelerator company of that era received); TechCrunch does not say whether the $2.1M includes it. If it does, the accelerator-linked part (well under $500K) should come out of the amount; the entry still fits a check either way (compare the ReelSurfer skip). (3) Seed and Series A amounts are press-only (no Form Ds). (4) Total funding $18.5M per TechCrunch (2016 and 2019, the latter citing Crunchbase); Western Technology Investments, a venture lender, joined the Series B, but the Form D lists only equity. (5) Undisclosed acquisition price; nothing suggests a good outcome. Name was on the batch-08-10 skip list only because its entry year (2014) did not fit that lane. Founder Nancy Hua; pitch card must not name her or the accelerator."
+  },
+  {
+    "id": "c0345",
+    "real_name": "Cure Forward Corp.",
+    "founded": 2012,
+    "hq": "Cambridge, MA",
+    "sector": "Healthcare / Clinical Trial Matching",
+    "entry_round_index": 0,
+    "total_funding": 16325053,
+    "total_funding_estimated": true,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1624526/000114036115024986/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1624526/000114036115024984/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1624526/000114036116080945/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1624526/000162452617000001/primary_doc.xml"
+    ],
+    "rounds": [
+      {
+        "date": "2014-10",
+        "type": "Seed",
+        "amount": 4000000,
+        "post_money": 20000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Apple Tree Partners"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1624526/000114036114042143/primary_doc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1624526/000114036115024986/primary_doc.xml"
+        ],
+        "notes": "Form D (Cure Forward Corp., Delaware, incorporated 2012), filed 2014-11-14: equity only, date of first sale 2014-10-24, offering $2,000,000, sold $500,000, 1 investor. Form D/A filed 2015-06-22 (amends 0001140361-14-042143): same first-sale date, offering and amount sold both $4,000,000, 1 investor. No press report of this round was found, so it is dated to the Form D first sale. The single investor is Apple Tree Partners (directors on the filing include Seth Harrison and Aaron Kantoff of Apple Tree). SEC amount from the latest amendment used: $4,000,000. Post-money not reported: 4,000,000 / 0.20 = 20,000,000; the next round's pre-money is not reported, so no cap."
+      },
+      {
+        "date": "2015-09",
+        "type": "Series A",
+        "amount": 3500000,
+        "post_money": 23500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Apple Tree Partners"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1624526/000114036115024984/primary_doc.xml",
+          "https://www.biospace.com/b-cure-forward-b-launches-precision-medicine-engagement-platform-for-cancer-patients"
+        ],
+        "notes": "Form D filed 2015-06-22: equity only, date of first sale 2015-06-09, offering $15,000,000, sold $3,500,000, 1 investor; no amendment found. Press release (Sept 22, 2015, on BioSpace) announced the launch with 'a $15 million round of Series A financing' from Apple Tree Partners, where the company was incubated; MedCity News (May 2017) also says Apple Tree, its only investor, provided a $15M Series A in 2015. Rule (b): the SEC amount sold ($3.5M) is used, not the press $15M (the press figure is the offering size; later money appears in separate 2016 Form Ds, listed below). Dated to the first press report (2015-09), within 6 months of the first sale. Estimate: max(3,500,000 / 0.22 = 15,909,091, 20,000,000 + 3,500,000 = 23,500,000) = 23,500,000."
+      },
+      {
+        "date": "2016-09",
+        "type": "Series A-2",
+        "amount": 4325056,
+        "post_money": 27825056,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Apple Tree Partners"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1624526/000114036116080945/primary_doc.xml"
+        ],
+        "notes": "Label assumed (no press report; Apple Tree was the only investor). Form D filed 2016-09-29: equity only, date of first sale 2016-09-19, offering $6,125,056, sold $4,325,056, 1 investor; no amendment found. Dated to the Form D first sale. Treated as a Series A follow-on (22% dilution). Estimate: max(4,325,056 / 0.22 = 19,659,345, 23,500,000 + 4,325,056 = 27,825,056) = 27,825,056."
+      },
+      {
+        "date": "2016-12",
+        "type": "Series A-3",
+        "amount": 4499997,
+        "post_money": 32325053,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Apple Tree Partners"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1624526/000162452616000004/primary_doc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1624526/000162452617000001/primary_doc.xml"
+        ],
+        "notes": "Label assumed (no press report). Form D filed 2016-12-20: equity only, first sale 2016-12-16, offering and sold $3,999,997, 1 investor. Form D/A filed 2017-05-18 (amends 0001624526-16-000004): offering and sold $4,499,997. SEC amount from the amendment used. Estimate: max(4,499,997 / 0.22 = 20,454,532, 27,825,056 + 4,499,997 = 32,325,053) = 32,325,053."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2017,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://medcitynews.com/2017/05/cure-forward-a-clinical-trial-service-for-cancer-patients-is-suspending-service/",
+        "https://www.biospace.com/cambridge-s-30-person-b-cure-forward-b-to-dissolve-this-week"
+      ],
+      "notes": "MedCity News (May 26, 2017): Cure Forward suspended its service ('Effective immediately, Cure Forward must suspend our work assisting patients in their search for cancer clinical trials'); CEO Frank Ingari said it took longer than planned to generate revenue sufficient to attract new investors, and the company was no longer listed in Apple Tree Partners' portfolio. BioSpace (Jun 5, 2017): the 30-person company 'will shut its doors by June 9', citing a lack of funding. No sale of the company or its assets is reported."
+    },
+    "real_investors": [
+      "Apple Tree Partners"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Single investor: Apple Tree Partners incubated the company and was its only investor in every round (Form Ds show 1 investor each). Apple Tree is a venture fund, not a founder (CEO Martin Naley led the company), so it is treated as an outside investor, like the Fasten/Cadre insider notes; Tianyun may want to check this. (2) Entry round: a $4.0M Apple Tree equity round from Oct 2014 (Form D and D/A) that no press report mentions; press only mentions the 2015 $15M Series A. (3) Round list follows the SEC filings: the 2015 Form D shows $3.5M sold of a $15M offering, and two separate 2016 Form Ds ($4.33M and $4.50M) follow; whether the 2016 money was later closings of the $15M Series A is not known, so they are listed as Series A-2/A-3 with assumed labels. Total funding = sum of Form D amounts sold, $16,325,053 (flagged estimated; press implies $15M Series A plus the 2014 seed). (4) Founded year 2012 is the Form D incorporation year; HQ Cambridge per press (the EDGAR address is in Boston). (5) Name was on the batch-08-10 skip list only because its Form D year (2014) did not fit that lane. Pitch card must not name Apple Tree, Dana-Farber or partners."
+  },
+  {
+    "id": "c0346",
+    "real_name": "BloomThat",
+    "founded": 2013,
+    "hq": "San Francisco, CA",
+    "sector": "Consumer / E-commerce",
+    "entry_round_index": 0,
+    "total_funding": 7500000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2018/01/03/ftd-buys-on-demand-flower-startup-bloomthat"
+    ],
+    "rounds": [
+      {
+        "date": "2014-02",
+        "type": "Seed",
+        "amount": 2000000,
+        "post_money": 10000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2014/02/06/bloomthat-funding/"
+        ],
+        "notes": "TechCrunch (Feb 6, 2014): BloomThat (Y Combinator S13) raised '$2 million' in seed funding from SV Angel, A-Grade Investments (Ashton Kutcher, Guy Oseary), Joe Montana, Alexis Ohanian, Garry Tan, Ron Rofe, Oliver Jung and Baron Davis. TechCrunch's June 2015 article says $2.1M; the $0.1M gap is likely the YC standard investment, which never counts. $2,000,000 is used, consistent with the $7.5M total (2.0M + 5.5M). No Form D found on EDGAR under 'BloomThat' or 'Bloom That'. No lead named. Post-money not reported: 2,000,000 / 0.20 = 10,000,000; next round's pre-money not reported, so no cap."
+      },
+      {
+        "date": "2015-06",
+        "type": "Series A",
+        "amount": 5500000,
+        "post_money": 25000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2015/06/16/the-make-someone-happy-button/"
+        ],
+        "notes": "TechCrunch (Jun 16, 2015): BloomThat raised $5.5M from Forerunner Ventures, First Round Capital, Vaizra, Rothenberg Ventures and SherpaVentures. The article names no stage and no lead; 'Series A' is an inferred label (first priced-size round after the seed). No Form D found. Estimate: max(5,500,000 / 0.22 = 25,000,000, 10,000,000 + 5,500,000 = 15,500,000) = 25,000,000."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2017,
+      "value": 2500000,
+      "value_basis": "sec_filing",
+      "estimated": true,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1575360/000157536018000022/ftd-123117x10k.htm",
+        "https://www.sec.gov/Archives/edgar/data/1575360/000157536019000006/ftd-123118x10k.htm",
+        "https://techcrunch.com/2018/01/03/ftd-buys-on-demand-flower-startup-bloomthat"
+      ],
+      "notes": "FTD Companies' FY2017 10-K reports '$2.5 million of cash paid for the 2017 BloomThat acquisition, net of cash acquired'; the FY2018 10-K repeats it as a payment 'for the acquisition of a business'. FTD's Q1 2018 10-Q (0001575360-18-000030) shows only a $(740)K goodwill 'Purchase accounting adjustment - Bloom That acquisition', with no price. TechCrunch (Jan 3, 2018) reported the purchase with terms undisclosed. The rule asks for gross consideration (not net of cash acquired); only the net cash figure is disclosed, so $2.5M is used and flagged estimated (gross = $2.5M + unknown cash acquired). Year 2017 per the 10-K ('2017 BloomThat acquisition'). Alternative: the undisclosed-price rule would give 0.5 x 7.5M = $3.75M. Either way a failure (below $7.5M raised)."
+    },
+    "real_investors": [
+      "SV Angel",
+      "A-Grade Investments",
+      "Forerunner Ventures",
+      "First Round Capital",
+      "Vaizra Investments",
+      "Rothenberg Ventures",
+      "SherpaVentures"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Outcome value: FTD discloses only cash paid net of cash acquired ($2.5M); gross price not found. Decision for Tianyun: sec_filing $2.5M (estimated) vs funding_0_5x $3.75M. (2) Entry seed $2M (TechCrunch 2014) vs $2.1M (TechCrunch 2015); no Form D for either round. (3) Second round stage label 'Series A' is inferred; no lead reported. (4) Exact close date of the acquisition not found (10-K says 2017; TechCrunch reported Jan 3, 2018). (5) BloomThat was in batch-08-10's skip list only because its entry year did not match that lane. Pitch card must not mention YC or the celebrity angels."
+  },
+  {
+    "id": "c0347",
+    "real_name": "SOLS Systems Inc.",
+    "founded": 2013,
+    "hq": "New York, NY",
+    "sector": "Health / Consumer Hardware",
+    "entry_round_index": 0,
+    "total_funding": 23298535,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1593746/000114036113046938/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1593746/000114036114016478/primary_doc.xml",
+      "https://venturebeat.com/business/sols-aims-to-disrupt-dr-scholls-with-11m-and-3d-printed-insoles",
+      "https://www.sec.gov/Archives/edgar/data/1593746/000090571816001236/primary_doc.xml"
+    ],
+    "rounds": [
+      {
+        "date": "2014-01",
+        "type": "Seed",
+        "instrument": "equity",
+        "amount": 1753219,
+        "post_money": 8766095,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Lux Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/01/27/sols-raises-1-75-million-to-make-3d-printed-shoe-insoles-both-sexy-mainstream/",
+          "https://www.sec.gov/Archives/edgar/data/1593746/000114036113046938/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (Jan 27, 2014): SOLS raised a $1.75M priced seed round led by Lux Capital, with RRE, Rothenberg Ventures, Start Garden, Felicis Ventures, Grape Arbor, Silicon Badia, Terawatt Ventures, Funders Guild, Expansion VC, ALM (strategic) and angels; the round 'closed in December' 2013 and was publicized in January. Form D (filed 2013-12-19, CIK 1593746): equity, first sale 2013-11-22, $1,753,219 sold, 22 investors, incorporated 2013. Date = first press report (Jan 2014), since the Form D first sale is less than 6 months earlier. No earlier round found (this is the first Form D; no prior funding in press). Post-money not reported: 1,753,219 / 0.20 = 8,766,095; next round's pre-money not reported, so no cap."
+      },
+      {
+        "date": "2014-04",
+        "type": "Series A",
+        "instrument": "equity",
+        "amount": 6000032,
+        "post_money": 27272873,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Lux Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/04/29/sols-maker-of-3d-printed-shoe-insoles-raises-6-4m-series-a",
+          "https://www.sec.gov/Archives/edgar/data/1593746/000114036114016478/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (Apr 29, 2014): $6.4M Series A led again by Lux Capital, with new investor Founders Fund and existing RRE, Rothenberg, Felicis, FundersGuild and Grape Arbor. Form D (filed 2014-04-11): equity, first sale 2014-03-31, $6,000,032 offered and sold, 4 investors; no amendment on EDGAR. SEC amount used (press says $6.4M). Date = press (Apr 2014; first sale less than 6 months earlier). Estimate: max(6,000,032 / 0.22 = 27,272,873, 8,766,095 + 6,000,032 = 14,766,127) = 27,272,873."
+      },
+      {
+        "date": "2015-02",
+        "type": "Series B",
+        "instrument": "equity",
+        "amount": 11100000,
+        "post_money": 61666667,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://venturebeat.com/business/sols-aims-to-disrupt-dr-scholls-with-11m-and-3d-printed-insoles"
+        ],
+        "notes": "VentureBeat (Feb 27, 2015): SOLS 'has secured $11.1 million in funding from Founders Fund, Lux Capital, Tenaya Capital, and Melo7 Tech Partners'; 'raised $19.3 million to date' (1.75 + 6.4 + 11.1 in press figures). No stage or lead named; 'Series B' is an inferred label. No Form D for this round on EDGAR (company filings: 2013-12, 2014-04, 2016-02 only). Estimate: max(11,100,000 / 0.18 = 61,666,667, 27,272,873 + 11,100,000 = 38,372,873) = 61,666,667."
+      },
+      {
+        "date": "2016-02",
+        "type": "Series B bridge note",
+        "instrument": "convertible_note",
+        "amount": 4445284,
+        "post_money": 66111951,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1593746/000090571816001236/primary_doc.xml"
+        ],
+        "notes": "Form D (filed 2016-02-17): 'Convertible Promissory Notes', first sale 2016-02-02, $7,000,000 offered, $4,445,284 sold, 12 investors; no amendment on EDGAR. No press report found, so date = SEC first sale. No valuation cap reported. Estimate (Series B dilution 0.18): max(4,445,284 / 0.18 = 24,696,022, 61,666,667 + 4,445,284 = 66,111,951) = 66,111,951. No source calls it a down round (3DPrint.com reports staff cuts of about a fifth in January 2016)."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2017,
+      "date": "2017-02",
+      "value": 11649268,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://sgbonline.com/aetrex-worldwide-acquires-sols-systems/",
+        "https://3dprint.com/166883/aetrex-sols-acquisition/",
+        "https://businesswire.com/news/home/20170302005363/en/Aetrex-Worldwide-Inc.-Acquires-SOLS-Systems-Inc."
+      ],
+      "notes": "Aetrex Worldwide (Teaneck, NJ; private, no SEC filings) announced on Mar 2, 2017 that it acquired SOLS Systems, Inc.; 'The acquisition closed February 22'; financial terms not disclosed (SGB Online; 3DPrint.com). The company itself was acquired and its team joined Aetrex, so the undisclosed-price rule applies: 0.5 x 23,298,535 = 11,649,268 (rounded). BusinessWire release returned 403 to the fetcher; cited by the other two sources."
+    },
+    "real_investors": [
+      "Lux Capital",
+      "RRE Ventures",
+      "Rothenberg Ventures",
+      "Felicis Ventures",
+      "Founders Fund",
+      "Tenaya Capital",
+      "Melo7 Tech Partners"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2014-01",
+        "metric": "doctor beta program",
+        "value": "15 doctors",
+        "quote": "A beta program with 15 doctors was set to launch within weeks (TechCrunch, paraphrased)",
+        "sources": [
+          "https://techcrunch.com/2014/01/27/sols-raises-1-75-million-to-make-3d-printed-shoe-insoles-both-sexy-mainstream/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Entry date: Form D first sale 2013-11-22 and TechCrunch says the seed 'closed in December' 2013, but the first press report is Jan 27, 2014, under 6 months later, so the round date rule gives 2014-01. A verifier should confirm no Dec 2013 press report exists. (2) Series A: SEC $6,000,032 vs press $6.4M; SEC used per rule (any later closing not on EDGAR). (3) 2015 $11.1M round has no Form D; amount, date and investors from VentureBeat only; stage label inferred. (4) 2016 notes: Form D shows $4,445,284 sold of $7M offered (partial), no amendment; treated as a bridge note with the estimate rule. (5) Outcome: terms undisclosed; Aetrex is private, so no SEC filing. Pitch card must not mention 3D printing company backgrounds of the founders (CEO was ex-Shapeways)."
+  }
+]
