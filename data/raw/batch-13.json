@@ -1,0 +1,1559 @@
+[
+  {
+    "id": "c0240",
+    "real_name": "DataGravity, Inc.",
+    "founded": 2012,
+    "hq": "Nashua, NH",
+    "sector": "Enterprise Software / Data Storage",
+    "entry_round_index": 0,
+    "total_funding": 92000014,
+    "total_funding_sources": [
+      "https://fortune.com/2012/06/22/venture-capital-deals-159/",
+      "https://www.sec.gov/Archives/edgar/data/1567788/000156778813000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1567788/000114036114044657/primary_doc.xml",
+      "https://fortune.com/2014/12/09/datagravity-50-million/",
+      "https://techcrunch.com/2017/07/11/hytrust-raises-36m-and-acquires-datagravity/"
+    ],
+    "rounds": [
+      {
+        "date": "2012-06",
+        "type": "Series A",
+        "amount": 12000000,
+        "post_money": 54545455,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Charles River Ventures",
+          "General Catalyst Partners"
+        ],
+        "sources": [
+          "https://fortune.com/2012/06/22/venture-capital-deals-159/",
+          "https://techcrunch.com/2013/01/29/stealthy-data-storage-analytics-and-intelligence-startup-datagravity-nabs-30m-from-andreessen-horowitz-and-others/"
+        ],
+        "notes": "Fortune Term Sheet, June 22, 2012: 'DataGravity, a Nashua, N.H.-based storage management startup led by EqualLogic alumni, has raised $12 million in Series A funding from Charles River Ventures and General Catalyst Partners.' TechCrunch (Jan 29, 2013) confirms: the $30M Series B 'brings the company's total funding to $42 million' (42 - 30 = 12). Wikipedia: founded April 2012 by Paula Long and John Joseph, so this is the first outside round. No Form D for this round (DataGravity's EDGAR CIK 1567788 starts with the Jan 2013 filing). Both firms named, no lead stated; listed as co-investors. Post-money not reported: 12,000,000 / 0.22 = 54,545,455 (no reported later valuation, so no cap)."
+      },
+      {
+        "date": "2013-01",
+        "type": "Series B",
+        "amount": 30000005,
+        "post_money": 166666694,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Andreessen Horowitz"
+        ],
+        "sources": [
+          "https://techcrunch.com/2013/01/29/stealthy-data-storage-analytics-and-intelligence-startup-datagravity-nabs-30m-from-andreessen-horowitz-and-others/",
+          "https://www.sec.gov/Archives/edgar/data/1567788/000156778813000001/primary_doc.xml"
+        ],
+        "notes": "TechCrunch Jan 29, 2013: '$30 million in series B funding led by Andreessen Horowitz' with Charles River Ventures and General Catalyst. Form D (DataGravity, Inc., Nashua NH, inc. 2012): equity, first sale Jan 18, 2013, $30,000,005 sold; rule (b): SEC amount used. Estimate: max(30,000,005 / 0.18 = 166,666,694, 54,545,455 + 30,000,005) = 166,666,694."
+      },
+      {
+        "date": "2014-12",
+        "type": "Series C",
+        "amount": 50000009,
+        "post_money": 333333393,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Accel Partners"
+        ],
+        "sources": [
+          "https://fortune.com/2014/12/09/datagravity-50-million/",
+          "https://www.sec.gov/Archives/edgar/data/1567788/000114036114044657/primary_doc.xml"
+        ],
+        "notes": "Fortune Dec 9, 2014: 'DataGravity has raised $50 million in new venture capital funding. Accel Partners led the round', with Andreessen Horowitz, Charles River Ventures and General Catalyst; 'now has raised a total of $92 million.' Form D: equity, first sale Nov 26, 2014, $50,000,009 sold; rule (b): SEC amount used (press date within 6 months of first sale). Estimate: max(50,000,009 / 0.15 = 333,333,393, 166,666,694 + 50,000,009) = 333,333,393. A $22.5M loan in Feb 2016 (TechTarget, citing PitchBook) is debt and is ignored."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2017,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://www.theregister.com/on-prem/2017/07/18/the-lord-saw-that-man-was-wicked-and-sent-a-flood-of-storage-news/1443022",
+        "https://web.archive.org/web/20180116181928/http://searchstorage.techtarget.com/blog/Storage-Soup/Like-Newtons-apple-startup-DataGravity-lands-with-a-thud",
+        "https://techcrunch.com/2017/07/11/hytrust-raises-36m-and-acquires-datagravity/",
+        "https://en.wikipedia.org/wiki/DataGravity"
+      ],
+      "notes": "TechTarget Storage Soup (July 2017): 'the vendor has shuttered operations and sold its storage technology to an undisclosed buyer in a fire sale.' HyTrust announced on July 11, 2017 that it had acquired DataGravity, terms not disclosed (TechCrunch). The Register (July 18, 2017) then reported HyTrust 'did not actually buy the DataGravity corporation but only certain assets', that DataGravity is controlled by Barry Kallander of KallanderGroup (a firm that handles asset sales and wind-downs of distressed companies), and that 'DataGravity common stock is worthless'; Wikipedia quotes Kallander: 'The corporation was not sold — the assets of the company were.' The buyer took the software, some offices and some staff, with no price, so rule (a) codes it as a shutdown ($0) in 2017."
+    },
+    "real_investors": [
+      "Charles River Ventures",
+      "General Catalyst Partners",
+      "Andreessen Horowitz",
+      "Accel Partners"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) outcome: HyTrust and early press (TechCrunch, The Register July 11) called it an acquisition of DataGravity; The Register (July 18) and the liquidator's own statement say only assets were sold and the common stock is worthless. Coded as an asset sale = shutdown $0 under rule (a). If a verifier judged it a company acquisition, it would be 0.5x total funding = $46.0M (still a failure). (2) Series A: no Form D; amount from Fortune Term Sheet (June 22, 2012) and TechCrunch's $42M total after the B; The Register once called it a seed round, Fortune says Series A. (3) all post-money values are estimates (no reported valuations; Forge not checked, its pages returned 403 to earlier agents). (4) total funding 92,000,014 = sum of rounds with SEC amounts for B and C; Fortune and TechCrunch say $92 million. Founded April 2012 (Wikipedia, citing TechRepublic), stealth at the entry round (no product until 2014), so no pitch_facts; a card would describe the plan and the EqualLogic founders' roles without naming them. Entry >= $5M."
+  },
+  {
+    "id": "c0241",
+    "real_name": "PernixData, Inc.",
+    "founded": 2012,
+    "hq": "San Jose, CA",
+    "sector": "Enterprise Software / Data Storage",
+    "entry_round_index": 0,
+    "total_funding": 62000000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2014/08/20/menlo-benioff-and-more-pour-35m-into-flash-virtualization-startup-pernixdata/",
+      "https://techcrunch.com/2013/05/14/pernixdata-raises-20m-in-oversubscribed-round-for-new-way-to-think-about-storage/"
+    ],
+    "rounds": [
+      {
+        "date": "2012-01",
+        "type": "Series A",
+        "amount": 7000000,
+        "post_money": 31818182,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "date_estimated": true,
+        "leads": [
+          "Lightspeed Venture Partners"
+        ],
+        "sources": [
+          "https://techcrunch.com/2013/05/14/pernixdata-raises-20m-in-oversubscribed-round-for-new-way-to-think-about-storage/",
+          "https://venturebeat.com/business/storage-heavyweights-launch-pernixdata-to-continue-where-vmware-left-off",
+          "https://www.prnewswire.com/news-releases/pernixdata-introduces-the-industrys-first-software-defined-server-side-scale-out-data-tier-becomes-the-vmware-of-server-flash-192057591.html",
+          "https://lsvp.com/company/pernixdata/"
+        ],
+        "notes": "PernixData press release (Feb 20, 2013): 'PernixData raised an over-subscribed round of Series A financing in 2012, which was led by Lightspeed Venture Partners' Bipul Sinha', with angels Mark Leslie, John Thompson and Lane Bess; 'established in February 2012'. VentureBeat (Feb 20, 2013): 'raised its first round of financing from Lightspeed ... last year' and 'has raised $7 million to date'. TechCrunch (May 14, 2013): 'Last year, PernixData raised $7 million.' Lightspeed's portfolio page: 'Invested: 2012'. The company was in stealth; no contemporary press report and no Form D (EDGAR has no PernixData filer). Only the year is known, so the date is 2012-01 with date_estimated (the company was founded in February 2012, so the real month is Feb-Dec 2012; any 2012 month keeps the same pool). Post-money not reported: 7,000,000 / 0.22 = 31,818,182."
+      },
+      {
+        "date": "2013-05",
+        "type": "Series B",
+        "amount": 20000000,
+        "post_money": 111111111,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Kleiner Perkins Caufield & Byers"
+        ],
+        "sources": [
+          "https://techcrunch.com/2013/05/14/pernixdata-raises-20m-in-oversubscribed-round-for-new-way-to-think-about-storage/"
+        ],
+        "notes": "TechCrunch May 14, 2013: 'Kleiner Perkins Caufield & Byers is the lead investor in a $20 million oversubscribed B round', with Lightspeed and angels. No Form D found. Estimate: max(20,000,000 / 0.18 = 111,111,111, 31,818,182 + 20,000,000) = 111,111,111."
+      },
+      {
+        "date": "2014-08",
+        "type": "Series C",
+        "amount": 35000000,
+        "post_money": 233333333,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Menlo Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/08/20/menlo-benioff-and-more-pour-35m-into-flash-virtualization-startup-pernixdata/"
+        ],
+        "notes": "TechCrunch Aug 20, 2014: 'The Series C round was led by Menlo Ventures', with Marc Benioff, Jim Davidson, Steve Luczo and earlier investors; '$35 million'; 'The total investment raised by PernixData is now up to $62 million' (7 + 20 + 35). No valuation disclosed, no Form D found. Estimate: max(35,000,000 / 0.15 = 233,333,333, 111,111,111 + 35,000,000) = 233,333,333."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2016,
+      "date": "2016-09",
+      "value": 23007000,
+      "value_basis": "sec_filing",
+      "estimated": false,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1618732/000161873217000123/R11.htm",
+        "https://www.sec.gov/Archives/edgar/data/1618732/000161873217000123/R46.htm",
+        "https://en.wikipedia.org/wiki/PernixData"
+      ],
+      "notes": "Nutanix 10-K for fiscal 2017 (Business Combinations note, R11/R46): Nutanix completed the acquisition of PernixData on September 6, 2016; consideration transferred $23,007 thousand (1,711,019 Nutanix shares plus contingent consideration at a fair value of $2.4M). Excluded as compensation: up to $11.5M of contingent payments that 'also require future services' and are expensed over the service period. The $23.0M figure is the gross purchase consideration (the allocation includes $1.05M of PernixData's cash and $7.1M of assumed debt; it is not net of cash). Total funding $62M, so this is a failure."
+    },
+    "real_investors": [
+      "Lightspeed Venture Partners",
+      "Kleiner Perkins Caufield & Byers",
+      "Menlo Ventures",
+      "Marc Benioff",
+      "Mark Leslie",
+      "John Thompson",
+      "Lane Bess"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) entry date: only the year 2012 is sourced (stealth, no Form D); recorded 2012-01 with date_estimated even though the company was established in Feb 2012. (2) Series A amount $7M comes from 'raised $7 million to date' (VentureBeat) and 'Last year, PernixData raised $7 million' (TechCrunch); the press release calls it Series A. (3) outcome value uses the Nutanix 10-K consideration transferred ($23.007M) including $2.4M contingent consideration at fair value; a verifier may prefer the share value alone. (4) no Form D for any round; all post-money values are estimates. Note on claims: w3-2013-A had claimed PernixData and screened it out because its Series A was in 2012; picked up here for the 2012 pool. Stealth at the entry round (launched Feb 2013), so no pitch_facts. Entry >= $5M."
+  },
+  {
+    "id": "c0242",
+    "real_name": "Coho Data, Inc. (formerly Convergent.io Technologies Inc.)",
+    "founded": 2011,
+    "hq": "San Jose, CA",
+    "sector": "Enterprise Software / Data Storage",
+    "entry_round_index": 0,
+    "total_funding": 66433388,
+    "total_funding_estimated": true,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1556489/000155648912000001/primary_doc.xml",
+      "https://fortune.com/2013/11/05/venture-capital-deals-438/",
+      "https://www.sec.gov/Archives/edgar/data/1651016/000165101615000001/primary_doc.xml",
+      "https://www.theregister.com/2015/05/21/coho_data_spawns_new_box_with_fresh_funding/",
+      "https://www.theregister.com/2017/08/31/coho_data_shuts_up_shop/"
+    ],
+    "rounds": [
+      {
+        "date": "2012-08",
+        "type": "Series A",
+        "amount": 11405770,
+        "post_money": 51844409,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Andreessen Horowitz"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1556489/000155648912000001/primary_doc.xml",
+          "https://cs.ubc.ca/news/2012/09/andrew-warfields-start-company-set-revolutionize-storage",
+          "https://www.storagenewsletter.com/2013/11/06/start-ups-profile-coho-data/",
+          "https://a16z.com/announcement/coho-data"
+        ],
+        "notes": "Press: Forbes (Aug 23, 2012, linked from the UBC news page of Sep 25, 2012, which says 'Convergent.io attracts $10 million investment from top venture capital firm Andreessen Horowitz'); a16z announcement posted Aug 23, 2012; StorageNewsletter (Nov 6, 2013): '$10 million series A as Convergent.io by Andreessen Horowitz in August 2012'. Form D (Convergent.io Technologies Inc., San Jose CA, Delaware, inc. 2011; officers Ramana Jonnala, Andrew Warfield, director Keir Fraser): first sale Aug 15, 2012, equity AND debt boxes ticked, $11,405,770 sold of $11,405,770. Rule (b): SEC amount used. No split between equity and debt is reported, so the whole amount is treated as equity (total_funding_estimated). Date: press Aug 2012 (within 6 months of first sale). This is the only Form D for this CIK. Post-money not reported: 11,405,770 / 0.22 = 51,844,409."
+      },
+      {
+        "date": "2013-11",
+        "type": "Series B",
+        "amount": 25000000,
+        "post_money": 138888889,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Ignition Partners"
+        ],
+        "sources": [
+          "https://fortune.com/2013/11/05/venture-capital-deals-438/",
+          "https://www.storagenewsletter.com/2013/11/06/start-ups-profile-coho-data/",
+          "https://www.cs.ubc.ca/news/2013/11/andrew-warfields-startup-coho-data-received-25-million-funding"
+        ],
+        "notes": "Fortune Term Sheet Nov 5, 2013: 'Coho Data, Sunnyvale, Calif.-based provider of software-defined networking storage appliances, has raised $25 million in Series B funding. Ignition Partners led the round, and was joined by return backer Andreessen Horowitz.' No Form D found (EDGAR full-text search for both names finds only the 2012 and 2015 filings), so the press amount is used. Estimate: max(25,000,000 / 0.18 = 138,888,889, 51,844,409 + 25,000,000) = 138,888,889."
+      },
+      {
+        "date": "2015-05",
+        "type": "Series C",
+        "amount": 30027618,
+        "post_money": 200184120,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "March Capital Partners"
+        ],
+        "sources": [
+          "https://www.theregister.com/2015/05/21/coho_data_spawns_new_box_with_fresh_funding/",
+          "https://www.sec.gov/Archives/edgar/data/1651016/000165101615000001/primary_doc.xml"
+        ],
+        "notes": "The Register May 21, 2015: about $30M C-round led by March Capital Partners with Intel Capital, HP, Andreessen Horowitz and Ignition Partners; total 'now almost $67m'. Form D (Coho Data, Inc., Palo Alto CA): equity, first sale Apr 30, 2015, $30,027,618 sold; rule (b): SEC amount used. Estimate: max(30,027,618 / 0.15 = 200,184,120, 138,888,889 + 30,027,618) = 200,184,120."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2017,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://www.theregister.com/2017/08/31/coho_data_shuts_up_shop/",
+        "https://www.techtarget.com/searchstorage/news/450425820/Coho-Data-falls-victim-to-cutthroat-storage-market"
+      ],
+      "notes": "The Register Aug 31, 2017: 'Andrew Warfield notified friends that it had closed down on August 29'; 'It picked up $65m in funding in three rounds, the third one being for $30m in 2015.' TechTarget Sept 6, 2017: the company 'abruptly ceased operations last week after failing to secure operating capital'; no investment since May 2015. Neither article reports any sale of the company or its assets, so this is a shutdown ($0)."
+    },
+    "real_investors": [
+      "Andreessen Horowitz",
+      "Ignition Partners",
+      "March Capital Partners",
+      "Intel Capital",
+      "HP"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) entry amount: press says $10M; the Form D says $11,405,770 with both equity and debt ticked. The ~$1.4M gap may be convertible notes that converted into the Series A; no source reports an earlier outside round, but if one existed before Aug 2012 (company incorporated 2011) it would be an earlier outside round of unknown size (rule c). Coded as one round, SEC amount, all treated as equity. (2) Series B $25M has no Form D; press amount used. (3) total funding: sum of rounds = 66,433,388 (The Register: '$65m in three rounds', 'almost $67m'); TechTarget says 'more than $76 million'. The extra ~$10M is unexplained (possibly debt), not included. (4) US check: the 2012 Form D gives a San Jose, CA address and the 2013 profile gives a Sunnyvale HQ, with engineering in Vancouver, BC. (5) claims: w2-2013-big claimed Coho Data and listed its outcome as not sourced (batch-11-12 review); picked up here because the entry round is Aug 2012. All post-money values are estimates. Stealth at the entry round (launched Oct 2013), so no pitch_facts. Entry >= $5M."
+  },
+  {
+    "id": "c0243",
+    "real_name": "Bluebox Security, Inc.",
+    "founded": 2012,
+    "hq": "San Francisco, CA",
+    "sector": "Enterprise Software / Mobile Security",
+    "entry_round_index": 0,
+    "total_funding": 27500000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2014/01/20/enterprise-mobile-security-startup-bluebox-raises-18m-from-tenaya-a16z-and-others/"
+    ],
+    "rounds": [
+      {
+        "date": "2012-06",
+        "type": "Series A",
+        "amount": 9500000,
+        "post_money": 43181818,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Andreessen Horowitz"
+        ],
+        "sources": [
+          "https://techcrunch.com/2012/06/19/bluebox-raises-9-5-million-from-andreessen-horowitz-others-for-its-stealthy-disruptive-mobile-security-solution/",
+          "https://fortune.com/2012/06/19/venture-capital-deals-156/",
+          "https://techcrunch.com/2014/01/20/enterprise-mobile-security-startup-bluebox-raises-18m-from-tenaya-a16z-and-others/"
+        ],
+        "notes": "TechCrunch June 19, 2012: 'San Francisco-based enterprise startup Bluebox has raised $9.5 million in a round led by Andreessen Horowitz', with SV Angel, Andy Bechtolsheim, Ram Shriram and Brian Cohen; 'a small team of eight'; beta planned by the end of the year (stealth). Fortune Term Sheet the same day calls it '$9.5 million in Series A funding'. TechCrunch (Jan 20, 2014): 'Bluebox previously closed a $9.5 million Series A round' and the $18M B 'brings the company's total amount raised to $27.5 million' (9.5 + 18), so this was the first outside round. No Form D found on EDGAR (company and full-text search). Date: first press report, June 2012 (TechCrunch 2014 says the round closed in July 2012). Post-money not reported: 9,500,000 / 0.22 = 43,181,818."
+      },
+      {
+        "date": "2014-01",
+        "type": "Series B",
+        "amount": 18000000,
+        "post_money": 100000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Tenaya Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/01/20/enterprise-mobile-security-startup-bluebox-raises-18m-from-tenaya-a16z-and-others/"
+        ],
+        "notes": "TechCrunch Jan 20, 2014: 'has raised $18 million in Series B funding' from Tenaya Capital, Andreessen Horowitz, Andreas Bechtolsheim and SV Angel; Tenaya's Brian Melton joins the board (no lead named; Tenaya listed as lead because it is named first and takes the board seat). No Form D found. Estimate: max(18,000,000 / 0.18 = 100,000,000, 43,181,818 + 18,000,000) = 100,000,000."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2016,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://web.archive.org/web/20211021174957/https://lookout.com/news-release/lookout-welcomes-bluebox-security",
+        "https://www.securityweek.com/lookout-expands-mobile-security-capabilities-acquisition-bluebox-security"
+      ],
+      "notes": "Lookout press release, San Francisco, April 8, 2016: Lookout 'has entered into an agreement to acquire the technology assets of Bluebox Security'; 'Terms of the transaction were not disclosed'; 'Bluebox technology components will be added to Lookout's core security platform'; 'Bluebox development and marketing personnel will join Lookout.' The buyer took only the technology and some staff, with no price, so rule (a) codes it as a shutdown ($0) in 2016."
+    },
+    "real_investors": [
+      "Andreessen Horowitz",
+      "SV Angel",
+      "Andy Bechtolsheim",
+      "Ram Shriram",
+      "Brian Cohen",
+      "Tenaya Capital"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) outcome: Lookout's own release says it acquired 'the technology assets' (coded as asset sale = shutdown $0, rule a), but SecurityWeek (Apr 8, 2016) wrote that Bluebox 'agreed to be acquired by Lookout'. If a verifier judged it a company acquisition, it would be 0.5x total funding = $13.75M (still a failure). (2) no Form D for either round; amounts are press amounts. TechCrunch 2012 does not name the round type; Fortune and TechCrunch 2014 call it Series A. (3) founded 2012 per SecurityWeek's acquisition article (founded in 2012 by Adam Ely and Caleb Sima); not checked against a second source. (4) total funding $27.5M from TechCrunch 2014; no later round found before the 2016 sale. (5) claims: a 2013 lane screened Bluebox out because its entry round was in 2012 (batch-08-10 review); picked up here. All post-money values are estimates. Stealth at the entry round (team of eight, beta planned), so no pitch_facts. Entry >= $5M."
+  },
+  {
+    "id": "c0244",
+    "real_name": "Graphite Systems, Inc.",
+    "founded": 2012,
+    "hq": "Menlo Park, CA",
+    "sector": "Enterprise Hardware / Data Storage",
+    "entry_round_index": 0,
+    "total_funding": 11500000,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1549414/000154941412000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1549414/000154941412000003/primary_doc.xml",
+      "https://siliconangle.com/2015/09/30/emc-buys-stealthy-flash-competitor-amid-intensifying-diversification-efforts/"
+    ],
+    "rounds": [
+      {
+        "date": "2012-05",
+        "type": "Seed",
+        "amount": 1500000,
+        "post_money": 7500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1549414/000154941412000001/primary_doc.xml",
+          "https://www.theregister.com/2015/09/29/emc_dssd_bought_startup_graphite_systems/"
+        ],
+        "notes": "Form D (Graphite Systems, Inc., Menlo Park CA, incorporated 2012): equity, first sale May 11, 2012, $1,500,000 sold of $2,000,900 offered; related persons Foley, Carlson, Himelstein, Baskett, Papadopoulos. The Register (Sep 29, 2015): Graphite received '$1.5m' in a round in May 2012; co-founded April 2012. No contemporary press report (stealth), so the Form D first-sale month is used. First outside round (company incorporated 2012; the CIK's first filing). No lead named in any source (directors Forest Baskett and Greg Papadopoulos are NEA partners, but no source says NEA led), so leads left empty. Post-money not reported: 1,500,000 / 0.20 = 7,500,000."
+      },
+      {
+        "date": "2012-12",
+        "type": "Series A",
+        "amount": 10000000,
+        "post_money": 45454545,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1549414/000154941412000003/primary_doc.xml",
+          "https://siliconangle.com/2015/09/30/emc-buys-stealthy-flash-competitor-amid-intensifying-diversification-efforts/"
+        ],
+        "notes": "Form D (Graphite Systems, Inc., Mountain View CA): equity, first sale Dec 21, 2012, $10,000,000 sold of $10,399,999 offered. SiliconANGLE (Sep 30, 2015): the company raised '$10 million in funding soon after launching on top of an earlier $1.5 million seed investment.' Round type not named in a source; recorded as Series A (the round after the seed). No press report at the time, so the Form D first-sale month is used. Same year as the entry round, so the game offers it in 2013. Estimate: max(10,000,000 / 0.22 = 45,454,545, 7,500,000 + 10,000,000) = 45,454,545."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2015,
+      "date": "2015-08",
+      "value": 5750000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/790070/000079007015000176/emc-2015930x10q.htm",
+        "https://www.theregister.com/2015/09/29/emc_dssd_bought_startup_graphite_systems/",
+        "https://siliconangle.com/2015/09/30/emc-buys-stealthy-flash-competitor-amid-intensifying-diversification-efforts/"
+      ],
+      "notes": "EMC 10-Q for Q3 2015: during the nine months ended Sep 30, 2015, 'we acquired all of the outstanding capital stock of Renasar Technologies, Inc., ..., CloudLink, ... and Graphite Systems, a developer of server-side flash storage'; the aggregate consideration for five acquisitions was $89 million (no per-company price). The Register (Sep 29, 2015): EMC's DSSD unit 'bought a stealth-mode startup developing an ultra-high performance flash array in August this year'; terms not disclosed. SiliconANGLE: 'the terms of which were not disclosed.' The company itself was acquired (all outstanding stock) with no disclosed price, so value = 0.5 x total funding 11,500,000 = 5,750,000 (funding_0_5x). The Register's ~$7.5M figure is its own speculation, not a reported price."
+    },
+    "real_investors": [],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) entry round is the $1.5M seed (Form D, May 2012); no contemporary press for either round, so both dates are Form D first-sale months. (2) investors are not named in any source: Form D related persons include Forest Baskett and Greg Papadopoulos (NEA partners), but no source says NEA invested, so real_investors and leads are empty. (3) outcome: EMC's 10-Q says it acquired all outstanding stock (company acquisition, so 0.5x rule, not the asset-sale rule); The Register (Oct 1, 2015) called it largely an acquihire. (4) total funding 11.5M = the two Form D amounts sold; SiliconANGLE agrees ($10M plus $1.5M seed); The Register mentions only the $1.5M round. (5) HQ Menlo Park at the entry round (Form D), later Mountain View. Entry under $5M. All post-money values are estimates. Stealth throughout, so no pitch_facts."
+  },
+  {
+    "id": "c0245",
+    "real_name": "Predilytics, Inc.",
+    "founded": 2011,
+    "hq": "Concord, MA",
+    "sector": "Healthcare IT / Analytics",
+    "entry_round_index": 0,
+    "total_funding": 19484683,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1557090/000155709012000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1557090/000140984413000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1557090/000155709014000003/primary_doc.xml",
+      "https://globalventuring.com/blog/2015/05/21/welltok-buys-it-analytics-company-predilytics/"
+    ],
+    "rounds": [
+      {
+        "date": "2012-09",
+        "type": "Series A",
+        "amount": 6074107,
+        "post_money": 27609577,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Flybridge Capital Partners",
+          "Highland Capital Partners"
+        ],
+        "sources": [
+          "https://fortune.com/2012/09/07/venture-capital-deals-199/",
+          "https://www.sec.gov/Archives/edgar/data/1557090/000155709012000001/primary_doc.xml",
+          "https://globalventuring.com/blog/2015/05/21/welltok-buys-it-analytics-company-predilytics/"
+        ],
+        "notes": "Fortune Term Sheet Sep 7, 2012: 'Predilytics, a Boston-based healthcare data analytics and services startup, has raised $6 million in Series A funding. Flybridge Capital Partners and Highland Capital Partners co-led the round, and were joined by Google Ventures.' Form D (Predilytics, Inc., Concord MA, incorporated 2011): equity, first sale Aug 16, 2012, $6,074,107 sold (offering 'Indefinite'); this is the CIK's first filing. Rule (b): SEC amount used. Date: press Sep 2012 (within 6 months of first sale). Global Venturing (May 21, 2015) lists this $6m Series A as the first round. Post-money not reported: 6,074,107 / 0.22 = 27,609,577."
+      },
+      {
+        "date": "2013-09",
+        "type": "Series B",
+        "amount": 4500009,
+        "post_money": 32109586,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Foundation Medical Partners"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1557090/000140984413000001/primary_doc.xml",
+          "https://globalventuring.com/blog/2015/05/21/welltok-buys-it-analytics-company-predilytics/"
+        ],
+        "notes": "Global Venturing: 'Series B (2013): $4.5m', provided by Foundation Medical. Form D (Burlington MA): equity, first sale Sep 18, 2013, $4,500,009 sold. No contemporary press report found, so the Form D first-sale month is used. Estimate: max(4,500,009 / 0.18 = 25,000,050, 27,609,577 + 4,500,009 = 32,109,586) = 32,109,586 (the second term prevents a fake down round)."
+      },
+      {
+        "date": "2014-12",
+        "type": "Series C",
+        "amount": 8910567,
+        "post_money": 59403780,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Qualcomm Ventures"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1557090/000155709014000003/primary_doc.xml",
+          "https://globalventuring.com/blog/2015/05/21/welltok-buys-it-analytics-company-predilytics/"
+        ],
+        "notes": "Global Venturing: Series C (December 2014) '$10m, led by Qualcomm Ventures' with Flybridge, Foundation Medical and Highland. Form D: equity, first sale Nov 24, 2014, $8,910,567 sold of $10,000,000 offered; rule (b): SEC amount used. Estimate: max(8,910,567 / 0.15 = 59,403,780, 32,109,586 + 8,910,567) = 59,403,780."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2015,
+      "date": "2015-05",
+      "value": 9742342,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://hitconsultant.net/2015/05/19/welltok-acquires-predilytics",
+        "https://globalventuring.com/blog/2015/05/21/welltok-buys-it-analytics-company-predilytics/"
+      ],
+      "notes": "HIT Consultant (May 19, 2015): Welltok acquired Predilytics, a 'Burlington, MA-based company'; 'Financial terms of the acquisition were not disclosed.' Global Venturing (May 21, 2015): acquired 'for an undisclosed sum.' Welltok was private, so there is no acquirer SEC filing. The company itself was acquired with no price and no source suggesting a good outcome, so value = 0.5 x total funding 19,484,683 = 9,742,342 (funding_0_5x)."
+    },
+    "real_investors": [
+      "Flybridge Capital Partners",
+      "Highland Capital Partners",
+      "Google Ventures",
+      "Foundation Medical Partners",
+      "Qualcomm Ventures"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) total funding 19,484,683 = the three Form D amounts sold; the press says about $20M ($6M + $4.5M + $10M); the Series C Form D shows $8.91M sold of $10M, and no amendment was found, so later closings (if any) are missing. (2) Series B date from the Form D (no 2013 press found); lead named only by Global Venturing ('provided by Foundation Medical'). (3) outcome: undisclosed price, 0.5x rule; no acquirer filing (Welltok private). (4) HQ: Concord, MA on the 2012 Form D; Fortune says Boston-based; later Burlington, MA. (5) founded 2011 per the Form D year of incorporation; no earlier Form D or reported earlier round. All post-money values are estimates. Entry >= $5M. Found via the 2012 Fortune Term Sheet deal lists. No pitch_facts collected."
+  },
+  {
+    "id": "c0246",
+    "real_name": "Kidaptive, Inc.",
+    "founded": 2011,
+    "hq": "Palo Alto, CA",
+    "sector": "Education / Adaptive Learning for Kids",
+    "entry_round_index": 0,
+    "total_funding": 31831542,
+    "total_funding_estimated": false,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1590154/000159015413000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1590154/000159015413000002/primary_doc.xml",
+      "https://techcrunch.com/2018/02/20/edtech-company-kidaptive-raises-19-1-million-for-its-adaptive-learning-platform/",
+      "https://www.edsurge.com/news/2018-02-21-with-eyes-on-asia-kidaptive-raises-19-1m-to-grow-its-invisible-adaptive-learning-platform",
+      "https://globalventuring.com/university/mcgraw-hill-caps-kidaptive-purchase/"
+    ],
+    "rounds": [
+      {
+        "date": "2012-10",
+        "type": "Series A",
+        "amount": 1350000,
+        "post_money": 6136364,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Menlo Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2012/10/12/kidaptive-raises-large-seed-round-from-menlo-crunchfund-others-to-bring-childrens-educational-apps-to-ipad/",
+          "https://www.sec.gov/Archives/edgar/data/1590154/000159015413000001/primary_doc.xml"
+        ],
+        "notes": "TechCrunch Oct 12, 2012: an 'over-subscribed, but undisclosed, seed round' led by Menlo Ventures (Dubose Montgomery joins the board) with CrunchFund, Veddis Ventures, S-Cubed Capital, Krantz Holdings, VKRM Ventures, iCamp and Prana Holdings; no earlier funding mentioned. Form D (Kidaptive, Inc., filed Oct 25, 2013; incorporated 2011 in Delaware; 855 El Camino Real, Palo Alto): 'Offering and sale of $1,050,000 in shares of Series A Preferred Stock' and '$300,000 in shares of Series AA Preferred Stock', $1,350,000 sold, first sale July 2, 2012, 14 investors. Press date is within 6 months of the first sale, so 2012-10; SEC amount used (press gave none). Global Corporate Venturing (2021) also lists this as a '$1.35m' Series A. Labelled Series A after the Form D securities (press called it a seed). Post-money not reported: 1350000 / 0.22 = 6136364."
+      },
+      {
+        "date": "2013-11",
+        "type": "Series B",
+        "amount": 11381542,
+        "post_money": 30900000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Formation 8"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1590154/000159015413000002/primary_doc.xml",
+          "https://globalventuring.com/university/mcgraw-hill-caps-kidaptive-purchase/"
+        ],
+        "notes": "Press (TechCrunch, EdSurge, Business Wire, Nov 14, 2013, seen in search results; Global Corporate Venturing 2021 opened): $10.1M Series B led by Formation 8 with Menlo Ventures, Stanford-StartX Fund, NewSchools Venture Fund and Prana Studios. Form D (filed Nov 19, 2013): Series B Preferred, $11,381,542 offered and sold, first sale Nov 4, 2013, 21 investors; SEC amount used (rules v2.3; press said $10.1M). Post-money not reported. Estimate rule: max(11381542 / 0.18 = 63230789, 6136364 + 11381542 = 17517906) = 63230789, capped at the next reported round's pre-money (Series C: $50,000,000 post - $19,100,000 = $30,900,000), so 30900000."
+      },
+      {
+        "date": "2016-02",
+        "type": "Series C",
+        "amount": 19100000,
+        "post_money": 50000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Formation 8",
+          "Woongjin ThinkBig"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1590154/000159015416000003/primary_doc.xml",
+          "https://techcrunch.com/2018/02/20/edtech-company-kidaptive-raises-19-1-million-for-its-adaptive-learning-platform/",
+          "https://www.edsurge.com/news/2018-02-21-with-eyes-on-asia-kidaptive-raises-19-1m-to-grow-its-invisible-adaptive-learning-platform"
+        ],
+        "notes": "Raised in closings. Form D (filed Jan 12, 2016): equity, $20,120,274 offered, $8,123,754 sold, first sale Dec 18, 2015, 4 investors; 'Total offering includes the amount from conversion of convertible notes to Series C Preferred Stock.' No amendment found. EdSurge reported 'Kidaptive Raises $8.12M in Series C funding' on Feb 12, 2016 (URL dated 2016-02-12 in search results; page now returns 404), so date = 2016-02 (within 6 months of the first sale). Final total: TechCrunch Feb 20, 2018: 'closed on $19.1 million in Series C funding' led by Formation 8 and Woongjin ThinkBig; EdSurge Feb 21, 2018: total raised 'about $31 million', which only adds up if the $8.12M first closing is part of the $19.1M (1.35 + 10.1 + 19.1 = 30.55). Amount = $19.1M final total (no Form D amendment records it). Post-money: EdSurge (citing The Korea Herald) says Woongjin 'invested $5 million for a 10 percent stake', so post-money = 5000000 / 0.10 = 50000000 (implied by the reported stake)."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2021,
+      "date": "2021-03",
+      "value": 15915771,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://globalventuring.com/university/mcgraw-hill-caps-kidaptive-purchase/",
+        "https://en.wikipedia.org/wiki/Kidaptive"
+      ],
+      "notes": "Global Corporate Venturing (Mar 17, 2021): Kidaptive 'was acquired' by McGraw Hill 'for an undisclosed amount'; its team joins a McGraw Hill Center for Innovation; Prana Studios and Woongjin ThinkBig 'exited'. Wikipedia cites McGraw Hill's own release of Mar 16, 2021 ('McGraw Hill acquires Kidaptive, Inc.'). McGraw Hill was privately held (Platinum Equity) and no acquirer SEC filing with a price was found. Undisclosed price: 0.5 x total funding 31831542 = 15915771."
+    },
+    "real_investors": [
+      "Menlo Ventures",
+      "Formation 8",
+      "Woongjin ThinkBig",
+      "CrunchFund",
+      "Stanford-StartX Fund",
+      "NewSchools Venture Fund",
+      "Prana Studios"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Series C was raised in closings: Form D shows only the $8.12M first closing (Dec 2015, includes converted notes of unknown size); the $19.1M final total comes from 2018 press, not an SEC filing, and the first-closing press (EdSurge Feb 2016) could not be opened (404). Check that the 2018 $19.1M includes the 2016 closing (EdSurge's ~$31M total says yes). (2) Series C post-money of $50M is implied by Woongjin's '$5 million for a 10 percent stake' (EdSurge citing The Korea Herald), not stated as a valuation; it also caps the Series B estimate. (3) Entry round: press (Oct 2012) called it an undisclosed seed; the Form D (filed late, Oct 2013) calls it Series A/AA preferred, $1.35M, first sale July 2012. (4) No funding after Feb 2018 was found; GCV gives ~$30.5M total as of 2018. (5) McGraw Hill price undisclosed; no source suggests a good outcome. Founded 2011 by P.J. Gunsagar (Prana Studios) and Dylan Arena (Stanford); HQ Palo Alto at entry (Form D), later Mountain View and Redwood City."
+  },
+  {
+    "id": "c0247",
+    "real_name": "CloudPhysics, Inc.",
+    "founded": 2011,
+    "hq": "Mountain View, CA",
+    "sector": "Enterprise Software / Data Center Analytics",
+    "entry_round_index": 0,
+    "total_funding": 27500000,
+    "total_funding_sources": [
+      "https://datacenterknowledge.com/management/cloudphysics-raises-15m-for-predictive-analytics-in-virtual-data-center-management"
+    ],
+    "rounds": [
+      {
+        "date": "2012-08",
+        "type": "Series A",
+        "amount": 2500000,
+        "post_money": 11363636,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Mayfield Fund"
+        ],
+        "sources": [
+          "https://techcrunch.com/2012/08/23/data-center-analytics-startup-cloudphysics-raises-2-5-million-from-mayfield-partners-with-investment-from-vmware-co-founders"
+        ],
+        "notes": "TechCrunch Aug 23, 2012: CloudPhysics 'raises $2.5 million' from the Mayfield Fund, VMware co-founders Diane Greene and Mendel Rosenblum and other angels; founders John Blumenthal and Irfan Ahmad (ex-VMware) were entrepreneurs in residence at Mayfield; no earlier funding mentioned. VentureBeat (Aug 13, 2013) calls it 'a prior $2.5 million close in August 2012'; other coverage labels it the Series A (the 2013 round is the Series B, the 2014 round the Series C). No Form D found on EDGAR (company search and full-text search for 'CloudPhysics' return no Form D). Post-money not reported: 2500000 / 0.22 = 11363636."
+      },
+      {
+        "date": "2013-08",
+        "type": "Series B",
+        "amount": 10000000,
+        "post_money": 55555556,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Kleiner Perkins Caufield & Byers"
+        ],
+        "sources": [
+          "https://venturebeat.com/big-data/cloudphysics-raises-10m-to-crowdsource-insights-for-virtualized-it"
+        ],
+        "notes": "VentureBeat Aug 13, 2013: $10 million led by Kleiner Perkins with prior backers Mayfield Fund, Mark Leslie, Peter Wagner, Carl Waldspurger, Nigel Stokes, Matt Ocko and VMware's co-founders; HQ Mountain View; over 500 customers. Valuation not reported. Estimate: max(10000000 / 0.18 = 55555556, 11363636 + 10000000 = 21363636) = 55555556."
+      },
+      {
+        "date": "2014-06",
+        "type": "Series C",
+        "amount": 15000000,
+        "post_money": 100000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Jafco Ventures"
+        ],
+        "sources": [
+          "https://datacenterknowledge.com/management/cloudphysics-raises-15m-for-predictive-analytics-in-virtual-data-center-management"
+        ],
+        "notes": "Data Center Knowledge Jun 26, 2014: $15 million 'Series C funding round' led by Jafco Ventures (later renamed Icon Ventures) with existing investors Kleiner Perkins and Mayfield Fund; total raised to date $27.5 million. Valuation not reported. Estimate: max(15000000 / 0.15 = 100000000, 55555556 + 15000000 = 70555556) = 100000000."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2021,
+      "date": "2021-02",
+      "value": 13750000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://www.techtarget.com/searchcloudcomputing/news/252497033/HPE-acquires-CloudPhysics-targets-cloud-migration-projects",
+        "https://www.itpro.com/cloud/cloud-computing/358720/hpe-acquires-cloud-intelligence-platform-cloudphysics"
+      ],
+      "notes": "TechTarget (Feb 26, 2021): HPE acquired CloudPhysics 'this week'; ITPro (Feb 26, 2021): 'HPE acquires cloud intelligence platform CloudPhysics'; neither gives terms. HPE's 10-Q for the quarter ended Jan 31, 2021 does not mention CloudPhysics in the part that could be read; no acquirer filing with a price was found (EDGAR full-text hits for 'CloudPhysics' in HPE filings are later 10-K/10-Q/proxy documents, apparently product mentions). Undisclosed price: 0.5 x total funding 27500000 = 13750000."
+    },
+    "real_investors": [
+      "Mayfield Fund",
+      "Kleiner Perkins Caufield & Byers",
+      "Jafco Ventures (Icon Ventures)",
+      "Diane Greene",
+      "Mendel Rosenblum",
+      "Mark Leslie",
+      "Peter Wagner"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) No Form D on EDGAR for any round, so every amount and date rests on press (TechCrunch 2012, VentureBeat 2013, Data Center Knowledge 2014). (2) No funding found after the June 2014 Series C, although the company ran until 2021; CB Insights (not an allowed source) counts 5 rounds, so a later round or debt may be missing. Total funding $27.5M is the 2014 'total raised to date'. (3) HPE price undisclosed; no source suggests a good outcome. (4) Entry round has no series label in TechCrunch; later coverage calls the 2013 round Series B, implying the 2012 round was the Series A. Founded 2011 (company's 2013 press release, seen in search results) by ex-VMware executives John Blumenthal and Irfan Ahmad; HQ Mountain View, CA."
+  },
+  {
+    "id": "c0248",
+    "real_name": "ClearStory Data Inc.",
+    "founded": 2011,
+    "hq": "Palo Alto, CA",
+    "sector": "Enterprise Software / Data Analytics",
+    "entry_round_index": 0,
+    "total_funding": 46500000,
+    "total_funding_estimated": true,
+    "total_funding_sources": [
+      "https://techcrunch.com/2014/03/31/clearstory-raises-21m-from-dag-ventures-kpcb-a16z-to-bring-data-intelligence-to-the-masses/",
+      "https://econotimes.com/ClearStory-Data-Raises-Series-C-Financing-to-Transform-Front-Office-Business-Analytics-Across-Global-2000-Companies-1211301"
+    ],
+    "rounds": [
+      {
+        "date": "2012-03",
+        "type": "Seed",
+        "amount": 1500000,
+        "amount_estimated": true,
+        "post_money": 7500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Google Ventures",
+          "Andreessen Horowitz",
+          "Khosla Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2012/03/19/google-ventures-andreessen-horowitz-and-khosla-back-big-data-startup-clearstory/",
+          "https://thenextweb.com/news/clearstory-data-raises-9m-from-kleiner-perkins-caufield-byers-google-ventures-and-others",
+          "https://techcrunch.com/2014/03/31/clearstory-raises-21m-from-dag-ventures-kpcb-a16z-to-bring-data-intelligence-to-the-masses/"
+        ],
+        "notes": "TechCrunch Mar 19, 2012 (headline: 'Google Ventures, Andreessen Horowitz And Khosla Back Big Data Startup ClearStory'): ClearStory launched from stealth with an undisclosed seed round from Google Ventures, Andreessen Horowitz, Khosla Ventures and angels (Andy Rachleff among them). Amount worked out from reported totals: TechCrunch (Mar 31, 2014) says the $21M Series B 'brings ClearStory Data's total funding to $31.5 million'; the Series A was $9M (The Next Web, Dec 5, 2012); 31.5M - 21M - 9M = $1.5M seed. No Form D found on EDGAR for ClearStory Data (company and full-text searches). Post-money not reported: 1500000 / 0.20 = 7500000."
+      },
+      {
+        "date": "2012-12",
+        "type": "Series A",
+        "amount": 9000000,
+        "post_money": 40909091,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Kleiner Perkins Caufield & Byers"
+        ],
+        "sources": [
+          "https://thenextweb.com/news/clearstory-data-raises-9m-from-kleiner-perkins-caufield-byers-google-ventures-and-others"
+        ],
+        "notes": "The Next Web Dec 5, 2012: ClearStory Data 'has raised $9 million through a Series A funding round' with Kleiner Perkins (Mike Abbott joins the board), and seed investors Andreessen Horowitz and Google Ventures; product not yet on sale (early access program); HQ Palo Alto. Valuation not reported. Estimate: max(9000000 / 0.22 = 40909091, 7500000 + 9000000 = 16500000) = 40909091."
+      },
+      {
+        "date": "2014-03",
+        "type": "Series B",
+        "amount": 21000000,
+        "post_money": 116666667,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "DAG Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/03/31/clearstory-raises-21m-from-dag-ventures-kpcb-a16z-to-bring-data-intelligence-to-the-masses/"
+        ],
+        "notes": "TechCrunch Mar 31, 2014: $21 million Series B led by DAG Ventures with Andreessen Horowitz, Google Ventures, Khosla Ventures and Kleiner Perkins; total funding $31.5 million. Valuation not reported. Estimate: max(21000000 / 0.18 = 116666667, 40909091 + 21000000 = 61909091) = 116666667."
+      },
+      {
+        "date": "2018-03",
+        "type": "Series C",
+        "amount": 15000000,
+        "amount_estimated": true,
+        "post_money": 131666667,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "DAG Ventures"
+        ],
+        "sources": [
+          "https://econotimes.com/ClearStory-Data-Raises-Series-C-Financing-to-Transform-Front-Office-Business-Analytics-Across-Global-2000-Companies-1211301"
+        ],
+        "notes": "Company press release (Mar 20, 2018, as reprinted by EconoTimes; the GlobeNewswire original returned 403): Series C of 'nearly $15 Million' with DAG Ventures, existing investor Kleiner Perkins and an unnamed private investor; HQ then Menlo Park. Amount recorded as $15,000,000 (press approximation, flagged). Valuation not reported. Estimate: max(15000000 / 0.15 = 100000000, 116666667 + 15000000 = 131666667) = 131666667."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2019,
+      "date": "2019-04",
+      "value": 19600000,
+      "value_basis": "sec_filing",
+      "estimated": false,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1689923/000168992319000026/ayx0630201910q.htm"
+      ],
+      "notes": "Alteryx 10-Q (quarter ended June 30, 2019), Note 4: 'On April 4, 2019, we acquired 100% of the outstanding equity of ClearStory Data Inc.' for consideration of '$19.6 million in cash, subject to customary adjustments', including $3.0M held back for indemnification for 18 months. Separate employment-linked payments of 'up to $6.0 million' over 24 months were 'excluded from the purchase consideration' (retention, not counted)."
+    },
+    "real_investors": [
+      "Andreessen Horowitz",
+      "Google Ventures",
+      "Khosla Ventures",
+      "Kleiner Perkins Caufield & Byers",
+      "DAG Ventures",
+      "Andy Rachleff"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Entry seed amount ($1.5M) is worked out from TechCrunch's $31.5M total minus the $9M Series A and $21M Series B; the seed itself was reported as undisclosed. No Form D exists on EDGAR for any ClearStory round. (2) A July 2016 round of about $10.5M appears only in a Solutions Review snippet seen in search results (page returned 403), so it is NOT in the round list or total; if confirmed, add it (total would be ~$57M; still a failure). (3) The 2018 Series C is 'nearly $15 Million' (press approximation). (4) Total funding $46.5M = 1.5 + 9 + 21 + 15 (flagged estimated). Outcome is firm: Alteryx 10-Q gives $19.6M for 100% of the equity, well below funding. Founded 2011 by Sharmila Shahani-Mulligan (CEO); HQ Palo Alto at entry (The Next Web), later Menlo Park."
+  },
+  {
+    "id": "c0249",
+    "real_name": "Trov, Inc. (Trōv)",
+    "founded": 2012,
+    "hq": "San Ramon, CA",
+    "sector": "Fintech / Insurance",
+    "entry_round_index": 0,
+    "total_funding": 76050494,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1553586/000155358612000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1553586/000155358613000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1553586/000155358614000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1553586/000155358616000003/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1553586/000155358617000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1553586/000155358620000002/primary_doc.xml"
+    ],
+    "rounds": [
+      {
+        "date": "2012-06",
+        "type": "Series A",
+        "amount": 2000000,
+        "post_money": 9090909,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1553586/000155358612000001/primary_doc.xml"
+        ],
+        "notes": "Form D (Trov, Inc., filed Jul 9, 2012; incorporated 2012; 12667 Alcosta Blvd., San Ramon, CA): 'Series A Preferred Stock and the Common Stock Into Which It Is Convertible', $3,000,000 offered, $2,000,000 sold, first sale June 27, 2012, 19 investors; related persons Scott Walchek, Michael Pearson (officers/directors), Bruce Whitley (director). The company was in stealth; no contemporary press report of this round was found, so the Form D first-sale date is used. No earlier Form D (this is the company's first filing; incorporated 2012). Post-money not reported: 2000000 / 0.22 = 9090909."
+      },
+      {
+        "date": "2013-03",
+        "type": "Series B",
+        "amount": 1600000,
+        "post_money": 10690909,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1553586/000155358613000001/primary_doc.xml"
+        ],
+        "notes": "Form D (filed Mar 27, 2013): Series B Preferred, $7,000,000 offered, $1,600,000 sold, first sale Mar 18, 2013, 24 investors; no amendment found; no press report found. Estimate: max(1600000 / 0.18 = 8888889, 9090909 + 1600000 = 10690909) = 10690909."
+      },
+      {
+        "date": "2014-08",
+        "type": "Series B-1",
+        "amount": 5383000,
+        "post_money": 29905556,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1553586/000155358614000001/primary_doc.xml"
+        ],
+        "notes": "Form D (filed Aug 25, 2014): Series B-1 Preferred, $6,623,000 offered, $5,383,000 sold, first sale Aug 15, 2014, 26 investors; no press report found. Estimate (Series B dilution): max(5383000 / 0.18 = 29905556, 10690909 + 5383000 = 16073909) = 29905556."
+      },
+      {
+        "date": "2015-05",
+        "type": "Series C",
+        "amount": 20667490,
+        "post_money": 137783267,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Oak HC/FT"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1553586/000155358616000003/primary_doc.xml",
+          "https://en.wikipedia.org/wiki/Trov"
+        ],
+        "notes": "Form D/A (filed May 10, 2016, amending the Dec 2015 filing): convertible promissory notes of $7,470,000 converting into Series C Preferred, plus Series C for up to $18,000,000 of new funds; $25,667,308 offered, $20,667,490 sold, first sale May 13, 2015, 25 investors. Press (FinSMEs, Apr 2016, cited by Wikipedia) reported a $25.5M Series C led by Oak HC/FT with Suncorp, Guidewire and Anthemis; SEC amount used (rules v2.3). The press report is more than 6 months after the first sale (the notes, May 2015), so the Form D date is used. Estimate: max(20667490 / 0.15 = 137783267, 29905556 + 20667490 = 50573046) = 137783267."
+      },
+      {
+        "date": "2017-04",
+        "type": "Series D",
+        "amount": 45000004,
+        "post_money": 300000027,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Munich Re / HSB Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2017/04/06/trov-adds-45-million-for-the-global-expansion-of-its-on-demand-insurance/",
+          "https://www.sec.gov/Archives/edgar/data/1553586/000155358617000001/primary_doc.xml"
+        ],
+        "notes": "TechCrunch Apr 6, 2017: Trov 'adds $45 million' from new strategic investors Munich Re HSB Ventures and Sompo, a 'war chest of roughly $90 million' in total; HQ Danville, CA. Form D (filed Apr 11, 2017): equity, $60,000,000 offered, $45,000,004 sold, first sale Mar 31, 2017, 7 investors. Press date within 6 months, so 2017-04; SEC amount used. Valuation not reported. Estimate: max(45000004 / 0.15 = 300000027, 137783267 + 45000004 = 182783271) = 300000027."
+      },
+      {
+        "date": "2020-03",
+        "type": "Series D bridge note",
+        "instrument": "convertible_note",
+        "amount": 1400000,
+        "post_money": 301400027,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1553586/000155358620000002/primary_doc.xml"
+        ],
+        "notes": "Form D (filed Mar 19, 2020): 'Convertible debt, equity into which such convertible debt is convertible...', $5,000,000 offered, $1,400,000 sold, first sale Mar 12, 2020, 3 investors. Convertible, so counted (not plain debt). No cap reported. Labelled as a post-Series D bridge note (no series label in the filing). Estimate (Series C-and-later dilution 0.15): max(1400000 / 0.15 = 9333333, 300000027 + 1400000 = 301400027) = 301400027. A separate Aug 2020 Form D for $443,435 of warrants is not counted as a round."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2022,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://www.dig-in.com/news/travelers-acquires-trov-technology",
+        "https://en.wikipedia.org/wiki/Trov"
+      ],
+      "notes": "Digital Insurance (Feb 23, 2022), headline 'Travelers acquires Trov technology': Travelers and Trov announced 'the acquisition of Trov's technologies'; 'The majority of Trov's employees will join Travelers in its personal insurance segment'; 'The financial terms of the transaction weren't disclosed.' Technology plus staff, no price, and no source says the company itself was bought, so under rule (a) this is an asset-only sale = shutdown ($0). Wikipedia says Trov stopped operating under its own brand."
+    },
+    "real_investors": [
+      "Oak HC/FT",
+      "Munich Re / HSB Ventures",
+      "Sompo Holdings",
+      "Suncorp Group",
+      "Guidewire",
+      "Anthemis Group"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Entry round rests on the Form D alone ($2.0M Series A, first sale June 2012); no 2012 press was found (stealth). (2) A 2019 Sompo investment (Wikipedia: total funding 'just over $114 million'; its source, Asia Insurance Post, now 404s) has no amount or Form D, so it is NOT in the rounds; total_funding is the SEC sum of six Form Ds ($76.05M), below press totals (~$90M after 2017, ~$114M after 2019). With a $0 outcome this changes no proceeds, only one missing follow-on offer. (3) Series C: SEC $20.67M (includes $7.47M of converted notes) vs press $25.5M; Form D date (May 2015) used because the press came 11 months later. (4) Outcome: Digital Insurance says Travelers bought 'Trov's technologies' and hired most staff; coded asset sale $0 per rule (a). Lead passed on by another lane (w3-2013-B had claimed Trov). Founded 2012 by Scott Walchek; HQ San Ramon at entry (Form D), later Danville and San Francisco."
+  },
+  {
+    "id": "c0250",
+    "real_name": "Cardfree Inc. (CARDFREE)",
+    "founded": 2012,
+    "hq": "San Francisco, CA",
+    "sector": "Fintech / Mobile Ordering & Payments for Merchants",
+    "entry_round_index": 0,
+    "total_funding": 5000000,
+    "total_funding_estimated": true,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1561349/000156134912000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1561349/000156134915000002/primary_doc.xml"
+    ],
+    "total_funding_notes": "Only sourced equity is the Series A Form D ($5,000,000 sold). The other Form D (first sale Apr 6, 2015, $4,000,000, 1 investor) is marked debt only, so it is left out. No later equity round was found in press or on EDGAR (company browse shows only these two Form Ds). Flagged as estimated because press reported the Series A as $10M and a database (not allowed) lists more rounds.",
+    "rounds": [
+      {
+        "date": "2012-12",
+        "type": "Series A",
+        "amount": 5000000,
+        "post_money": 22727273,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Jeffrey Katz"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1561349/000156134912000001/primary_doc.xml",
+          "https://techcrunch.com/2012/12/10/with-10m-in-the-bank-cardfree-launches-to-take-on-levelup-and-square-in-mobile-payments"
+        ],
+        "notes": "TechCrunch Dec 10, 2012: Cardfree 'raised $10 million in series A financing' led by Jeffrey Katz (founder of Mercury Payment Systems, board chair); San Francisco-based; launch announcement. Form D (Cardfree Inc., CIK 1561349, filed Nov 13, 2012; incorporated 2012; address Scottsdale, AZ): equity only, total offering $10,000,000, $5,000,000 sold, $5,000,000 remaining, first sale Oct 26, 2012, 1 investor. No Form D/A was found. Press date is within 6 months of the first sale, so 2012-12. Press ($10M) and SEC ($5M sold) differ: SEC amount used (rule 2026-12-05). No earlier outside round found (company incorporated 2012; press names no earlier funding). Post-money not reported: 5000000 / 0.22 = 22727273."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2025,
+      "date": "2025-09",
+      "value": 2500000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/798354/000079835425000171/fisv-20250930.htm"
+      ],
+      "notes": "Fiserv 10-Q for the quarter ended Sep 30, 2025 (Note 4, Acquisitions): 'On September 4, 2025, the Company acquired CardFree Inc. (\"CardFree\")', placed in the Merchant segment (Clover). No separate price: the filing gives only an aggregate purchase price of $76 million (including deferred payments; earn-outs at $27 million fair value) for four acquisitions (Pinch Payments, Money Money, CardFree, SCG). Fiserv's Sep 4, 2025 announcement (seen in search results) did not disclose terms. Undisclosed price: 0.5 x total funding 5000000 = 2500000. The $76M aggregate is an upper limit above 0.5x, so 0.5x applies."
+    },
+    "real_investors": [
+      "Jeffrey Katz"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Entry amount: press says a $10M Series A; the only Form D shows $5M sold of a $10M offering (first sale Oct 26, 2012) with no amendment. SEC amount $5M used per rule; if the final close was $10M, total funding and the 0.5x value double. (2) Total funding: only $5M of equity is sourced; a 2015 Form D is debt only ($4M, excluded). CB Insights (not an allowed source) lists $14.68M over 4 rounds, so later equity of unknown size may exist; it would not change the entry year. (3) Outcome: Fiserv's price for CardFree is not disclosed; the 10-Q gives only a $76M aggregate for four deals, so the exit might not have been a failure, but no source says so; coded 0.5x per rule. (4) HQ: press says San Francisco at entry; the 2012 Form D lists a Scottsdale, AZ address; the 2015 Form D lists San Francisco; later Sausalito, CA. US either way. Founders: team behind early large coffee-chain mobile payment apps (CEO Jon Squire)."
+  },
+  {
+    "id": "c0251",
+    "real_name": "Mitú (MiTu Network)",
+    "founded": 2012,
+    "hq": "Los Angeles, CA",
+    "sector": "Media / Latino Digital Video Network",
+    "entry_round_index": 0,
+    "total_funding": 55000000,
+    "total_funding_estimated": true,
+    "total_funding_sources": [
+      "https://www.tubefilter.com/2014/06/19/mitu-latino-youtube-network-10-million-funding/amp/",
+      "https://www.tubefilter.com/2015/02/04/mitu-network-series-b-funding-round-15-million/amp/",
+      "https://www.streamingmedia.com/PressRelease/Mit%c3%ba-Raises-%2427-Million-From-Industry-Luminaries_40393.aspx",
+      "https://www.niemanlab.org/2018/11/after-major-restructuring-digital-media-company-mitu-rehires-its-ceo-and-raises-10-million/",
+      "https://www.tubefilter.com/2020/02/21/mitu-acquired-by-latido-networks/amp/"
+    ],
+    "total_funding_notes": "Sum of sourced rounds: 3M + 15M + 27M + 10M = 55M. Reported totals disagree: the Jan 2016 release says '$43 million' to date (sum of rounds then = 45M); Tubefilter (Feb 2020) says 'raised $52 million in venture funding'. Flagged as estimated.",
+    "rounds": [
+      {
+        "date": "2012-12",
+        "type": "Seed",
+        "amount": 3000000,
+        "post_money": 15000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "The Chernin Group"
+        ],
+        "sources": [
+          "https://www.thewrap.com/chernin-group-machinima-ceo-invest-latino-youtube-network-68966",
+          "https://www.tubefilter.com/2014/06/19/mitu-latino-youtube-network-10-million-funding/amp/"
+        ],
+        "notes": "TheWrap, Dec 12, 2012: The Chernin Group led an investment round with Machinima CEO Allen DeBevoise, Advancit Capital, Juan Cristobal Ferrer and CODE Advisors; size not disclosed officially, an unnamed person 'pegged the total at $3 million'; Chernin to 'hold a 25 to 30 percent stake'. Tubefilter, Jun 19, 2014, states it plainly: 'MiTu previously raised a $3 million round back in December 2012'. No earlier funding reported; no Form D found on EDGAR (company search for 'mitu' and full-text search of a founder's name found none). Press did not name the round type; recorded as Seed. Post-money not reported (the Chernin stake is from an unnamed source and not a valuation): 3000000 / 0.20 = 15000000."
+      },
+      {
+        "date": "2014-06",
+        "type": "Series B",
+        "amount": 15000000,
+        "post_money": 83333333,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Upfront Ventures"
+        ],
+        "sources": [
+          "https://www.tubefilter.com/2014/06/19/mitu-latino-youtube-network-10-million-funding/amp/",
+          "https://www.tubefilter.com/2015/02/04/mitu-network-series-b-funding-round-15-million/amp/"
+        ],
+        "notes": "Raised in closings. Tubefilter Jun 19, 2014: 'a $10 million Series B funding round led by Upfront Ventures', with The Chernin Group and Allen DeBevoise. Tubefilter Feb 4, 2015: 'the size of the round has increased to $15 million'; investors Upfront Ventures, Daher Capital, Northgate Ventures, AMC Networks. Final total 15M, date of first announcement 2014-06. Post-money not reported: max(15000000 / 0.18 = 83333333, 15000000 + 15000000 = 30000000) = 83333333; no later reported valuation to cap it."
+      },
+      {
+        "date": "2016-01",
+        "type": "Series C",
+        "amount": 27000000,
+        "post_money": 180000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "AwesomenessTV",
+          "WPP Digital",
+          "Verizon"
+        ],
+        "sources": [
+          "https://www.streamingmedia.com/PressRelease/Mit%c3%ba-Raises-%2427-Million-From-Industry-Luminaries_40393.aspx"
+        ],
+        "notes": "Company release, Santa Monica, Jan 14, 2016: 'has raised $27 million in Series C funding' from new investors AwesomenessTV, WPP Digital and Verizon; 'To date the company has raised $43 million in funding.' No valuation. Estimate: max(27000000 / 0.15 = 180000000, 83333333 + 27000000 = 110333333) = 180000000."
+      },
+      {
+        "date": "2018-11",
+        "type": "Series D",
+        "amount": 10000000,
+        "post_money": 190000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.niemanlab.org/2018/11/after-major-restructuring-digital-media-company-mitu-rehires-its-ceo-and-raises-10-million/",
+          "https://www.tubefilter.com/2020/02/21/mitu-acquired-by-latido-networks/amp/"
+        ],
+        "notes": "Nieman Lab, Nov 2018 (pointing to a Variety story): after cutting about 30% of staff in July 2018, Mitu rehired co-founder Roy Burstin as CEO 'and raises $10 million'. Press gave no round label; recorded as 'Series D' for the dilution rule only. Lead not confirmed on an opened page (search snippets name LEAP Global Partners); Tubefilter 2020 lists LEAP Global Partners among Mitu's investors. No valuation reported and no source states a down round, so estimate: max(10000000 / 0.15 = 66666667, 180000000 + 10000000 = 190000000) = 190000000."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2020,
+      "date": "2020-02",
+      "value": 27500000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://www.tubefilter.com/2020/02/21/mitu-acquired-by-latido-networks/amp/",
+        "https://en.wikipedia.org/wiki/Mit%C3%BA_(entertainment)"
+      ],
+      "notes": "Tubefilter, Feb 21, 2020: Latido Networks (GoDigital Media Group) 'has acquired fellow Latinx digital media purveyor Mitú'; no price; 'had raised $52 million in venture funding'. Wikipedia states a price of 'approximately $7 million' with no citation, so it is not used. Acquirer is private; no SEC filing with a price. Undisclosed price: 0.5 x total funding 55000000 = 27500000."
+    },
+    "real_investors": [
+      "The Chernin Group",
+      "Upfront Ventures",
+      "Advancit Capital",
+      "Allen DeBevoise",
+      "AMC Networks",
+      "AwesomenessTV",
+      "WPP Digital",
+      "Verizon",
+      "LEAP Global Partners"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2012-12",
+        "metric": "channels / subscribers",
+        "value": "350+ channels, 2.3M+ subscribers",
+        "quote": "spans more than 350 channels ... a subscriber base of more than 2.3 million",
+        "sources": [
+          "https://www.thewrap.com/chernin-group-machinima-ceo-invest-latino-youtube-network-68966"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Entry amount $3M comes from an unnamed source in 2012 press, repeated as fact by Tubefilter in 2014; no Form D found. Entry is under $5M. (2) Totals disagree: rounds sum to $55M, but the company said $43M to date in Jan 2016 (rounds then sum to $45M) and Tubefilter said $52M in 2020; one round may be overstated by about $2-3M. (3) All post-money values are estimates; the 2018 round followed 30% layoffs and was likely a down round, but no source says so, so the no-down-round estimate ($190M) stands. Wikipedia's uncited '$85 million valuation' and '$7 million' sale price are not used. (4) The 2018 round has no reported label; typed 'Series D' only for dilution. (5) Latido price undisclosed: 0.5x = $27.5M, likely far above the real price if Wikipedia's uncited $7M is right; still a failure either way. HQ Los Angeles (Santa Monica in 2016)."
+  },
+  {
+    "id": "c0252",
+    "real_name": "Zonoff, Inc.",
+    "founded": 2011,
+    "hq": "Malvern, PA",
+    "sector": "Hardware / Smart Home Software",
+    "entry_round_index": 0,
+    "total_funding": 35619716,
+    "total_funding_estimated": true,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1567481/000156748113000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1567481/000156748114000002/primary_doc.xml",
+      "https://technical.ly/startups/zonoff-series-b.md"
+    ],
+    "rounds": [
+      {
+        "date": "2013-04",
+        "type": "Series A",
+        "amount": 3784319,
+        "post_money": 17201450,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Valhalla Partners",
+          "Grotech Ventures"
+        ],
+        "sources": [
+          "https://technical.ly/startups/zonoff-raises-3-8m-series-a.md",
+          "https://www.sec.gov/Archives/edgar/data/1567481/000156748113000001/primary_doc.xml"
+        ],
+        "notes": "Technical.ly (Apr 18, 2013): Zonoff 'raised $3.8 million Series A led by Virginia-based funds' Valhalla Partners and Grotech Ventures; the company 'spun off of 10-year-old smart home company BuLogics in 2011'; no earlier outside round mentioned. Form D (Zonoff, Inc., Malvern PA, inc. 2011, CIK 1567481): equity only, first sale Jan 4, 2013, $3,784,319 sold, 2 investors; it is the company's first Form D. Date: press Apr 2013 is about 3.5 months after the first sale (under 6 months), so the press date is used. Rule (b): SEC amount used (press $3.8M). Post-money not reported: 3,784,319 / 0.22 = 17,201,450 (no next reported round valuation, so no cap)."
+      },
+      {
+        "date": "2014-12",
+        "type": "Series B",
+        "amount": 31835397,
+        "post_money": 176863317,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://technical.ly/startups/zonoff-series-b.md",
+          "https://www.sec.gov/Archives/edgar/data/1567481/000156748114000002/primary_doc.xml",
+          "https://www.cepro.com/news/goodbye_zonoff_iot_provider_sunk_by_alarm-com_icontrol_honeywell_adt/"
+        ],
+        "notes": "Technical.ly (Dec 3, 2014): '$31.8 million' 'Series B' from Valhalla Partners and Grotech Ventures plus 'other strategic and venture investors'; valuation not disclosed. CE Pro (Mar 28, 2017): the round 'includes ADT as a strategic investor'; a source told CE Pro ADT's investment was debt-financed, which CE Pro could not confirm. Form D (filed Dec 3, 2014): both the Equity and Debt boxes are checked, first sale Nov 5, 2014, $31,835,397 sold, 7 investors; no split reported, so the whole round is treated as equity (total_funding_estimated). Rule (b): SEC amount used. Post-money not reported: max(31,835,397 / 0.18 = 176,863,317, 17,201,450 + 31,835,397 = 49,036,847) = 176,863,317 (no later reported round, so no cap)."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2017,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://www.cepro.com/news/goodbye_zonoff_iot_provider_sunk_by_alarm-com_icontrol_honeywell_adt/",
+        "https://technical.ly/philly/2017/03/17/ring-zonoff-acqui-hire",
+        "https://www.inquirer.com/philly/blogs/inq-phillydeals/amazons-billion-dollar-zonoff-ring-solutions-mike-harris-amazon-deal-malvern-internet-of-things-20180228.html"
+      ],
+      "notes": "CE Pro (Mar 28, 2017): Zonoff 'closes shop after Honeywell reportedly reneges on acquisition' and 'has closed its Malvern, Penn., offices'; 'Virtually all of Zonoff's 75 employees have been hired by Ring'; no price for any sale (Honeywell's reported $40M talks never closed). Technical.ly (Mar 17, 2017): Ring will open a Philadelphia office 'with about 80 ex-Zonoff employees'; no asset purchase or price mentioned. Philadelphia Inquirer (Feb 28, 2018): Zonoff had an 'abrupt shutdown last winter'; ADT later sued, claiming Harris and Ring 'had walked off with Zonoff', and the suit 'was settled last month for a reported $25 million Ring payment to ADT'. The product shut down and the team joined Ring with no reported price, so it is coded as a shutdown ($0) under the rules v1.9 team-only rule. The 2018 settlement paid one investor (ADT) in a lawsuit; it is not a price for the company."
+    },
+    "real_investors": [
+      "Valhalla Partners",
+      "Grotech Ventures",
+      "ADT"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2013-04",
+        "metric": "employees",
+        "value": "18",
+        "quote": "Zonoff currently employs 18.",
+        "sources": [
+          "https://technical.ly/startups/zonoff-raises-3-8m-series-a.md"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) outcome: coded shutdown ($0) because Ring hired the staff with no reported price; later, Ring paid ADT a reported $25M to settle ADT's lawsuit over Zonoff's IP (Inquirer, Feb 2018). That settlement is below total funding either way, so the record is a failure, but a verifier may want to confirm the coding; (2) Series B Form D has both Equity and Debt boxes ticked and CE Pro heard (unconfirmed) that ADT's money was debt; no split reported, so the whole $31.8M is counted as equity (total_funding_estimated); (3) Zonoff spun out of BuLogics in 2011; no source mentions outside money before the 2013 Series A, and the Jan 2013 Form D is its first. Entry < $5M. Not a YC company. Inquirer says 'nearly $40 million' raised in total (SEC sum 35.6M)."
+  },
+  {
+    "id": "c0253",
+    "real_name": "URX",
+    "founded": 2013,
+    "hq": "San Francisco, CA",
+    "sector": "Advertising / Mobile Ad Tech",
+    "entry_round_index": 0,
+    "total_funding": 15100000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2013/10/16/urx-ads/",
+      "https://techcrunch.com/2014/04/28/mobile-deep-linking-startup-urx-raises-12-million-launches-universal-link-service-called-omnilinks/",
+      "https://globalventuring.com/blog/2016/05/06/urx-links-itself-to-pinterest/"
+    ],
+    "rounds": [
+      {
+        "date": "2013-10",
+        "type": "Seed",
+        "amount": 3100000,
+        "post_money": 15500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2013/10/16/urx-ads/",
+          "https://globalventuring.com/blog/2016/05/06/urx-links-itself-to-pinterest/"
+        ],
+        "notes": "TechCrunch (Oct 16, 2013): URX raised a '$3.1 million' seed round from First Round Capital, Maverick Capital, Google Ventures, SV Angel, Betaworks, Greylock and CrunchFund plus angels. Global Venturing (May 2016): GV backed URX's '$3.1m seed round' in 2013. No Form D found on EDGAR (no 'URX' issuer). Date = first press report found (Oct 2013); aggregator pages give Aug or Oct 2013, all in 2013. Post-money not reported: 3,100,000 / 0.20 = 15,500,000, below the cap from the next reported round (pre-money 40M - 12M = 28M)."
+      },
+      {
+        "date": "2014-04",
+        "type": "Series A",
+        "amount": 12000000,
+        "post_money": 40000000,
+        "post_money_estimated": false,
+        "post_money_basis": "reported",
+        "leads": [
+          "Accel Partners"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/04/28/mobile-deep-linking-startup-urx-raises-12-million-launches-universal-link-service-called-omnilinks/",
+          "https://fortune.com/2016/05/03/pinterest-urx-acquisition/"
+        ],
+        "notes": "TechCrunch (Apr 28, 2014): 'an additional $12 million in funding' 'in a round led by Accel Partners' with SV Angel, Google Ventures and First Round Capital; the round 'values the company at $40 million'; 'To date, the startup has raised $15 million in outside funding.' Fortune (May 2016): 'URX was valued at $40 million when it raised its last round' in 2014. Pre vs post not stated; treated as post-money. No Form D found."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2016,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://fortune.com/2016/05/03/pinterest-urx-acquisition/",
+        "https://globalventuring.com/blog/2016/05/06/urx-links-itself-to-pinterest/"
+      ],
+      "notes": "Fortune (May 3, 2016): 'roughly half of URX's team' including CEO John Milinovich joined Pinterest; 'a Pinterest spokeswoman confirmed that the company has not acquired any of URX's assets or technology'; terms not disclosed. Global Venturing (May 6, 2016): 'URX shut down its product earlier this week when it announced the acquisition' (it calls the deal an acquisition for an 'undisclosed sum'). The product shut down and part of the team joined Pinterest with no reported price, and Pinterest took no assets, so it is coded as a shutdown ($0) under the rules v1.9 team-only rule."
+    },
+    "real_investors": [
+      "First Round Capital",
+      "Google Ventures",
+      "Accel Partners",
+      "SV Angel",
+      "Greylock Partners",
+      "Maverick Capital",
+      "Betaworks",
+      "CrunchFund",
+      "Y Combinator"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2013-10",
+        "metric": "test campaign click-through rate",
+        "value": "0.8%",
+        "quote": "0.8% CTR",
+        "sources": [
+          "https://techcrunch.com/2013/10/16/urx-ads/"
+        ]
+      },
+      {
+        "date": "2013-10",
+        "metric": "team size",
+        "value": "8",
+        "quote": "The eight-person team now includes three machines learning experts.",
+        "sources": [
+          "https://techcrunch.com/2013/10/16/urx-ads/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) outcome coding: Fortune quotes Pinterest saying it took no URX assets or technology (team only), but Global Venturing and others call it an acquisition for an undisclosed sum, and a Dow Jones report (cited secondhand) said the deal was mostly stock. Coded as a team-only shutdown ($0); if treated as an acquisition it would be 0.5x funding = $7.55M, still a failure; (2) no Form D for either round, so amounts are press figures (seed $3.1M + Series A $12M = $15.1M; press says '$15 million'); (3) seed date: first press report is TechCrunch Oct 16, 2013; YC lists URX in the Summer 2013 batch (TechCrunch 2013 said Summer 2012); either way the seed is the first outside round after YC and falls in 2013. YC's standard investment is not counted. Entry < $5M."
+  },
+  {
+    "id": "c0258",
+    "real_name": "Pymetrics, Inc.",
+    "founded": 2013,
+    "hq": "New York, NY",
+    "sector": "Enterprise Software / HR Tech",
+    "entry_round_index": 0,
+    "total_funding": 54619998,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1585942/000158594213000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1585942/000158594215000001/primary_doc.xml",
+      "https://techcrunch.com/2017/09/20/unbiased-hiring/",
+      "https://www.sec.gov/Archives/edgar/data/1585942/000158594218000002/primary_doc.xml",
+      "https://venturebeat.com/2018/09/27/pymetrics-raises-40-million-for-ai-powered-job-recruitment"
+    ],
+    "rounds": [
+      {
+        "date": "2013-12",
+        "type": "Seed",
+        "amount": 2500000,
+        "post_money": 12500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Khosla Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2013/12/18/pymetrics/",
+          "https://www.sec.gov/Archives/edgar/data/1585942/000158594213000001/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (Dec 18, 2013): 'With $2.5 Million From Khosla Ventures, Pymetrics Launches A Game-Based Campus Recruiting Tool'; Ben Ling of Khosla joins the board; angels Bob Pittman, Jeff Hammerbacher, Andy Palmer and Terry McGuire (Polaris) also invested. Form D (Pymetrics, Inc., 110 Fifth Ave, New York; incorporated 2013): equity only, first sale Sep 11, 2013, $2,500,000 sold of $2,500,000, 11 investors. Press date is about 3 months after the first sale (within 6 months), so the press month is used. This is the company's first Form D (CIK 1585942) and no earlier round is mentioned. Post-money not reported: 2,500,000 / 0.20 = 12,500,000 (no later round reports a valuation, so no cap)."
+      },
+      {
+        "date": "2015-12",
+        "type": "Series A",
+        "amount": 4119998,
+        "post_money": 18727264,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Khosla Ventures"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1585942/000158594215000001/primary_doc.xml",
+          "https://fortune.com/2016/08/17/pymetrics-recruitment-women/"
+        ],
+        "notes": "Form D (original, no amendment on EDGAR): equity only, first sale Dec 1, 2015, $4,119,998 sold of $5,000,000 offered, 9 investors; directors include Samir Kaul (Khosla) and Barbara Marder. Fortune (Aug 17, 2016): 'a Series A funding round of $6.13 million' from Khosla Ventures and BBG Ventures (Randstad Innovation Fund and Mercer also joined, per Randstad's 2016 press release). The press report is more than 6 months after the Form D first sale, so the date is the Form D month; rule (b): SEC amount ($4,119,998) used, press figure $6.13M noted (the difference is probably a later closing with no amended Form D). Lead not stated; Khosla listed as the main named investor. Post-money not reported: max(4,119,998 / 0.22 = 18,727,264, 12,500,000 + 4,119,998 = 16,619,998) = 18,727,264."
+      },
+      {
+        "date": "2017-09",
+        "type": "Series A-2",
+        "amount": 8000000,
+        "post_money": 36363636,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Jazz Venture Partners"
+        ],
+        "sources": [
+          "https://techcrunch.com/2017/09/20/unbiased-hiring/"
+        ],
+        "notes": "TechCrunch (Sep 20, 2017): '$8 million in new funding' led by JAZZ Venture Partners (Zach Lynch joins the board) with Khosla Ventures, Randstad Innovation Fund and BBG Ventures; 'bringing its total raised to $17 million'. Round type not stated by TechCrunch (other coverage calls it a Series A); labelled Series A-2 here and estimated with the Series A dilution. No Form D found for this round (EDGAR lists only 2013, 2015 and 2018 Form Ds). Post-money not reported: max(8,000,000 / 0.22 = 36,363,636, 18,727,264 + 8,000,000 = 26,727,264) = 36,363,636."
+      },
+      {
+        "date": "2018-09",
+        "type": "Series B",
+        "amount": 40000000,
+        "post_money": 222222222,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "General Atlantic"
+        ],
+        "sources": [
+          "https://venturebeat.com/2018/09/27/pymetrics-raises-40-million-for-ai-powered-job-recruitment",
+          "https://www.sec.gov/Archives/edgar/data/1585942/000158594218000002/primary_doc.xml"
+        ],
+        "notes": "VentureBeat (Sep 27, 2018): $40 million round led by General Atlantic with Salesforce Ventures, Workday Ventures, Jazz Venture Partners and Khosla Ventures; '$58 million' raised since the company was founded in 2013. Form D: equity only, first sale Aug 8, 2018, $40,000,000 sold of $40,000,000. Press within 6 months of first sale, so the press month is used. Labelled Series B (General Atlantic's release title; VentureBeat just says 'funding round'). Post-money not reported: max(40,000,000 / 0.18 = 222,222,222, 36,363,636 + 40,000,000 = 76,363,636) = 222,222,222."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2022,
+      "date": "2022-08",
+      "value": 27309999,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://www.ets.org/content/ets-org/ca/en/ets-capital/news/harver-acquires-pymetrics-further-enhancing-talent-decision-capabilities-across-the-employee-lifecycle.html",
+        "https://mergr.com/harver-acquires-pymetrics"
+      ],
+      "notes": "Harver press release (Boston, Aug 11, 2022, republished by ETS Capital): Harver 'announced it has completed its acquisition of pymetrics'. No price disclosed; Harver is private, so there is no acquirer SEC filing. Undisclosed price -> 0.5 x total funding = 0.5 x 54,619,998 = 27,309,999. No source found suggesting investors did well."
+    },
+    "real_investors": [
+      "Khosla Ventures",
+      "BBG Ventures",
+      "Randstad Innovation Fund",
+      "Mercer",
+      "Jazz Venture Partners",
+      "General Atlantic",
+      "Salesforce Ventures",
+      "Workday Ventures"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2013-12",
+        "metric": "team size",
+        "value": "4 full-time employees",
+        "quote": "just four employees full-time",
+        "sources": [
+          "https://techcrunch.com/2013/12/18/pymetrics/"
+        ]
+      },
+      {
+        "date": "2013-12",
+        "metric": "campus launch",
+        "value": "launch in undergraduate and MBA programs at 12 named universities",
+        "quote": "Pymetrics will be made available in a number of different undergraduate and MBA programs across the country",
+        "sources": [
+          "https://techcrunch.com/2013/12/18/pymetrics/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Series A: Form D shows $4,119,998 sold (first sale Dec 2015) but Fortune reported $6.13M in Aug 2016; rule (b) SEC amount used and dated to the Form D month; (2) 2017 $8M round has no Form D and no stated type (labelled Series A-2); (3) total funding = sum of rounds with SEC amounts ($54.62M) vs VentureBeat's '$58 million' (difference is mostly the Series A press vs SEC gap); (4) outcome: Harver deal price undisclosed (0.5x rule); Harver release only via ETS's site and an M&A listing (mergr). Founders: neuroscientists Frida Polli and Julie Yoo (Harvard/MIT). Entry < $5M."
+  },
+  {
+    "id": "c0259",
+    "real_name": "AgriSight Inc. (FarmLogs)",
+    "founded": 2011,
+    "hq": "Ann Arbor, MI",
+    "sector": "Agtech / Farm Software",
+    "entry_round_index": 0,
+    "total_funding": 31824986,
+    "total_funding_sources": [
+      "https://thenextweb.com/news/yc-alum-farmlogs-raises-1m-from-huron-river-and-hyde-park-to-modernize-the-farming-industry",
+      "https://techcrunch.com/2014/01/15/farmlogs-raises-4m-series-a-to-bring-farming-into-the-age-of-apps/",
+      "https://techcrunch.com/2014/12/17/farmlogs-nabs-10m-series-b-from-sv-angel-sam-altman-and-others/",
+      "https://www.sec.gov/Archives/edgar/data/1661872/000166187216000002/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1661872/000166187217000001/primary_doc.xml"
+    ],
+    "rounds": [
+      {
+        "date": "2013-01",
+        "type": "Seed",
+        "amount": 1000000,
+        "post_money": 5000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Huron River Ventures",
+          "Hyde Park Venture Partners"
+        ],
+        "sources": [
+          "https://thenextweb.com/news/yc-alum-farmlogs-raises-1m-from-huron-river-and-hyde-park-to-modernize-the-farming-industry",
+          "https://techcrunch.com/2014/01/15/farmlogs-raises-4m-series-a-to-bring-farming-into-the-age-of-apps/"
+        ],
+        "notes": "The Next Web (Jan 28, 2013): 2012 Y Combinator alum FarmLogs raised '$1 million in funding' 'led by Huron River Ventures and Hyde Park Venture Partners'. TechCrunch (Jan 15, 2014) confirms '$1 million in seed funding' about a year earlier. Other coverage (search results only) lists Hyde Park Angels, Silicon Badia and First-Step Fund as participants and describes the seed as going 'with Y Combinator's initial investment'; no other outside round before it is mentioned. YC's standard deal (2012) does not count. No Form D for this round (Agrisight Inc.'s EDGAR filings start Dec 2015). Post-money not reported: 1,000,000 / 0.20 = 5,000,000."
+      },
+      {
+        "date": "2014-01",
+        "type": "Series A",
+        "amount": 4000000,
+        "post_money": 18181818,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Drive Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/01/15/farmlogs-raises-4m-series-a-to-bring-farming-into-the-age-of-apps/"
+        ],
+        "notes": "TechCrunch (Jan 15, 2014): 'a $4 million Series A' led by Drive Capital with Huron River Ventures, Hyde Park Venture Partners and Hyde Park Angels. No Form D. Post-money not reported: max(4,000,000 / 0.22 = 18,181,818, 5,000,000 + 4,000,000 = 9,000,000) = 18,181,818."
+      },
+      {
+        "date": "2014-12",
+        "type": "Series B",
+        "amount": 10000000,
+        "post_money": 55555556,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2014/12/17/farmlogs-nabs-10m-series-b-from-sv-angel-sam-altman-and-others/"
+        ],
+        "notes": "TechCrunch (Dec 17, 2014): '$10 million Series B' from Drive Capital, Huron River Ventures, Hyde Park Venture Partners, SV Angel and Sam Altman; 'brings FarmLogs' total funding to $15 million' (consistent with 1M + 4M + 10M). No lead named; no Form D. Post-money not reported: max(10,000,000 / 0.18 = 55,555,556, 18,181,818 + 10,000,000 = 28,181,818) = 55,555,556."
+      },
+      {
+        "date": "2016-01",
+        "type": "Series B-1",
+        "amount": 825000,
+        "post_money": 56380556,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1661872/000166187216000002/primary_doc.xml"
+        ],
+        "notes": "Form D only (no press report found): Agrisight Inc., equity + option + security-to-be-acquired boxes, first sale Jan 14, 2016, $825,000 sold of $6,000,000 offered, 3 investors; no amendment on EDGAR. Type label assumed (a small extension/bridge between the Series B and Series C). A Dec 2015 Form D for $8,355 of options (1 investor) is ignored as not a financing. Post-money not reported: max(825,000 / 0.18 = 4,583,333, 55,555,556 + 825,000 = 56,380,556) = 56,380,556."
+      },
+      {
+        "date": "2017-01",
+        "type": "Series C",
+        "amount": 15999986,
+        "post_money": 106666573,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Naspers Ventures"
+        ],
+        "sources": [
+          "https://techcrunch.com/2017/01/11/farmlogs-raises-22-million-to-make-agriculture-a-more-predictable-business/",
+          "https://www.sec.gov/Archives/edgar/data/1661872/000166187217000001/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (Jan 11, 2017): '$22 million' Series C led by Naspers Ventures with Drive Capital, Huron River Ventures, Hyde Park Venture Partners, SV Angel and Sam Altman. Form D: equity only, first sale Dec 30, 2016, $15,999,986 sold of $15,999,986, 12 investors. Press within 6 months of first sale, so the press month is used. Rule (b): SEC amount used; press figure $22M noted (the gap may include the 2016 offering above, which had $6M offered). Post-money not reported: max(15,999,986 / 0.15 = 106,666,573, 56,380,556 + 15,999,986 = 72,380,542) = 106,666,573."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2021,
+      "date": "2021-06",
+      "value": 15912493,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://agfundernews.com/bushel-acquires-farmlogs-to-integrate-farm-level-and-supply-chain-data",
+        "https://www.bushelpowered.com/blog/bushel-acquires-farmlogs"
+      ],
+      "notes": "AgFunder News (Jun 16, 2021): Bushel acquired FarmLogs; 'Neither startup commented on the financial aspects of the transaction'; the FarmLogs brand continues and its employees join Bushel. Bushel's blog (Jun 16, 2021): 'Bushel Acquires FarmLogs'. The company itself was acquired; Bushel is private (no SEC filing). Undisclosed price -> 0.5 x total funding = 0.5 x 31,824,986 = 15,912,493. The FarmLogs app was renamed Bushel Farm in 2023."
+    },
+    "real_investors": [
+      "Huron River Ventures",
+      "Hyde Park Venture Partners",
+      "Hyde Park Angels",
+      "Drive Capital",
+      "SV Angel",
+      "Sam Altman",
+      "Naspers Ventures",
+      "Y Combinator"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2013-01",
+        "metric": "reach",
+        "value": "web and Android apps used on six continents",
+        "quote": "across six continents",
+        "sources": [
+          "https://thenextweb.com/news/yc-alum-farmlogs-raises-1m-from-huron-river-and-hyde-park-to-modernize-the-farming-industry"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) entry seed has no Form D; date and amount from The Next Web (Jan 28, 2013) and TechCrunch's 2014 recap; (2) the Jan 2016 Form D ($825K sold of $6M) has no press report and its type label is assumed; (3) Series C uses the SEC amount ($16.0M) vs TechCrunch's $22M (rule b); (4) outcome: Bushel price undisclosed (0.5x rule). Screened earlier by w3-2012-B, which found the entry is 2013 (no 2012 outside round). YC W12 alum (YC's deal excluded). Agrisight Inc. incorporated 2011 (Form D). Entry < $5M."
+  }
+]

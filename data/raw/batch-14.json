@@ -1,0 +1,1060 @@
+[
+  {
+    "id": "c0260",
+    "real_name": "Freight Farms, Inc.",
+    "founded": 2012,
+    "hq": "Boston, MA",
+    "sector": "Agtech / Container Farms",
+    "entry_round_index": 0,
+    "total_funding": 36184497,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1592800/000159280013000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1592800/000159280014000002/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1592800/000159280019000003/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1592800/000156761920005103/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1592800/000156761922020827/primary_doc.xml",
+      "https://www.prnewswire.com/news-releases/agrinam-acquisition-corporation-and-freight-farms-inc-announce-binding-letter-of-intent-for-business-combination-301920166.html"
+    ],
+    "rounds": [
+      {
+        "date": "2013-11",
+        "type": "Seed",
+        "amount": 1204576,
+        "post_money": 6022880,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1592800/000159280013000001/primary_doc.xml"
+        ],
+        "notes": "Form D (Freight Farms, Inc., c/o MassChallenge, Boston; incorporated 2013): equity only, first sale Nov 19, 2013, $1,204,576 sold of $1,954,576 offered, 12 investors; directors Brad McNamara and Reenie McCarthy. This is the company's first Form D (CIK 1592800). No press report of this round was found (TechCrunch has none; web search budget was exhausted), so the Form D month is used. Earlier funding: a Kickstarter campaign for the first prototype (Wikipedia), which is not equity; no earlier outside round is known. Post-money not reported: 1,204,576 / 0.20 = 6,022,880."
+      },
+      {
+        "date": "2014-12",
+        "type": "Series A",
+        "amount": 3683220,
+        "post_money": 16741909,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1592800/000159280014000002/primary_doc.xml"
+        ],
+        "notes": "Form D: equity only, first sale Dec 12, 2014, $3,683,220 sold of $3,683,220, 9 investors; new director Todd Dagres (Spark Capital). Labelled Series A (the first round after the seed with a new VC board member); no press report checked. Post-money not reported: max(3,683,220 / 0.22 = 16,741,909, 6,022,880 + 3,683,220 = 9,706,100) = 16,741,909."
+      },
+      {
+        "date": "2017-04",
+        "type": "Series B",
+        "amount": 8089052,
+        "post_money": 44939178,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1592800/000159280017000001/primary_doc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1592800/000159280019000003/primary_doc.xml"
+        ],
+        "notes": "Form D (Apr 2017): equity, first sale Apr 4, 2017, $5,658,452 sold of $8,000,000; Form D/A (Mar 2019) for the same offering: $8,089,052 sold of $13,068,107, 14 investors. Final SEC amount used. Type label assumed (no press checked). Post-money not reported: max(8,089,052 / 0.18 = 44,939,178, 16,741,909 + 8,089,052 = 24,830,961) = 44,939,178."
+      },
+      {
+        "date": "2020-02",
+        "type": "Series B-1",
+        "amount": 5553696,
+        "post_money": 50492874,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1592800/000156761920005103/primary_doc.xml"
+        ],
+        "notes": "Form D: equity only, first sale Feb 14, 2020, $5,553,696 sold of $5,553,696, 9 investors. Type label assumed (no press checked); estimated with the Series B dilution. Post-money not reported: max(5,553,696 / 0.18 = 30,853,867, 44,939,178 + 5,553,696 = 50,492,874) = 50,492,874."
+      },
+      {
+        "date": "2022-11",
+        "type": "Series C",
+        "amount": 17653953,
+        "post_money": 117693020,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1592800/000156761922020827/primary_doc.xml"
+        ],
+        "notes": "Form D: equity only, first sale Nov 14, 2022, $17,653,953 sold of $26,499,999 offered, 8 investors. Type label assumed (no press checked). The Sep 2023 SPAC letter of intent calls Ospraie Ag Science 'Freight Farms largest investor'. Post-money not reported: max(17,653,953 / 0.15 = 117,693,020, 50,492,874 + 17,653,953 = 68,146,827) = 117,693,020."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2025,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://www.verticalfarmdaily.com/article/9728357/freight-farms-files-for-chapter-7-bankruptcy-leaving-growers-disconnected/",
+        "https://en.wikipedia.org/wiki/Freight_Farms"
+      ],
+      "notes": "Vertical Farm Daily: Freight Farms filed for Chapter 7 bankruptcy on April 30, 2025 (D. Mass. case 1:25-bk-10908); the company wrote 'Freight Farms is ceasing operations as of Wednesday, April 30', with liquidation by a trustee and its software and support shut down. Wikipedia: filed for Chapter 7 on May 1, 2025 and shut down immediately. The Sep 2023 business combination with Agrinam Acquisition Corp. (a TSX-listed SPAC; PR Newswire, Sep 7, 2023) never closed, so the company never listed."
+    },
+    "real_investors": [
+      "Spark Capital",
+      "Ospraie Ag Science"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) every round is from Form D only; no press reports were checked because the web search budget ran out (TechCrunch's API has no coverage). If a press report of the seed came out in 2014 within 6 months of the Nov 2013 first sale, the entry year would move to 2014 - please check (e.g. BostInno/Boston Globe late 2013/early 2014); (2) rule (c): Freight Farms was founded 2011 (Wikipedia, Worcester) or 2012 (company's own PR Newswire release); Freight Farms, Inc. was incorporated 2013. Only a Kickstarter campaign is known before the Nov 2013 Form D, but an earlier angel round can't be ruled out; (3) round type labels after the seed are assumed; (4) total funding = sum of SEC amounts ($36.18M) vs the company's 'over US$43 million in external funding' (Sep 2023), the gap may be grants, debt or rounds without Form Ds; (5) HQ Boston (Form D address c/o MassChallenge). Not a YC company. Entry < $5M."
+  },
+  {
+    "id": "c0264",
+    "real_name": "fitmob, inc.",
+    "founded": 2013,
+    "hq": "San Francisco, CA",
+    "sector": "Consumer / Fitness Marketplace",
+    "entry_round_index": 0,
+    "total_funding": 11499996,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1598800/000159880014000001/primary_doc.xml",
+      "https://techcrunch.com/2015/01/06/fitmob-5m/",
+      "https://globalventuring.com/blog/2015/04/24/recruit-exits-as-classpass-enlists-fitmob/"
+    ],
+    "rounds": [
+      {
+        "date": "2014-01",
+        "type": "Series A",
+        "amount": 6499996,
+        "post_money": 29545436,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Mayfield Fund"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/01/23/backed-with-9-8m-from-mayfield-fitmob-wants-to-reinvent-local-group-fitness/",
+          "https://www.sec.gov/Archives/edgar/data/1598800/000159880014000001/primary_doc.xml"
+        ],
+        "notes": "TechCrunch Jan 23, 2014 (launch day): fitmob 'is announcing $9.75 million in equity and debt funding from Mayfield Fund, Silicon Valley Bank, and angel investors'; TechCrunch Jan 2015 calls it 'a $9.75 million Series A round led by Mayfield'. Form D (fitmob, inc., 371 5th Street, San Francisco; incorporated 2013 in Delaware; filed Jan 31, 2014): equity only, $6,499,996 offered and sold, first sale Sep 9, 2013, 18 investors. The equity part is the SEC amount $6,499,996; the rest of the $9.75M is the Silicon Valley Bank debt, which is left out (rules v1.9). Press date is 4.5 months after the first sale (within 6 months), so the date is 2014-01. Only Form D on EDGAR before it: none (company CIK 1598800 has two Form Ds, 2014 and 2015). Post-money not reported: 6499996 / 0.22 = 29545436."
+      },
+      {
+        "date": "2015-01",
+        "type": "Series B",
+        "amount": 5000000,
+        "post_money": 34545436,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Paige Craig (AngelList syndicate)"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/01/06/fitmob-5m/",
+          "https://globalventuring.com/blog/2015/04/24/recruit-exits-as-classpass-enlists-fitmob/"
+        ],
+        "notes": "TechCrunch Jan 6, 2015: 'the company raised $5 million in funding', catalyzed by an AngelList syndicate led by Paige Craig that raised $750,000 from 92 investors; participants include Mayfield Fund, Kapoor, Sean Moriarty, Vast Ventures, Expansion VC, Queensbridge Capital, Rocketship.vc, Structure Capital and others. Global Venturing (Apr 24, 2015) calls it 'a $5m series B round in January'. No Form D on EDGAR for this round (the company's only other Form D, filed Feb 27, 2015, is $5,600 of common stock, first sale Feb 13, 2015, not a financing round). Press amount used. Estimate: max(5000000/0.18 = 27777778, 29545436 + 5000000 = 34545436) = 34545436."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2015,
+      "date": "2015-04",
+      "value": 5749998,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://techcrunch.com/2015/04/23/classpass-acquires-competitor-fitmob/",
+        "https://fortune.com/2015/04/23/classpass-fitmob/",
+        "https://globalventuring.com/blog/2015/04/24/recruit-exits-as-classpass-enlists-fitmob/"
+      ],
+      "notes": "TechCrunch Apr 23, 2015: ClassPass 'has acquired direct competitor FitMob for an undisclosed amount'; the Fitmob site will redirect new sign-ups to ClassPass. Fortune: 'The value of the mostly stock deal could not be determined.' ClassPass was private (no acquirer SEC filing). Undisclosed price: 0.5 x total funding 11499996 = 5749998."
+    },
+    "real_investors": [
+      "Mayfield Fund",
+      "Recruit Strategic Partners",
+      "Paige Craig",
+      "Vast Ventures",
+      "Expansion VC",
+      "Queensbridge Venture Partners",
+      "Rocketship.vc",
+      "Structure Capital"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2014-01",
+        "metric": "launch schedule",
+        "value": "30 workouts per week at 3 San Francisco locations",
+        "quote": "fitmob will offer 30 workouts per week in San Francisco",
+        "sources": [
+          "https://techcrunch.com/2014/01/23/backed-with-9-8m-from-mayfield-fitmob-wants-to-reinvent-local-group-fitness/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Recruit Strategic Partners invested an undisclosed amount in Nov 2014 (TechCrunch Nov 23, 2014; Global Venturing); it is not in the Jan 2015 investor list, so it is probably a separate investment. Its size is unknown, so it is left out of rounds and total funding; total funding ($11.5M equity) may be understated, which lowers the 0.5x value. Fortune says 'at least $14.8 million' raised, which matches $9.75M + $5M including the SVB debt. (2) Co-founder Raj Kapoor was a Mayfield VC before founding fitmob (TechCrunch Jan 2015: Mayfield, 'where Kapoor had previously been a VC'); Mayfield led the entry round and Mayfield's Tim Chang is a director on the Form D. Kapoor is listed as an investor in the Jan 2015 round. Mayfield invested fund money, so the entry round still has outside investors, but this is a founder-adjacent insider round (note for Tianyun). (3) The Jan 2015 $5M has no Form D; press amount used. (4) ClassPass deal was 'mostly stock' and the price undisclosed; no source says investors did well or badly. Founders Raj Kapoor (ex-Snapfish CEO) and Paul Twohey (ex-Palantir, Ness co-founder); fitness trainer Tony Horton was a co-creator of the concept. HQ San Francisco (Form D)."
+  },
+  {
+    "id": "c0265",
+    "real_name": "Snowball",
+    "founded": 2014,
+    "hq": "San Francisco, CA",
+    "sector": "Consumer / Mobile Messaging",
+    "entry_round_index": 0,
+    "total_funding": 2300000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2015/07/29/snowball-debuts-a-priority-inbox-for-your-phones-notifications/",
+      "https://techcrunch.com/2015/12/30/credit-karma-acquires-innovative-mobile-notifications-startup-snowball/"
+    ],
+    "rounds": [
+      {
+        "date": "2014-10",
+        "type": "Seed",
+        "amount": 2300000,
+        "post_money": 11500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "First Round Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2014/10/08/snowball-debuts-a-unified-inbox-for-all-your-messaging-apps/"
+        ],
+        "notes": "TechCrunch Oct 8, 2014 (launch): Snowball is announcing 'a $2.3 million round of seed funding' led by Bill Trenchard of First Round Capital, followed by Google Ventures' MG Siegler, with Felicis Ventures, Lowercase Capital, Metamorphic Ventures, Golden Venture Partners, Cherubic Ventures, David Lee and other angels. Snowball 'has been in development since May 2014', so no earlier outside round is reported. No Form D found on EDGAR full-text search (searched 'snowball' for 2014-06 to 2015-12, which only returns unrelated investment funds, and the founders' names 'Anish Acharya' and 'Jeson Patel'). Date is the press date. Post-money not reported: 2300000 / 0.20 = 11500000."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2015,
+      "date": "2015-12",
+      "value": 1150000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://techcrunch.com/2015/12/30/credit-karma-acquires-innovative-mobile-notifications-startup-snowball/"
+      ],
+      "notes": "TechCrunch Dec 30, 2015, headline 'Credit Karma Acquires Innovative Mobile Notifications Startup Snowball'; Credit Karma's first acquisition; financial terms not disclosed. The article calls it an acqui-hire: five of six team members, including CEO Anish Acharya, join Credit Karma; Credit Karma will not use Snowball's IP; the app is maintained for three months, then shut down and data deleted. Coded as the company being acquired because the source says Credit Karma acquired the startup (same as the Revolv precedent), so undisclosed price: 0.5 x total funding 2300000 = 1150000. Credit Karma was private (no SEC filing)."
+    },
+    "real_investors": [
+      "First Round Capital",
+      "Google Ventures",
+      "Felicis Ventures",
+      "Lowercase Capital",
+      "Metamorphic Ventures",
+      "Golden Venture Partners",
+      "Cherubic Ventures"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Outcome coding: TechCrunch's headline says Credit Karma acquired Snowball, but the body describes an acqui-hire with no IP used and the app shut down. Coded acquired at 0.5x ($1.15M) per the Revolv precedent; if Tianyun prefers the team-only reading, it becomes a $0 shutdown in 2015 (a failure either way). (2) No Form D found, so the round amount and date are press figures (Oct 2014). (3) Total funding $2.3M from TechCrunch Jul 2015 ('currently backed by $2.3 million in seed funding'); no later round reported. Founders Anish Acharya and Jeson Patel (University of Waterloo; sold mobile games publisher SocialDeck to Google in 2010; Patel founded Google Play Games, Acharya ran mobile product for Google+ and was a Google Ventures EIR). Pre-launch traction: none at the round (product launched with the funding announcement); later the app reached 250,000 downloads (Jul 2015, after the round, not usable). HQ San Francisco (TechCrunch Jul 2015); founded 2014 (development began May 2014)."
+  },
+  {
+    "id": "c0266",
+    "real_name": "Kurbo Health, Inc.",
+    "founded": 2013,
+    "hq": "Palo Alto, CA",
+    "sector": "Healthcare / Digital Health Coaching",
+    "entry_round_index": 0,
+    "total_funding": 5827041,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1612960/000161296014000002/primary_doc.xml",
+      "https://techcrunch.com/2014/07/29/kurbo-health-raises-5-8-million-to-fight-childhood-obesity-via-an-app-live-now-on-ios/"
+    ],
+    "rounds": [
+      {
+        "date": "2014-07",
+        "type": "Series A",
+        "amount": 5827041,
+        "post_money": 26486550,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2014/07/29/kurbo-health-raises-5-8-million-to-fight-childhood-obesity-via-an-app-live-now-on-ios/",
+          "https://www.sec.gov/Archives/edgar/data/1612960/000161296014000002/primary_doc.xml"
+        ],
+        "notes": "TechCrunch Jul 29, 2014: Kurbo 'just closed on $5.8 million in Series A funding' from Signia Venture Partners, Data Collective, Bessemer Venture Partners and Promus Ventures, plus Susan Wojcicki and Greg Badros; no lead named. Form D (Kurbo Health, Inc., 640 Waverly Street, Palo Alto; incorporated 2013 in Delaware; filed Jul 18, 2014): equity only, $5,830,077 offered, $5,827,041 sold, first sale Jul 3, 2014, 16 investors. It is the company's only SEC filing (EDGAR company page, CIK 1612960). SEC amount used (press $5.8M). Press date is within 6 months of the first sale, so 2014-07. Post-money not reported: 5827041 / 0.22 = 26486550."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2018,
+      "date": "2018-08",
+      "value": 3063000,
+      "value_basis": "sec_filing",
+      "estimated": false,
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/105319/000156459018026364/wtw-10q_20180929.htm",
+        "https://techcrunch.com/2019/08/14/ww-launches-kurbo-a-hotly-debated-healthy-eating-app-aimed-at-kids/"
+      ],
+      "notes": "Weight Watchers International 10-Q for the quarter ended Sep 29, 2018, Note 5: 'On August 10, 2018, the Company acquired substantially all of the assets of Kurbo Health, Inc.' ... 'for a net purchase price of $3,063' (thousands), paid in cash; allocated to goodwill $1,101K, website development $1,916K, prepaid expenses $78K and other assets $32K, less deferred revenue $57K and other liabilities $7K (no cash acquired is listed, so gross and net are the same). Cash paid for acquisitions $3,063K. TechCrunch Aug 14, 2019: 'acquired for $3 million by WW'. Asset purchase, but the price is filed with the SEC, so rule (a) (asset sale with no price = $0) does not apply; value = $3,063,000."
+    },
+    "real_investors": [
+      "Signia Venture Partners",
+      "Data Collective",
+      "Bessemer Venture Partners",
+      "Promus Ventures",
+      "Susan Wojcicki",
+      "Greg Badros"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2014-07",
+        "metric": "beta results",
+        "value": "85% of kids reduced BMI over 10 weeks; 90% continued after the trial",
+        "quote": "85% success in reducing their Body Mass Index (BMI) over the course of 10 weeks",
+        "sources": [
+          "https://techcrunch.com/2014/07/29/kurbo-health-raises-5-8-million-to-fight-childhood-obesity-via-an-app-live-now-on-ios/"
+        ]
+      },
+      {
+        "date": "2014-07",
+        "metric": "team size",
+        "value": "10 people",
+        "quote": "the now 10-person company",
+        "sources": [
+          "https://techcrunch.com/2014/07/29/kurbo-health-raises-5-8-million-to-fight-childhood-obesity-via-an-app-live-now-on-ios/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Total funding uses the only Form D ($5.83M). Databases (not allowed sources) give $5.93M over four rounds and $8.6M; any extra money only makes the $3.06M exit a bigger loss, so the failure call holds. A small earlier seed may exist (the database gap is about $0.1M, which would be under $500K and not change the entry round); no allowed source reports one. (2) The outcome is an asset purchase with an SEC-filed price; coded acquired at the filed price, not a $0 shutdown. Re-screened from another lane (Kurbo was screened out of the 2015 lane because its round was in 2014; coordinator approved). Founders Joanna Strober (CEO) and Thea Runyon; mobile weight-loss coaching program for kids aged 8-18, debuted at TechCrunch Disrupt NY in May 2014. HQ Palo Alto (Form D)."
+  },
+  {
+    "id": "c0267",
+    "real_name": "Kuvee, Inc.",
+    "founded": 2014,
+    "hq": "Boston, MA",
+    "sector": "Consumer Hardware / Smart Kitchen",
+    "entry_round_index": 0,
+    "total_funding": 6000001,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1674679/000090571816001571/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1674679/000090571816001573/primary_doc.xml",
+      "https://techcrunch.com/2016/03/28/kuvee-raises-6-million-for-smart-wine-bottles/",
+      "https://www.engadget.com/2018/03/23/kuvee-going-out-of-business-smart-wine-bottle/"
+    ],
+    "rounds": [
+      {
+        "date": "2014-09",
+        "type": "Seed",
+        "amount": 2250001,
+        "post_money": 11250005,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1674679/000090571816001571/primary_doc.xml"
+        ],
+        "notes": "Form D (Kuvee, Inc., 125 Kingston Street, Boston; incorporated 2014 in Delaware; filed late, Jul 27, 2016): equity, 'Series Seed Preferred Stock', $2,250,001 offered and sold, first sale Sep 8, 2014, 16 investors; directors Vijay Manwani (CEO), Eric Paley (Founder Collective) and David Fialkow (General Catalyst). No press report of this round at the time: the company was in stealth until TechCrunch's Mar 28, 2016 launch story ('$6 million in funding from General Catalyst, Founder Collective and others'), which is more than 6 months after the first sale, so the SEC first-sale date is used (2014-09). Only two Form Ds on EDGAR (this one and the Series A); no earlier round reported. Post-money not reported: 2250001 / 0.20 = 11250005."
+      },
+      {
+        "date": "2015-07",
+        "type": "Series A",
+        "amount": 3750000,
+        "post_money": 17045455,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1674679/000090571816001573/primary_doc.xml"
+        ],
+        "notes": "Form D (filed Jul 27, 2016): equity, 'Series A Preferred Stock', $3,750,000 offered and sold, first sale Jul 17, 2015, 14 investors. Press (TechCrunch Mar 2016, $6M total) came more than 6 months later, so the SEC date is used. The two Form Ds sum to $6,000,001, matching the reported $6 million. Estimate: max(3750000/0.22 = 17045455, 11250005 + 3750000 = 15000005) = 17045455."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2018,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://thespoon.tech/kuvee-maker-of-connected-wine-dispensers-is-shutting-down",
+        "https://www.engadget.com/2018/03/23/kuvee-going-out-of-business-smart-wine-bottle/"
+      ],
+      "notes": "The Spoon (Mar 2018): the CEO's email said 'all Kuvée business operations will cease effective today'; the company is looking for a buyer for its patented technology and fire-selling its remaining wine. Engadget (Mar 23, 2018): the company 'weren't able to acquire enough capital or customers'; still 'looking for a partner to leverage the technology'. No sale of the company or its assets with a price is reported, so $0 shutdown in 2018."
+    },
+    "real_investors": [
+      "General Catalyst",
+      "Founder Collective",
+      "Bolt"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Both Form Ds were filed late (Jul 2016), so the round dates are SEC first-sale dates; the seed was never reported in the press. (2) Total funding: Form Ds and Engadget/TechCrunch say $6M; The Spoon says 'nearly $10 million' (no breakdown, maybe including later money or debt). $6,000,001 used; either way the outcome is $0. (3) In stealth at the entry round (product launched Mar 2016), so no pitch_facts; a card would need pitch_time with later sources describing only the idea (wine-preserving smart bottle with refill cartridges). Re-screened from another lane (screened out of a non-2014 lane because its seed was 2014; coordinator approved). Founder and CEO Vijay Manwani. HQ Boston (Form D)."
+  },
+  {
+    "id": "c0270",
+    "real_name": "PicoBrew, Inc.",
+    "founded": 2010,
+    "hq": "Seattle, WA",
+    "sector": "Consumer Hardware / Kitchen Appliances",
+    "entry_round_index": 1,
+    "total_funding": 15678375,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1608539/000160853915000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1608539/000160853915000002/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1608539/000160853916000005/primary_doc.xml",
+      "https://www.geekwire.com/2020/high-tech-homebrew-appliance-maker-picobrew-seeks-buyer-failing-secure-new-funding/"
+    ],
+    "rounds": [
+      {
+        "date": "2013-05",
+        "type": "Seed",
+        "amount": 400000,
+        "post_money": 2000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "convertible_note",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1577194/000157719413000001/primary_doc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1608539/000157719414000002/primary_doc.xml"
+        ],
+        "notes": "Context round only (not the entry round). Form D for PicoBrew LLC (Seattle, WA, formed 2010): Debt + option/security to be acquired, first sale May 6, 2013, $400,000 sold to 7 investors. The May 2014 Form D of PicoBrew, Inc. says its sales 'include conversion of previously issued convertible notes in the aggregate face amount of $400,000', so these were convertible notes. $400K is under $500K, so no check fits and the entry round is the next round (rules: entry round). Post-money (no cap reported): 400,000 / 0.20 = 2,000,000. These notes converted into the May 2014 round, so they are not added to total_funding separately."
+      },
+      {
+        "date": "2014-05",
+        "type": "Seed",
+        "amount": 2800000,
+        "post_money": 14000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.geekwire.com/2014/picobrew-raises-1-2m/",
+          "https://www.sec.gov/Archives/edgar/data/1608539/000157719414000002/primary_doc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1608539/000160853914000001/primary_doc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1608539/000160853915000001/primary_doc.xml"
+        ],
+        "notes": "GeekWire (May 23, 2014): 'PicoBrew just completed a $1.2 million Series AA round from angel investors'; 'has raised $1.6 million to date'. Form D (PicoBrew, Inc., Seattle, inc. 2014): equity, first sale May 19, 2014; original filing $1,200,000 sold; amendment (Nov 2014) $2,180,000 sold of $2,820,000; final amendment (May 2015) $2,800,000 sold, 26 investors. All three say sales include conversion of $400,000 of convertible notes (the 2013 round). Several closings: amount = final SEC total $2,800,000 (rule (b); press said $1.2M at the first close), date = first press report May 2014 (within 6 months of first sale). Labelled Seed here because the press calls it an angel 'Series AA' round (no lead named). Post-money not reported: max(2,800,000 / 0.20 = 14,000,000, 2,000,000 + 2,800,000 = 4,800,000) = 14,000,000; no later round reports a valuation, so no cap."
+      },
+      {
+        "date": "2015-07",
+        "type": "Series A",
+        "amount": 2275810,
+        "post_money": 16275810,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.geekwire.com/2015/picobrew-slurps-up-another-2-3m-to-build-more-beer-making-machines/",
+          "https://www.sec.gov/Archives/edgar/data/1608539/000160853915000002/primary_doc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1608539/000160853916000003/primary_doc.xml"
+        ],
+        "notes": "GeekWire (Jul 22, 2015): PicoBrew 'just reeled in another $2.3 million from a group of investors'; 'Total funding for the 2-year-old company now stands at $5 million.' Form D/A: equity, first sale May 7, 2015, $2,275,810 sold (31 investors; includes conversion of a $20,811 note). Press date within 6 months of first sale, so 2015-07. No series label in the press; labelled Series A here (CB Insights calls it Series B). Post-money: max(2,275,810 / 0.22 = 10,344,591, 14,000,000 + 2,275,810 = 16,275,810) = 16,275,810."
+      },
+      {
+        "date": "2016-05",
+        "type": "Series B",
+        "amount": 10602565,
+        "post_money": 58903139,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Spring Creek Investment Management"
+        ],
+        "sources": [
+          "https://www.geekwire.com/2016/picobrew-raises-10-7m/",
+          "https://www.sec.gov/Archives/edgar/data/1608539/000160853916000005/primary_doc.xml"
+        ],
+        "notes": "GeekWire (May 4, 2016): 'PicoBrew has reeled in a $10.6 million investment round led by Spring Creek Investment Management, a Philadelphia-based family office'; 'Total funding for PicoBrew is now more than $15 million.' Form D: equity, first sale May 4, 2016, $10,602,565 sold, 18 investors. No series label in the press. Post-money: max(10,602,565 / 0.18 = 58,903,139, 16,275,810 + 10,602,565 = 26,878,375) = 58,903,139."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2020,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://www.geekwire.com/2020/high-tech-homebrew-appliance-maker-picobrew-seeks-buyer-failing-secure-new-funding/",
+        "https://thespoon.tech/rest-in-peace-picobrew/",
+        "https://thespoon.tech/picobrews-reluctant-new-owner-puts-shuttered-startups-assets-for-sale-on-website/"
+      ],
+      "notes": "GeekWire (Feb 7, 2020): CEO Bill Mitchell said 'PicoBrew has entered into receivership after the company failed to secure new funding from investors'; the company 'raised more than $15 million'. The Spoon (Apr 30, 2020): the buyer is 'the former bridge lender who pushed the company into the receivership process'. The Spoon (Oct 23, 2020): the buyer, PB Funding Group (former investors who became PicoBrew's bridge lender in mid-2018), ended up with the assets but 'none of their debt' and put patents and product lines up for sale or licensing. A lender taking the assets out of receivership, with no price paid to shareholders, is coded as a shutdown ($0) under rule (a)."
+    },
+    "real_investors": [
+      "Spring Creek Investment Management"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2014-05",
+        "metric": "Kickstarter pre-orders",
+        "value": "$661,026 raised on Kickstarter",
+        "quote": "raising $661,026 from Kickstarter backers eight months ago",
+        "sources": [
+          "https://www.geekwire.com/2014/picobrew-raises-1-2m/"
+        ]
+      },
+      {
+        "date": "2014-05",
+        "metric": "employees",
+        "value": "16",
+        "quote": "The company now has 16 employees",
+        "sources": [
+          "https://www.geekwire.com/2014/picobrew-raises-1-2m/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) entry round amount: press said $1.2M at the first close (May 2014); the final Form D/A says $2,800,000 sold, which includes $400,000 of 2013 convertible notes converting into the round. SEC amount used under rule (b), as in earlier records where a Form D total included converted notes; the 2013 notes are listed as a context round but not added to total_funding. A verifier may prefer the $2.4M of new cash. (2) Entry choice: the first outside money was the May 2013 $400K note round (7 investors, Form D marked Debt + options; the 2014 Form D calls them convertible notes); under $500K, so the entry is the May 2014 round. (3) All post-money values are estimates; no valuation was ever reported. (4) Round labels: press gives none except 'Series AA' for 2014; Seed / Series A / Series B are our labels. (5) Total funding = SEC totals 2,800,000 + 2,275,810 + 10,602,565 = 15,678,375, matching press 'more than $15 million' (GeekWire 2016 and 2020); the 2018 bridge financing from PB Funding Group was a loan (debt), so it is excluded. Kickstarter pre-orders are not equity. (6) Outcome: receivership Feb 2020, assets went to the bridge lender; one search snippet mentions a $7.5M winning bid against about $15.2M of loans, which I could not open, but either way nothing reached shareholders. GeekWire pages were read through archive.org copies (live site returns 403). Not a YC company."
+  },
+  {
+    "id": "c0271",
+    "real_name": "Enplug",
+    "founded": 2012,
+    "hq": "Los Angeles, CA",
+    "sector": "Enterprise Software / Digital Signage",
+    "entry_round_index": 0,
+    "total_funding": 2500000,
+    "total_funding_sources": [
+      "https://techcrunch.com/2014/04/17/enplug-2-5m",
+      "https://globalventuring.com/blog/2021/03/31/spectrio-buys-enplug/?format=md"
+    ],
+    "rounds": [
+      {
+        "date": "2014-04",
+        "type": "Seed",
+        "amount": 2500000,
+        "post_money": 12500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2014/04/17/enplug-2-5m",
+          "https://labusinessjournal.com/?p=53280",
+          "http://www.vcpost.com/articles/23420/20140417/enplug-raises-2-5-million-seed-funding.htm"
+        ],
+        "notes": "TechCrunch (Apr 17, 2014): 'Two years since launch, Enplug has raised a $2.5 million seed round' from Larry Keele (Oaktree co-founder), Rasoul Oskouy, Bill Gross, Hossein Eslambolchi, David Cohen, Justin Caldbeck, Troy Carter, Howard Marks, DominateFund, zPark Venture and Amidi Group. LA Business Journal (Apr 21, 2014) gives the same amount and investors. VC Post (Apr 17, 2014; read via archive.org): 'The seed funding was taken in for the first time since the startup was launched two years ago', so no earlier outside round. No Form D found (EDGAR full-text search and company search return nothing for Enplug). No lead named. Post-money not reported: 2,500,000 / 0.20 = 12,500,000."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2021,
+      "date": "2021-03",
+      "value": 1250000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://www.spectrio.com/company-news/spectrio-acquires-enplug/",
+        "https://globalventuring.com/blog/2021/03/31/spectrio-buys-enplug/?format=md"
+      ],
+      "notes": "Spectrio press release (Tampa, Mar 30, 2021): Spectrio 'has acquired Enplug, a digital signage company based in Culver City, Calif.' No price disclosed (Global Venturing, Mar 31, 2021: 'for a sum' not given). Spectrio is a private, PE-backed company, so there is no SEC filing. The company itself was acquired, with an undisclosed price, so value = 0.5 × total funding = 0.5 × 2,500,000 = 1,250,000 (funding_0_5x). No source suggests a good outcome for investors."
+    },
+    "real_investors": [
+      "Larry Keele",
+      "Bill Gross",
+      "Troy Carter",
+      "Howard Marks",
+      "Justin Caldbeck",
+      "Amidi Group",
+      "DominateFund",
+      "zPark Venture"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2014-04",
+        "metric": "customers",
+        "value": "hundreds of businesses in 40 cities",
+        "quote": "the company has won customers in 40 cities across the country and hundreds of businesses",
+        "sources": [
+          "https://techcrunch.com/2014/04/17/enplug-2-5m"
+        ]
+      },
+      {
+        "date": "2014-04",
+        "metric": "employees",
+        "value": "30",
+        "quote": "now has 30 employees",
+        "sources": [
+          "https://techcrunch.com/2014/04/17/enplug-2-5m"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) total funding: public sources report only the $2.5M April 2014 seed (Global Venturing's 2021 deal story also cites only that round). CB Insights (not an allowed source; page not opened, seen only in a search snippet) lists about $3.2M over 8 rounds, so there may have been small later rounds that were never reported; total_funding = 2,500,000 from the sourced round, and the 0.5x value moves only from 1.25M to 1.6M if CB's total were used (a failure either way). (2) No earlier round: VC Post says the April 2014 seed was the first outside money; no Form D exists. (3) Outcome: Spectrio acquisition March 2021, undisclosed price, coded 0.5x total funding. HQ: Los Angeles at the round (TechCrunch 'Los Angeles-based'); later Culver City. Not a YC company. Entry < $5M."
+  },
+  {
+    "id": "c0272",
+    "real_name": "Mighty AI (formerly Spare5, Inc.)",
+    "founded": 2014,
+    "hq": "Seattle, WA",
+    "sector": "AI / Training Data & Crowdsourcing",
+    "entry_round_index": 0,
+    "total_funding": 27249988,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1626650/000162665014000002/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1626650/000162665015000002/primary_doc.xml",
+      "https://www.prnewswire.com/news-releases/spare5-is-now-mighty-ai-relaunches-with-14m-in-new-funding-and-new-agreements-with-intel-and-accenture-300388493.html",
+      "https://www.geekwire.com/2019/uber-acquires-seattle-startup-mighty-ai-fuel-push-self-driving-cars/"
+    ],
+    "rounds": [
+      {
+        "date": "2014-12",
+        "type": "Seed",
+        "amount": 3249988,
+        "post_money": 16249940,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://prnewswire.com/news-releases/on-demand-insights-platform-spare5-secures-325-million-from-nea-foundry-group-and-madrona-venture-group-300005890.html",
+          "https://www.sec.gov/Archives/edgar/data/1626650/000162665014000002/primary_doc.xml"
+        ],
+        "notes": "Press release (Seattle, Dec 8, 2014): Spare5 announced 'a $3.25 million seed financing' from New Enterprise Associates, Foundry Group, Madrona Venture Group and several angels (including Oren Etzioni); no lead named; Greg Gottesman (Madrona) and Brad Feld (Foundry) join the board. Spare5 was 'the first company spun out of Madrona Venture Labs' (Madrona's in-house startup studio); no earlier outside round is mentioned, and the Aug 2015 release calls this the round 'in November of 2014'. Form D (Spare5, Inc., Seattle, Delaware corp. inc. 2014): equity, first sale Nov 21, 2014, $3,249,988 sold, 11 investors; rule (b): SEC amount used. Press date within 6 months of first sale, so 2014-12. Post-money not reported: 3,249,988 / 0.20 = 16,249,940."
+      },
+      {
+        "date": "2015-08",
+        "type": "Series A",
+        "amount": 10000000,
+        "post_money": 45454545,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Foundry Group",
+          "Madrona Venture Group",
+          "New Enterprise Associates"
+        ],
+        "sources": [
+          "https://www.prnewswire.com/news-releases/spare5-raises-10-million-from-foundry-group-madrona-venture-group-and-new-enterprise-associates-to-turn-big-data-into-micro-tasks-300132592.html",
+          "https://www.sec.gov/Archives/edgar/data/1626650/000162665015000002/primary_doc.xml"
+        ],
+        "notes": "Press release (Seattle, Aug 25, 2015): 'a $10 million Series A round of funding led by' Foundry Group, Madrona Venture Group and NEA. Form D: equity, first sale Aug 12, 2015, $10,000,000 sold, 8 investors. Post-money: max(10,000,000 / 0.22 = 45,454,545, 16,249,940 + 10,000,000 = 26,249,940) = 45,454,545."
+      },
+      {
+        "date": "2017-01",
+        "type": "Series A-1",
+        "amount": 14000000,
+        "post_money": 63636364,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Intel Capital"
+        ],
+        "sources": [
+          "https://www.prnewswire.com/news-releases/spare5-is-now-mighty-ai-relaunches-with-14m-in-new-funding-and-new-agreements-with-intel-and-accenture-300388493.html"
+        ],
+        "notes": "Press release (Jan 10, 2017): Spare5 relaunched as Mighty AI and 'raised a Series A1 round of $14M'; 'Intel Capital led the round with participation from new investors GV (formerly Google Ventures) and Accenture Ventures', plus Foundry Group, Madrona and NEA. GeekWire (2019) calls it a Series B. No Form D found under Spare5 or Mighty AI for this round (EDGAR full-text search). Post-money (Series A label, dilution 0.22): max(14,000,000 / 0.22 = 63,636,364, 45,454,545 + 14,000,000 = 59,454,545) = 63,636,364."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2019,
+      "date": "2019-06",
+      "value": 13624994,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://www.geekwire.com/2019/uber-acquires-seattle-startup-mighty-ai-fuel-push-self-driving-cars/"
+      ],
+      "notes": "GeekWire (Jun 25, 2019; read via archive.org): 'Uber just made its first acquisition of a Seattle startup, swooping up Mighty AI'; 'Terms were not disclosed.' 'Uber will acquire Mighty AI's intellectual property, tooling, tech talent, and labeling community'; about 40 employees join Uber; clients were told 'the company's operations will shut down'. 'Mighty AI had raised $27 million'; 'investors did not get back all of their investment, according to a GeekWire source.' Coded as an acquisition with an undisclosed price: 0.5 x 27,249,988 = 13,624,994 (funding_0_5x)."
+    },
+    "real_investors": [
+      "Foundry Group",
+      "Madrona Venture Group",
+      "New Enterprise Associates",
+      "Intel Capital",
+      "GV",
+      "Accenture Ventures",
+      "Oren Etzioni"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Outcome coding: GeekWire's headline and lead say Uber acquired Mighty AI, but the body says Uber took the 'intellectual property, tooling, tech talent, and labeling community' and that operations shut down, which reads like rule (a) (asset sale, no price = $0 shutdown). I used 0.5x total funding because GeekWire frames it as an acquisition of the company and its source says investors got back part (not all) of their money, which fits 0.5x better than $0; either way it is a failure. Tianyun may prefer the $0 coding. (2) Series A1 (Jan 2017) $14M has no Form D; amount from the company press release. (3) All post-money values are estimates. (4) Total funding = SEC 3,249,988 + SEC 10,000,000 + press 14,000,000 = 27,249,988, matching GeekWire's 'raised $27 million'. (5) Incubated by Madrona Venture Labs (a VC's in-house studio, not an accelerator deal); the Dec 2014 seed is the first outside round. Founded 2014, Seattle. No pitch facts: the seed release gives no traction numbers. Entry < $5M."
+  },
+  {
+    "id": "c0273",
+    "real_name": "Ello, PBC (formerly Ello, Inc.)",
+    "founded": 2013,
+    "hq": "Burlington, VT",
+    "sector": "Consumer / Social Network",
+    "entry_round_index": 1,
+    "total_funding": 13463677,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1598000/000159800014000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1598000/000159800014000003/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1598000/000159800015000002/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1598000/000159800017000002/primary_doc.xml"
+    ],
+    "rounds": [
+      {
+        "date": "2014-01",
+        "type": "Seed",
+        "amount": 435000,
+        "post_money": 2175000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "FreshTracks Capital"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1598000/000159800014000001/primary_doc.xml",
+          "https://en.wikipedia.org/wiki/Ello_(social_network)"
+        ],
+        "notes": "Context round only (not the entry round). Form D (Ello, Inc., Burlington, VT, Delaware corp. inc. 2013): equity, first sale Jan 17, 2014, $435,000 sold of $750,000, 5 investors. Wikipedia: 'Seed funding of $435,000 from the venture capital investor FreshTracks Capital in January 2014.' No press report found before the round, so the date is the SEC first sale. $435K is under $500K, so no check fits and the entry round is the next round. Post-money: 435,000 / 0.20 = 2,175,000."
+      },
+      {
+        "date": "2014-10",
+        "type": "Series A",
+        "amount": 5528677,
+        "post_money": 25130350,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://techcrunch.com/2014/10/23/ello-raises-5-5-million-legally-files-as-public-benefit-corp-meaning-no-ads-ever/",
+          "https://www.sec.gov/Archives/edgar/data/1598000/000159800014000003/primary_doc.xml"
+        ],
+        "notes": "TechCrunch (Oct 23, 2014): Ello 'has nabbed $5.5 million in venture capital funding' from 'the Foundry Group, Techstars Bullet Time Ventures, and FreshTracks Capital', and filed as a Public Benefit Corp. No lead named. Form D (Ello, PBC, Burlington, VT): equity, first sale Oct 17, 2014, $5,528,677 sold, 15 investors; rule (b): SEC amount used (press $5.5M). Press within 6 months of first sale, so 2014-10. Labelled Series A (MediaPost and others call it the October round; no label in TechCrunch). Post-money not reported: max(5,528,677 / 0.22 = 25,130,350, 2,175,000 + 5,528,677 = 7,703,677) = 25,130,350."
+      },
+      {
+        "date": "2015-04",
+        "type": "Series B",
+        "amount": 5000000,
+        "post_money": 30130350,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Foundry Group",
+          "Techstars Ventures",
+          "FreshTracks Capital"
+        ],
+        "sources": [
+          "http://www.mediapost.com/publications/article/246992/ello-revamps-raises-5-million.html",
+          "https://www.sec.gov/Archives/edgar/data/1598000/000159800015000002/primary_doc.xml"
+        ],
+        "notes": "MediaPost (Apr 2, 2015; read via archive.org): Ello 'has raised $5 million in a new round of funding led by the Foundry Group, Techstars Ventures and FreshTracks Capital', on top of 'the $5.5 million raised in a previous round in October'. Form D: equity, first sale Mar 19, 2015, $5,000,000 sold, 6 investors. No series label in the press; labelled Series B here. Post-money: max(5,000,000 / 0.18 = 27,777,778, 25,130,350 + 5,000,000 = 30,130,350) = 30,130,350."
+      },
+      {
+        "date": "2017-03",
+        "type": "Series C",
+        "amount": 2500000,
+        "post_money": 32630350,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1598000/000159800017000002/primary_doc.xml"
+        ],
+        "notes": "Form D only (no press report found): Ello, PBC, equity, first sale Mar 3, 2017, $2,500,000 sold of $4,000,000 offered, 2 investors. Date = SEC first sale (no press). No later amendment found, so the sold amount at filing is used. Label is ours. Post-money: max(2,500,000 / 0.15 = 16,666,667, 30,130,350 + 2,500,000 = 32,630,350) = 32,630,350."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2018,
+      "value": 6731839,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://www.thedrum.com/news/2018/10/17/creativity-re-wired-good-fast-or-cheap",
+        "https://danthornton.net/2023/06/is-it-goodbye-to-ello-another-niche-network-gone/",
+        "https://en.wikipedia.org/wiki/Ello_(social_network)"
+      ],
+      "notes": "The Drum (Oct 17, 2018; sponsored interview with Talenthouse's founder, read via archive.org): 'earlier this year we acquired Ello.co'. Wikipedia: 'In 2018, Talenthouse acquired Ello for an undisclosed amount.' Dan Thornton (Jun 22, 2023): Ello was 'eventually acquired by Talenthouse in 2018'; the network went offline in 2023 (Wikipedia: inactive since July 2023). Talenthouse is private (no SEC filing). Company itself acquired, price undisclosed: value = 0.5 x 13,463,677 = 6,731,839 (funding_0_5x). No source suggests investors did well."
+    },
+    "real_investors": [
+      "Foundry Group",
+      "Techstars Ventures (Bullet Time Ventures)",
+      "FreshTracks Capital"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2014-09",
+        "metric": "invite requests",
+        "value": "about 40,000 an hour at peak",
+        "quote": "reportedly around 40,000 invite requests an hour at its peak in September",
+        "sources": [
+          "https://techcrunch.com/2014/10/23/ello-raises-5-5-million-legally-files-as-public-benefit-corp-meaning-no-ads-ever/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Outcome source is thin: the only dated 2018 source is a sponsored Talenthouse interview in The Drum ('earlier this year we acquired Ello.co'); Wikipedia and a 2023 blog repeat 'acquired by Talenthouse in 2018'. No month known, so no outcome date. Price undisclosed, so 0.5x total funding. (2) Entry choice: Jan 2014 seed was $435K (Form D), under $500K, so the entry is the Oct 2014 round ($5,528,677 SEC; press $5.5M). (3) The Mar 2017 $2.5M round is from a Form D only (sold $2.5M of $4M at filing; no amendment found). (4) Total funding = sum of the four Form Ds = 13,463,677; no press total found. (5) All post-money values are estimates; round labels B and C are ours. (6) HQ: Burlington, VT on the 2014 Form Ds (EDGAR now shows a Boulder, CO business address). Not a YC company. Entry >= $5M. Note: I first screened this out as lane A timing (2018 acquisition), then took it because the network's end was reported in 2023."
+  },
+  {
+    "id": "c0274",
+    "real_name": "Lumiata, Inc. (formerly MEDgle, Inc.)",
+    "founded": 2013,
+    "hq": "San Mateo, CA",
+    "sector": "Healthcare / Predictive Analytics (AI)",
+    "entry_round_index": 0,
+    "total_funding": 44015507,
+    "total_funding_sources": [
+      "https://medcitynews.com/2014/01/inspired-google-facebook-predictive-analytics-platform-raises-4m-khosla-ventures/",
+      "https://www.sec.gov/Archives/edgar/data/1617399/000161739914000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1617399/000161739916000002/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1617399/000114420418038137/primary_doc.xml",
+      "https://techcrunch.com/2021/01/14/lumiata-raises-14-million-for-its-service-to-predict-healthcare-outcomes",
+      "https://globalventuring.com/corporate/lumiata-makes-room-for-14m/"
+    ],
+    "total_funding_notes": "Sum of rounds: 9,000,000 (2014 Series A: $4M first tranche per press + $5,000,000 Form D sold) + 10,000,000 (2016 Form D) + 11,015,507 (2018 Form D, includes 2017 convertible notes that converted) + 14,000,000 (2021, press) = 44,015,507. Global Venturing's round list adds to $45M (it gives the second 2014 tranche as $6M, vs $5M sold on the Form D).",
+    "rounds": [
+      {
+        "date": "2014-01",
+        "type": "Series A",
+        "amount": 9000000,
+        "amount_estimated": true,
+        "post_money": 40909091,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Khosla Ventures"
+        ],
+        "sources": [
+          "https://medcitynews.com/2014/01/inspired-google-facebook-predictive-analytics-platform-raises-4m-khosla-ventures/",
+          "https://www.healthcareittoday.com/2014/01/08/lumiata-raises-4-million-in-series-a-financing-from-khosla-ventures/",
+          "https://www.sec.gov/Archives/edgar/data/1617399/000161739914000001/primary_doc.xml",
+          "https://globalventuring.com/corporate/lumiata-makes-room-for-14m/"
+        ],
+        "notes": "One Series A raised in two closings. MedCity News (Jan 8, 2014): 'Khosla Ventures has invested $4 million in the business as part of a Series A round'; Lumiata is 'formerly known as MEDgle'. Company release (Healthcare IT Today, Jan 8, 2014): 'closed $4 million in Series A financing from Khosla Ventures'; founded 2013. Global Venturing (Jan 15, 2021): 'Khosla Ventures led the $4m first tranche of Lumiata's series A round in 2014', before BlueCross BlueShield Venture Partners and Sandbox Industries 'supplied an additional $6m to close the round later that year'. The only 2014 Form D (Lumiata, Inc., San Mateo, inc. 2013): equity, first sale Aug 11, 2014, $5,000,000 sold of $6,305,304 offered, 2 investors, so it covers the second closing only. No Form D found for the January tranche (none under MEDgle either). Amount = $4M (press, no filing) + $5M (SEC sold, rule b over the press $6M) = $9M, flagged amount_estimated. Date = first announcement, Jan 2014. Post-money not reported: 9,000,000 / 0.22 = 40,909,091."
+      },
+      {
+        "date": "2016-04",
+        "type": "Series B",
+        "amount": 10000000,
+        "post_money": 55555556,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Intel Capital"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1617399/000161739916000002/primary_doc.xml",
+          "https://globalventuring.com/corporate/lumiata-makes-room-for-14m/"
+        ],
+        "notes": "Global Venturing: 'Intel Capital ... led a $10m series B round for the company in 2016 that included Blue Venture Fund, Sandbox Industries and Khosla Ventures.' Form D/A: equity, first sale Apr 8, 2016, $10,000,000 sold, 5 investors. Date from the SEC first sale (no dated press read). Post-money: max(10,000,000 / 0.18 = 55,555,556, 40,909,091 + 10,000,000 = 50,909,091) = 55,555,556."
+      },
+      {
+        "date": "2018-06",
+        "type": "Series A Prime",
+        "amount": 11015507,
+        "post_money": 66571063,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Blue Venture Fund",
+          "Khosla Ventures"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1617399/000114420418038137/primary_doc.xml",
+          "https://www.sec.gov/Archives/edgar/data/1617399/000114420417061237/primary_doc.xml",
+          "https://globalventuring.com/corporate/lumiata-makes-room-for-14m/"
+        ],
+        "notes": "Global Venturing: 'Lumiata secured another $11m in a 2018 funding round co-led by Blue Venture Fund and Khosla Ventures'. Form D: equity and other, first sale Jun 26, 2018, $11,015,507 sold, 8 investors; 'Certain investors converted their convertible promissory notes to receive Series A Prime Preferred Stock.' The notes are the Sep 2017 Form D (debt, $3,007,754 sold of $6,015,508), so they are counted inside this round, not separately. Label from the Form D. Not reported as a down round. Post-money: max(11,015,507 / 0.22 = 50,070,486, 55,555,556 + 11,015,507 = 66,571,063) = 66,571,063."
+      },
+      {
+        "date": "2021-01",
+        "type": "Series B",
+        "amount": 14000000,
+        "post_money": 80571063,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Defy.vc",
+          "AllegisNL Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2021/01/14/lumiata-raises-14-million-for-its-service-to-predict-healthcare-outcomes",
+          "https://globalventuring.com/corporate/lumiata-makes-room-for-14m/"
+        ],
+        "notes": "TechCrunch (Jan 14, 2021): Lumiata 'raises $14 million' from Defy.vc and AllegisNL Capital, with Khosla Ventures and Blue Venture Fund. Global Venturing (Jan 15, 2021): 'has raised $14m to close a series B round'. No Form D found. Post-money: max(14,000,000 / 0.18 = 77,777,778, 66,571,063 + 14,000,000 = 80,571,063) = 80,571,063."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2022,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://markets.financialcontent.com/guymondailyherald/article/bizwire-2022-4-28-somatus-enhances-predictive-capabilities-and-risk-accuracy-through-acquisition-of-lumiata",
+        "https://www.hcinnovationgroup.com/finance-revenue-cycle/mergers-acquisitions/news/21266461/kidney-care-provider-somatus-acquires-lumiata"
+      ],
+      "notes": "Somatus release (Business Wire, Apr 28, 2022): Somatus 'has acquired strategic assets from Lumiata, a healthcare-specific AI platform', meaning 'Lumiata's predictive analytics tools, and the talent behind it'; no terms. Healthcare Innovation (May 3, 2022) repeats 'acquired strategic assets from Lumiata'. Buyer took assets and staff with no reported price, so per rule (a) this is a $0 shutdown in 2022. If the company itself were judged acquired, 0.5 x total funding = 22,007,754 (still a failure)."
+    },
+    "real_investors": [
+      "Khosla Ventures",
+      "BlueCross BlueShield Venture Partners (Blue Venture Fund)",
+      "Sandbox Industries",
+      "Intel Capital",
+      "Defy.vc",
+      "AllegisNL Capital"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2014-01",
+        "metric": "pilots",
+        "value": "10 to 20 hospitals, health systems and payers",
+        "quote": "10 to 20 hospitals, health systems and payers are piloting the platform",
+        "sources": [
+          "https://medcitynews.com/2014/01/inspired-google-facebook-predictive-analytics-platform-raises-4m-khosla-ventures/"
+        ]
+      },
+      {
+        "date": "2014-01",
+        "metric": "full-time staff",
+        "value": "10",
+        "quote": "10 full-time staff",
+        "sources": [
+          "https://medcitynews.com/2014/01/inspired-google-facebook-predictive-analytics-platform-raises-4m-khosla-ventures/"
+        ]
+      },
+      {
+        "date": "2014-01",
+        "metric": "data points processed",
+        "value": "over 160 million",
+        "quote": "processed over 160 million data points",
+        "sources": [
+          "https://www.healthcareittoday.com/2014/01/08/lumiata-raises-4-million-in-series-a-financing-from-khosla-ventures/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Entry amount: the Series A closed in two tranches. The Jan 2014 $4M (Khosla) has no Form D; the Aug 2014 Form D shows $5M sold of $6.3M offered (2 investors), while Global Venturing says $6M and a company interview says $10M in total. We use $4M + $5M = $9M (amount_estimated). Any reading is >= $5M. (2) Earlier funding: the company was formerly MEDgle; the 2014 release says founded 2013 and no source mentions earlier outside money, and EDGAR has no MEDgle filing. Rule (c) would apply if an earlier MEDgle round turns up. (3) Outcome: Somatus bought 'strategic assets' and the talent, no price, so $0 shutdown by rule (a); some deal sites and the Healthcare Innovation headline say 'acquires Lumiata'. (4) Round labels conflict: Global Venturing calls both 2016 and 2021 'series B'; the 2018 Form D calls its stock 'Series A Prime'. (5) The 2021 $14M has no Form D (press only). (6) All post-money values are estimates. Entry >= $5M."
+  },
+  {
+    "id": "c0275",
+    "real_name": "Natero, Inc.",
+    "founded": 2012,
+    "hq": "Palo Alto, CA",
+    "sector": "Enterprise Software / Customer Success Analytics",
+    "entry_round_index": 0,
+    "total_funding": 3334176,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1604543/000160454314000001/primary_doc.xml",
+      "https://techcrunch.com/2019/05/21/freshworks-acquires-customer-success-service-natero/"
+    ],
+    "total_funding_notes": "Form D Series A sold $3,334,176. TechCrunch (May 21, 2019): 'Ahead of today's acquisition, Natero had raised a total of $3.3 million', so the Series A is the only outside round. EDGAR has no other Natero Form D.",
+    "rounds": [
+      {
+        "date": "2014-03",
+        "type": "Series A",
+        "amount": 3334176,
+        "post_money": 15155345,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Merus Capital"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1604543/000160454314000001/primary_doc.xml",
+          "https://www.prnewswire.com/news-releases/freshworks-acquires-natero-a-leader-in-customer-success-cloud-software-300853853.html"
+        ],
+        "notes": "Form D (Natero, Inc., 460 S. California Ave, Palo Alto; Delaware, inc. 2012; filed Apr 4, 2014): equity, 'Sale and issuance of Series A Preferred Stock', first sale Mar 28, 2014, $3,334,176 sold of $3,434,176 offered, 7 investors. No press report of the round found, so the date is the SEC first sale. Lead from the Freshworks release (May 21, 2019): 'The company received backing from lead investor, Merus Capital, and others.' Post-money not reported: 3,334,176 / 0.22 = 15,155,345."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2019,
+      "value": 1667088,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://www.prnewswire.com/news-releases/freshworks-acquires-natero-a-leader-in-customer-success-cloud-software-300853853.html",
+        "https://techcrunch.com/2019/05/21/freshworks-acquires-customer-success-service-natero/",
+        "https://www.sec.gov/Archives/edgar/data/1544522/000162828021022036/frsh-20210930.htm"
+      ],
+      "notes": "Freshworks release (PR Newswire, May 21, 2019): Freshworks 'announced it has acquired Natero, Inc.'; no terms. TechCrunch (May 21, 2019): 'The two companies did not disclose the acquisition price'; Natero will continue as a standalone product. The company itself was acquired, price undisclosed, so value = 0.5 x 3,334,176 = 1,667,088 (funding_0_5x). Freshworks 10-Q (Q3 2021), Note 5: 'In connection with the acquisition of Natero, Inc., the Company recognized a liability ... for the estimated fair value of the contingent consideration'; no purchase price stated there. No source found that suggests investors did well."
+    },
+    "real_investors": [
+      "Merus Capital"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Acquisition price: Freshworks (public since 2021) is the acquirer, and its S-1 (Aug 2021) financial-statement notes for 2019 may state the Natero purchase consideration; I could not read that far (the fetch tool stops at about 346K characters of the S-1 and 10-K; the FY2021 10-K note R16 covers only 2020 deals). The Q3 2021 10-Q confirms an earnout (contingent consideration) but no price. If the S-1 gives a price above $3.33M, this is not a failure and should be dropped. (2) Entry round date is the SEC first sale (no press report of the round found). (3) Dealroom (not allowed) says YC 2012 and names a16z and Salesforce as investors; YC's standard deal never counts, and TechCrunch's $3.3M total matches the Form D, so no earlier outside round appears. Only Merus Capital is named in an allowed source. (4) No pitch facts from before the round were found. (5) Post-money is an estimate. Entry < $5M."
+  },
+  {
+    "id": "c0276",
+    "real_name": "Nom Labs, Inc. (Nom)",
+    "founded": 2011,
+    "hq": "San Francisco, CA",
+    "sector": "Consumer / Live Video",
+    "entry_round_index": 0,
+    "total_funding": 4630000,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1653007/000165300715000001/primary_doc.xml",
+      "https://techcrunch.com/2016/03/09/nom-com-a-foodie-focused-live-video-network-from-youtubes-steve-chen-launches-with-4-7m",
+      "https://venturebeat.com/ai/youtube-cofounder-steve-chens-foodie-livestream-network-nom-com-has-shut-down"
+    ],
+    "rounds": [
+      {
+        "date": "2015-09",
+        "type": "Series A",
+        "amount": 4630000,
+        "post_money": 21045455,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "equity",
+        "leads": [],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1653007/000165300715000001/primary_doc.xml",
+          "https://techcrunch.com/2016/03/09/nom-com-a-foodie-focused-live-video-network-from-youtubes-steve-chen-launches-with-4-7m"
+        ],
+        "notes": "Form D (Nom Labs, Inc., previously JHBI Holding Corp., 65 Liberty Street, San Francisco; officers Vijay Karunamurthy and Steve Chen, director Cheryl Cheng): equity only, date of first sale 2015-09-02, $4,630,000 sold of $4,699,997 offered, 7 investors, filed 2015-09-17. TechCrunch (Ingrid Lunden, Mar 9, 2016): Nom Labs 'confirmed to us that it's raised a Series A of $4.7 million' and 'filed a Form D with the SEC back in September'; investors named: Cheryl Cheng of Blue Run Ventures, David Krane (personally), WI Harper Group, Khosla Ventures, SV Angel, PSY, Jared Leto, Corey Lee, Ming Tsai. No lead named. Date rule: the first press report (2016-03-09) is more than 6 months after the Form D first sale (2015-09-02), so the round is dated 2015-09. Rule (b): SEC amount 4,630,000 used (press: $4.7M). No earlier outside round found: TechCrunch mentions none, and the only EDGAR filing under the company or its former name JHBI is this Form D. Post-money not reported: 4,630,000 / 0.22 = 21,045,455 (estimate rule, Series A; no previous round; no later reported round, so no cap)."
+      }
+    ],
+    "outcome": {
+      "type": "shutdown",
+      "year": 2017,
+      "value": 0,
+      "estimated": false,
+      "sources": [
+        "https://venturebeat.com/ai/youtube-cofounder-steve-chens-foodie-livestream-network-nom-com-has-shut-down"
+      ],
+      "notes": "VentureBeat (Apr 18, 2018): 'Nom.com, the livestream food network the YouTube cofounder launched two years ago, has shut down'; 'sometime last year Nom quietly closed down. It's not exactly clear when.' Its Twitter feed was made private, its last Facebook post was dated March 4, 2017, and the nom.com domain redirected to a listing offering it for sale at $1.5M. No acquisition reported. Year 2017 = 'last year' relative to the April 2018 report."
+    },
+    "real_investors": [
+      "BlueRun Ventures",
+      "Khosla Ventures",
+      "SV Angel",
+      "WI Harper Group",
+      "David Krane",
+      "PSY",
+      "Jared Leto",
+      "Corey Lee",
+      "Ming Tsai"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) entry date: dated 2015-09 from the Form D first sale because the first press report (TechCrunch, 2016-03-09) is 6 months and 7 days later (just over the 6-month line); (2) founded: 2011 is the Form D 'year of incorporation' of the legal entity (previously named JHBI Holding Corp.); no source gives a founding year for Nom itself, and the product launched publicly in March 2016; no earlier outside round was found under either name; (3) shutdown year 2017 rests on one source (VentureBeat, Apr 2018: 'sometime last year Nom quietly closed down'), with no official announcement; (4) search results (not opened) list Nom in the July 2016 Disney Accelerator class; any accelerator investment is undisclosed and is left out of total funding. Co-founders: Vijay Karunamurthy (CEO, ex-YouTube engineering lead) and Steve Chen (CTO, YouTube co-founder). Nov 2016 TechCrunch covers a relaunch as a food photo-sharing app with no new funding mentioned. Entry < $5M. Previously flagged by w2-2016-accel as a 2015 entry."
+  }
+]
