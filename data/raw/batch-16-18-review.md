@@ -89,6 +89,20 @@ Research: 8 agents (brief `logs/research-brief-wave4.md` on top of brief v5, rul
 - **SOLS:** Form D first sale 2013-11, first press 2014-01 (within 6 months, so the press date stands); confirm.
 - **StackEngine:** Oracle deal undisclosed → 0.5×; confirm the company was acquired.
 
+## Verification (fresh agents, 2026-12-08)
+- **3 verifiers, 35 records:** after corrections and Tianyun's decisions, **33 verified, 2 dropped** (Civil Maps, Phosphorus). All 33 are failures; 9 have entry rounds of $5M or more.
+- **Corrections (logged in `logs/errors.md`):** CoinTerra 2013-07 → 2013-08; CircleBack Lending 2013-12 → **2014-01** (moves to the 2014 pool); AirMap 2015-06 → 2015-07; Scaled Inference 2014-11 → 2014-07; Reflektive gains its 2018 $60M Series C (estimate-rule post-money) and total funding $101.6M; Civil Maps dropped under rule (c) (earlier money of unknown date).
+- **Weak spots resolved:** Refresh, Vamo, Index, Endorse, StackEngine and Dispatch were acquisitions of the company itself (0.5× stands); Remote Year, Green Throttle and Nebbiolo were asset sales ($0); Reflektive's $13.7M is LTG's gross consideration; Inscripta's $3M note is part of its Series A; Petal has no amended Form D; Kaybus keeps its April 2013 Series A (the December 2012 date appears only on a non-allowed site and conflicts with the Form D). Ringly still has a single openable shutdown source.
+
+## Decisions for Tianyun (decided 2026-12-08)
+1. Ando: **keep** (converted notes treated as studio/founder money in the Series A).
+2. Phosphorus: **drop** (same-team predecessor had outside money from 2014).
+3. Cure Forward: **keep** (a venture fund's seed counts as an outside round).
+4. Nebbiolo: **entry moved** to the Oct 2015 $3.53M Series A-1 (the May 2015 note isn't shown to be outside money and is removed from the round list).
+5. Scaled Inference: **one round** ($13.67M, single Form D), dated 2014-07.
+6. Teal Drones: **$10.87M** (closing payment after assumed debts).
+7. BloomThat: **$2.5M** from FTD's filing (net of cash acquired), flagged as an estimate.
+
 ## Skipped (so later batches don't re-check)
 - Entry round not in the lane's year: Arterys (2016), Dropoff, Dolly, Skully, Superpedestrian, Generation Tux, b8ta (2015 SAFE; could suit a 2015 lane), zGlue, Butterfleye, IrisVR, Zugata, Hixme, Otto smart lock, Leo Health, Perceptive Automata, Twine Health, Canvas Technology, HubHaus, Cushion, Locanabio, DataTorrent, The Hunt, Ayasdi, Skytree, Speakaboos, Highfive (2012-07 as Parlay Labs), RidePal, OrderAhead, NimbleTV, Quantopian, Captricity, Scanadu, Formation Data, Coolr, Metanautix, Quanttus, Leeo, Reset Therapeutics, Curbside, Earnest, YouNow, Navitor, Coin, Outdoor Voices, Joyable, Capsule8, Spry Health, Faraday, Nohla, Fifth Season, Cafe X, Lacework, Griddy, doc.ai, Fabric, Carbon Robotics, Bitfusion, Iron Ox, Envisia, Lyric, Astarte, IRL, Oculii, Ribon, BlueTalon (2014 seed; could suit a 2014 lane), SourceClear, Flint Mobile, Woven/Prismatic, Loom (2013), Omni, DWNLD, Wand Labs, CultureIQ, TalentSky, Nod Labs, Immersv, Cyphort, GoTryItOn, Madefire, Cloud Cruiser
 - Earlier round of unknown size: PreNav, Cohero Health, GameWisp, TrueFacet, WithMe, ObEN, Spirited Media, Kespry, Declara, wise.io, StrongLoop, Drawbridge, FreeWire, Upload VR, Novome

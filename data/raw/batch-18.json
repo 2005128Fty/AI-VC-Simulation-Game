@@ -13,7 +13,7 @@
     ],
     "rounds": [
       {
-        "date": "2014-11",
+        "date": "2014-07",
         "type": "Series A",
         "amount": 13669748,
         "post_money": 62135218,
@@ -25,9 +25,10 @@
         "sources": [
           "https://www.sec.gov/Archives/edgar/data/1626148/000162614814000001/primary_doc.xml",
           "https://techcrunch.com/2014/11/14/scaled-inference-lands-8m-from-khosla-to-build-a-cloud-based-ai-platform-for-all/",
-          "https://globalventuring.com/scaled-inference-computes-8m"
+          "https://globalventuring.com/scaled-inference-computes-8m",
+          "https://techcrunch.com/2014/07/29/scaled-inference-2/"
         ],
-        "notes": "Form D (Scaled Inference, Inc., Delaware, incorporated 2014, 555 Bryant St. #461, Palo Alto): equity only, date of first sale 2014-10-14, total offering $13,669,748, all sold, 15 investors; the only Form D the company filed. TechCrunch (Nov 14, 2014): '$8M Series A led by Khosla Ventures', bringing the total to $13.6M, after 'a seed round earlier in 2014' from angels plus Tencent and Felicis. Global Venturing (Nov 19, 2014) calls the earlier money a '$5.6m series A' from Tencent, Amplify Partners and Felicis Ventures. The single Form D covers both tranches ($5.6M + $8M = $13.6M) with one first-sale date (2014-10-14), so the two are treated as one round, and the SEC amount is used (rule b). Dated to the first press report of the round, 2014-11 (TechCrunch), which is within 6 months of the Form D first sale. Post-money not reported in any source opened: 13,669,748 / 0.22 = 62,135,218 (no later reported round, so no cap)."
+        "notes": "Form D (Scaled Inference, Inc., Delaware, incorporated 2014, 555 Bryant St. #461, Palo Alto): equity only, date of first sale 2014-10-14, total offering $13,669,748, all sold, 15 investors; the only Form D the company filed. TechCrunch (Nov 14, 2014): '$8M Series A led by Khosla Ventures', bringing the total to $13.6M, after 'a seed round earlier in 2014' from angels plus Tencent and Felicis. Global Venturing (Nov 19, 2014) calls the earlier money a '$5.6m series A' from Tencent, Amplify Partners and Felicis Ventures. The single Form D covers both tranches ($5.6M + $8M = $13.6M) with one first-sale date (2014-10-14), so the two are treated as one round, and the SEC amount is used (rule b). Dated to the first press report of the round's money, 2014-07 (TechCrunch Jul 29, 2014), under the multi-closing rule (verifier correction 2026-12-08). Post-money not reported in any source opened: 13,669,748 / 0.22 = 62,135,218 (no later reported round, so no cap)."
       }
     ],
     "outcome": {
@@ -49,8 +50,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verifier 2026-12-08: entry date 2014-11 -> 2014-07 (TechCrunch Jul 29, 2014 first reported the round's money; multi-closing rule). Tianyun 2026-12-08: keep as one $13.67M round (single Form D), dated 2014-07 (first announcement)."
     },
     "research_notes": "WEAK SPOTS: (1) Entry round structure: press describes a ~$5.6M first tranche 'earlier in 2014' (TechCrunch calls it a seed, Global Venturing a Series A) and an $8M Khosla-led Series A in Nov 2014, but the only Form D reports one equity offering of $13,669,748 with first sale 2014-10-14, so both are coded as one 2014 round at the SEC amount. If a verifier finds a separate earlier sale, split it into two 2014 rounds (entry year unchanged). (2) Total funding $17.6M (TechCrunch 2019) exceeds the listed $13.67M by about $3.9M; that later money (date, type and amount) was not found in any opened source and no other Form D exists, so it is not listed as a round. (3) A search-result snippet mentioned a ~$60M valuation, but the page could not be opened (Owler/WSJ, timed out), so the estimate rule is used (it gives $62.1M). (4) Shutdown year from a single source (TechCrunch's 2019 year-end list). (5) Name appeared on the batch-08-10 skip list only because its entry year (2014) did not fit that lane's year. Founders Olcan Sercinoglu and Dmitry Lepikhin, ex-Google engineers (pitch card must not name them or Google)."
   },
@@ -121,8 +122,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Small entry round ($1M seed), no Form D for either round; amounts from press only. (2) Series A investors not found; date (June 2015) only from Silicon Hills' Dec 2015 recap. (3) Oracle's S-8 (accession 0001193125-15-407860) registers assumed options (~$1.3M per Business Insider via Fortune); it does not state a purchase price, so the 0.5x rule is used. If a verifier finds the purchase price in an Oracle filing, use it. (4) Founding year 2014 rests on Silicon Hills calling it 'a year old' startup in Dec 2015 and TechCrunch saying it self-funded for several months before the Oct 2014 seed. Founders Bob Quillin, Eric Anderson and Robert Gordon (ex-CopperEgg, Hyper9, VMware); pitch card must not name these companies."
   },
@@ -210,8 +211,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Entry date: the $2.1M seed closed shortly after the Aug 2013 demo day but was first reported in Jan 2014 and no Form D exists, so it is dated 2014-01 (first press report). If a verifier finds a Form D with a first sale before 2013-07-22, the entry would move to 2013. (2) The seed investor list includes 'Start Fund' (the note every accelerator company of that era received); TechCrunch does not say whether the $2.1M includes it. If it does, the accelerator-linked part (well under $500K) should come out of the amount; the entry still fits a check either way (compare the ReelSurfer skip). (3) Seed and Series A amounts are press-only (no Form Ds). (4) Total funding $18.5M per TechCrunch (2016 and 2019, the latter citing Crunchbase); Western Technology Investments, a venture lender, joined the Series B, but the Form D lists only equity. (5) Undisclosed acquisition price; nothing suggests a good outcome. Name was on the batch-08-10 skip list only because its entry year (2014) did not fit that lane. Founder Nancy Hua; pitch card must not name her or the accelerator."
   },
@@ -312,8 +313,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Tianyun 2026-12-08: keep; Apple Tree Partners is a venture fund, so its $4M seed counts as an outside round (not an accelerator deal)."
     },
     "research_notes": "WEAK SPOTS: (1) Single investor: Apple Tree Partners incubated the company and was its only investor in every round (Form Ds show 1 investor each). Apple Tree is a venture fund, not a founder (CEO Martin Naley led the company), so it is treated as an outside investor, like the Fasten/Cadre insider notes; Tianyun may want to check this. (2) Entry round: a $4.0M Apple Tree equity round from Oct 2014 (Form D and D/A) that no press report mentions; press only mentions the 2015 $15M Series A. (3) Round list follows the SEC filings: the 2015 Form D shows $3.5M sold of a $15M offering, and two separate 2016 Form Ds ($4.33M and $4.50M) follow; whether the 2016 money was later closings of the $15M Series A is not known, so they are listed as Series A-2/A-3 with assumed labels. Total funding = sum of Form D amounts sold, $16,325,053 (flagged estimated; press implies $15M Series A plus the 2014 seed). (4) Founded year 2012 is the Form D incorporation year; HQ Cambridge per press (the EDGAR address is in Boston). (5) Name was on the batch-08-10 skip list only because its Form D year (2014) did not fit that lane. Pitch card must not name Apple Tree, Dana-Farber or partners."
   },
@@ -381,8 +382,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Tianyun 2026-12-08: use FTD's $2.5M (net of cash acquired), flagged as an estimate."
     },
     "research_notes": "WEAK SPOTS: (1) Outcome value: FTD discloses only cash paid net of cash acquired ($2.5M); gross price not found. Decision for Tianyun: sec_filing $2.5M (estimated) vs funding_0_5x $3.75M. (2) Entry seed $2M (TechCrunch 2014) vs $2.1M (TechCrunch 2015); no Form D for either round. (3) Second round stage label 'Series A' is inferred; no lead reported. (4) Exact close date of the acquisition not found (10-K says 2017; TechCrunch reported Jan 3, 2018). (5) BloomThat was in batch-08-10's skip list only because its entry year did not match that lane. Pitch card must not mention YC or the celebrity angels."
   },
@@ -500,8 +501,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Entry date: Form D first sale 2013-11-22 and TechCrunch says the seed 'closed in December' 2013, but the first press report is Jan 27, 2014, under 6 months later, so the round date rule gives 2014-01. A verifier should confirm no Dec 2013 press report exists. (2) Series A: SEC $6,000,032 vs press $6.4M; SEC used per rule (any later closing not on EDGAR). (3) 2015 $11.1M round has no Form D; amount, date and investors from VentureBeat only; stage label inferred. (4) 2016 notes: Form D shows $4,445,284 sold of $7M offered (partial), no amendment; treated as a bridge note with the estimate rule. (5) Outcome: terms undisclosed; Aetrex is private, so no SEC filing. Pitch card must not mention 3D printing company backgrounds of the founders (CEO was ex-Shapeways)."
   }

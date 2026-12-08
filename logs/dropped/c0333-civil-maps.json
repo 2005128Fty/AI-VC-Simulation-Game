@@ -1,0 +1,75 @@
+{
+  "id": "c0333",
+  "real_name": "Civil Maps (Solfice Research, Inc.)",
+  "founded": 2014,
+  "hq": "Albany, CA",
+  "sector": "Mobility / Autonomous Vehicle Mapping",
+  "entry_round_index": 0,
+  "total_funding": 15583308,
+  "total_funding_sources": [
+    "https://www.sec.gov/Archives/edgar/data/1679655/000167965516000001/primary_doc.xml",
+    "https://www.sec.gov/Archives/edgar/data/1679655/000167965518000002/primary_doc.xml"
+  ],
+  "rounds": [
+    {
+      "date": "2016-07",
+      "type": "Seed",
+      "amount": 6222208,
+      "post_money": 31111040,
+      "post_money_estimated": true,
+      "post_money_basis": "estimate_rule",
+      "leads": [
+        "Motus Ventures"
+      ],
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1679655/000167965516000001/primary_doc.xml",
+        "https://venturebeat.com/2016/07/15/mapping-startup-civil-maps-raises-6-6m-from-ford-and-others-to-accelerate-self-driving-car-smarts/"
+      ],
+      "notes": "VentureBeat (Jul 15, 2016): 'a $6.6 million investment round led by Motus Ventures', a seed, with Ford, AME Cloud Ventures, Wicklow Capital and StartX Stanford; 'The company had raised almost $3 million before today's announcement.' Form D (Solfice Research, Inc., Delaware corp. incorporated 2013, 1605 Sonoma Avenue, Albany, CA): equity, new notice filed 2016-07-15, date of first sale 2016-06-30, total offering $6,883,319, amount sold $6,222,208, 23 investors. Press date within 6 months, so dated 2016-07. Per rule (b) the SEC amount ($6,222,208) is used, not the press $6.6M. No earlier Form D exists (EDGAR lists only this and a 2018 filing). Post-money: a $45M pre-money appears only on a former executive's self-published page (sputtagunta.github.io), not a news source, so the estimate rule is used: 6,222,208 / 0.20 = 31,111,040 (next round's pre-money not reported in a usable source, so no cap)."
+    },
+    {
+      "date": "2017-04",
+      "type": "Series A",
+      "amount": 9361100,
+      "post_money": 42550455,
+      "post_money_estimated": true,
+      "post_money_basis": "estimate_rule",
+      "leads": [
+        "Arm"
+      ],
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1679655/000167965518000002/primary_doc.xml"
+      ],
+      "notes": "Form D (Solfice Research, Inc., 2720 Taylor Street, San Francisco), filed 2018-05-11: equity + options, date of first sale 2017-04-27, total offering $17,373,239, amount sold $9,361,100, 22 investors. No contemporary press report found, so dated by the Form D first sale. Profiles (Employbl, the self-published page) describe a $10M Series A led by Arm; label taken from them. Estimate: max(9,361,100 / 0.22 = 42,550,455, 31,111,040 + 9,361,100 = 40,472,140) = 42,550,455."
+    }
+  ],
+  "outcome": {
+    "type": "acquired",
+    "year": 2022,
+    "date": "2022-06",
+    "value": 5362000,
+    "value_basis": "sec_filing",
+    "estimated": false,
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1758057/000162828022021669/lazr-20220630.htm",
+      "https://www.sec.gov/Archives/edgar/data/1758057/000162828023005649/lazr-20221231.htm",
+      "https://techcrunch.com/2023/01/04/what-luminars-acquisition-of-startup-civil-maps-means-for-its-lidar-future"
+    ],
+    "notes": "Luminar 10-K for 2022: 'On June 15, 2022, we completed our purchase of certain assets from Solfice Research, Inc. (\"Solfice\")'; 'determined to be an asset acquisition under ASC 805', with substantially all value in acquired technology; Item 1 calls it 'the recent acquisition of certain assets of Solfice (aka Civil Maps)'. Luminar 10-Q for Q2 2022: cash flow line 'Acquisition of Solfice assets' $(2,001) thousand; equity statement 'Acquisition of Solfice assets' 374,193 Class A shares, $3,361 thousand. Value = 2,001,000 + 3,361,000 = 5,362,000. An asset sale, but the price is in the buyer's SEC filings, so it uses that price (Kurbo precedent), year 2022. Luminar announced the deal publicly at CES in Jan 2023 (TechCrunch)."
+  },
+  "real_investors": [
+    "Motus Ventures",
+    "Ford Motor Company",
+    "AME Cloud Ventures",
+    "Wicklow Capital",
+    "StartX",
+    "Arm"
+  ],
+  "pitch_facts": [],
+  "pitch_card": null,
+  "verification": {
+    "status": "dropped",
+    "notes": "Dropped 2026-12-08 under rule (c): VentureBeat says Civil Maps 'had raised almost $3 million before' its July 2016 seed; that money has no date or Form D, so the entry round and year can't be fixed."
+  },
+  "research_notes": "WEAK SPOTS: (1) Earlier money: VentureBeat says the company 'had raised almost $3 million before' the July 2016 announcement. No earlier Form D exists, the 2016 Form D's first sale is 2016-06-30 (two weeks before the announcement), and a former executive's page lists the seed as the first round (plus a $100K Founder.org accelerator grant in 2015), so the ~$3M is read as earlier closings of the same seed. If the verifier finds a separate earlier round, skip under rule (c). (2) Entry amount uses the Form D $6,222,208, not the press $6.6M (rule b); still >= $5M. (3) Outcome price: Luminar's SEC filings give $2.001M cash plus 374,193 shares worth $3.361M = $5.362M for the assets; the self-published page claims a $10.595M price (may include holdbacks or employee awards; Luminar's XBRL has a 'SolficeAwardsMember' tag). Below total funding either way. (4) Total funding = SEC amounts only (15,583,308); the self-published page also mentions a bridge and $2.5M of 2021 notes (no Form D), which would raise it. (5) Series A date from the Form D first sale (Apr 2017); no press found. Founder/CEO: Sravan Puttagunta."
+}

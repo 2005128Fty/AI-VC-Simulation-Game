@@ -6,11 +6,12 @@
     "hq": "San Francisco, CA",
     "sector": "Enterprise Software / HR Tech",
     "entry_round_index": 0,
-    "total_funding": 100000000,
+    "total_funding": 101600000,
     "total_funding_sources": [
       "https://www.reflektive.com/press/",
       "https://techcrunch.com/2015/10/08/reflektive-raises-3-6-million-from-andreessen-horowitz-to-rethink-annual-performance-reviews/",
-      "https://techcrunch.com/2017/01/26/real-time-performance-review-platform-reflektive-raises-25m-series-b-round/"
+      "https://techcrunch.com/2017/01/26/real-time-performance-review-platform-reflektive-raises-25m-series-b-round/",
+      "https://prnewswire.com/news-releases/reflektive-raises-60-million-to-reimagine-people-management-300599472.html"
     ],
     "total_funding_estimated": true,
     "rounds": [
@@ -61,6 +62,21 @@
           "https://siliconangle.com/2017/01/26/reflektive-lands-25m-to-give-performance-reviews-real-time-relevance/"
         ],
         "notes": "TechCrunch (Jan 26, 2017): 'an additional $25 million in a Series B round', led again by Lightspeed (Nakul Mandan), with Andreessen Horowitz. Valuation not stated. Estimate: max(25,000,000 / 0.18 = 138,888,889, 59,090,909 + 25,000,000) = 138,888,889."
+      },
+      {
+        "date": "2018-02",
+        "type": "Series C",
+        "amount": 60000000,
+        "post_money": 400000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "TPG Growth"
+        ],
+        "sources": [
+          "https://prnewswire.com/news-releases/reflektive-raises-60-million-to-reimagine-people-management-300599472.html"
+        ],
+        "notes": "PR Newswire Feb 15, 2018: $60M Series C led by TPG Growth; valuation not disclosed. Estimate rule: max(60M / 0.15 = 400M, 138,888,889 + 60M) = 400M; no later reported round, so no cap."
       }
     ],
     "outcome": {
@@ -104,8 +120,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verifier 2026-12-08: missing 2018 Series C ($60M, TPG Growth) added; total funding 100M -> 101.6M; LTG's $13.7M confirmed as gross consideration."
     },
     "research_notes": "WEAK SPOTS: (1) Total funding: Reflektive's press page says it 'has raised more than $100 million to date' (backers a16z, Lightspeed, TPG Growth); $100,000,000 is used and flagged total_funding_estimated. The listed rounds add up to only $41.6M: a later round (or rounds) of about $58.4M, apparently led by TPG Growth, could not be sourced from any page I could open (no TechCrunch, SiliconANGLE or Crunchbase News article, no Form D, Business Wire blocked), so it is left out of the round list; its date and amount are unknown, so the fund's dilution after 2017 is understated. (2) Seed amount: TechCrunch's 2015 body says $3.5M, the headline and the 2017 article say $3.6M; $3.6M used. (3) Founded year 2014 is inferred from TechCrunch calling it 'a year-old' startup in Oct 2015. (4) Series A month unknown (2016-01, date_estimated). (5) Outcome price is from the acquirer's LSE interim report (not an SEC filing): $13.7M cash, gross of cash acquired."
   },
@@ -167,8 +183,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Total funding = the 2015 seed only (SEC amount sold $3,921,948; press said $4.5M). No later round or Form D was found (EDGAR full-text search shows only the 2015 Form D), but a later round could exist; it would raise the 0.5x value, and the outcome would stay a failure only if the price was below total funding. (2) Founded: the Form D says incorporated 2012; TechCrunch says the site launched in 2014. 2012 is used. No source mentions money raised before 2015, and this CIK's first Form D is the 2015 one, but angel money in 2012-2014 can't be ruled out. (3) Bed Bath & Beyond (an SEC filer) did not disclose the price in the Q1 FY2017 10-Q or the FY2017 10-K (Note 3), so 0.5x applies. (4) Lowe's is a strategic investor."
   },
@@ -235,8 +251,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Tianyun 2026-12-08: keep; the $5.1M of converted notes in the Series A Form D are treated as studio/founder money rolled into the Series A."
     },
     "research_notes": "WEAK SPOTS: (1) Amount: the Form D/A total ($10.44M) includes $5.11M of promissory notes converted into the Series A; the press figure is $7M (new cash in the Form D is about $5.33M). SEC amount used per rule (b), as in batch-14 precedent; the notes are not listed as a separate round. (2) Earlier notes (rule c): who held the $5.11M notes and when they were issued is not public. Ando was incubated at Expa (Garrett Camp's startup studio, which NRN says co-launched Ando with Momofuku), and NRN says the Series A was Chang's first venture deal, so the notes are read as incubator/founder money rather than an earlier outside round; if a verifier finds an earlier outside note round, the company should be skipped or re-entered. (3) HQ: the service ran only in New York (NRN, TechCrunch), but the Form D lists Expa's San Francisco address; US either way. (4) Founded: Form D says incorporated 2015; Wikipedia says the service launched May 2016. (5) Outcome: company acquisition per TechCrunch (not an asset-only deal), undisclosed price -> 0.5x; check whether Uber's 2019 S-1 discloses the Ando price (I did not find one)."
   },
@@ -308,91 +324,10 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Outcome: a quiet acquisition by Amazon, confirmed to TechCrunch only in 2019; price never disclosed, so 0.5x total funding. Nothing I found suggests investors did well or badly; an Amazon purchase of a 4-person seed company could have paid more than $2M (if a verifier finds a price, use it; if sources suggest a good exit, drop the record). (2) Amazon's 2017 10-K aggregate ($204M for 'certain other companies') is not a Dispatch price. (3) Outcome year 2017 from the patent transfer and registration surrender dates in TechCrunch. (4) The seed Form D includes $75,164 of converted notes (an earlier note round of known, sub-$500K size, so rule (c) doesn't apply). (5) Entry < $5M."
-  },
-  {
-    "id": "c0326",
-    "real_name": "Phosphorus, Inc. (Phosphorus Labs; formerly Recombine Genomics, Inc.)",
-    "founded": 2016,
-    "hq": "New York, NY",
-    "sector": "Health / Genomics",
-    "entry_round_index": 0,
-    "total_funding": 29870090,
-    "total_funding_estimated": true,
-    "total_funding_sources": [
-      "https://www.sec.gov/Archives/edgar/data/1678744/000167874416000001/primary_doc.xml",
-      "https://www.sec.gov/Archives/edgar/data/1678744/000167874419000001/primary_doc.xml",
-      "https://www.sec.gov/Archives/edgar/data/1678744/000167874420000001/primary_doc.xml"
-    ],
-    "rounds": [
-      {
-        "date": "2016-07",
-        "type": "Series A",
-        "amount": 8438335,
-        "post_money": 38356068,
-        "post_money_estimated": true,
-        "post_money_basis": "estimate_rule",
-        "leads": [
-          "FirstMark Capital"
-        ],
-        "sources": [
-          "https://www.sec.gov/Archives/edgar/data/1678744/000167874416000001/primary_doc.xml",
-          "https://techcrunch.com/2016/07/27/phosphorus-genomics-startup-raises-10-million-to-test-fertility"
-        ],
-        "notes": "Form D (filed 2016-07-06 as Recombine Genomics, Inc., CIK 1678744, later renamed Phosphorus, Inc.; Delaware, incorporated 2016; 1140 Broadway, New York; officers/directors Alexander Bisignano (CEO), Santiago Munne, Mathias Turck): Equity, date of first sale 2016-06-22, total offering $9,999,985, total amount sold $8,438,335, 3 investors; no amendment for this round on EDGAR. TechCrunch (Jul 27, 2016): Phosphorus 'has just raised a $10 million Series A led by FirstMark'. Press date is within 6 months of the first sale, so dated 2016-07. Per rule (b) the SEC amount sold ($8,438,335) is used instead of the press $10M. No valuation reported; no Forge page found. Estimate: 8,438,335 / 0.22 = 38,356,068 (no earlier round; the next round's pre-money is not reported, so no cap)."
-      },
-      {
-        "date": "2018-07",
-        "type": "Series A-2",
-        "amount": 13437771,
-        "post_money": 61080777,
-        "post_money_estimated": true,
-        "post_money_basis": "estimate_rule",
-        "leads": [],
-        "sources": [
-          "https://www.sec.gov/Archives/edgar/data/1678744/000167874419000001/primary_doc.xml"
-        ],
-        "notes": "Form D/A (filed 2019-11-18, amending the 2018-07-27 Form D 0001678744-18-000002; issuer Phosphorus, Inc.): Equity and Debt ticked, date of first sale 2018-07-13, total offering $14,142,770, total amount sold $13,437,771, 29 investors. No press report found, so dated by the Form D first sale. Debt and equity are not split, so the whole amount is treated as equity (total_funding_estimated). The label 'Series A-2' is an assumption (the Form D does not name the series; only non-allowed databases label it), so the Series A dilution is used. Estimate: max(13,437,771 / 0.22 = 61,080,777, 38,356,068 + 13,437,771 = 51,793,839) = 61,080,777."
-      },
-      {
-        "date": "2020-07",
-        "type": "Series A-3",
-        "amount": 7993984,
-        "post_money": 69074761,
-        "post_money_estimated": true,
-        "post_money_basis": "estimate_rule",
-        "leads": [],
-        "sources": [
-          "https://www.sec.gov/Archives/edgar/data/1678744/000167874420000001/primary_doc.xml"
-        ],
-        "notes": "Form D (filed 2020-08-13; Phosphorus, Inc.; directors Bisignano, Munne, Turck, John Goldsmith): Equity, date of first sale 2020-07-29, total offering $8,193,983, total amount sold $7,993,984, 17 investors. No press report found, so dated by the Form D first sale. Label 'Series A-3' assumed (not in the Form D). Estimate: max(7,993,984 / 0.22 = 36,336,291, 61,080,777 + 7,993,984 = 69,074,761) = 69,074,761."
-      }
-    ],
-    "outcome": {
-      "type": "acquired",
-      "year": 2022,
-      "date": "2022-06",
-      "value": 14935045,
-      "value_basis": "funding_0_5x",
-      "estimated": true,
-      "sources": [
-        "https://prnewswire.com/news-releases/kindbody-acquires-leading-genomics-company-phosphorus-labs-will-add-genetic-testing-and-carrier-screening-to-its-end-to-end-care-delivery-model-301562202.html"
-      ],
-      "notes": "PR Newswire (Jun 7, 2022): Kindbody 'acquires leading genomics company Phosphorus Labs', including its reference lab in Secaucus, NJ; the Phosphorus team of geneticists and lab technicians joins Kindbody as KindLabs. No price or terms disclosed; Kindbody is private, so no acquirer SEC filing. The company itself was acquired, so value = 0.5 x total funding = 0.5 x 29,870,090 = 14,935,045."
-    },
-    "real_investors": [
-      "FirstMark Capital"
-    ],
-    "pitch_facts": [],
-    "pitch_card": null,
-    "verification": {
-      "status": "unverified",
-      "notes": ""
-    },
-    "research_notes": "WEAK SPOTS: (1) Spin-out: TechCrunch says Phosphorus 'is actually a spin-out from a previous genomics company called Recombine', which sold its tests to CooperSurgical in 2015 ('valued at $85 million') and kept the software platform and data map. The Form D issuer (Recombine Genomics, Inc.) was incorporated in 2016, so the June 2016 Series A is read as the new company's first outside round; if Recombine's earlier investors put cash into this entity before the Series A, rule (c) may apply. (2) Amount: SEC $8,438,335 vs press $10M (rule b). (3) Later rounds come only from Form Ds (no press found); their labels (A-2, A-3) are assumptions, and the 2018 Form D ticks Equity and Debt with no split, so all of it is counted as equity and total funding is flagged estimated. (4) Outcome: company acquired by Kindbody (press release), price undisclosed -> 0.5x; no source suggests a good exit. (5) No pre-round business metrics found (pitch_facts empty)."
   },
   {
     "id": "c0330",
@@ -512,8 +447,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Earlier round: a 2015 Form D (Remote Year Holdings, LLC) reports $175,000 sold of a $1M offering, 5 investors, with no amendment; treated as a known-size round under $500K, so the entry is the Oct 2016 Series A. If its final total was $500K or more, the entry would be 2015 (rule c question for Tianyun if the verifier finds more). (2) HQ: TechCrunch 2016 says there was 'no central headquarters'; Skift 2020 calls it Chicago-based and the 2015 Form D address is Highland Park, IL; treated as US (Chicago). (3) 2019 round uses the Form D $7,000,001, not the press $5M (rule b); total funding 175,000 + 12,000,000 + 7,000,001 = 19,175,001 (Skift says $17M total, the press figures). (4) Outcome coded as asset-only sale (brand and customer base, all-stock, no price) = $0 shutdown in 2020; Wikipedia says Selina 'acquired Remote Year', so verifier should confirm the asset reading. Failure either way (0.5x would be below funding). Founders: Greg Caplan, Sam Pessin."
   },
@@ -646,8 +581,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Shutdown source: the GeekWire article is blocked for agents (403); its text was read from a repost (hicounselor.com). Verifier should open GeekWire or find a second source; no acquirer or asset sale was found. (2) Entry date: Form D first sale 2016-11-15; GeekWire's seed story appears to be early Dec 2016 (not opened). Either way the entry year is 2016. (3) All amounts use Form D amounts sold (rule b): seed $2,219,199 vs press $2.3M; 2017 extension $1,413,000 vs press $2M; Series A $18,961,869 vs press $20M; 2020 B $8,569,224 vs press $9M/$8.5M; 2021 B $11,047,400 vs press $11M. (4) Dec 2017 Form D ticks Debt plus option/security-to-be-acquired: treated as a convertible note (Rec Room precedent) and counted in total funding. Total = 42,660,692. (5) Spun out of Pioneer Square Labs (a startup studio, not an accelerator); the seed was led by Trilogy with Maveron per press. Entry round is under $5M. No pitch facts (seed article not openable). Founder: Daniel Greenshields."
   },
@@ -804,85 +739,10 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Entry date: the Dec 2016 seed ($1,499,998, Form D first sale 2016-12-21) had no press report found (stealth until 2019); if a press report within 6 months exists it would still be dated Dec 2016 or 2017, check. (2) Outcome: assignment for the benefit of creditors in 2026 with an undisclosed asset sale; the ABC advisor says 'we did sell the company', but an ABC sells assets, so coded as $0 shutdown (rule a). Verifier should confirm. Failure either way. (3) Total funding 48,157,759 from Form Ds only; it may double count if the 2017-2018 notes converted into the 2018 round, and it leaves out a $5M raise GeekWire reported in 2024 ('Pizza robot maker Picnic raises $5M as Seattle investor Andy Liu joins board', page blocked for agents, no Form D found). (4) Round labels for 2018, 2019 and 2022 are not reported. Entry round under $5M. No pitch facts (stealth). CEO at 2019: Clayton Wood."
-  },
-  {
-    "id": "c0333",
-    "real_name": "Civil Maps (Solfice Research, Inc.)",
-    "founded": 2014,
-    "hq": "Albany, CA",
-    "sector": "Mobility / Autonomous Vehicle Mapping",
-    "entry_round_index": 0,
-    "total_funding": 15583308,
-    "total_funding_sources": [
-      "https://www.sec.gov/Archives/edgar/data/1679655/000167965516000001/primary_doc.xml",
-      "https://www.sec.gov/Archives/edgar/data/1679655/000167965518000002/primary_doc.xml"
-    ],
-    "rounds": [
-      {
-        "date": "2016-07",
-        "type": "Seed",
-        "amount": 6222208,
-        "post_money": 31111040,
-        "post_money_estimated": true,
-        "post_money_basis": "estimate_rule",
-        "leads": [
-          "Motus Ventures"
-        ],
-        "sources": [
-          "https://www.sec.gov/Archives/edgar/data/1679655/000167965516000001/primary_doc.xml",
-          "https://venturebeat.com/2016/07/15/mapping-startup-civil-maps-raises-6-6m-from-ford-and-others-to-accelerate-self-driving-car-smarts/"
-        ],
-        "notes": "VentureBeat (Jul 15, 2016): 'a $6.6 million investment round led by Motus Ventures', a seed, with Ford, AME Cloud Ventures, Wicklow Capital and StartX Stanford; 'The company had raised almost $3 million before today's announcement.' Form D (Solfice Research, Inc., Delaware corp. incorporated 2013, 1605 Sonoma Avenue, Albany, CA): equity, new notice filed 2016-07-15, date of first sale 2016-06-30, total offering $6,883,319, amount sold $6,222,208, 23 investors. Press date within 6 months, so dated 2016-07. Per rule (b) the SEC amount ($6,222,208) is used, not the press $6.6M. No earlier Form D exists (EDGAR lists only this and a 2018 filing). Post-money: a $45M pre-money appears only on a former executive's self-published page (sputtagunta.github.io), not a news source, so the estimate rule is used: 6,222,208 / 0.20 = 31,111,040 (next round's pre-money not reported in a usable source, so no cap)."
-      },
-      {
-        "date": "2017-04",
-        "type": "Series A",
-        "amount": 9361100,
-        "post_money": 42550455,
-        "post_money_estimated": true,
-        "post_money_basis": "estimate_rule",
-        "leads": [
-          "Arm"
-        ],
-        "sources": [
-          "https://www.sec.gov/Archives/edgar/data/1679655/000167965518000002/primary_doc.xml"
-        ],
-        "notes": "Form D (Solfice Research, Inc., 2720 Taylor Street, San Francisco), filed 2018-05-11: equity + options, date of first sale 2017-04-27, total offering $17,373,239, amount sold $9,361,100, 22 investors. No contemporary press report found, so dated by the Form D first sale. Profiles (Employbl, the self-published page) describe a $10M Series A led by Arm; label taken from them. Estimate: max(9,361,100 / 0.22 = 42,550,455, 31,111,040 + 9,361,100 = 40,472,140) = 42,550,455."
-      }
-    ],
-    "outcome": {
-      "type": "acquired",
-      "year": 2022,
-      "date": "2022-06",
-      "value": 5362000,
-      "value_basis": "sec_filing",
-      "estimated": false,
-      "sources": [
-        "https://www.sec.gov/Archives/edgar/data/1758057/000162828022021669/lazr-20220630.htm",
-        "https://www.sec.gov/Archives/edgar/data/1758057/000162828023005649/lazr-20221231.htm",
-        "https://techcrunch.com/2023/01/04/what-luminars-acquisition-of-startup-civil-maps-means-for-its-lidar-future"
-      ],
-      "notes": "Luminar 10-K for 2022: 'On June 15, 2022, we completed our purchase of certain assets from Solfice Research, Inc. (\"Solfice\")'; 'determined to be an asset acquisition under ASC 805', with substantially all value in acquired technology; Item 1 calls it 'the recent acquisition of certain assets of Solfice (aka Civil Maps)'. Luminar 10-Q for Q2 2022: cash flow line 'Acquisition of Solfice assets' $(2,001) thousand; equity statement 'Acquisition of Solfice assets' 374,193 Class A shares, $3,361 thousand. Value = 2,001,000 + 3,361,000 = 5,362,000. An asset sale, but the price is in the buyer's SEC filings, so it uses that price (Kurbo precedent), year 2022. Luminar announced the deal publicly at CES in Jan 2023 (TechCrunch)."
-    },
-    "real_investors": [
-      "Motus Ventures",
-      "Ford Motor Company",
-      "AME Cloud Ventures",
-      "Wicklow Capital",
-      "StartX",
-      "Arm"
-    ],
-    "pitch_facts": [],
-    "pitch_card": null,
-    "verification": {
-      "status": "unverified",
-      "notes": ""
-    },
-    "research_notes": "WEAK SPOTS: (1) Earlier money: VentureBeat says the company 'had raised almost $3 million before' the July 2016 announcement. No earlier Form D exists, the 2016 Form D's first sale is 2016-06-30 (two weeks before the announcement), and a former executive's page lists the seed as the first round (plus a $100K Founder.org accelerator grant in 2015), so the ~$3M is read as earlier closings of the same seed. If the verifier finds a separate earlier round, skip under rule (c). (2) Entry amount uses the Form D $6,222,208, not the press $6.6M (rule b); still >= $5M. (3) Outcome price: Luminar's SEC filings give $2.001M cash plus 374,193 shares worth $3.361M = $5.362M for the assets; the self-published page claims a $10.595M price (may include holdbacks or employee awards; Luminar's XBRL has a 'SolficeAwardsMember' tag). Below total funding either way. (4) Total funding = SEC amounts only (15,583,308); the self-published page also mentions a bridge and $2.5M of 2021 notes (no Form D), which would raise it. (5) Series A date from the Form D first sale (Apr 2017); no press found. Founder/CEO: Sravan Puttagunta."
   },
   {
     "id": "c0334",
@@ -1049,8 +909,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Entry round: the Series A is dated by the Form D first sale (2016-04-29, $6,035,341, no press found); an earlier Form D shows a $3,000,000 convertible note (first sale 2016-02-04, 2 investors). Global Corporate Venturing says the two Series A investors supplied '$6m' in 2016, so the note is read as part of the Series A (converted), not extra money. If the verifier finds it was separate, the entry becomes the 2016-02 note ($3M, still 2016) and total funding rises by $3M. No outside round before 2016 found (incorporated 2015, CU Boulder spinout). (2) Outcome: 2025 private merger into Manus with undisclosed terms, coded as acquired at 0.5 x funding (Nomi and Common Living precedent); the press release calls it a 'merger', CU Boulder calls it 'Acquired by Manus Bio'. (3) Series D: press $125M vs Form D $92,149,960 sold (no amendment found); SEC amount used. 2020 round: press $58M includes $8.06M of options; Form D equity $49,999,996 used. Press says total financing reached $450M after the Series E; SEC total here is $426,685,215. Option-exercise and business-combination Form Ds (2016-11, 2018-08 Solana Biosciences, 2020-10, 2021-11, 2022-12) are not counted. (4) No pitch facts: the company had no public metrics before the Series A. Entry round $6.04M (5M or more)."
   },
@@ -1196,8 +1056,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Entry round: Form D first sale 2016-12-15, $1,579,000 sold of $3.3M offered (no amendment); the seed was first reported in Sept 2017 at $3.6M, more than 6 months later, so SEC date and SEC amount are used. If the verifier finds the $3.6M seed was a separate 2017 round, the Dec 2016 sale is still the entry round (2016). No earlier outside round found (incorporated 2016). (2) Outcome: Empower's 2024 deal had no disclosed price; Fortune says 'a sliver' of the $800M valuation; coded 0.5 x total funding. Closing date not found; completion is supported by Tilt's 2025 release and the petalcard.com footer; year 2024 (expected close Q2 2024). (3) Total funding counts equity only (274,579,000); Fortune says 'more than $300 million in equity' (gap may be the seed difference and unreported closings); debt facilities ($450M-$680M) are not counted. The 2022 and 2023 rounds' equity/debt split is not stated; read as equity from TechCrunch's equity totals. (4) Series C estimate ($366.7M) is above TechCrunch's 'less than a third' of $800M; not game-driving. No pitch facts: the card launched in Sept 2017, after the entry round. Entry round under $5M."
   },
@@ -1252,8 +1112,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) No Form D found for the Series A, so the $6M press amount and the Mar 2012 press date are used; check EDGAR under another legal name if one exists. (2) Total funding = the $6M Series A only; aggregator pages (CB Insights) mention 'two rounds' totalling $6M, not verifiable from an allowed source. (3) Outcome is an asset purchase priced in MobileIron's 10-Q; value uses the $1.982M price net of the $294K liabilities assumed (Kurbo precedent); a failure either way. (4) Related party: the 10-Q says two Averail investors were also MobileIron investors and a MobileIron board member was an Averail director (Storm Ventures, an Averail lead, filed MobileIron ownership forms). (5) HQ Menlo Park from SiliconIndia; product pre-launch at the round (first product 'second half of 2012'), so a pitch card would be pitch_time. Founders' prior company (Orative, sold to Cisco) must not appear on the card."
   },
@@ -1306,8 +1166,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) No Form D found; the $6M Series A and Dec 2012 date come from TechCrunch and Polygon (Dec 4, 2012). (2) Outcome: TechCrunch says Google took 'assets and talent' of a company that had already shut down; Wikipedia's list says 'purchased by Google in 2014' with no price. Coded as an asset/team deal = shutdown $0 (rule a); if a verifier reads it as a company acquisition, the 0.5x rule gives $3.0M, still a failure. (3) Shutdown year 2013 vs. 2014 (Google deal) is a judgment call. (4) Founded year 2012 from a Wikipedia mirror only. (5) Pitch card must avoid the founder's famous earlier game franchise and studio (decodable); product was announced Nov 2012, just before the round, with no traction figures."
   },
@@ -1379,8 +1239,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) TechCrunch's 2013 acquisition story says Endorse 'raised $4.25 million from Accel and SV Angel in 2010', but the Jan 2012 TechCrunch story calls it a new raise and the only Form D has a first sale of 2012-01-11, so the round is dated 2012-01; Endorse was incorporated in 2010 while incubated at Accel (no outside round found before 2012). (2) Entry amount uses the Form D amount sold ($4,302,641) instead of the press $4.25M (rule b). (3) Outcome: the service shut down about a month before Dropbox bought the company; TechCrunch stresses it was an acquisition, not an acqui-hire, so 0.5x funding is used (if a verifier reads it as team-only, it becomes a $0 shutdown; a failure either way). (4) Single source for the outcome. Founder's earlier company (sold to a brokerage in 2010) and YouTube/PayPal backgrounds must not appear on the pitch card in a decodable way."
   }

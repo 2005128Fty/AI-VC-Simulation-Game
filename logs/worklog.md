@@ -525,3 +525,9 @@
 - **What went wrong:** the 5-hour usage limit stopped four agents mid-run; the web-search cap again stopped most lanes after 1–3 records; well-known failures with large rounds are getting scarce. I over-counted wave 3 in two progress messages (said 46; it was 41).
 - **How it was fixed:** resumed stopped agents after the reset; counted records from the files instead of adding up reports.
 - **Tianyun's time:**
+
+## 2026-12-08 — Batches 16–18 (wave 4 of the remaining failures)
+- **What I did:** moved the research brief into the project (`logs/research-brief-wave4.md`) after the scratchpad was cleared, then ran 8 research agents (SEC full-text search for 2013, 2015, 2016; sector shutdown news for every year). They wrote 35 failure records; combined into batches 16–18 (no duplicates, 0 validation errors). 3 fresh verifiers checked them. Applied 7 corrections and Tianyun's 7 decisions (Phosphorus dropped; Ando and Cure Forward kept; Nebbiolo's entry moved to its Series A-1; Scaled Inference kept as one round; Teal at $10.87M; BloomThat at $2.5M flagged). Civil Maps dropped under rule (c). Result: 33 verified failures, 9 with entry rounds ≥ $5M.
+- **What went wrong:** the scratchpad was cleared during the usage-limit break, losing the claims list and briefs (no records were lost); the 5-hour limit stopped six agents; the web-search cap stopped four lanes early (13 ids empty); I again added up agent reports wrong in two progress messages (said 25 and 30; the files had 28 and 33). Large 2015 entry rounds are now scarce (none in this wave).
+- **How it was fixed:** brief kept in the project; resumed stopped agents after the reset; counted from the files before reporting totals.
+- **Tianyun's time:**

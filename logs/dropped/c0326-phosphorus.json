@@ -1,0 +1,81 @@
+{
+  "id": "c0326",
+  "real_name": "Phosphorus, Inc. (Phosphorus Labs; formerly Recombine Genomics, Inc.)",
+  "founded": 2016,
+  "hq": "New York, NY",
+  "sector": "Health / Genomics",
+  "entry_round_index": 0,
+  "total_funding": 29870090,
+  "total_funding_estimated": true,
+  "total_funding_sources": [
+    "https://www.sec.gov/Archives/edgar/data/1678744/000167874416000001/primary_doc.xml",
+    "https://www.sec.gov/Archives/edgar/data/1678744/000167874419000001/primary_doc.xml",
+    "https://www.sec.gov/Archives/edgar/data/1678744/000167874420000001/primary_doc.xml"
+  ],
+  "rounds": [
+    {
+      "date": "2016-07",
+      "type": "Series A",
+      "amount": 8438335,
+      "post_money": 38356068,
+      "post_money_estimated": true,
+      "post_money_basis": "estimate_rule",
+      "leads": [
+        "FirstMark Capital"
+      ],
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1678744/000167874416000001/primary_doc.xml",
+        "https://techcrunch.com/2016/07/27/phosphorus-genomics-startup-raises-10-million-to-test-fertility"
+      ],
+      "notes": "Form D (filed 2016-07-06 as Recombine Genomics, Inc., CIK 1678744, later renamed Phosphorus, Inc.; Delaware, incorporated 2016; 1140 Broadway, New York; officers/directors Alexander Bisignano (CEO), Santiago Munne, Mathias Turck): Equity, date of first sale 2016-06-22, total offering $9,999,985, total amount sold $8,438,335, 3 investors; no amendment for this round on EDGAR. TechCrunch (Jul 27, 2016): Phosphorus 'has just raised a $10 million Series A led by FirstMark'. Press date is within 6 months of the first sale, so dated 2016-07. Per rule (b) the SEC amount sold ($8,438,335) is used instead of the press $10M. No valuation reported; no Forge page found. Estimate: 8,438,335 / 0.22 = 38,356,068 (no earlier round; the next round's pre-money is not reported, so no cap)."
+    },
+    {
+      "date": "2018-07",
+      "type": "Series A-2",
+      "amount": 13437771,
+      "post_money": 61080777,
+      "post_money_estimated": true,
+      "post_money_basis": "estimate_rule",
+      "leads": [],
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1678744/000167874419000001/primary_doc.xml"
+      ],
+      "notes": "Form D/A (filed 2019-11-18, amending the 2018-07-27 Form D 0001678744-18-000002; issuer Phosphorus, Inc.): Equity and Debt ticked, date of first sale 2018-07-13, total offering $14,142,770, total amount sold $13,437,771, 29 investors. No press report found, so dated by the Form D first sale. Debt and equity are not split, so the whole amount is treated as equity (total_funding_estimated). The label 'Series A-2' is an assumption (the Form D does not name the series; only non-allowed databases label it), so the Series A dilution is used. Estimate: max(13,437,771 / 0.22 = 61,080,777, 38,356,068 + 13,437,771 = 51,793,839) = 61,080,777."
+    },
+    {
+      "date": "2020-07",
+      "type": "Series A-3",
+      "amount": 7993984,
+      "post_money": 69074761,
+      "post_money_estimated": true,
+      "post_money_basis": "estimate_rule",
+      "leads": [],
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1678744/000167874420000001/primary_doc.xml"
+      ],
+      "notes": "Form D (filed 2020-08-13; Phosphorus, Inc.; directors Bisignano, Munne, Turck, John Goldsmith): Equity, date of first sale 2020-07-29, total offering $8,193,983, total amount sold $7,993,984, 17 investors. No press report found, so dated by the Form D first sale. Label 'Series A-3' assumed (not in the Form D). Estimate: max(7,993,984 / 0.22 = 36,336,291, 61,080,777 + 7,993,984 = 69,074,761) = 69,074,761."
+    }
+  ],
+  "outcome": {
+    "type": "acquired",
+    "year": 2022,
+    "date": "2022-06",
+    "value": 14935045,
+    "value_basis": "funding_0_5x",
+    "estimated": true,
+    "sources": [
+      "https://prnewswire.com/news-releases/kindbody-acquires-leading-genomics-company-phosphorus-labs-will-add-genetic-testing-and-carrier-screening-to-its-end-to-end-care-delivery-model-301562202.html"
+    ],
+    "notes": "PR Newswire (Jun 7, 2022): Kindbody 'acquires leading genomics company Phosphorus Labs', including its reference lab in Secaucus, NJ; the Phosphorus team of geneticists and lab technicians joins Kindbody as KindLabs. No price or terms disclosed; Kindbody is private, so no acquirer SEC filing. The company itself was acquired, so value = 0.5 x total funding = 0.5 x 29,870,090 = 14,935,045."
+  },
+  "real_investors": [
+    "FirstMark Capital"
+  ],
+  "pitch_facts": [],
+  "pitch_card": null,
+  "verification": {
+    "status": "dropped",
+    "notes": "Dropped by Tianyun 2026-12-08: same team and address as its predecessor Recombine, which raised $3.6M of equity in 2014 and $1M of notes in 2015 and sold its tests for $85M in 2015; the entry round and its investors' outcome can't be set cleanly."
+  },
+  "research_notes": "WEAK SPOTS: (1) Spin-out: TechCrunch says Phosphorus 'is actually a spin-out from a previous genomics company called Recombine', which sold its tests to CooperSurgical in 2015 ('valued at $85 million') and kept the software platform and data map. The Form D issuer (Recombine Genomics, Inc.) was incorporated in 2016, so the June 2016 Series A is read as the new company's first outside round; if Recombine's earlier investors put cash into this entity before the Series A, rule (c) may apply. (2) Amount: SEC $8,438,335 vs press $10M (rule b). (3) Later rounds come only from Form Ds (no press found); their labels (A-2, A-3) are assumptions, and the 2018 Form D ticks Equity and Debt with no split, so all of it is counted as equity and total funding is flagged estimated. (4) Outcome: company acquired by Kindbody (press release), price undisclosed -> 0.5x; no source suggests a good exit. (5) No pre-round business metrics found (pitch_facts empty)."
+}

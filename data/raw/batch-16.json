@@ -103,8 +103,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Entry amount uses the Form D amount sold ($2,467,758) instead of the press $3.2M (rule b); the offering was $3.42M and no amendment was filed, so later closings may be missing. (2) Total funding = sum of the four Form Ds (2,467,758 + 7,247,793 + 16,420,098 + 8,000,000 = 34,135,649); AdExchanger (2019) says 'about $31 million', and MediaPost (2015) 'nearly $30 million' after the B, so the press totals are a bit lower (they use press amounts and omit the 2019 round). No Form D or press found for any round between 2015 and 2019. (3) Series B press $19.4M includes Western Technology Investment (a venture lender); SEC equity $16.42M used. (4) 2019 round is Form D only; label assumed. (5) Undisclosed acquisition price; AdExchanger's ~$30M is the writer's guess, so 0.5x funding is used. A failure either way (even $30M < $34.1M). (6) Forge Global not checked. Founders Joshua Summers and Doug Hurd previously built WHERE (acquired by PayPal) - the pitch card must not name it."
   },
@@ -252,8 +252,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Entry is the Jan 2013 $1,025,000 Series A from the first Form D (no press; stealth); check no earlier outside money (incorporated 2012, Stanford PhD founder). (2) Global Corporate Venturing (Jul 2020) says 'more than $70m' raised by then, but Form Ds through the Series D sum to only $28.9M (with the press $35M Series D, about $50M); the gap may be ARPA-E grants (not equity), later Series D closings, or rounds with no Form D between 2013 and 2016. Missing rounds would only add dilution; the outcome is $0 either way. (3) Series D uses the SEC $13,732,097 (rule b), not the press $35M. (4) Labels for the 2017 (C) and 2021 (E) rounds are assumed from order. (5) The Series F Form D ticks Equity and Debt with no split, so all counted as equity (total_funding_estimated). (6) Total funding = sum of Form D amounts plus the press $55.4M F top-up = $331,340,682; Latitude Media says 'over $363 million'; investors named in opened sources: Khosla, Prelude (Form D director), ABB, Volta, NanoDimension, Chevron (GCV) and Liberty Oilfield Services and United Airlines (Latitude). (7) HQ at entry: Palo Alto, CA (Form D); later Santa Clara, CA."
   },
@@ -271,7 +271,7 @@
     ],
     "rounds": [
       {
-        "date": "2013-07",
+        "date": "2013-08",
         "type": "Series A",
         "amount": 1300000,
         "post_money": 5909091,
@@ -279,7 +279,8 @@
         "post_money_basis": "estimate_rule",
         "leads": [],
         "sources": [
-          "https://www.sec.gov/Archives/edgar/data/1586249/000158624913000004/primary_doc.xml"
+          "https://www.sec.gov/Archives/edgar/data/1586249/000158624913000004/primary_doc.xml",
+          "https://prnewswire.co.uk/news-releases/cointerra-announces-highest-performance-2-terahash-per-second-bitcoin-asic--mining-rig-221306861.html"
         ],
         "notes": "Form D (CoinTerra, Inc., Delaware, incorporated 2013, 9600 Great Hills Trail, Austin, TX; filed 2013-10-02): equity, 'Security to be acquired' and other 'Series A Preferred units', date of first sale 2013-07-17, total offering $1,300,000, total amount sold $1,300,000, 9 investors (1 non-accredited); director and CEO Ravi Iyengar. No press report of the round found, so dated by the Form D first sale. This is the company's first Form D (company founded 2013), so no earlier outside round. Post-money not reported: 1,300,000 / 0.22 = 5,909,091 (next round's pre-money not reported, so no cap)."
       },
@@ -312,8 +313,8 @@
     "real_investors": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verifier 2026-12-08: entry date 2013-07 -> 2013-08 (first press report, PR Newswire Aug 27, 2013, within 6 months of the Form D first sale)."
     },
     "research_notes": "WEAK SPOTS: (1) Entry round is Form D only (no press found); investors are not named anywhere I opened, so real_investors is empty. (2) The 2014 note Form D reports $960,000 in Item 13 but says $4,150,000 of notes were sold in total; I used $4.15M (money received). If Tianyun prefers the Item 13 figure, the round is $960,000 and total funding $2,260,000 (still a $0 shutdown; the entry round is unaffected). A search snippet citing the Austin Business Journal said the company was founded in 2013 'with at least $2 million in investor funding' (not opened; not used). (3) Customer pre-orders and mining-contract sales are not equity and are excluded. (4) Small entry round ($1.3M), under the $5M target."
   },
@@ -364,8 +365,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Press-only entry round (no Form D found), so the $3.8M is the TechCrunch figure. (2) Total funding counts only the $3.8M Series A; the YC seed (accelerator deal, amount not stated) and $60K Kickstarter backing are left out, as in earlier records; no later round was found in TechCrunch's archive (search was capped, so a later round could be missing). (3) Undisclosed acquisition price; no source hints at a good outcome. (4) Founded about 2012 (CEO post in 2015 says 'started three years ago'; YC S12). (5) Small entry round, under the $5M target."
   },
@@ -435,8 +436,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Shutdown rests on one opened source (Fashnerd), which describes production stopping in Jan 2018 ('dims their light', 'stealth mode') rather than a formal closure; no later activity or sale was found. Business of Fashion's 'closed down in 2018' could not be opened (403). (2) Total funding may be low: CB Insights (name-finding only) shows $6.21M in 4 rounds and BoF says $6.8M; only the two sourced rounds are counted. (3) Series A has no Form D, so it is the press amount. (4) The seed round label is assumed. (5) Entry is pre-launch (rings shipped late 2014), so the card needs pitch_time: true. (6) Small entry round, under the $5M target."
   },
@@ -489,8 +490,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Acquired versus shutdown: SiliconAngle says LinkedIn acquired Refresh Inc., but TechCrunch calls it 'a talent and technology acquisition' and the app was closed. I used 0.5x ($5M) because sources say the company itself was acquired; if Tianyun reads it as team plus tech only, it becomes a $0 shutdown. (2) Press-only entry round, with no Form D found; the round type is assumed. (3) Founded 2011, so earlier angel money is possible, but SiliconAngle says '$10 million in one round', and no earlier round was found. (4) Haystack (founded 2013) is named only in the 2015 articles, so it may have joined the round late or been a small later investor; it is not counted as a separate round. (5) The exact HQ is uncertain: SiliconAngle says 'Mountview, CA' (read as Mountain View)."
   },
@@ -573,8 +574,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) no Form D found for either round, so both amounts are press figures (TechCrunch); a verifier may try other legal names on EDGAR; (2) outcome is the 0.5x undisclosed-price rule (Stripe is private); no source gives a price or suggests a good outcome, but Stripe kept most of the staff, so a verifier should look for any reported price; (3) total funding $26M is from the Irish Times and matches the two TechCrunch rounds (7 + 19). Founders are former Google Wallet leads (Jonathan Wall, Marc Freed-Finnegan); a pitch card must not name Google Wallet. Entry >= $5M. Discovery: TechCrunch 2013 funding coverage (sector lane: fintech/payments)."
   },
@@ -593,17 +594,21 @@
     ],
     "rounds": [
       {
-        "date": "2013-12",
+        "date": "2014-01",
         "type": "Seed",
         "amount": 1899998,
         "post_money": 9499990,
         "post_money_estimated": true,
         "post_money_basis": "estimate_rule",
-        "leads": [],
-        "sources": [
-          "https://www.sec.gov/Archives/edgar/data/1595100/000159510013000001/primary_doc.xml"
+        "leads": [
+          "Daniel Tierney",
+          "Stephen Schuler"
         ],
-        "notes": "Form D (Circleback Lending, Inc., Boca Raton FL, CIK 1595100, incorporated in Delaware in 2013, industry 'Other Banking and Financial Services'): Equity only, date of first sale Dec 19, 2013, $1,899,998 offered and sold, 8 investors; it is the company's first Form D. No press report of the round was found, so the Form D first-sale month is the date. The filing gives no series label; 'Seed' is assumed because it is the first equity raise of a company incorporated that year. Investors are not named (related persons: Michael Solomon, Todd Walters, Edward J. Murphy). Post-money not reported: 1,899,998 / 0.20 = 9,499,990 (no later reported valuation, so no cap)."
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1595100/000159510013000001/primary_doc.xml",
+          "https://www.prweb.com/releases/2014/01/prweb11466795.htm"
+        ],
+        "notes": "Form D (Circleback Lending, Inc., Boca Raton FL, CIK 1595100, incorporated in Delaware in 2013, industry 'Other Banking and Financial Services'): Equity only, date of first sale Dec 19, 2013, $1,899,998 offered and sold, 8 investors; it is the company's first Form D. No press report of the round was found, so the Form D first-sale month is the date. The filing gives no series label; 'Seed' is assumed because it is the first equity raise of a company incorporated that year. Investors are not named (related persons: Michael Solomon, Todd Walters, Edward J. Murphy). Post-money not reported: 1,899,998 / 0.20 = 9,499,990 (no later reported valuation, so no cap). Verifier: first press report PRWeb Jan 8, 2014 (within 6 months of the Form D first sale), so the entry date is 2014-01 and the company is in the 2014 pool."
       },
       {
         "date": "2014-06",
@@ -649,8 +654,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verifier 2026-12-08: entry date 2013-12 -> 2014-01 (PRWeb Jan 8, 2014); moves to the 2014 pool; leads added."
     },
     "research_notes": "WEAK SPOTS: (1) no press coverage of any equity round was found, so every round is Form D only: amounts, dates and investor counts from EDGAR; investors are not named anywhere (real_investors left empty); round labels (Seed, Seed, Series A) are assumptions because the filings give none, and they set the estimate-rule dilution; (2) the Feb 2015 debt-only Form D ($2M) is treated as convertible notes that converted into the Jun 2015 round (its clarification says the amount sold includes converted notes); if they were separate, total funding is unchanged under the rules (debt ignored); (3) shutdown year: stopped lending Oct 2016 (deBanked citing Bloomberg), 'out of business' by Mar 2017 (TechCrunch); a verifier may prefer 2017; (4) Failory lists the company as started in 2012, but the Form D says incorporated 2013 and the Dec 2013 Form D is its first; no earlier outside round found. The $500M Jefferies loan-purchase facility (deBanked) is debt and is excluded. Entry < $5M. Discovery: fintech failure list (Failory, names only), then EDGAR."
   },
@@ -723,8 +728,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) seed amount and date are press-only (no Form D for the 2013 seed on EDGAR full-text search); (2) outcome uses the 0.5x undisclosed-price rule; CA's 10-K/10-Q were not read line by line, only full-text searched for 'Runscope' (no hit), so a verifier may check CA's FY2018 10-K acquisitions note; (3) the seed launched at the same time as the product (May 2013), so pitch facts before the round are thin. Founders came from Twilio and IFTTT (a pitch card must not name them). Entry below $5M. Discovery: sector lane, enterprise developer tools acquired by public companies."
   },
@@ -787,8 +792,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Seedtable (non-allowed site, search snippet only) lists a 'Series A, December 2012, $6.6M' as well as the April 2013 round; only one Series A Form D exists (first sale 2013-04-01) and CB Insights' $8.75M total equals the two Form Ds, so this looks like the same round mis-dated, not an earlier round; a verifier should confirm there is no 2012 Form D or press report (Sano rule); (2) the 2014 note may have sold more than $2.25M after the filing (offered $4.5M; no amendment found); (3) outcome is the 0.5x undisclosed-price rule; Prysm (private) gave no terms; (4) investors are not named in any allowed source (Artiman Ventures is linked only through the founder's EIR profile), so real_investors is empty. The company was in stealth at the Series A, so a pitch card would be pitch_time. Entry >= $5M. Discovery: EDGAR 2013 'Series A Preferred' Form D list, outcome from acquisition news (enterprise software)."
   },
@@ -846,8 +851,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) outcome: every source says Airbnb 'acquired' Vamo, but AFP calls it an acqui-hire and the product shut down; if Tianyun reads it as a team-only deal, the value becomes a $0 shutdown (failure either way); (2) no Form D, so the $1.6M amount and Jul 2013 date are press-only; (3) HQ Seattle comes from TravelMole (GeekWire, which also says Seattle, returned 403); (4) founded 2012 per TravelMole. The company was pre-launch at the round, so a pitch card would be pitch_time. Founder is an ex-Facebook manager (a pitch card must not name Facebook). Entry below $5M. Discovery: TechCrunch 2013 'stealth' coverage, outcome from acquisition news (consumer travel)."
   },
@@ -955,8 +960,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Tianyun 2026-12-08: value stays $10.87M (closing payment to shareholders after assumed debts), not the $14M headline."
     },
     "research_notes": "WEAK SPOTS: (1) Outcome value: the 8-K's $14M headline vs the $10,872,753 net closing payment in stock (after $1.67M assumed Decathlon debt and a $1.46M working-capital deficit) vs the $10.0M accounting fair value; I used $10,872,753 as the price paid for the equity. It is a failure under all three (total funding ~$22.6M). Earn-out (up to $16M in stock, sales >= $18M within 24 months) not counted; verifier may check Red Cat's later 10-Q/10-K for whether any tier was earned (Red Cat's total revenue was well below $18M in that window as far as I know, but I did not confirm in a filing). (2) Entry: an earlier $150K angel investment (known size, under $500K; Utah Business essay; BYU says 2014) means the Dec 2015 $2.8M seed is the entry under the small-round rule; the Thiel Fellowship $100K is a personal grant. (3) Series A amount and date: founder says Oman led with $10M in summer 2017; KSL (2019) says a $13.5M Series A; I used $13.5M as the final total dated 2017-06 (estimated). Not game-driving for the entry. (4) Total funding = 150,000 + 2,800,000 + 3,000,000 + 13,500,000 + 3,124,971 = 22,574,971; excludes the $100K Thiel grant, PPP loans, the Dec 2020 $2M Decathlon revenue-based loan, a 2021 Forward Financing advance, and a $350K May 2021 note from an existing equity investor (repayable on demand; still a liability at closing, so treated as debt). KSL's 'over $20 million' (May 2019) is roughly consistent. (5) Pelion as seed lead is inferred from the two Pelion directors on the Form D. Forge Global not checked. Founder: George Matus (pitch card must avoid the 'teen founder / Thiel Fellow' identifiers)."
   },
@@ -976,20 +981,6 @@
       "https://www.sec.gov/Archives/edgar/data/1646988/000164698817000001/primary_doc.xml"
     ],
     "rounds": [
-      {
-        "date": "2015-05",
-        "type": "Seed",
-        "amount": 750000,
-        "post_money": 3750000,
-        "post_money_estimated": true,
-        "post_money_basis": "estimate_rule",
-        "instrument": "convertible_note",
-        "leads": [],
-        "sources": [
-          "https://www.sec.gov/Archives/edgar/data/1646988/000164698815000002/primary_doc.xml"
-        ],
-        "notes": "Form D (Nebbiolo Technologies, Inc., Delaware 2015, 860 Hillview Court, Milpitas CA; new notice): securities Debt plus Other 'Convertible Note', date of first sale 2015-05-28, offering and amount sold $750,000, 1 investor (identity not disclosed); related person Flavio Bonomi (executive officer). No press report found, so the Form D date is used. This is the company's first outside money (incorporated 2015; no earlier Form D on EDGAR). At $750K a $250K check fits under the 50% limit, so it is the entry round. No valuation cap reported: estimate rule 750,000 / 0.20 = 3,750,000."
-      },
       {
         "date": "2015-10",
         "type": "Series A",
@@ -1048,8 +1039,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Tianyun 2026-12-08: entry moved from the May 2015 $750K note (one unnamed investor, not shown to be outside) to the Oct 2015 $3.53M Series A-1. The May 2015 note ($750,000, Form D, one unnamed investor) is removed from the round list because it is not shown to be outside money; its money stays in total funding. Note source: https://www.sec.gov/Archives/edgar/data/1646988/000164698815000002/primary_doc.xml"
     },
     "research_notes": "WEAK SPOTS: (1) Outcome coded as an asset sale ($0 shutdown): TTTech's release says it acquired Nebbiolo's 'core technology and strategic customers' (the headline says 'Nebbiolo Technologies business'); it never says it bought the company or its shares. Mergr/CB Insights list it as an acquisition. Verifier should confirm the asset-sale reading. (2) Entry is a $750K convertible note from one undisclosed investor (May 2015 Form D, Debt + Other 'Convertible Note'); I could not confirm the investor is not a founder. (3) Total funding = sum of the four Form D amounts sold (750,000 + 3,534,562 + 500,000 + 1,000,000 = 5,784,562), flagged as estimated because the Form Ds do not say whether the notes converted into the A-1/A-2 rounds (possible double count; without the notes the total is 4,534,562). CB Insights (not an allowed source) shows $5.46M. A failure either way. (4) No press coverage of any round was found, so all dates are Form D first-sale dates; investors unnamed (Toshiba was a 2018 commercial partner, not a confirmed investor). (5) Founders per TTTech release: Chandra Joshi (CEO), Kannan Devarajan; Form D lists Flavio Bonomi (ex-Cisco fog-computing lead) as president. Pitch card must avoid 'fog computing' coinage and the Cisco link."
   },
@@ -1132,8 +1123,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) The Form D says the issuer was incorporated in 2010 and was formerly White Box VR Inc. and White Box Games Inc.; press says Envelop was founded in July 2014. No source mentions outside money raised by White Box Games before the June 2015 seed, and UploadVR's $7.5M total equals the seed plus Series A, but a verifier should check for an earlier outside round under the old name (rule c). UploadVR (Jan 2016) mentions 'the angel and seed rounds' without amounts. (2) Seed Form D (Feb 2015) shows $0 sold and no amendment, so the seed amount and date are the press figures ($2M, June 2015). (3) Series A uses the SEC total $5,550,074, which includes the GV tranche announced Jan 2016 (same Form D offering, first sale 2015-10-30). (4) Shutdown sourced to UploadVR (GeekWire blocks fetches). Entry round is the $2M seed (not >= $5M). Team: CEO and CTO were veteran game-studio executives (Uber Entertainment); pitch card must not name them or the studio."
   },
@@ -1154,7 +1145,7 @@
     "total_funding_estimated": true,
     "rounds": [
       {
-        "date": "2015-06",
+        "date": "2015-07",
         "type": "Seed",
         "amount": 2558248,
         "post_money": 12791240,
@@ -1165,9 +1156,10 @@
         ],
         "sources": [
           "https://www.sec.gov/Archives/edgar/data/1647763/000164776315000002/primary_doc.xml",
-          "https://techcrunch.com/2016/04/07/airmap-raises-15m-series-a-round-to-develop-its-airspace-management-system-for-drones/"
+          "https://techcrunch.com/2016/04/07/airmap-raises-15m-series-a-round-to-develop-its-airspace-management-system-for-drones/",
+          "https://globalventuring.com/blog/2015/08/14/airmap-charts-2-6m-seed-round/"
         ],
-        "notes": "Form D (AirMap, Inc., previously NoFlyZone, Inc., Delaware, incorporated 2015, 1460 4th Street, Santa Monica): equity, date of first sale 2015-06-30, total offering $2,683,250, amount sold $2,558,248, 10 investors; Bilal Zuberi (Lux Capital) a director. TechCrunch (Apr 7, 2016): the earlier seed was $2.6 million, led by Lux Capital. Per rule (b) the SEC amount sold ($2,558,248) is used. The press report of the seed was not opened (a search snippet dates it July 2015), so the Form D first-sale month is used. Post-money not reported: 2,558,248 / 0.20 = 12,791,240."
+        "notes": "Form D (AirMap, Inc., previously NoFlyZone, Inc., Delaware, incorporated 2015, 1460 4th Street, Santa Monica): equity, date of first sale 2015-06-30, total offering $2,683,250, amount sold $2,558,248, 10 investors; Bilal Zuberi (Lux Capital) a director. TechCrunch (Apr 7, 2016): the earlier seed was $2.6 million, led by Lux Capital. Per rule (b) the SEC amount sold ($2,558,248) is used. The press report of the seed was not opened (a search snippet dates it July 2015), so the Form D first-sale month is used. Post-money not reported: 2,558,248 / 0.20 = 12,791,240. Verifier: first press report is July 2015 (FinSMEs dated Jul 29, 2015, seen in search results, site blocks automated access; Global Corporate Venturing Aug 14, 2015 cites an earlier Wall Street Journal report). Within 6 months of the Form D first sale (2015-06-30)."
       },
       {
         "date": "2016-04",
@@ -1241,8 +1233,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verifier 2026-12-08: entry date 2015-06 -> 2015-07 (first press report); same year."
     },
     "research_notes": "WEAK SPOTS: (1) Total funding = SEC seed 2,558,248 + press Series A 15M + press Series B 26M + SEC 2020 round 31,757,664 = 75,315,912 (flagged total_funding_estimated). A database (not allowed as a source) lists about $80M over 10 rounds, so there may be smaller 2018-2019 rounds or notes with no Form D; the 2020 Form D may also include converted notes. This changes only the 0.5x value, not the failure status. (2) Seed date uses the Form D first sale (2015-06-30); a search snippet says the seed was reported in July 2015 but that article was not opened. If a verifier finds it, the date becomes 2015-07 (same year). (3) The 2020 round's series label is a placeholder. (4) A deal-summary site names Macquarie Capital as the seller (unverified); the press release says DroneUp acquired AirMap, Inc., so it is coded as a company acquisition at 0.5x. (5) Forge Global not checked (403 for agents). Entry round $2.56M (not >= $5M). Founders: Ben Marcus and Gregory McNeal (a drone-law professor); pitch card must not name them or the drone makers that used the service."
   }
