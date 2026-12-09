@@ -1,0 +1,69 @@
+{
+  "id": "c0369",
+  "real_name": "New Matter, Inc. (formerly IdeaShaper, Inc.)",
+  "founded": 2014,
+  "hq": "Pasadena, CA",
+  "sector": "Hardware / Consumer 3D Printing",
+  "entry_round_index": 0,
+  "total_funding": 3843000,
+  "total_funding_estimated": true,
+  "total_funding_sources": [
+    "https://www.sec.gov/Archives/edgar/data/1627189/000162718914000001/primary_doc.xml",
+    "https://prnewswire.com/news-releases/leading-consumer-3d-printing-company-new-matter-raises-65m-in-series-a-funding-300033610.html"
+  ],
+  "rounds": [
+    {
+      "date": "2015-02",
+      "type": "Series A",
+      "amount": 3843000,
+      "post_money": 17468182,
+      "post_money_estimated": true,
+      "post_money_basis": "estimate_rule",
+      "leads": [
+        "Alsop Louie Partners"
+      ],
+      "sources": [
+        "https://prnewswire.com/news-releases/leading-consumer-3d-printing-company-new-matter-raises-65m-in-series-a-funding-300033610.html",
+        "https://fortune.com/2015/02/10/term-sheet-tuesday-february-10/",
+        "https://www.sec.gov/Archives/edgar/data/1627189/000162718914000001/primary_doc.xml"
+      ],
+      "notes": "Press release (PR Newswire, Pasadena, Feb 10, 2015): New Matter 'announced today the close of its Series A Funding round of $6.5M', led by Alsop Louie Partners with Arden Road Investments, Biotechonomy, Dolby Family Ventures, First Round Capital, Idealab and frogVentures; Fortune Term Sheet (Feb 10, 2015) lists the same $6.5M Series A. Form D (New Matter, Inc., formerly IdeaShaper, Inc.; Delaware, incorporated 2014; 130 W. Union St., Pasadena; signed 2014-12-04; the only Form D on EDGAR for CIK 1627189, no amendment): equity plus 'security to be acquired', first sale 2014-11-21, offering $7,600,000, amount sold $3,843,000, 6 investors. Amount = SEC amount sold ($3,843,000) per rule (b), press $6.5M noted. Date = first press report (2015-02-10), which is less than 6 months after the Form D first sale (2014-11-21). Post-money not reported: 3,843,000 / 0.22 = 17,468,182 (no later round found, so no cap)."
+    }
+  ],
+  "outcome": {
+    "type": "shutdown",
+    "year": 2018,
+    "value": 0,
+    "estimated": false,
+    "sources": [
+      "https://3dprint.com/203045/new-matter-shuts-down/"
+    ],
+    "notes": "3DPrint.com (Feb 8, 2018): New Matter announced it was closing at the end of February 2018; CEO Steve Schell said the company's aspirations 'simply don't fit profitably' in the desktop 3D printing market; a going-out-of-business sale of filament and parts, store support until mid-summer 2018. No sale of the company or its assets is reported (search snippets say Robo 3D later took over customer support for MOD-t owners; not an acquisition, page not opened). Shutdown ($0)."
+  },
+  "real_investors": [
+    "Alsop Louie Partners",
+    "First Round Capital",
+    "Idealab",
+    "Dolby Family Ventures",
+    "frogVentures",
+    "Arden Road Investments",
+    "Biotechonomy"
+  ],
+  "pitch_facts": [
+    {
+      "date": "2015-02",
+      "metric": "crowdfunding preorders",
+      "value": "over 2,600 units",
+      "quote": "pre-sold over 2,600 units on Indiegogo, raising more than $680,000",
+      "sources": [
+        "https://prnewswire.com/news-releases/leading-consumer-3d-printing-company-new-matter-raises-65m-in-series-a-funding-300033610.html"
+      ]
+    }
+  ],
+  "pitch_card": null,
+  "verification": {
+    "status": "dropped",
+    "notes": "Dropped 2026-12-09 (rule c): Built In (June 4, 2014) says First Round, Alsop Louie and an angel had backed it since January 2014, earlier outside money of unknown size before the 2015 Series A."
+  },
+  "research_notes": "WEAK SPOTS: (1) Entry amount: the only Form D (filed Dec 2014, no amendment) shows $3,843,000 sold of a $7.6M offering, while the Feb 2015 press release says the $6.5M Series A closed. SEC amount used per rule (b); this keeps the round under $5M. If Tianyun prefers the press figure when the Form D is an early interim filing with no amendment, the amount would be $6.5M (post 29,545,455). (2) Earlier money: the company is 'an operating company of Idealab' (incubator, chairman Bill Gross). Idealab is listed as a Series A participant; no earlier Idealab funding amount or date is reported in any source opened. Under the Cure Forward decision an incubating fund counts as outside money, so undisclosed pre-Series A Idealab money would trigger rule (c) skip; I found no evidence of such a round (press release: founded 2014, first funded through Indiegogo; one aggregator lists 1 funding round), so the Series A is treated as the entry round. The Indiegogo campaign (May 2014, >$680K preorders) is crowdfunding, not equity. (3) Total funding = SEC Series A amount only, flagged estimated (press total $6.5M). (4) No later rounds found (search for 2016-2017 funding found none). Pitch card must not name Idealab, Bill Gross, Indiegogo, or the MOD-t."
+}

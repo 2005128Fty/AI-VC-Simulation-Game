@@ -4,7 +4,7 @@ Read and follow `logs/research-brief-failures.md` (v5) and the v3 brief it point
 
 ## Priority
 - Every record is a failure (shut down, or sold for less than total funding) with its entry round in your year.
-- **At least 3 of your 6 entry rounds should be $5M or more** (SEC amount when a Form D exists). Most well-known failures are already taken; dig into less famous ones.
+- Entry rounds of any size are fine (Tianyun, 2026-12-09: accept smaller rounds; don't spend extra effort hunting $5M+ rounds). Most well-known failures are already taken; dig into less famous ones.
 
 ## Lanes (start from the failure or the filing, not from accelerator lists)
 - **`sec`:** EDGAR full-text search via WebFetch with a date range in your entry year, e.g. `https://efts.sec.gov/LATEST/search-index?q=%22Series%20A%20Preferred%22&forms=D&dateRange=custom&startdt=2013-01-01&enddt=2013-12-31` (also try sector words). Pick startups with sizable equity sold, then look for a later shutdown, bankruptcy, asset sale or small sale.

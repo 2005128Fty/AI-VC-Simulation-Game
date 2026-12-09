@@ -54,6 +54,11 @@ Research: 6 agents (brief `logs/research-brief-wave4.md`, with the new `funding`
 - **Numerify:** no Form D; TechCrunch (2013-10) says the money closed in late 2012. Look for an earlier press report (it would move the entry to 2012).
 - **Fleetsmith:** dated by the Form D (no press at the time); Apple price undisclosed (0.5×); confirm total funding $39.1M.
 
+## Verification (fresh agents, 2026-12-09)
+- **2 verifiers, 17 records:** **15 verified, 2 dropped** (Green Chef under the Sano rule; New Matter under rule c). All 15 are failures; 3 have entry rounds of $5M or more.
+- **Corrections (logged in `logs/errors.md`):** b8ta entry 2015-07 → 2015-12 (first press report, TechCrunch); Flashnotes gets a working shutdown source.
+- **Weak spots resolved:** CreativeLive has no later equity Form D (SEC $3.75M stands; Fiverr's $9.33M excludes a $1.5M retention bonus); Switchcam's accelerator money was about $20K; Stackdriver, Cask Data and Desti were acquisitions of the company itself; Paxata's "Debt" box is notes converted inside the same Series A filing; Kapow's June and December 2012 money is one Series A by the company's own releases (multi-closing rule); Numerify stays 2013 (first press report Oct 2013, no Form D); Fleetsmith keeps its Form D date. Twist still has only Wikipedia (citing the company's own post) for its shutdown.
+
 ## Skipped (so later batches don't re-check)
 - Entry round not in the lane's year: Piston Cloud, Yesware, Citymaps, Cleave, ALDEA, Luvocracy (2013), Kenandy, Grovo, Romotive, Gyft, Amiato (2012 entry; a draft is in the w5-2013-funding working folder), Nextbit (2014 entry), Troops (2015), GrokStyle (2017), ATTN: (2014), Open Listings, Bowery Farming, Essential, Chowbotics, Eyefluence, Fieldlens
 - Earlier round or money of unknown size/date: Curalate, Quarterly, 500friends, Vicarious, Ambri, AgilOne, SumAll, MobileSpan, Proximal Data, Upthere, VoloAgri, Prevoty, UNIFi Software, Colabo, Semantic Machines, Heal, Knod, Stringify, WiseBanyan, Mezi, Predata, Geenee, Arterys

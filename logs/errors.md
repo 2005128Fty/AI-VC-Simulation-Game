@@ -55,3 +55,7 @@ Error types: invented number · bad source · wrong date · wrong outcome · hin
 | 2026-12-08 | wrong outcome | c0320 Reflektive | Missed a $60M Series C (Feb 2018, TPG Growth), so dilution after 2017 was understated. | Verification (batch 17) | Round added (post-money by estimate rule); total funding $100M → $101.6M |
 | 2026-12-08 | wrong date | c0333 Civil Maps | Missed earlier money ("almost $3 million" before the July 2016 seed, no date or Form D). | Verification (batch 17) | Dropped (rule c) |
 | 2026-12-08 | wrong date | c0326 Phosphorus | Predecessor Recombine (same team and address) raised outside money in 2014–2015. | Verification (batch 17) | Dropped (Tianyun) |
+| 2026-12-09 | wrong date | c0368 b8ta | Entry dated to the Form D first sale; TechCrunch first reported the round on Dec 9, 2015 (within 6 months). | Verification (batch 19) | Entry 2015-07 → 2015-12 |
+| 2026-12-09 | wrong date | c0362 Green Chef | Missed a possible Sept 2014 seed ($1.5–1.7M) listed on non-allowed sites; it would move the entry year. | Verification (batch 19) | Dropped (Sano rule) |
+| 2026-12-09 | wrong date | c0369 New Matter | Missed earlier outside money (investors since January 2014, amount unknown). | Verification (batch 19) | Dropped (rule c) |
+| 2026-12-09 | bad source | c0360 Flashnotes | Cited shutdown source (EdSurge) returns 404. | Verification (batch 19) | The Bookseller added |

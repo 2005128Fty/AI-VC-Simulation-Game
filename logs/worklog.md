@@ -531,3 +531,9 @@
 - **What went wrong:** the scratchpad was cleared during the usage-limit break, losing the claims list and briefs (no records were lost); the 5-hour limit stopped six agents; the web-search cap stopped four lanes early (13 ids empty); I again added up agent reports wrong in two progress messages (said 25 and 30; the files had 28 and 33). Large 2015 entry rounds are now scarce (none in this wave).
 - **How it was fixed:** brief kept in the project; resumed stopped agents after the reset; counted from the files before reporting totals.
 - **Tianyun's time:**
+
+## 2026-12-09 — Batches 19–20 (wave 5 of the remaining failures)
+- **What I did:** added a `funding` lane (start from entry-year funding announcements, then look for later failures) and ran 6 lanes (2012 funding and news, 2013 funding, 2015 funding and news, 2016 funding). They wrote 17 failure records; combined into batches 19–20 (no duplicates, 0 validation errors). 2 fresh verifiers checked them: 15 verified, Green Chef dropped (Sano rule) and New Matter dropped (rule c), b8ta's date corrected. Tianyun decided the next waves should accept smaller entry rounds instead of pushing for $5M+ rounds.
+- **What went wrong:** the 5-hour usage limit stopped all six lanes twice; the funding lanes for 2013, 2015 and 2016 found 0–1 records each (failures with $5M+ first rounds are nearly all in the dataset already). I again misreported a running total (said 18 when the files held 14).
+- **How it was fixed:** resumed lanes after each reset; the next waves use sector and SEC lanes for the remaining years.
+- **Tianyun's time:**

@@ -112,8 +112,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Entry date. No Form D exists, so the round is dated to its first press report (Oct 2, 2013), but TechCrunch says the money was 'actually raised ... late last year' (late 2012). By the literal round-date rule (the 6-month rule only applies to an SEC first-sale date) this is a 2013 entry; if Tianyun prefers the reported close, it would move to the 2012 pool. (2) Entry amount: 2013 press says $8M; the company's 2014 release says $8.25M (used). No SEC amount. (3) Total funding $88.25M is the sum of four press-reported rounds; no source states the total directly, and Silicon Valley Bank (named as an investor in 2018 coverage) may have been a lender (debt is excluded). (4) Outcome uses the 0.5x undisclosed-price rule; Digital.ai is private and no price or hint of a good outcome was found. (5) All post-money values use the estimate rule. Product: a cloud analytics platform that combines data from a company's separate SaaS and IT applications (later focused on IT service analytics). Founders: CEO Gaurav Rewari (ex-Oracle VP of product management) and Srikant Gokulnatha; the pitch card must describe the team by roles only. The company was in stealth at the round (product launch expected in Q1 2014), so the card should be written as a pitch-time card."
   },
@@ -207,8 +207,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Entry round is under $5M ($3.1M seed). (2) The seed was never reported in the press at the time; it is dated by the Form D first sale (2016-03-14) and its lead is a judgment call (Index Ventures' Ilya Fushman is a director on the Form D; TechCrunch names Index and Harrison Metal as seed investors). (3) The company was incorporated in 2014 as Techmate, Inc.; no earlier outside round was found in any source opened (TechCrunch says it 'launched in 2016'; the 2016 Form D is its first), but a verifier should check for pre-2016 angel money. (4) Total funding is the sum of the three Form Ds ($39.10M); TechCrunch says 'more than $40 million' (press Series A $7.7M vs SEC $6.70M; the Series B Form D includes converted notes). (5) Acquisition price undisclosed; 0.5x rule applies because Apple acquired the company itself. Founders Zack Blum and Jesse Endahl came from Dropbox and Fandom (pitch card must not name them or those companies, or Apple)."
   }

@@ -114,8 +114,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Entry amount: the only equity Form D shows $3.75M sold (of $4.25M offered, first sale 2012-09-26), while press reported Greylock's investment as $7.5M (Oct 2012) and the Series A as 'just over $8 million' after a March 2013 closing with CAA, WME, CrunchFund and Google Ventures. Rule (b) uses the SEC amount; the gap may be a later tranche or a second closing with no Form D. If Tianyun prefers the multi-closing press total, the entry would be ~$8M. (2) Total funding $58.8M is the company's own figure (May 2017 release); the listed rounds sum to $50.25M at the SEC entry amount ($54.5M at the press amount); the rest is not itemized in any source opened. (3) 2017 round has no series letter in the source. (4) Fiverr's price is from the 20-F XBRL detail pages (R45, R50); the main 20-F text only gives a combined $95.9M for three 2021 acquisitions. CreativeLive later shut down under Fiverr (PetaPixel, Sep 2025), after the exit, so it doesn't affect the record. Founders Chase Jarvis (photographer) and Craig Swanson; CEO at entry Mika Salmi (ex-Viacom Digital) - pitch card must not name them."
   },
@@ -177,8 +177,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Shutdown date and year rest on Wikipedia, which cites only the company's Facebook post (April 1, 2014); no news report of the shutdown was found. (2) No Form D found, so the $6M is the press figure; the lead investor differs between TechCrunch (Bridgescale) and The Next Web (Jeff Skoll). (3) The co-founders invested in the round alongside outside investors (allowed). (4) HQ San Francisco per Wikipedia; Boston.com and Xconomy also covered it. Product: an app that shares your ETA and live location with people you're meeting. Founders Bill Lee (serial founder) and Mike Belshe (ex-Google Chrome engineer, SPDY creator) - pitch card must not name them, Google or Chrome."
   },
@@ -247,8 +247,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Entry date 2012-09 comes from the Boston Business Journal article (Sep 21, 2012) that Wikipedia cites; that article could not be opened (bizjournals blocks fetching). Other sources only say 2012 ('last year' in Sep 2013). No Form D exists to confirm amount or date. (2) Outcome uses the 0.5x undisclosed-price rule for a Google acquisition; no price or hint of a good outcome was found, but Google acquisitions are sometimes above funding. (3) Total funding $15M from TechCrunch 2014 equals the two listed rounds. Founders Dan Belcher and Izzy Azeri, both ex-VMware (pitch card must not name them or VMware). Product: hosted monitoring for apps running on public clouds (AWS, Rackspace); at the Series A the company was months old, so the card is pitch-time (no traction found before Sep 2012)."
   },
@@ -338,8 +338,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Total funding $40M is TechCrunch citing PitchBook; the three Form Ds sum to $21.5M ($2.5M + $5.0M + $14.04M) and press rounds to $32.5M+, so later or strategic money (Ericsson, Cloudera) is not itemized; the 0.5x value ($20M) depends on this total (at $21.5M it would be $10.8M; a failure either way). (2) Series A: Form D shows $5.0M sold of $10M offered; press says $10M (rule b uses the SEC figure; the rest may have closed later with no amendment). (3) Series B Form D amount includes converted debt; no press report of the round. (4) Outcome wording: Google only said Cask 'joined Google Cloud', but TechCrunch reports it as an acquisition with products, customers and staff, so it is coded acquired with the 0.5x rule rather than an asset-only shutdown. Entry round ($2.5M seed, Jan 2012) is in stealth: pitch card should be pitch-time. Founders Todd Papaioannou (ex-Yahoo chief cloud architect) and Jonathan Gray; pitch card must not name them or Yahoo/Facebook."
   },
@@ -422,8 +422,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Total funding: the sum of the rounds (SEC $864,999 + SEC $3,156,064 + press $6.1M = $10,121,063) is used; press totals differ slightly ($10.6M in May 2015, $10.25M in Jan 2016; press says seed rounds totalled $4.5M vs the SEC sum of $4.02M). The 0.5x value would be $5.125M with the $10.25M press total. (2) Entry amount: SEC $864,999 sold vs press $1M; SEC used per rule. (3) Outcome uses the 0.5x undisclosed-price rule; the buyer hired the whole team, and TechCrunch describes it as buying the company, but no price or deal structure is public. (4) The 2013 Series Seed-1 round is SEC-only (no press), so its date is the Form D first-sale date. Founders: one ex-Aster Data (big-data analytics) and one ex-BMW Palo Alto lab (consumer products); the card must not name them or those companies. Product at entry: self-service web tool that imports data from cloud services or CSV files and automatically builds charts; private alpha at the round (pitch-time card, no traction)."
   },
@@ -486,8 +486,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) The $1.2M seed is press-only (no Form D); the round included 500 Startups and Turner Media Camp, both accelerators, so part of the $1.2M may be accelerator money (the article does not split it). (2) Founded year 2011 is inferred: the product existed as Veokami by Sep 2011 (Hypebot, Sep 29, 2011, https://www.hypebot.com/veokami-turns-fans-into-your-bands-live-camera-crew.md, says it won that year's HackLolla hackathon); TechCrunch (Feb 25, 2013) says Switchcam was originally called Veokami. No source gives a formal founding date. (3) Total funding $1.2M: TechCrunch in Feb 2013 and May 2014 mentions only this round; no later round was found. (4) Shutdown month is the article month; the exact date is unknown. Product at entry: syncs fan-shot videos of the same live event from public video sites by audio and stitches them into one multi-angle timeline. Card must not name the founders, investors, the concert-festival hackathon, or the famous performer example in the 2012 article."
   },
@@ -597,8 +597,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Entry round = the Oct 2012 Form D ($1,492,752 sold of $2,045,589; equity and debt both ticked, so part may be notes converting into the Series A; investors not named). Press later calls it Accel's $2M series A; SEC amount used. If the remaining $552,837 was sold later, there is no amendment showing it. (2) Total funding: TechCrunch 2019 says $90M 'according to the company', Global Venturing 2019 says $86M; listed rounds sum to about $60.8M (Global Venturing put the total at ~$62M after the 2016 Series D), so roughly $24-28M of later money (2017-2019; In-Q-Tel's 2014 investment is also undisclosed) is not listed as a round because no opened source gives its date and amount. $90M is used for the 0.5x value ($45M); with $86M it would be $43M. (3) All post-money values are estimates (Forge returned 403). (4) Skipped in batch 11-12 only because its entry year (2012) did not fit that lane. Founders Prakash Nanduri (CEO), Dave Brewster (CTO), Chris Maddox, Nenshad Bardoliwalla; pitch card must not name them or prior employers."
   },
@@ -656,8 +656,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) No Form D found (EDGAR full-text search for 'Waywire' returns nothing), so the entry amount ($1.75M) and date (2012-06) come from press only; the legal entity name was not found. (2) HQ: VentureBeat calls it the site 'from Newark, New Jersey'; no opened source gives an office address (it may have operated from New York). (3) Total funding: TechCrunch gives only the $1.75M seed; VentureBeat says it 'raised just under $2 million'. (4) Outcome: the company was acquired by Magnify (which later took the Waywire name), mostly for Magnify equity, price undisclosed, so 0.5x applies. Founders Cory Booker (then mayor of Newark, later US senator), Nathan Richardson and Sarah Ross: highly recognizable, so the pitch card must avoid the politician-founder detail; a famous-founder concept may still be recognizable."
   },
@@ -784,8 +784,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Company founded 2007 as CityRyde (Philadelphia); no outside funding before the 2012 seed was found, but the CityRyde-era history (2007-2011) is thin; the BBJ Oct 2012 article was unfetchable. (2) Entry amount uses the Form D ($1,120,000) over the press $1M; date 2012-10 by the press rule (first sale 2012-08-15). (3) Total funding ($26.3M) is estimated: notes from 2013 and early 2015 are folded into the 2015 Series A, and the 2018 converted notes ($5.8M) are assumed to be in the 2016-12 Form D; if they were separate 2017 notes, total would be about $32.1M. (4) The 2013 note round is not offered as a follow-on because it is folded into the Series A. (5) HQ: Cambridge, MA per the Jan 2017 press release dateline and Form D addresses; Wikipedia says Boston. (6) Shutdown June 2020; Superpedestrian bought only the scooter unit."
   },
@@ -853,8 +853,8 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) No Form D found, so entry amount and date are press-only; sources conflict on the seed ($1M TechCrunch vs $1.5M BetaKit); $1M is used because it fits the 'over $2 million' total after the $1M extension. (2) Spun out of SRI in 2011; the seed may have closed before the Nov 2012 launch report, but no earlier date or separate earlier round is reported; the date follows the first-press rule. (3) Total funding is 'over $2 million' (VentureBeat) / '$2 million' (TechCrunch); a press-based account cited in search results says $2.55M, not opened. (4) HQ Menlo Park, CA (VentureBeat; SRI press release dateline). CEO Nadav Gur and CTO came from Israel; Carmel Ventures is Israeli, but the company was based in Menlo Park. (5) Outcome: HERE/Nokia acquired the company, price undisclosed, app shut down; 0.5x applies. Entry is below $5M (not a star)."
   },
@@ -944,7 +944,8 @@
       "estimated": false,
       "sources": [
         "https://en.wikipedia.org/wiki/Flashnotes",
-        "https://edsurge.com/news/2016-05-24-gone-in-a-flash-student-notes-marketplace-luvo-formerly-flashnotes-shuts-down"
+        "https://edsurge.com/news/2016-05-24-gone-in-a-flash-student-notes-marketplace-luvo-formerly-flashnotes-shuts-down",
+        "https://www.thebookseller.com/news/note-sharing-marketplace-flashnotes-wound-down-330662"
       ],
       "notes": "Wikipedia: the company (renamed Luvo in 2015) 'was shut down' in May 2016; status inactive. EdSurge (May 24, 2016, 'Gone in a Flash: Student Notes Marketplace Luvo (Formerly Flashnotes) Shuts Down'): Cengage's chief product officer confirmed the company 'had officially wound down'; it had raised more than $14 million. No buyer reported. The EdSurge page returned 404 when fetched; its content is from search-result text."
     },
@@ -972,8 +973,8 @@
     ],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verifier 2026-12-09: The Bookseller added as a shutdown source (EdSurge link returns 404)."
     },
     "research_notes": "WEAK SPOTS: (1) No Form D for the 2012 seed; entry amount and date are press-only (TechCrunch and press release agree on $1.8M, Oct 25, 2012). (2) Founded Dec 2009 by a Kent State student, incorporated in Delaware in 2011, moved to Boston in 2012; no earlier outside money is reported, but 2009-2012 funding history is thin. (3) Total funding: $12.4M from press + SEC amounts, vs 'more than $14 million' (EdSurge); the Feb 2014 round is $1.8M on its only Form D but $3.6M in press. (4) Shutdown May 2016 per Wikipedia and EdSurge (EdSurge page 404 on fetch; quoted via search results). Entry below $5M (not a star)."
   },
@@ -1051,103 +1052,10 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."
     },
     "research_notes": "WEAK SPOTS: (1) Entry round treated as one Series A raised in two closings (Jun 2012 notes + Nov 2012 equity), as the Dec 2012 press release frames it; SEC total $1.25M vs press $1.6M (the June Form D was never amended past $350K sold). If the June notes are instead treated as a separate sub-$500K round, the entry is the Nov 2012 $900K equity (still 2012). Decision for Tianyun. (2) Total funding ($7.84M) is from Form Ds only; no funding after the Dec 2013 offering was found (aggregators: ~$9.1M), so 0.5x may be understated. (3) Outcome: Cvent acquisition Jun 2018, terms undisclosed, 0.5x applies; CB Insights mentions a later 2025 Bizly deal (not an allowed source, not used). (4) Cvent press release page did not load; terms quoted from Techli. Entry below $5M (not a star)."
-  },
-  {
-    "id": "c0362",
-    "real_name": "Green Chef Corp",
-    "founded": 2014,
-    "hq": "Denver, CO",
-    "sector": "Consumer / Food Delivery",
-    "entry_round_index": 0,
-    "total_funding": 67000000,
-    "total_funding_sources": [
-      "https://www.investing.com/news/technology-news/meal-kit-company-green-chef-seeks-to-raise-new-funding-499418",
-      "https://www.foodnavigator.com/Article/2017/07/12/Green-Chef-on-meal-kits-organics-and-the-Amazon-Whole-Foods-deal"
-    ],
-    "rounds": [
-      {
-        "date": "2015-04",
-        "type": "Series A",
-        "amount": 15499999,
-        "post_money": 70454541,
-        "post_money_estimated": true,
-        "post_money_basis": "estimate_rule",
-        "leads": [
-          "New Enterprise Associates"
-        ],
-        "sources": [
-          "https://www.sec.gov/Archives/edgar/data/1638808/000163880815000001/primary_doc.xml",
-          "https://www.builtincolorado.com/articles/155m-series-gives-denver-based-green-chef-big-boost"
-        ],
-        "notes": "Built In Colorado (Apr 14, 2015): '$15.5M Series A' financing from New Enterprise Associates for 'Denver-based Green Chef'; the article mentions no earlier funding. Form D (Green Chef Corp, CIK 1638808, 6400 Broadway, Denver, CO; Delaware, incorporated 2014): equity, first sale 2015-03-27, $15,499,999 offered and sold, 3 investors; directors include NEA's Scott Sandell. This is the company's only Form D, and the CIK was first assigned in 2015, so no earlier Form D exists. The press date is within 6 months of the first sale, so the date is 2015-04. SEC amount used. Post-money not reported: 15,499,999 / 0.22 = 70,454,541; the next round's pre-money is not reported, so no cap."
-      },
-      {
-        "date": "2017-06",
-        "type": "Series B",
-        "amount": 51500001,
-        "post_money": 286111117,
-        "post_money_estimated": true,
-        "post_money_basis": "estimate_rule",
-        "date_estimated": true,
-        "amount_estimated": true,
-        "leads": [],
-        "sources": [
-          "https://www.investing.com/news/technology-news/meal-kit-company-green-chef-seeks-to-raise-new-funding-499418",
-          "https://www.foodnavigator.com/Article/2017/07/12/Green-Chef-on-meal-kits-organics-and-the-Amazon-Whole-Foods-deal"
-        ],
-        "notes": "Later funding after the Series A, worked out from reported totals. Reuters (Liana B. Baker, Jun 26, 2017): Green Chef 'has already raised $67 million'; previous investors include New Enterprise Associates, Greenspring Associates and a division of Australia's Future Fund. FoodNavigator-USA (Jul 12, 2017) repeats $67M from the same investors. 67,000,000 - 15,499,999 = 51,500,001. The dates, number and terms of these later rounds were not found (no further Form D on EDGAR; no press report found), so they are recorded as one Series B dated to the earliest source that supports the money (Reuters, 2017-06), date estimated. Post-money not reported: max(51,500,001 / 0.18 = 286,111,117, 70,454,541 + 51,500,001 = 121,954,542) = 286,111,117."
-      }
-    ],
-    "outcome": {
-      "type": "acquired",
-      "year": 2018,
-      "date": "2018-03",
-      "value": 15301200,
-      "value_basis": "reported",
-      "estimated": false,
-      "sources": [
-        "https://irpages2.eqs.com/download/companies/hellofresh/Hauptversammlung/AGM2019_HF_Annual_Report_2018.pdf",
-        "https://www.federalreserve.gov/releases/h10/20180402/",
-        "https://fortune.com/2018/03/20/hellofresh-buys-organic-green-chef/",
-        "https://www.inc.com/jenna-broughton/the-meal-kit-company-hellofresh-buys-green-chef.html"
-      ],
-      "notes": "HelloFresh SE Annual Report 2018 (audited consolidated statements, notes pp. 77-78): 'On 26 March 2018, the Group acquired 100% of voting interests in Green Chef Corporation'; 'Total consideration transferred in cash 12.3' (MEUR), net assets acquired 7.7, goodwill 4.6. Fortune (Mar 20, 2018): HelloFresh 'did not disclose terms of the acquisition'. HelloFresh is listed in Frankfurt and files no SEC reports, so the audited annual report is the acquirer's filing used. Converted at the Federal Reserve H.10 noon buying rate for Mar 26, 2018 (1.2440 USD per EUR): 12,300,000 x 1.2440 = 15,301,200. Well below the $67M raised, so a failure."
-    },
-    "real_investors": [
-      "New Enterprise Associates",
-      "Greenspring Associates",
-      "Future Fund (Australia)"
-    ],
-    "pitch_facts": [
-      {
-        "date": "2015-04",
-        "metric": "price",
-        "value": "up to $14.99 per person per meal",
-        "quote": "the most expensive package costs $14.99 per person",
-        "sources": [
-          "https://www.builtincolorado.com/articles/155m-series-gives-denver-based-green-chef-big-boost"
-        ]
-      },
-      {
-        "date": "2015-04",
-        "metric": "meal plans",
-        "value": "gluten-free, vegetarian, omnivore and carnivore plans",
-        "quote": "plans for gluten-free, vegetarian, omnivorous, and carnivorous diets",
-        "sources": [
-          "https://www.builtincolorado.com/articles/155m-series-gives-denver-based-green-chef-big-boost"
-        ]
-      }
-    ],
-    "pitch_card": null,
-    "verification": {
-      "status": "unverified",
-      "notes": ""
-    },
-    "research_notes": "WEAK SPOTS: (1) Outcome price comes from HelloFresh's audited 2018 annual report (EUR 12.3M cash consideration), not an SEC filing; converted to USD at the Fed H.10 rate for the closing date (2018-03-26). The PDF text was read locally; the verifier should check the business-combination table on p. 78. value_basis 'reported' with estimated false; Tianyun may prefer estimated true because of the currency conversion. (2) Only the Series A is documented round by round. The other $51.5M (67M total per Reuters, Jun 2017) is one combined Series B, amount and date estimated (dated 2017-06, the earliest source). A Jan 2016 Series B appears in database snippets that were not opened, so it is not used. (3) HQ at entry: Form D and Built In give Denver; later sources (FoodNavigator 2017, HelloFresh 2018) give Boulder. (4) No source says outright that there was no seed before the Series A; the only Form D is the 2015 one and Built In mentions no earlier money. Founder Michael Joseph earlier ran Mile High Organics (closed). (5) Reuters says the company expected ~$100M revenue in 2017 (after entry, not a pitch fact)."
   },
   {
     "id": "c0368",
@@ -1168,7 +1076,7 @@
     ],
     "rounds": [
       {
-        "date": "2015-07",
+        "date": "2015-12",
         "type": "Seed",
         "amount": 2750000,
         "post_money": 13750000,
@@ -1178,9 +1086,10 @@
         "leads": [],
         "sources": [
           "https://www.sec.gov/Archives/edgar/data/1646692/000164669215000003/primary_doc.xml",
+          "https://techcrunch.com/2015/12/09/four-nest-alums-are-opening-a-retail-store-to-sell-trendy-tech-gadgets/",
           "https://techcrunch.com/2015/12/09/four-nest-alums-are-opening-a-retail-store-to-sell-trendy-tech-gadgets/"
         ],
-        "notes": "Form D/A (b8ta, inc., formerly Beta Retail, Inc.; Delaware, incorporated 2015; 2660 S. El Camino Real, San Mateo, CA; signed 2015-12-21, amending the original Form D 0001532134-15-000001): security type 'Other: S.A.F.E.', date of first sale 2015-07-13, offering $3,500,000, amount sold $2,750,000, 2 investors. No contemporary press report of the amount: TechCrunch (Dec 9, 2015) says only that b8ta 'has raised an undisclosed amount of funding from venture investors'; TechCrunch (Sep 28, 2016) later calls the earlier money a '$4.5 million seed round' (no date or investors). The first dated report of the round is more than 6 months after the Form D first sale, so the date is the Form D first-sale date (2015-07), and the SEC amount ($2.75M) is used (rule b; the press $4.5M may include later SAFE sales with no Form D). No valuation cap reported: estimate rule 2,750,000 / 0.20 = 13,750,000 (no later reported post-money, so no cap)."
+        "notes": "Form D/A (b8ta, inc., formerly Beta Retail, Inc.; Delaware, incorporated 2015; 2660 S. El Camino Real, San Mateo, CA; signed 2015-12-21, amending the original Form D 0001532134-15-000001): security type 'Other: S.A.F.E.', date of first sale 2015-07-13, offering $3,500,000, amount sold $2,750,000, 2 investors. No contemporary press report of the amount: TechCrunch (Dec 9, 2015) says only that b8ta 'has raised an undisclosed amount of funding from venture investors'; TechCrunch (Sep 28, 2016) later calls the earlier money a '$4.5 million seed round' (no date or investors). The first dated report of the round is more than 6 months after the Form D first sale, so the date is the Form D first-sale date (2015-07), and the SEC amount ($2.75M) is used (rule b; the press $4.5M may include later SAFE sales with no Form D). No valuation cap reported: estimate rule 2,750,000 / 0.20 = 13,750,000 (no later reported post-money, so no cap). Verifier: first press report of the round is TechCrunch, Dec 9, 2015 (amount undisclosed), within 6 months of the Form D first sale, so the entry date is 2015-12."
       },
       {
         "date": "2016-09",
@@ -1282,78 +1191,9 @@
     "pitch_facts": [],
     "pitch_card": null,
     "verification": {
-      "status": "unverified",
-      "notes": ""
+      "status": "verified",
+      "notes": "Verifier 2026-12-09: entry date 2015-07 -> 2015-12 (first press report)."
     },
     "research_notes": "WEAK SPOTS: (1) Entry amount: Form D/A says a $2.75M SAFE (first sale 2015-07-13, 2 investors), while TechCrunch (Sep 2016) calls the seed $4.5M; SEC amount used per rule (b). The two investors are not named in any source opened; the Dec 2015 TechCrunch article says the money came from 'venture investors', so treated as outside money. (2) Founding: Wikipedia says founded December 2015, but the company was incorporated in 2015 and sold the SAFE from July 2015; founded = 2015 either way. HQ at entry from the Form D (San Mateo); later San Francisco. (3) Labels for the 2019-01 ($3.6M) and 2020-08 ($5.06M) Form D equity sales are my judgment (no series named). (4) Total funding is the sum of the listed rounds ($87.34M) and is flagged estimated: the Series B Form D includes $6.16M converted debt, which may overlap the 2016 debt facility, and the press seed figure is $1.75M higher than the SEC amount. Wikipedia's '$39 million' after the Series B appears to include the $8M debt. (5) Series C month (October 2019) comes from an uncited Wikipedia line; Modern Retail confirms the year and amount. Founders Vibhu Norby, Phillip Raub, William Mintun and Nick Mann are ex-Nest (pitch card must not name Nest). Screened for this lane after the batch 16-18 skip list flagged it as a 2015 SAFE."
-  },
-  {
-    "id": "c0369",
-    "real_name": "New Matter, Inc. (formerly IdeaShaper, Inc.)",
-    "founded": 2014,
-    "hq": "Pasadena, CA",
-    "sector": "Hardware / Consumer 3D Printing",
-    "entry_round_index": 0,
-    "total_funding": 3843000,
-    "total_funding_estimated": true,
-    "total_funding_sources": [
-      "https://www.sec.gov/Archives/edgar/data/1627189/000162718914000001/primary_doc.xml",
-      "https://prnewswire.com/news-releases/leading-consumer-3d-printing-company-new-matter-raises-65m-in-series-a-funding-300033610.html"
-    ],
-    "rounds": [
-      {
-        "date": "2015-02",
-        "type": "Series A",
-        "amount": 3843000,
-        "post_money": 17468182,
-        "post_money_estimated": true,
-        "post_money_basis": "estimate_rule",
-        "leads": [
-          "Alsop Louie Partners"
-        ],
-        "sources": [
-          "https://prnewswire.com/news-releases/leading-consumer-3d-printing-company-new-matter-raises-65m-in-series-a-funding-300033610.html",
-          "https://fortune.com/2015/02/10/term-sheet-tuesday-february-10/",
-          "https://www.sec.gov/Archives/edgar/data/1627189/000162718914000001/primary_doc.xml"
-        ],
-        "notes": "Press release (PR Newswire, Pasadena, Feb 10, 2015): New Matter 'announced today the close of its Series A Funding round of $6.5M', led by Alsop Louie Partners with Arden Road Investments, Biotechonomy, Dolby Family Ventures, First Round Capital, Idealab and frogVentures; Fortune Term Sheet (Feb 10, 2015) lists the same $6.5M Series A. Form D (New Matter, Inc., formerly IdeaShaper, Inc.; Delaware, incorporated 2014; 130 W. Union St., Pasadena; signed 2014-12-04; the only Form D on EDGAR for CIK 1627189, no amendment): equity plus 'security to be acquired', first sale 2014-11-21, offering $7,600,000, amount sold $3,843,000, 6 investors. Amount = SEC amount sold ($3,843,000) per rule (b), press $6.5M noted. Date = first press report (2015-02-10), which is less than 6 months after the Form D first sale (2014-11-21). Post-money not reported: 3,843,000 / 0.22 = 17,468,182 (no later round found, so no cap)."
-      }
-    ],
-    "outcome": {
-      "type": "shutdown",
-      "year": 2018,
-      "value": 0,
-      "estimated": false,
-      "sources": [
-        "https://3dprint.com/203045/new-matter-shuts-down/"
-      ],
-      "notes": "3DPrint.com (Feb 8, 2018): New Matter announced it was closing at the end of February 2018; CEO Steve Schell said the company's aspirations 'simply don't fit profitably' in the desktop 3D printing market; a going-out-of-business sale of filament and parts, store support until mid-summer 2018. No sale of the company or its assets is reported (search snippets say Robo 3D later took over customer support for MOD-t owners; not an acquisition, page not opened). Shutdown ($0)."
-    },
-    "real_investors": [
-      "Alsop Louie Partners",
-      "First Round Capital",
-      "Idealab",
-      "Dolby Family Ventures",
-      "frogVentures",
-      "Arden Road Investments",
-      "Biotechonomy"
-    ],
-    "pitch_facts": [
-      {
-        "date": "2015-02",
-        "metric": "crowdfunding preorders",
-        "value": "over 2,600 units",
-        "quote": "pre-sold over 2,600 units on Indiegogo, raising more than $680,000",
-        "sources": [
-          "https://prnewswire.com/news-releases/leading-consumer-3d-printing-company-new-matter-raises-65m-in-series-a-funding-300033610.html"
-        ]
-      }
-    ],
-    "pitch_card": null,
-    "verification": {
-      "status": "unverified",
-      "notes": ""
-    },
-    "research_notes": "WEAK SPOTS: (1) Entry amount: the only Form D (filed Dec 2014, no amendment) shows $3,843,000 sold of a $7.6M offering, while the Feb 2015 press release says the $6.5M Series A closed. SEC amount used per rule (b); this keeps the round under $5M. If Tianyun prefers the press figure when the Form D is an early interim filing with no amendment, the amount would be $6.5M (post 29,545,455). (2) Earlier money: the company is 'an operating company of Idealab' (incubator, chairman Bill Gross). Idealab is listed as a Series A participant; no earlier Idealab funding amount or date is reported in any source opened. Under the Cure Forward decision an incubating fund counts as outside money, so undisclosed pre-Series A Idealab money would trigger rule (c) skip; I found no evidence of such a round (press release: founded 2014, first funded through Indiegogo; one aggregator lists 1 funding round), so the Series A is treated as the entry round. The Indiegogo campaign (May 2014, >$680K preorders) is crowdfunding, not equity. (3) Total funding = SEC Series A amount only, flagged estimated (press total $6.5M). (4) No later rounds found (search for 2016-2017 funding found none). Pitch card must not name Idealab, Bill Gross, Indiegogo, or the MOD-t."
   }
 ]
