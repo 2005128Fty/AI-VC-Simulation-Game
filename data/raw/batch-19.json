@@ -119,19 +119,19 @@
       "region": "Seattle area",
       "sector": "Education",
       "hook": "Expert classes for creative professionals, streamed live and free. Profitable already.",
-      "product": "Studio-quality courses in photography and other creative skills, broadcast live in HD from its own studios. Watching live is free; viewers pay to own the recording.",
-      "traction": "About one million students from over 200 countries and 60 instructors. Profitable since early on.",
+      "product": "Courses in photography and other creative skills, broadcast live from its own studios. Watching live is free; viewers pay to keep the recording.",
+      "traction": "A large worldwide student base and dozens of instructors. Profitable since early on.",
       "terms": "Raising $3.8M at a $17M post-money valuation",
       "sources": [
         {
           "field": "product",
-          "claim": "Live online classroom for creative entrepreneurs; own studios streaming cable-quality HD classes; live classes free, recordings sold at $29 to $149; started with photography and expanded to other subjects",
+          "claim": "Live online classroom for creative entrepreneurs; own studios streaming classes; live classes free, recordings sold; started with photography and expanded to other subjects",
           "date": "2012-10",
           "url": "https://techcrunch.com/2012/10/09/creativelive/"
         },
         {
           "field": "traction",
-          "claim": "One million students from over 200 countries; roster of 60 instructors; the model led to profitability early on and it has remained profitable",
+          "claim": "Students from around the world (one million, 200+ countries); dozens (60) of instructors; profitable early on and since",
           "date": "2012-10",
           "url": "https://techcrunch.com/2012/10/09/creativelive/"
         }
@@ -437,8 +437,8 @@
       "sector": "Enterprise Software",
       "hook": "Big data is everywhere, but building apps on it is hard. This makes it easy.",
       "problem": "Companies want value from fast-growing data, but building applications on big-data infrastructure takes rare specialists.",
-      "product": "A platform, still in stealth, so ordinary developers can build, deploy and run real-time big-data applications.",
-      "team": "Led by the former chief cloud architect of a large web company.",
+      "product": "A developer platform, still in stealth, to build, deploy and run real-time big-data applications.",
+      "team": "Led by a senior infrastructure executive from a large web company.",
       "terms": "Raising $2.5M at a $12.5M post-money valuation",
       "sources": [
         {
@@ -463,7 +463,7 @@
         },
         {
           "field": "team",
-          "claim": "Founder formerly VP and Chief Cloud Architect at a large web company",
+          "claim": "Founder formerly a senior (VP-level) cloud-infrastructure executive at a large web company",
           "date": "2012-01",
           "url": "https://techcrunch.com/2012/01/25/big-vcs-invest-in-big-data-startup-continuuity/"
         }
@@ -1047,8 +1047,8 @@
       "sector": "Transportation",
       "hook": "Bike sharing for places the big city programs can't reach: hotels, offices and apartments.",
       "problem": "Public bike shares serve short one-way trips between docks, not round trips from home, work or a hotel.",
-      "product": "A turnkey fleet placed at the host property. Members text for an unlock code and can lock up mid-trip.",
-      "team": "Founders who have run bike-sharing software since 2007.",
+      "product": "A turnkey, fully managed bike fleet at the host property. Members unlock bikes by phone and can lock up mid-trip.",
+      "team": "Founders who have run bike sharing for years.",
       "terms": "Raising $1.1M at a $5.6M post-money valuation",
       "sources": [
         {
@@ -1059,13 +1059,13 @@
         },
         {
           "field": "product",
-          "claim": "Turnkey bikes-as-a-service for property managers, hotels, employers and universities; members get a code by phone to unlock the bike and can lock it during the trip",
+          "claim": "Turnkey bikes-as-a-service for property managers, hotels, employers and universities; members unlock bikes by phone and can lock them during the trip",
           "date": "2012-10",
           "url": "https://rss.globenewswire.com/news-release/2012/10/18/1005777/0/en/Zagster-Raises-1-000-000-to-Accelerate-National-Rollout-of-Bike-Sharing-Programs-for-Hotels-Employers-and-Real-Estate-Managers.html"
         },
         {
           "field": "team",
-          "claim": "Founded in 2007 under an earlier name as a bike-sharing company",
+          "claim": "Company has run bike sharing for several years (founded 2007 under an earlier name)",
           "date": "2012-10",
           "url": "https://rss.globenewswire.com/news-release/2012/10/18/1005777/0/en/Zagster-Raises-1-000-000-to-Accelerate-National-Rollout-of-Bike-Sharing-Programs-for-Hotels-Employers-and-Real-Estate-Managers.html"
         }
@@ -1146,20 +1146,20 @@
       "region": "SF Bay Area",
       "sector": "Consumer",
       "hook": "Plan a trip by asking in plain English, like talking to a smart travel agent.",
-      "product": "Free tablet app that reads reviews across the web to sum up each place and remembers context between questions. Earns hotel booking fees.",
-      "team": "Led by a founder who just sold a travel app.",
+      "product": "A free app that reads reviews across the web to sum up each place and remembers context between questions. Earns hotel booking fees.",
+      "team": "Led by a repeat founder from mobile travel software.",
       "traction": "Two months of private beta; public beta launching now.",
       "terms": "Raising $1M at a $5M post-money valuation",
       "sources": [
         {
           "field": "product",
-          "claim": "iPad app; users ask in natural language; pulls data from around the web and extracts meaningful facts and sentiment from reviews; context-sensitive follow-up searches; save items into collections; free; takes affiliate fees for hotels booked through the app",
+          "claim": "Tablet app; users ask in natural language; pulls data from around the web and extracts facts and sentiment from reviews; context-sensitive follow-up searches; free; takes affiliate fees for hotels booked through the app",
           "date": "2012-11",
           "url": "https://betakit.com/desti-launches-out-of-sri-to-apply-siri-like-technology-to-travel-planning/"
         },
         {
           "field": "team",
-          "claim": "Emerged in 2011 from a major research institute; CEO founded a mobile travel planning company that was acquired in October 2012",
+          "claim": "CEO previously founded a mobile travel planning company (acquired)",
           "date": "2012-11",
           "url": "https://betakit.com/desti-launches-out-of-sri-to-apply-siri-like-technology-to-travel-planning/"
         },
@@ -1605,20 +1605,20 @@
       "region": "SF Bay Area",
       "sector": "Consumer",
       "hook": "Getting a new gadget into stores takes months. This store takes days.",
-      "problem": "Nine in ten shoppers in a recent survey prefer buying in physical stores.",
-      "product": "A software-run store where shoppers try new devices. Makers pay a monthly subscription, control pricing and marketing, and see real-time conversion data.",
+      "problem": "Most shoppers in a recent survey still prefer buying in physical stores.",
+      "product": "A software-run store where shoppers try new devices. Makers pay a recurring fee, keep control of pricing and marketing, and get live in-store data.",
       "team": "Four founders with hardware engineering, retail marketing and operations experience.",
       "terms": "Raising $2.8M at a $13.8M post-money valuation",
       "sources": [
         {
           "field": "problem",
-          "claim": "Survey: 90 percent of 2,500 shoppers prefer to buy in brick-and-mortar stores; it traditionally takes several months for new companies to get products into retail stores, and with this store only days",
+          "claim": "Survey: most (90 percent of 2,500) shoppers prefer to buy in brick-and-mortar stores; it traditionally takes several months for new companies to get products into retail stores, and with this store only days",
           "date": "2015-12",
           "url": "https://techcrunch.com/2015/12/09/four-nest-alums-are-opening-a-retail-store-to-sell-trendy-tech-gadgets/"
         },
         {
           "field": "product",
-          "claim": "Software-driven brick-and-mortar store for connected gadgets, first store opening that week; companies pay monthly subscriptions for real-time conversion metrics and control over marketing, pricing, inventory and training; staff educate rather than sell",
+          "claim": "Software-driven store for connected gadgets, first store opening that week; companies pay recurring (monthly) fees for in-store metrics and control over marketing, pricing, inventory and training",
           "date": "2015-12",
           "url": "https://techcrunch.com/2015/12/09/four-nest-alums-are-opening-a-retail-store-to-sell-trendy-tech-gadgets/"
         },

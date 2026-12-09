@@ -132,36 +132,36 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "hook": "Run a whole data center as if it were one giant computer.",
+      "pitch_time": true,
+      "later_sources": true,
+      "hook": "Make a company's servers work together as one shared pool of computing power.",
       "problem": "Big applications outgrow single machines, and the open-source software that spreads them across a cluster is complex.",
       "product": "Commercial products and support that make it easy for mainstream enterprise teams, on their own servers or in public clouds.",
-      "team": "Engineers who ran this technology at two large consumer web companies.",
+      "team": "Infrastructure engineers with hands-on experience running large-scale clusters.",
       "terms": "Raising $2.3M at a $11.3M post-money valuation",
       "sources": [
         {
           "field": "problem",
-          "claim": "Large applications outgrew single machines; the open-source cluster manager could run workloads across a datacenter but was complex and needed skilled engineers",
+          "claim": "Large applications outgrew single machines; the open-source cluster manager could run workloads across a datacenter but was complex",
           "date": "2013",
           "url": "https://techcrunch.com/2014/06/09/mesosphere-grabs-10m-in-series-a-funding-to-transform-datacenters/",
           "published": "2014-06-09"
         },
         {
-          "field": "product",
-          "claim": "Pool a datacenter's resources so they act as a single machine; commercializes the open-source project with enterprise products and commercial support for mainstream enterprise developer and ops teams, across on-premises and public clouds",
+          "field": "hook, product",
+          "claim": "Pool a datacenter's resources so they act as one; enterprise products and commercial support for mainstream enterprise teams, across on-premises and public clouds",
           "date": "2013",
           "url": "https://www.datacenterknowledge.com/archives/2014/06/09/mesosphere-raises-10-5m-commercialize-twitter-fail-whale-killer-mesos/",
           "published": "2014-06-09"
         },
         {
           "field": "team",
-          "claim": "Co-founder and CEO helped two large consumer web companies stand up their environments on the technology before founding the company",
+          "claim": "Co-founder and CEO helped large web companies stand up their environments on the technology",
           "date": "2013",
           "url": "https://www.datacenterknowledge.com/archives/2014/06/09/mesosphere-raises-10-5m-commercialize-twitter-fail-whale-killer-mesos/",
           "published": "2014-06-09"
         }
-      ],
-      "pitch_time": true,
-      "later_sources": true
+      ]
     },
     "verification": {
       "status": "verified",
@@ -365,28 +365,28 @@
       "stage": "Series A",
       "region": "New York area",
       "sector": "Media",
-      "hook": "Pro athletes telling their own stories, directly to fans, with no filter.",
-      "problem": "Athletes have few ways to speak directly to fans in their own words.",
-      "product": "A digital publication of first-person stories by athletes, built from long conversations with editors and approved by the athlete before publishing. Video is part of the plan.",
+      "pitch_time": true,
+      "later_sources": true,
+      "hook": "A sports media outlet where the athletes themselves tell the story.",
+      "problem": "Athletes have few ways to reach fans in their own words.",
+      "product": "First-person stories built from long conversations with editors; each athlete approves the piece before it runs. Video is part of the plan.",
       "terms": "Raising $3M at a $13.6M post-money valuation",
       "sources": [
         {
-          "field": "problem, product",
-          "claim": "Created as a means for athletes to offer more direct insight into their lives; first-person pieces built from monologues with questions; staff write from interviews and athletes sign off before publication; launched Oct 2014",
+          "field": "hook, problem, product",
+          "claim": "Created as a means for athletes to offer more direct insight into their lives; first-person pieces; staff write from interviews and athletes sign off before publication",
           "date": "2014-07",
           "url": "https://en.wikipedia.org/wiki/The_Players%27_Tribune",
           "published": "2026"
         },
         {
           "field": "product",
-          "claim": "Athlete-driven media outlet; vision to give athletes a way to connect directly to their fans through authentic editorial content",
+          "claim": "Athlete-driven media outlet connecting athletes directly to fans through editorial content, including video",
           "date": "2014-07",
           "url": "https://techcrunch.com/2015/06/15/derek-jeters-players-club-raises-9-5-million-led-by-nea/",
           "published": "2015-06-15"
         }
-      ],
-      "pitch_time": true,
-      "later_sources": true
+      ]
     },
     "verification": {
       "status": "verified",
@@ -599,25 +599,25 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Consumer",
-      "hook": "Hang out with friends in virtual reality, and bring the web along.",
-      "product": "A shared virtual space where people meet as avatars and open web pages together: watch videos, hold meetings, shop. Works with current headsets; plans for non-headset users to join. Monetization comes later.",
-      "team": "A mechanical engineer and repeat founder leads a 10-person team, backed by about 25 seed investors.",
+      "pitch_time": true,
+      "hook": "Meet friends in virtual reality and do things together, wherever they live.",
+      "product": "A shared virtual space where people meet as avatars: watch videos, hold meetings, shop together. Works with current headsets; non-headset users can join later. Revenue comes later.",
+      "team": "A repeat founder with an engineering background leads a 10-person team, with about 25 seed backers.",
       "terms": "Raising $5.2M at a $26M post-money valuation",
       "sources": [
         {
-          "field": "product",
-          "claim": "Brings 2D web content into shared virtual spaces: watching video together, remote meetings, shopping together; multiplayer environment with floating browser windows; private demos on current VR headsets; planned mouse and keyboard support for non-VR users; monetization not worth exploring until user base is large; in stealth since early 2013, no public demo",
+          "field": "hook, product",
+          "claim": "Shared virtual spaces: watching video together, remote meetings, shopping together; multiplayer environment; demos on current VR headsets; planned mouse and keyboard support for non-VR users; monetization later",
           "date": "2014-07",
           "url": "https://roadtovr.com/altspace-investment-venture-capital-2-5-million-google-ventures-formation-8-shared-vr-browsing-environment/"
         },
         {
           "field": "team",
-          "claim": "Founder and CEO: mechanical-engineering master's, early aerospace employee, MBA, founded a solar company in 2006; 10 employees; about 25 seed investors",
+          "claim": "Founder and CEO: engineering degree, founded a company in 2006; 10 employees; about 25 seed investors",
           "date": "2014-07",
           "url": "https://roadtovr.com/altspace-investment-venture-capital-2-5-million-google-ventures-formation-8-shared-vr-browsing-environment/"
         }
-      ],
-      "pitch_time": true
+      ]
     },
     "verification": {
       "status": "verified",

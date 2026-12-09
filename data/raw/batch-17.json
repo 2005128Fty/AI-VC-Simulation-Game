@@ -310,14 +310,14 @@
       "stage": "Series A",
       "region": "New York area",
       "sector": "Consumer",
-      "hook": "A delivery-only restaurant pairing a well-known restaurant group with startup logistics tech.",
-      "product": "Dishes are tested for how they travel. Data on orders, kitchen speed and couriers guides the menu; customers can try dishes in development.",
+      "hook": "A restaurant built only for delivery, with every dish designed to travel well.",
+      "product": "Dishes are tested for how they hold up on the way. Data on orders, kitchen speed and couriers guides the menu.",
       "traction": "Launched this spring; has since widened its delivery area and added dinner.",
       "terms": "Raising $10.4M at a $47.4M post-money valuation",
       "sources": [
         {
           "field": "product",
-          "claim": "Delivery-only online restaurant; rigorous testing of dishes; analytics on ordering patterns, kitchen efficiency and delivery partners; Labs lets customers order items in development",
+          "claim": "Delivery-only online restaurant; rigorous testing of dishes; analytics on ordering patterns, kitchen efficiency and delivery partners",
           "date": "2016-11",
           "url": "https://www.nrn.com/restaurant-finance/david-chang-s-delivery-service-attracts-7m-in-funding"
         },
@@ -408,20 +408,20 @@
       "region": "SF Bay Area",
       "sector": "Hardware",
       "hook": "Self-driving robots to carry the last stretch of local deliveries.",
-      "product": "A sidewalk robot with four compartments customers unlock by app; it carries up to 100 pounds. Plan: charge for fleet use, not sell robots.",
+      "product": "A sidewalk robot with several lockable compartments that customers open by app. Plan: charge for fleet use, not sell robots.",
       "team": "Three co-founders and one engineer.",
-      "traction": "Pilots on a couple of school campuses; talks with delivery services and large retailers.",
+      "traction": "Early pilot programs under way; talks with delivery services and large retailers.",
       "terms": "Raising $2.1M at a $10.4M post-money valuation",
       "sources": [
         {
           "field": "product",
-          "claim": "Self-driving delivery vehicle with four compartments opened via mobile app; carries up to 100 pounds; plans to sell access and charge for use, not sell robots",
+          "claim": "Self-driving delivery vehicle with lockable compartments opened via mobile app; plans to sell access and charge for use, not sell robots",
           "date": "2016-04",
           "url": "https://fortune.com/2016/04/06/dispatch-carry-delivery-robot/"
         },
         {
           "field": "traction",
-          "claim": "Pilot programs on a couple of school campuses; talks with on-demand delivery services and large retailers",
+          "claim": "Pilot programs (on a couple of campuses); talks with on-demand delivery services and large retailers",
           "date": "2016-04",
           "url": "https://fortune.com/2016/04/06/dispatch-carry-delivery-robot/"
         },
@@ -562,19 +562,19 @@
       "region": "Elsewhere in the US",
       "sector": "Consumer",
       "hook": "Keep your job and live somewhere new every month, alongside a group of peers.",
-      "product": "Professionals travel together for about twelve months; the company handles travel, housing and workspace. Participants pay a deposit plus a monthly fee.",
-      "traction": "Tens of thousands applied for the first group of under 100. About 500 people now travel in six programs.",
+      "product": "Professionals keep their jobs and travel together for a year, moving each month. The company handles travel, housing and workspace for a monthly fee.",
+      "traction": "Applications far outnumbered spots in the first group. About 500 people now travel across several programs.",
       "terms": "Raising $12M at a $54.5M post-money valuation",
       "sources": [
         {
           "field": "product",
-          "claim": "Participants spend a year working abroad, moving each month; covers travel, accommodation and workspace with internet; $5,000 down payment plus $2,000 a month",
+          "claim": "Participants spend a year working abroad, moving each month; covers travel, accommodation and workspace with internet; down payment plus a monthly fee",
           "date": "2016-10",
           "url": "https://techcrunch.com/2016/10/11/remote-year-series-a/"
         },
         {
           "field": "traction",
-          "claim": "About 25,000 applied for the first group of 75; about 500 participants across six programs; 85 employees",
+          "claim": "Far more applicants (about 25,000) than spots (75) in the first group; about 500 participants across six programs",
           "date": "2016-10",
           "url": "https://techcrunch.com/2016/10/11/remote-year-series-a/"
         }
@@ -1475,26 +1475,26 @@
       "region": "SF Bay Area",
       "sector": "Hardware",
       "hook": "Mobile gaming is solitary. This turns a phone into a living-room console for friends.",
-      "product": "An app plus wireless controllers make an Android device plugged into a TV a multiplayer console. No cut of game sales.",
-      "team": "A CEO who co-founded and sold a successful video-game company.",
-      "traction": "A handful of in-house titles; open to outside developers; iOS version coming.",
+      "product": "An app plus wireless controllers turn a phone or tablet connected to a TV into a multiplayer console. No cut of game sales.",
+      "team": "A repeat video-game industry founder.",
+      "traction": "A handful of in-house titles; open to outside developers; a second mobile platform coming.",
       "terms": "Raising $6M at a $27.3M post-money valuation",
       "sources": [
         {
           "field": "product",
-          "claim": "Arena app on Android devices with HDMI output plus Bluetooth controllers; multiple players on a TV; takes no percentage of game sales",
+          "claim": "App on mobile devices with TV output plus wireless controllers; multiple players on a TV; takes no percentage of game sales",
           "date": "2012-12",
           "url": "https://techcrunch.com/2012/12/04/green-throttle-the-new-startup-from-guitar-hero-creator-charles-huang-gets-6m-to-redefine-console-gaming/"
         },
         {
           "field": "team",
-          "claim": "CEO co-founded the game publisher behind a hit franchise, sold to a large game company for a reported $100 million",
+          "claim": "CEO previously co-founded a game publisher that was acquired",
           "date": "2012-12",
           "url": "https://techcrunch.com/2012/12/04/green-throttle-the-new-startup-from-guitar-hero-creator-charles-huang-gets-6m-to-redefine-console-gaming/"
         },
         {
           "field": "traction",
-          "claim": "Built a handful of its own games; opened the platform with an SDK; iOS version in development",
+          "claim": "Built a handful of its own games; opened the platform with an SDK; a version for a second mobile platform in development",
           "date": "2012-12",
           "url": "https://techcrunch.com/2012/12/04/green-throttle-the-new-startup-from-guitar-hero-creator-charles-huang-gets-6m-to-redefine-console-gaming/"
         }

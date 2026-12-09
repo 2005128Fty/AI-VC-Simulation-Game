@@ -210,33 +210,33 @@
       "stage": "Series A",
       "region": "New York area",
       "sector": "Consumer",
-      "hook": "A tablet sketching app loved by millions; the team plans more creative tools.",
-      "product": "Free drawing app built for creating, not consuming, with paid extras. Next: more apps, possibly hardware such as a stylus.",
-      "team": "Designers and engineers from well-known consumer software, gaming and tablet projects at a big tech company.",
-      "traction": "Over 8 million downloads, 80 million creations and top design awards.",
+      "hook": "A tablet creativity app with a large, loyal audience; the team plans more tools.",
+      "product": "A free tablet app for sketching and making things, with paid extras. Next: more apps and possibly hardware.",
+      "team": "Designers and engineers with experience across major consumer software and hardware products.",
+      "traction": "Millions of downloads, tens of millions of creations and top industry design honors.",
       "terms": "Raising $13.9M at a $63.1M post-money valuation",
       "sources": [
         {
           "field": "product",
-          "claim": "Freemium model; free app with paid extras; aims to show tablets are tools for creation, not just consumption",
+          "claim": "Freemium model; free app with paid extras; tablets as tools for creation",
           "date": "2012-10",
           "url": "https://techcrunch.com/2012/10/04/paper-by-fiftythree-now-on-apple-retail-ipads-tops-3-3m-downloads-and-190-years-spent-in-app/"
         },
         {
           "field": "product",
-          "claim": "Plans more apps and possibly hardware such as a stylus",
+          "claim": "Plans more apps and possibly hardware",
           "date": "2013-06",
           "url": "https://techcrunch.com/2013/06/18/fiftythree-a16z/"
         },
         {
           "field": "team",
-          "claim": "Team previously worked on Office, Kinect, Sonos, Xbox and an early Microsoft tablet prototype",
+          "claim": "Team previously worked on major office software, gaming hardware, home audio and an early tablet prototype at large tech companies",
           "date": "2013-06",
           "url": "https://techcrunch.com/2013/06/18/fiftythree-a16z/"
         },
         {
           "field": "traction",
-          "claim": "Downloaded more than 8 million times, with more than 80 million projects; Apple App of the Year and Apple Design Award",
+          "claim": "Downloaded more than 8 million times, with more than 80 million projects; major platform design awards",
           "date": "2013-06",
           "url": "https://techcrunch.com/2013/06/18/fiftythree-a16z/"
         }
@@ -513,20 +513,27 @@
       "stage": "Series A",
       "region": "New York area",
       "sector": "Real Estate",
-      "hook": "Shared city housing rented by the room, with no broker and no strict income tests.",
-      "product": "Private bedrooms in shared homes, with cleaning, supplies, fast Wi-Fi and events included. Building owners sign 5- to 15-year deals and get steady income; the company runs the homes.",
-      "team": "Founder previously co-founded a vocational-education company.",
+      "hook": "Shared city housing rented by the room, with services included.",
+      "problem": "Renting in a big city often means broker fees and strict income requirements.",
+      "product": "Private bedrooms in shared homes, with cleaning, supplies, fast Wi-Fi and events included. Building owners sign 5- to 15-year deals for steady income; the company runs the homes.",
+      "team": "A repeat startup founder.",
       "terms": "Raising $7.4M at a $33.4M post-money valuation",
       "sources": [
         {
+          "field": "problem",
+          "claim": "Application skips brokers and usual income requirements",
+          "date": "2015-07",
+          "url": "https://techcrunch.com/2015/07/16/common-hargreaves/"
+        },
+        {
           "field": "hook, product",
-          "claim": "Flexible shared housing rented by the bedroom, one person per bedroom; application skips brokers and usual income requirements; weekly cleaning, shared supplies, fast Wi-Fi and events included; partners with owners of whole buildings on 5- to 15-year leases for a stable income stream while the company manages property and tenants",
+          "claim": "Flexible shared housing rented by the bedroom; weekly cleaning, shared supplies, fast Wi-Fi and events included; partners with owners of whole buildings on 5- to 15-year leases for a stable income stream while the company manages property and tenants",
           "date": "2015-07",
           "url": "https://techcrunch.com/2015/07/16/common-hargreaves/"
         },
         {
           "field": "team",
-          "claim": "Founder co-founded a vocational education company",
+          "claim": "Founder previously co-founded another startup",
           "date": "2015-07",
           "url": "https://techcrunch.com/2015/07/16/common-hargreaves/"
         }
@@ -675,21 +682,23 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Real Estate",
-      "hook": "Bring factory-style supply-chain discipline to the construction industry.",
+      "pitch_time": true,
+      "later_sources": true,
+      "hook": "Bring factory-style supply-chain discipline to building construction.",
       "problem": "Construction is fragmented. Developers see only the general contractor's marked-up quote, not what subcontractors and materials really cost.",
       "product": "One company that designs, sources, manufactures and builds, so the owner deals with a single firm and costs are controlled end to end.",
-      "team": "A veteran manufacturing CEO and a real-estate investor.",
+      "team": "Founders with deep supply-chain and real-estate experience.",
       "terms": "Raising $996K at a $5M post-money valuation",
       "sources": [
         {
           "field": "problem",
-          "claim": "Developers see only the general contractor's quote with markups, not what subcontractors pay; idea came from a real-estate investor friend describing developers' cost-tracking difficulties",
+          "claim": "Developers see only the general contractor's quote with markups, not what subcontractors pay",
           "date": "2015",
           "url": "https://fortune.com/2017/04/13/flex-katerra-construction/",
           "published": "2017-04-13"
         },
         {
-          "field": "product",
+          "field": "hook, product",
           "claim": "Aims to simplify construction by controlling the entire building process, removing subcontractor bidding; applies the founder's supply-chain know-how",
           "date": "2015",
           "url": "https://fortune.com/2017/04/13/flex-katerra-construction/",
@@ -709,9 +718,7 @@
           "url": "https://en.wikipedia.org/wiki/Katerra",
           "published": "2026"
         }
-      ],
-      "pitch_time": true,
-      "later_sources": true
+      ]
     },
     "verification": {
       "status": "verified",
@@ -791,28 +798,28 @@
       "stage": "Seed",
       "region": "Boston area",
       "sector": "Transportation",
-      "hook": "A ride-hailing app that lets drivers keep the whole fare.",
-      "problem": "Ride-hailing drivers typically give up a fifth to a third of each fare in commission, and riders face surge pricing.",
-      "product": "An app for everyday drivers in their own cars. Drivers pay a small flat fee per ride, or a daily or weekly pass, instead of a percentage. No surge pricing.",
+      "pitch_time": true,
+      "later_sources": true,
+      "hook": "A ride-hailing app built to give drivers a better deal.",
+      "problem": "Ride-hailing drivers typically give up a fifth to a third of each fare in commission, and riders face price spikes at busy times.",
+      "product": "An app for everyday drivers in their own cars. Drivers pay a fixed charge or a time-based pass instead of a percentage, and fares stay steady.",
       "terms": "Raising $9.2M at a $45.8M post-money valuation",
       "sources": [
         {
           "field": "problem, product",
-          "claim": "Works like low-cost ride-hailing with everyday drivers; drivers pay a flat $1 per ride or a fixed daily or weekly fee instead of a 20-30% commission; no surge pricing; riders enter a destination for an upfront fare estimate; began operating in Boston in Sep 2015 (after the round)",
+          "claim": "Low-cost ride-hailing with everyday drivers; drivers pay a fixed amount per ride or a daily or weekly fee instead of a 20-30% commission; no surge pricing (operations began Sep 2015, after the round)",
           "date": "2015-02",
           "url": "https://fortune.com/2015/10/05/uber-challenger-fasten/",
           "published": "2015-10-05"
         },
         {
           "field": "product",
-          "claim": "Fixed $0.99 commission per trip, or $20 daily / $80 weekly fee to keep all fares",
+          "claim": "Fixed commission per trip, or daily / weekly fee",
           "date": "2015-02",
           "url": "https://en.wikipedia.org/wiki/Fasten_(company)",
           "published": "2026"
         }
-      ],
-      "pitch_time": true,
-      "later_sources": true
+      ]
     },
     "verification": {
       "status": "verified",
@@ -1049,28 +1056,28 @@
       "stage": "Seed",
       "region": "New York area",
       "sector": "Consumer",
+      "pitch_time": true,
+      "later_sources": true,
       "hook": "Book a private, ready-to-use campsite on someone's land.",
-      "product": "A booking service for secluded campsites on private land. Each site comes set up with a platform, canvas tent, toilet and storage box; landowners host them.",
-      "team": "A former investment banker who left finance to build it.",
+      "product": "A booking service for secluded campsites hosted by landowners. Each site comes set up with shelter and basic amenities, so campers can simply show up and stay.",
+      "team": "A founder who left a finance career to build it.",
       "terms": "Raising $651K at a $3.3M post-money valuation",
       "sources": [
         {
           "field": "product",
-          "claim": "Founded 2015 as a camping equivalent of a home-sharing marketplace, renting isolated campsites hosted on private land; sites include a wooden tent platform, chemical toilet, storage box and canvas tent; landowners host the sites",
+          "claim": "Founded 2015 to rent isolated campsites hosted on private land; sites include a tent platform, toilet, storage box and tent; landowners host the sites",
           "date": "2015",
           "url": "https://en.wikipedia.org/wiki/Tentrr",
           "published": "2026"
         },
         {
           "field": "team",
-          "claim": "Founder was a New York investment banker who left a stock-exchange job to start the company",
+          "claim": "Founder left a finance job to start the company",
           "date": "2015",
           "url": "https://en.wikipedia.org/wiki/Tentrr",
           "published": "2026"
         }
-      ],
-      "pitch_time": true,
-      "later_sources": true
+      ]
     },
     "verification": {
       "status": "verified",

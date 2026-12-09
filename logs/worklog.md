@@ -537,3 +537,9 @@
 - **What went wrong:** the 5-hour usage limit stopped all six lanes twice; the funding lanes for 2013, 2015 and 2016 found 0–1 records each (failures with $5M+ first rounds are nearly all in the dataset already). I again misreported a running total (said 18 when the files held 14).
 - **How it was fixed:** resumed lanes after each reset; the next waves use sector and SEC lanes for the remaining years.
 - **Tianyun's time:**
+
+## 2026-12-09 — Merge, difficulty test, and pitch cards for the 166 failures
+- **What I did:** Tianyun stopped research at 266 companies. Merged all verified failures into `data/companies.json` (266 records, mix rule met in every year) and re-exported the game. Wrote `scripts/difficulty-sim.js` (1,000 games each for random, spray, biggest-rounds and steady players): a good player (beats 75% of random funds) now lands at 2.4x net, down from 6.4x with the first 100. Then 8 writer agents wrote cards for the 166 failures; 4 fresh agents leak-tested them (79 named correctly with high confidence); 4 rewriters fixed those 79 (32 rewritten, 47 kept as concept-only). Sectors folded into 9 broad groups. Review sheet `data/raw/pitch-cards-04-review.md`.
+- **What went wrong:** tests assumed 100 companies and 20 per year; export ran out of placeholder codenames and reused card codenames; a company named "Seed" tripped the name check on the stage label; writers used about 30 sector labels; one writer guessed a source's publish date. The "back the biggest rounds" strategy still earns 6.0x median, so round size still signals the outcome.
+- **How it was fixed:** tests updated for the larger dataset; codename list extended and card codenames excluded from placeholders; name checks skip the stage field; sectors mapped to 9 groups; the guessed date replaced with "no date shown". The round-size signal is reported to Tianyun as an open decision (no rule changed).
+- **Tianyun's time:**

@@ -135,9 +135,9 @@
       "stage": "Series A",
       "region": "Boston area",
       "sector": "Hardware",
-      "hook": "A complete farm inside a shipping container, growing leafy greens year-round almost anywhere.",
+      "hook": "A complete indoor farm in a box, growing leafy greens year-round almost anywhere.",
       "product": "Insulated containers with hydroponic racks, LED lights and climate controls, simple enough for novice growers. Customers buy units outright.",
-      "team": "Two co-founders who designed hydroponic rooftop farms.",
+      "team": "Two co-founders with hands-on hydroponic design and growing experience.",
       "traction": "Six units in use, about a dozen more committed, and roughly $450,000 in sales over a recent three-month stretch.",
       "terms": "Raising $1.2M at a $5.5M post-money valuation",
       "sources": [
@@ -161,7 +161,7 @@
         },
         {
           "field": "team",
-          "claim": "Founders came up with the idea while consulting on hydroponic rooftop design; CEO had grown hydroponically",
+          "claim": "Founders came up with the idea while consulting on hydroponic design; CEO had grown hydroponically",
           "date": "2013-07",
           "url": "https://tarynplumb.blogspot.com/2013/07/shipping-containers-new-vehicle-for.html"
         },
@@ -267,15 +267,15 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Consumer",
-      "hook": "Group workouts in parks and local spaces, cheaper the more often you go.",
-      "product": "App to find, book and pay for nearby classes from certified trainers who design their own workouts. Price per class falls with weekly attendance.",
+      "hook": "Affordable group workouts led by local trainers in parks and neighborhood spaces.",
+      "product": "An app to find, book and pay for nearby classes. Certified trainers design and run their own workouts, and the company takes care of bookings and payment.",
       "team": "A former consumer-internet CEO turned investor, plus a startup engineer.",
       "traction": "Launching with about 30 weekly workouts at three locations.",
       "terms": "Raising $6.5M at a $29.5M post-money valuation",
       "sources": [
         {
           "field": "hook, product",
-          "claim": "Marketplace for local group workouts in parks and indoor facilities; find, sign up and pay via app or website; certified trainers create their own workouts; drop-in price falls from $15 to $10 to $5 with weekly attendance; first week free",
+          "claim": "Marketplace for local group workouts in parks and indoor facilities; find, sign up and pay via app or website; certified trainers create their own workouts; low drop-in prices",
           "date": "2014-01",
           "url": "https://techcrunch.com/2014/01/23/backed-with-9-8m-from-mayfield-fitmob-wants-to-reinvent-local-group-fitness/"
         },
@@ -469,7 +469,7 @@
       "sector": "Healthcare",
       "hook": "Mobile coaching that helps overweight kids and their families eat healthier.",
       "problem": "Over 30% of US kids are overweight; clinic programs are costly, run during work hours and stigmatizing.",
-      "product": "Food diary, games and coaching built on a licensed clinical eating program. Free automated tier; paid text or live coaching.",
+      "product": "Food diary, games and coaching based on a long-established eating approach. Free automated tier; paid text or live coaching.",
       "traction": "In a 50-child private beta, more than half were losing weight.",
       "terms": "Raising $1.8M at a $9M post-money valuation",
       "sources": [
@@ -481,7 +481,7 @@
         },
         {
           "field": "hook, product",
-          "claim": "Mobile subscription service with food diary, games, challenges and coaching for kids and families; adapts a long-used color-coded diet program licensed from a university clinic; free virtual coaching, $35/month text coaching, $85/month live coaching",
+          "claim": "Mobile subscription service with food diary, games, challenges and coaching for kids and families; adapts a long-used diet program from a clinic; free virtual coaching, paid text and live coaching tiers",
           "date": "2014-05",
           "url": "https://techcrunch.com/2014/05/05/kurbo-health-debuts-a-mobile-service-to-help-fight-childhood-obesity/"
         },
@@ -566,13 +566,13 @@
       "sector": "Hardware",
       "hook": "Wine by the glass at home, without the rest of the bottle going bad.",
       "problem": "Once a bottle is opened, the wine spoils quickly.",
-      "product": "A smart dispenser keeps opened wine fresh for weeks; a touchscreen shows wine details and pairings and takes reorders. Sells the device and refill wines.",
+      "product": "A connected dispenser keeps opened wine fresh far longer, shows details and pairings for each wine and handles reorders. Sells the device and refill wines.",
       "team": "A serial entrepreneur with several successful companies and a veteran consumer-hardware engineer.",
       "terms": "Raising $2.3M at a $11.3M post-money valuation",
       "sources": [
         {
           "field": "problem, product",
-          "claim": "Refillable smart bottle keeps opened wine fresh up to 30 days; touchscreen shows wine history, food pairings and recommendations; reorder from the device; sells the bottle and wines (idea and plan only; no launch results used)",
+          "claim": "Refillable connected bottle keeps opened wine fresh far longer; shows wine history, food pairings and recommendations; reorder from the device; sells the bottle and wines (idea and plan only; no launch results used)",
           "date": "2014",
           "published": "2016-03-28",
           "url": "https://techcrunch.com/2016/03/28/kuvee-raises-6-million-for-smart-wine-bottles/"
@@ -723,26 +723,26 @@
       "region": "Seattle area",
       "sector": "Hardware",
       "hook": "A countertop appliance that brews craft beer at the push of a button.",
-      "product": "Automates all-grain brewing in a few hours; web software logs each batch and shares recipes so beers can be repeated.",
-      "team": "Founders include former big-tech leaders who built mobile and wearable devices.",
-      "traction": "A crowdfunding pre-sale far above its goal, several hundred more pre-orders, first units shipping now.",
+      "product": "Automates the full brewing process in a few hours; web software logs each batch and shares recipes so beers can be repeated.",
+      "team": "Founders include longtime engineering leaders from a large tech company.",
+      "traction": "Strong pre-sales and a backlog of several hundred orders; first units shipping now.",
       "terms": "Raising $2.8M at a $14M post-money valuation",
       "sources": [
         {
           "field": "hook, product",
-          "claim": "Fully automatic all-grain brewing system; add ingredients, set a recipe, beer in about 3.5 hours plus a week of fermentation; web software logs data and records recipes; brewers share and import recipes",
+          "claim": "Fully automatic brewing system; add ingredients, set a recipe, beer in a few hours plus a week of fermentation; web software logs data and records recipes; brewers share and import recipes",
           "date": "2014-05",
           "url": "https://www.geekwire.com/2014/picobrew-raises-1-2m/"
         },
         {
           "field": "team",
-          "claim": "Co-founder spent nearly two decades at a large software company leading teams that developed PDAs, smartphones and wearable computing; another co-founder also a former employee there",
+          "claim": "Co-founder spent nearly two decades at a large software company leading device engineering teams; another co-founder also a former employee there",
           "date": "2014-05",
           "url": "https://www.geekwire.com/2014/picobrew-raises-1-2m/"
         },
         {
           "field": "traction",
-          "claim": "Obliterated its crowdfunding goal, raising $661,026; backlog of 420 crowdfunding units plus several hundred pre-orders; started shipping last week; 16 employees",
+          "claim": "Strong pre-sales (crowdfunding far above goal); backlog of several hundred units plus several hundred pre-orders; started shipping last week",
           "date": "2014-05",
           "url": "https://www.geekwire.com/2014/picobrew-raises-1-2m/"
         }
@@ -958,15 +958,15 @@
       "stage": "Seed",
       "region": "Seattle area",
       "sector": "Enterprise Software",
-      "hook": "An app that pays vetted people for quick expert tasks in their spare time.",
+      "hook": "An app that pays vetted people for quick expert tasks in a few free minutes.",
       "problem": "Online stores need accurate image tags and clean product data so shoppers can find things.",
       "product": "Matches users to short tagging and data tasks by experience, hobbies and answer quality.",
-      "team": "Consumer-internet product and engineering veterans, built inside a venture firm's startup studio.",
+      "team": "Product and engineering veterans from several consumer-internet companies.",
       "terms": "Raising $3.2M at a $16.2M post-money valuation",
       "sources": [
         {
           "field": "hook, product",
-          "claim": "Mobile app pays users for short 'expert insights' tasks in their spare time; matches users to tasks by experience, hobbies and response quality on dozens of criteria",
+          "claim": "Mobile app pays users for short expert-insight tasks in their free time; matches users to tasks by experience, hobbies and response quality on dozens of criteria",
           "date": "2014-12",
           "url": "https://prnewswire.com/news-releases/on-demand-insights-platform-spare5-secures-325-million-from-nea-foundry-group-and-madrona-venture-group-300005890.html"
         },
@@ -978,7 +978,7 @@
         },
         {
           "field": "team",
-          "claim": "Founding team includes former product and engineering leaders from several consumer-internet companies; first spinout of a venture firm's startup studio",
+          "claim": "Founding team includes former product and engineering leaders from several consumer-internet companies",
           "date": "2014-12",
           "url": "https://prnewswire.com/news-releases/on-demand-insights-platform-spare5-secures-325-million-from-nea-foundry-group-and-madrona-venture-group-300005890.html"
         }
@@ -1105,8 +1105,8 @@
       "sector": "Consumer",
       "hook": "A social network with no ads that never sells its users' data.",
       "problem": "Mainstream social networks are built around advertising and user data.",
-      "product": "Simple network allowing real or anonymous identities, still in invite-only beta. Revenue will come from small paid features; ads and data sales are legally ruled out.",
-      "traction": "Invite requests surged last month, peaking at tens of thousands an hour.",
+      "product": "A simple network that allows real or anonymous identities, still in invite-only beta. Revenue will come from small paid features instead of ads.",
+      "traction": "Demand for invitations is running far ahead of what the beta can admit.",
       "terms": "Raising $5.5M at a $25.1M post-money valuation",
       "sources": [
         {
@@ -1117,13 +1117,13 @@
         },
         {
           "field": "hook, product",
-          "claim": "Ad-free network allowing real or anonymous identities, in beta; will not sell ads or user data; plans revenue from small-priced features; legal structure makes ads and data sales impossible",
+          "claim": "Ad-free network allowing real or anonymous identities, in beta; will not sell ads or user data; plans revenue from small-priced features",
           "date": "2014-10",
           "url": "https://techcrunch.com/2014/10/23/ello-raises-5-5-million-legally-files-as-public-benefit-corp-meaning-no-ads-ever/"
         },
         {
           "field": "traction",
-          "claim": "Reportedly about 40,000 invite requests an hour at its peak in September",
+          "claim": "Very high demand for invites at its peak in September (reportedly tens of thousands of requests an hour)",
           "date": "2014-09",
           "url": "https://techcrunch.com/2014/10/23/ello-raises-5-5-million-legally-files-as-public-benefit-corp-meaning-no-ads-ever/"
         }
@@ -1278,9 +1278,9 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Healthcare",
-      "hook": "AI that suggests diagnoses and next steps from a vast medical knowledge map.",
-      "problem": "Care is costly and uneven; nurses and front-line staff need fast help choosing tests and treatments.",
-      "product": "A knowledge graph built from textbooks, journals, public data and anonymized records, sold as APIs inside hospital and insurer systems.",
+      "hook": "Software that helps nurses and front-line clinicians pick the right tests and treatments.",
+      "problem": "Care is costly and uneven; front-line staff need fast, reliable guidance during visits.",
+      "product": "Predictive analytics trained on medical literature, public health data and anonymized records, plugged into hospital and insurer software.",
       "traction": "10 to 20 hospitals, health systems and insurers are piloting it.",
       "terms": "Raising $9M at a $40.9M post-money valuation",
       "sources": [
@@ -1292,7 +1292,7 @@
         },
         {
           "field": "hook, product",
-          "claim": "Medical graph-based predictive analytics engine: predictions about symptoms, medications, risk factors and diagnoses; delivered via APIs into hospital and insurer systems; built from textbooks, journals, public health data and de-identified records",
+          "claim": "Predictive analytics engine: predictions about symptoms, medications, risk factors and diagnoses; delivered via APIs into hospital and insurer systems; built from textbooks, journals, public health data and de-identified records",
           "date": "2014-01",
           "url": "https://www.healthcareittoday.com/2014/01/08/lumiata-raises-4-million-in-series-a-financing-from-khosla-ventures/"
         },

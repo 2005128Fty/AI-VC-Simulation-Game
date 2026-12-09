@@ -115,21 +115,21 @@
       "stage": "Seed",
       "region": "Los Angeles area",
       "sector": "Consumer",
-      "hook": "The thrill of a bargain-bin hunt, rebuilt for shopping on a phone.",
-      "product": "Online-only discount store selling makeup, mugs, decorations and jewelry, most items a couple of dollars. A trendy brand aimed at value-minded young women and moms.",
-      "team": "E-commerce operators, with a serial consumer-brand founder as chairman and a discount-retail strategist.",
+      "hook": "The thrill of a bargain hunt, rebuilt for shopping on a phone.",
+      "product": "An online-only discount store for everyday items like makeup, mugs, decorations and jewelry at very low prices, with trendier picks and a strong brand.",
+      "team": "Former e-commerce executives and a discount-retail strategist.",
       "traction": "30 staff; a mobile app launches within weeks.",
       "terms": "Raising $5.6M at a $27.8M post-money valuation",
       "sources": [
         {
           "field": "product",
-          "claim": "Online-only discount store selling low-cost goods such as makeup, coffee cups, decorations and cheap jewelry, most items $2; trendier items and a strong brand; targets female millennials, Gen-X buyers and moms",
+          "claim": "Online-only discount store selling low-cost goods such as makeup, coffee cups, decorations and cheap jewelry, most items $2; trendier items and a strong brand",
           "date": "2015-12",
           "url": "https://labusinessjournal.com/technology/hollar-raises-12-million-few-months-after-seed-rou/"
         },
         {
           "field": "team",
-          "claim": "Co-founder and executive chairman co-founded several consumer companies; CCO and CTO are former e-commerce executives; COO is a former discount-store strategist",
+          "claim": "CCO and CTO are former e-commerce executives; COO is a former discount-store strategist",
           "date": "2015-12",
           "url": "https://labusinessjournal.com/technology/hollar-raises-12-million-few-months-after-seed-rou/"
         },
@@ -705,14 +705,14 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Hardware",
-      "hook": "A wearables veteran raises its first outside money to bring smart glasses to consumers.",
-      "product": "Head-worn displays for hands-free work: checklists, instructions, notifications. The current headset sells to businesses for a few thousand dollars; consumer products come next.",
-      "traction": "Began with military wearables in 1999; has put tens of millions into smart glasses over about eight years and sold some patents.",
+      "hook": "A long-running hardware maker raises its first outside money to bring smart glasses to consumers.",
+      "product": "Head-worn displays for hands-free work like checklists, instructions and notifications. Sold to businesses at a few thousand dollars a headset; consumer products come next.",
+      "traction": "Has spent years and tens of millions of dollars on smart glasses, and sold some patents.",
       "terms": "Raising $57.5M at a $258M post-money valuation",
       "sources": [
         {
           "field": "hook",
-          "claim": "First outside funding; preparing to enter the consumer market",
+          "claim": "Founded 1999; first outside funding; preparing to enter the consumer market",
           "date": "2016-12",
           "url": "https://techcrunch.com/2016/12/01/smartglasses-maker-odg-scores-58m-in-series-a-led-by-21st-century-fox/"
         },
@@ -724,7 +724,7 @@
         },
         {
           "field": "traction",
-          "claim": "Founded 1999 building wearables for the military; about eight years and tens of millions of dollars spent on smart glasses; sold a set of wearable AR patents in 2014 for around $150 million",
+          "claim": "About eight years and tens of millions of dollars spent on smart glasses; sold a set of wearable AR patents in 2014",
           "date": "2016-12",
           "url": "https://techcrunch.com/2016/12/01/smartglasses-maker-odg-scores-58m-in-series-a-led-by-21st-century-fox/"
         }
@@ -995,10 +995,10 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "hook": "A database that keeps every version of your data and syncs it like code.",
+      "hook": "A database that never forgets: every past version of the data stays available.",
       "problem": "Most databases overwrite old data on each update, so past states are hard to rebuild.",
-      "product": "Decentralized database: copy and edit data offline on many machines, then sync. Edits never erase history; built for very large structured datasets.",
-      "team": "A team of veteran web-browser engineers.",
+      "product": "Data can be copied and edited offline on many machines, then synced. Edits never erase history; built for very large structured datasets.",
+      "team": "Experienced systems engineers from a large tech company.",
       "terms": "Raising $8.1M at a $36.8M post-money valuation",
       "sources": [
         {
@@ -1009,13 +1009,13 @@
         },
         {
           "field": "hook, product",
-          "claim": "Decentralized database inspired by Git: replicate and edit data offline on multiple machines and sync; non-destructive edits; structured data; designed for very large datasets; launched Aug 2, 2016",
+          "claim": "Decentralized database: replicate and edit data offline on multiple machines and sync; non-destructive edits; structured data; designed for very large datasets",
           "date": "2016-08",
           "url": "https://techcrunch.com/2016/08/02/attic-labs-noms-noms/"
         },
         {
           "field": "team",
-          "claim": "Co-founders and team worked on Chrome, Chrome OS and ECMAScript",
+          "claim": "Co-founders and team worked on a large tech company’s browser, operating system and web-language standards",
           "date": "2016-08",
           "url": "https://techcrunch.com/2016/08/02/attic-labs-noms-noms/"
         }
@@ -1120,9 +1120,9 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Hardware",
-      "hook": "Apple harvesting has barely changed in two centuries. This robot picks by sight and suction.",
-      "product": "Computer vision finds ripe apples and a vacuum picker removes them, built to avoid bruising at one fruit per second. Runs off the small tractors farms already use.",
-      "traction": "Field trials in orchards in two countries; an 8-person team spun out of a research institute.",
+      "hook": "Fruit harvesting has barely changed in generations. This robot picks apples by sight.",
+      "product": "Computer vision finds ripe apples and a gentle picking mechanism removes them without bruising, aiming for one fruit per second. Runs off tractors farms already use.",
+      "traction": "Field trials in orchards in two countries; an 8-person robotics team.",
       "terms": "Raising $2M at a $10M post-money valuation",
       "sources": [
         {
@@ -1139,7 +1139,7 @@
         },
         {
           "field": "traction",
-          "claim": "Field trials with orchards in Washington state and Australia; 8-person team spun out of SRI",
+          "claim": "Field trials with orchards in two countries; 8-person robotics team spun out of a research institute",
           "date": "2016-08",
           "url": "https://techcrunch.com/2016/08/10/abundant-robotics-spins-out-of-sri-to-bring-apple-picking-robots-to-the-farm/"
         }

@@ -321,10 +321,11 @@
       "stage": "Seed",
       "region": "Elsewhere in the US",
       "sector": "Hardware",
-      "hook": "One box and one phone app to control every connected device in the home.",
-      "problem": "Smart thermostats, locks, lights and garage doors use different wireless standards and don't work together.",
-      "product": "A hub linking devices across brands, controlled by phone from anywhere, with no service contract. Early-adopter testing is open.",
-      "team": "CEO previously led a home-energy software startup.",
+      "pitch_time": true,
+      "hook": "Smart-home gadgets are multiplying, but they don't talk to each other.",
+      "problem": "Thermostats, locks, lights and garage doors from different makers use different wireless standards and don't work together.",
+      "product": "A home hub and phone app that link devices across brands, controllable from anywhere, with no service contract. Pre-launch, with early-adopter sign-ups open.",
+      "team": "CEO is an experienced startup chief executive.",
       "terms": "Raising $2.7M at a $13.5M post-money valuation",
       "sources": [
         {
@@ -335,12 +336,11 @@
         },
         {
           "field": "team",
-          "claim": "New CEO Tim Enwall was previously CEO of Tendril, a home energy-management company",
+          "claim": "New CEO was previously CEO of another startup (a home energy-management company)",
           "date": "2012-09",
           "url": "https://techcrunch.com/2012/09/25/smart-money-for-smartphone-controlled-smart-homes-mobiplug-gets-2-7m-led-by-foundry-group"
         }
-      ],
-      "pitch_time": true
+      ]
     },
     "verification": {
       "status": "verified",
@@ -458,20 +458,20 @@
       "stage": "Seed",
       "region": "Elsewhere in the US",
       "sector": "Consumer",
-      "hook": "A members-only supper club where rising chefs test new menus on paying diners.",
-      "product": "Members pay a yearly fee, then buy tickets to multi-course pop-up dinners in unusual venues. Chefs get a dashboard scoring their dishes by diner feedback.",
-      "traction": "Bootstrapped to tens of thousands of paying members and 800 dinners in 10 cities, with 50 staff.",
+      "hook": "A paid dining club where up-and-coming chefs cook ticketed multi-course meals in one-off venues.",
+      "product": "Members pay an annual fee, then buy tickets to each meal. Chefs try out new menus and get feedback from guests.",
+      "traction": "Bootstrapped so far, with tens of thousands of paying members, hundreds of events across several cities, and dozens of staff.",
       "terms": "Raising $2.1M at a $10.5M post-money valuation",
       "sources": [
         {
           "field": "hook, product",
-          "claim": "Membership supper club where up-and-coming chefs test recipes at multi-course meals; members pay $100-$175 a year for access and buy tickets to dinners; unusual venues (warehouses, helipads); chefs get a dashboard showing how they scored",
+          "claim": "Membership supper club where up-and-coming chefs test recipes at multi-course meals; members pay an annual fee and buy tickets; unusual venues; chefs see how diners rated them",
           "date": "2014-06",
           "url": "https://techcrunch.com/2014/06/03/dinner-lab-raises-2-1-million-for-its-modern-day-supper-club/"
         },
         {
           "field": "traction",
-          "claim": "Previously bootstrapped; tens of thousands of paying members; 800 pop-up dinners; New Orleans plus nine other cities; 50-person company",
+          "claim": "Previously bootstrapped; tens of thousands of paying members; 800 pop-up events; ten cities; 50-person company",
           "date": "2014-06",
           "url": "https://techcrunch.com/2014/06/03/dinner-lab-raises-2-1-million-for-its-modern-day-supper-club/"
         }
@@ -709,35 +709,35 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Consumer",
+      "pitch_time": true,
+      "later_sources": true,
       "hook": "Bringing robotics and artificial intelligence out of the lab and into everyday consumer products.",
-      "product": "First planned product: an entertainment game in which small robotic cars, controlled from smartphones, sense the track and make their own driving decisions.",
-      "team": "Three founders with graduate robotics training, whose research covered space, farm and industrial robots.",
+      "product": "First planned product: a game played with small robotic toys, controlled from smartphones, that sense their surroundings and make their own decisions in real time.",
+      "team": "Technical founders with graduate-level robotics research experience.",
       "terms": "Raising $12.8M at a $58.1M post-money valuation",
       "sources": [
         {
           "field": "hook, product",
-          "claim": "Robotics and AI company aiming to bring AI into everyday consumer products; when they began the company during school, the founders chose an entertainment product (a racing game with motorized, AI-equipped cars) to introduce the technology",
+          "claim": "Robotics and AI company aiming to bring AI into everyday consumer products; founders chose an entertainment product (a game with motorized, AI-equipped toy vehicles) to introduce the technology",
           "date": "2010-2012 (founding plan)",
           "url": "https://www.cmu.edu/homepage/computing/2013/spring/anki.shtml",
           "published": "2013-06"
         },
         {
           "field": "product",
-          "claim": "Racing game with cars that use sensors and software to make thousands of decisions per second, with phones as controllers; company had been in stealth",
+          "claim": "Game in which the toys use sensors and software to make thousands of decisions per second, with phones as controllers; company had been in stealth",
           "date": "2013-06 (launch; used only for the planned product concept)",
           "url": "https://techcrunch.com/2013/06/10/anki-debuts-at-wwdc-with-an-ai-car-racing-game-raises-50m-from-a16z-and-others/",
           "published": "2013-06"
         },
         {
           "field": "team",
-          "claim": "Three co-founders from a university robotics institute (two PhDs, one robotics master's), graduate studies from 2005; research projects related to space, agricultural and industrial technology; co-founded 2010",
+          "claim": "Co-founders from a university robotics institute with graduate robotics degrees (backgrounds predate the round)",
           "date": "2005-2010",
           "url": "https://www.cmu.edu/homepage/computing/2013/spring/anki.shtml",
           "published": "2013-06"
         }
-      ],
-      "pitch_time": true,
-      "later_sources": true
+      ]
     },
     "verification": {
       "status": "verified",
@@ -859,28 +859,28 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Consumer",
-      "hook": "Used-car buying and selling, done online, with every car inspected and certified.",
+      "pitch_time": true,
+      "later_sources": true,
+      "hook": "Private used-car sales made easy, without the dealer markup.",
       "problem": "Buying or selling a used car is an outdated process, and dealers add large markups.",
-      "product": "Owners sell directly to buyers. The company handles photos, payment, paperwork and delivery, and takes a percentage of each sale.",
+      "product": "Owners sell directly to buyers online. The company inspects each car and runs the sale end to end for both sides, taking a percentage of the price.",
       "terms": "Raising $1.2M at a $6M post-money valuation",
       "sources": [
         {
           "field": "hook, problem, product",
-          "claim": "Peer-to-peer used-car marketplace replacing an 'increasingly outdated process'; inspection by certified technicians; handles payment and title transfer; takes a 9% cut; beta began Feb 2014 (after the Nov 2013 seed)",
+          "claim": "Peer-to-peer used-car marketplace replacing an 'increasingly outdated process'; each car inspected; handles the sale end to end (payment, title transfer, logistics); takes a percentage cut; dealer markups large",
           "date": "2013-11 (plan; source describes the Feb 2014 beta)",
           "url": "https://techcrunch.com/2014/04/15/beepi-5m-redpoint/",
           "published": "2014-04"
         },
         {
           "field": "hook, problem, product",
-          "claim": "End-to-end platform: inspector certifies each car; handles listing photos, payment, paperwork, pickup and delivery; takes up to 9% vs dealer markups averaging 54%; founded 2013; $1.2M seed in November",
+          "claim": "Peer-to-peer used-car marketplace replacing an 'increasingly outdated process'; each car inspected; handles the sale end to end (payment, title transfer, logistics); takes a percentage cut; dealer markups large",
           "date": "2013-11 (plan)",
           "url": "https://startupbeat.com/?p=12136",
           "published": "2014-04"
         }
-      ],
-      "pitch_time": true,
-      "later_sources": true
+      ]
     },
     "verification": {
       "status": "verified",
@@ -974,29 +974,29 @@
       "stage": "Seed",
       "region": "New York area",
       "sector": "Consumer",
-      "hook": "Fresh cold-pressed juice at home, as easy as a single-serve coffee machine.",
+      "pitch_time": true,
+      "later_sources": true,
+      "hook": "Fresh juice at home, with no chopping and no cleanup.",
       "problem": "Home juicing is messy and slow to clean up, so many juicers go unused.",
-      "product": "Planned: a connected countertop press plus a subscription of pre-chopped organic produce packs from partner farms.",
-      "team": "Founder has years of experience building a fresh-juice retail business.",
+      "product": "Planned: a connected countertop machine paired with a subscription of ready-to-use organic produce packs from partner farms.",
+      "team": "Founder previously built and sold a health-food retail business.",
       "terms": "Raising $4M at a $20M post-money valuation",
       "sources": [
         {
           "field": "hook, problem, product",
-          "claim": "Founder's goal: make home juicing easy enough for a mass market ('Keurig for juice'); home juicing is laborious with significant cleanup and many juicers go unused; wifi-connected cold press, weekly subscription of pre-chopped organic produce packs from about a dozen farms",
+          "claim": "Founder's goal: make home juicing easy enough for a mass market; home juicing is laborious with significant cleanup and many juicers go unused; connected press, subscription of pre-chopped organic produce packs from partner farms",
           "date": "2013 (founding idea; source describes the 2016 launched product)",
           "url": "https://fortune.com/2016/04/02/juicero-doug-evans-startup",
           "published": "2016-04"
         },
         {
           "field": "team",
-          "claim": "Founder previously founded a juice chain (Organic Avenue), sold in 2012",
+          "claim": "Founder previously founded a juice retail chain, sold in 2012",
           "date": "2012",
           "url": "https://fortune.com/2016/04/02/juicero-doug-evans-startup",
           "published": "2016-04"
         }
-      ],
-      "pitch_time": true,
-      "later_sources": true
+      ]
     },
     "verification": {
       "status": "verified",
@@ -1093,20 +1093,20 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Consumer",
-      "hook": "Someone to park your car anywhere in the city, at about street-parking prices.",
+      "hook": "Stop circling the block: an app that sends someone to park your car.",
       "problem": "Finding parking in a crowded city is slow and stressful.",
-      "product": "App sends a vetted parking attendant to take the car wherever the driver is, park it in a secure lot, and return it on request. Low hourly rate with a daily cap; washing and fueling on request.",
+      "product": "Request a vetted, insured attendant who meets the driver anywhere in the city, parks the car in a secure lot, and brings it back on request, all for a low hourly rate.",
       "terms": "Raising $5.5M at a $27.5M post-money valuation",
       "sources": [
         {
           "field": "hook, problem, product",
-          "claim": "On-demand app sends a personal valet to park your car anywhere within city limits; $5 an hour, $15 max per day; valets trained and vetted; $1M liability policy",
+          "claim": "On-demand app sends a trained, vetted attendant to park your car anywhere within city limits; low hourly rate; liability insurance policy",
           "date": "2014-10",
           "url": "https://techcrunch.com/2014/10/23/luxe-aims-to-solve-san-franciscans-parking-woes/"
         },
         {
           "field": "hook, product",
-          "claim": "Homepage: valets park the car in secure lots, will wash and fuel it on request, return it anywhere in the city; 'valet parking service at street parking prices' (snapshot 2014-11-01)",
+          "claim": "Homepage: attendants park the car in secure lots and return it anywhere in the city (snapshot 2014-11-01)",
           "date": "2014-11",
           "url": "https://web.archive.org/web/20141101111102/http://www.luxevalet.com/"
         }
@@ -1487,14 +1487,14 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Media",
-      "hook": "Virtual reality today is mostly games. This startup wants to bring it to film.",
-      "product": "A camera rig that captures 360-degree 3D video with surround sound, plus software to stitch, edit and play it on headsets and tablets.",
+      "hook": "Virtual reality today is mostly games. This team wants to bring it to mainstream entertainment.",
+      "product": "A camera system that records immersive live-action video, plus software to process, edit and play it on headsets and tablets.",
       "traction": "About a year old and just out of stealth, with working prototypes and demo content; in talks to produce professional content.",
       "terms": "Raising $6.8M at a $30.9M post-money valuation",
       "sources": [
         {
           "field": "product, traction",
-          "claim": "Emerging from stealth with cinematic VR: camera array capturing 360-degree 3D video with surround sound; software to stitch and encode; player for multiple platforms; tools for producers and editors; demo content only, in talks to produce real content; demos on a headset prototype and an iPad viewer; company about one year old",
+          "claim": "Emerging from stealth: camera array capturing immersive live-action video; software to stitch and encode; player for multiple platforms; tools for producers and editors; demo content only, in talks to produce real content; demos on a headset prototype and a tablet viewer; company about one year old",
           "date": "2014-04",
           "url": "https://roadtovr.com/jaunt-vr-virtual-reality-cinema-platform-6-8-million-funding/"
         },
@@ -1849,14 +1849,14 @@
       "stage": "Series A",
       "region": "Boston area",
       "sector": "Healthcare",
-      "hook": "Precision medicine for kidney disease, using genetics to find the right drug targets.",
-      "problem": "Over 600,000 Americans have kidney failure, most needing regular dialysis. Treatment has barely advanced in decades, relying on drugs made for other diseases.",
-      "product": "Uses genetics to map the specific pathways behind each form of kidney disease, then develops targeted drugs.",
+      "hook": "Human genetics could finally deliver targeted drugs for kidney disease.",
+      "problem": "Hundreds of thousands of Americans live with kidney failure, most on dialysis. Treatment has barely moved in decades and relies on drugs made for other diseases.",
+      "product": "Uses genetics to define the pathways behind different forms of the disease, then develops drugs aimed at them.",
       "terms": "Raising $55M at a $250M post-money valuation",
       "sources": [
         {
           "field": "hook, problem, product",
-          "claim": "Aims to apply precision medicine to kidney disease, using genetics to define targets and pathways behind different forms of the disease; over 661,000 Americans have kidney failure, about 468,000 on dialysis; little progress in 20-30 years, relying on drugs developed for other organs and diseases",
+          "claim": "Uses genetics to define targets and pathways behind different forms of kidney disease; hundreds of thousands of Americans have kidney failure, most on dialysis; little progress in 20-30 years, relying on drugs developed for other organs and diseases",
           "date": "2016-12",
           "url": "https://medcitynews.com/2016/12/third-rock-invests-55m-kidney-renaissance-startup/"
         }
@@ -1955,29 +1955,29 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Fintech",
-      "hook": "Pay any shop straight from your phone, with no card reader and no texting.",
-      "problem": "Paying from a phone still means add-on card readers or text-message workarounds.",
-      "product": "App to pay merchants directly from a phone, sending money between nearby devices. Launching first on a university campus.",
-      "team": "Student founders with computer-science training, building a small engineering team.",
+      "pitch_time": true,
+      "later_sources": true,
+      "hook": "Pay at any shop straight from your phone, with no card and no extra hardware.",
+      "problem": "Paying by phone today still means add-on card readers or text-message workarounds.",
+      "product": "A mobile payments app that lets shoppers pay merchants directly from their phones, using a patent-pending transfer method.",
+      "team": "Technical founders with computer-science training, building a small engineering team.",
       "terms": "Raising $7.9M at a $39.5M post-money valuation",
       "sources": [
         {
           "field": "hook, problem, product",
-          "claim": "Founder wanted an app to pay merchants seamlessly from his phone 'without messing with a dongle' or a text message; told a Sept 2011 demo day it would launch on his campus soon; sound-based transfer between nearby users, patent filed 2012",
+          "claim": "Founder wanted an app to pay merchants seamlessly from his phone without a dongle or a text message; transfer method, patent filed 2012",
           "date": "2011-09 to 2012",
           "url": "https://entrepreneur.com/business-news/30-million-disaster-what-went-wrong-at-clinkle/233084",
           "published": "2014-04"
         },
         {
           "field": "team",
-          "claim": "Founder a computer-science student (degree in three years) building the app with two classmates; one set up technical infrastructure and managed a team of eight",
+          "claim": "Founder trained in computer science, building the app with two classmates; one set up technical infrastructure and managed a team of eight",
           "date": "2011-2012",
           "url": "https://entrepreneur.com/business-news/30-million-disaster-what-went-wrong-at-clinkle/233084",
           "published": "2014-04"
         }
-      ],
-      "pitch_time": true,
-      "later_sources": true
+      ]
     },
     "verification": {
       "status": "verified",
@@ -2097,21 +2097,21 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "hook": "A dedicated personal assistant for busy professionals, without hiring one.",
+      "hook": "A dedicated assistant for busy professionals, without the cost of a hire.",
       "problem": "Entrepreneurs and small-business owners lose hours to scheduling, travel booking and research.",
-      "product": "Members choose a tiered monthly plan and are matched with a trained, college-educated, US-based remote assistant, who keeps half the fee.",
+      "product": "Members pay a monthly subscription and are matched with a trained remote assistant, who keeps half the fee.",
       "traction": "Hundreds of professionals served; about 100 assistants and 13 staff. Invite-only because demand exceeds supply.",
       "terms": "Raising $2M at a $9.1M post-money valuation",
       "sources": [
         {
           "field": "problem, product, traction",
-          "claim": "Matches professionals with virtual assistants for scheduling, research and reservations; three service levels; US-based, college-educated assistants trained by the company; helped hundreds of professionals; over 100 assistants",
+          "claim": "Matches professionals with remote assistants for scheduling, research and reservations; assistants trained by the company; helped hundreds of professionals; over 100 assistants",
           "date": "2013-01",
           "url": "https://techcrunch.com/?p=735868"
         },
         {
           "field": "product, traction",
-          "claim": "Mainly small business owners and entrepreneurs; $197-$997 a month, assistants keep 50%; about 100 US-based assistants; 13 full-time employees; invite-only because demand exceeds supply",
+          "claim": "Mainly small business owners and entrepreneurs; monthly fee, assistants keep 50%; about 100 assistants; 13 full-time employees; invite-only because demand exceeds supply",
           "date": "2013-01",
           "url": "https://venturebeat.com/business/zappos-ceo-invests-in-zirtual-a-virtual-assistant-service"
         },
@@ -2224,14 +2224,14 @@
       "stage": "Series A",
       "region": "New York area",
       "sector": "Consumer",
-      "hook": "Interior design for everyday homes, billed by the hour, with no markups on furniture.",
-      "product": "Matches clients with vetted designers who visit in person. Clients buy blocks of design hours; the company keeps a share of the hourly rate.",
-      "traction": "Self-funded and profitable, per the founders. Revenue approaching $10M a year, doubling annually, across 10 markets.",
+      "hook": "Professional interior design priced for everyday homes, not just the wealthy.",
+      "product": "Matches clients with vetted designers who visit in person. Clients prepay for design time, and the company keeps a share of the designer's rate.",
+      "traction": "Profitable, per the founders, with annual revenue near eight figures and roughly doubling each year, in several markets.",
       "terms": "Raising $17M at a $100M post-money valuation",
       "sources": [
         {
           "field": "hook, product",
-          "claim": "Hourly billing in blocks of hours; company kept a share of the hourly rate; no cut of furniture; designers hand-paired with clients and visit in person; goal of affordable design",
+          "claim": "Clients prepay blocks of design hours; company kept a share of the rate; designers hand-paired with clients and visit in person; goal of affordable design",
           "date": "2012-2015",
           "url": "https://breezy.substack.com/p/how-a-hot-100-million-home-design"
         },
@@ -2244,7 +2244,7 @@
         },
         {
           "field": "traction",
-          "claim": "Due to hit $10M revenue in 2015; in 10 locations by 2015; founder said profitable since 2012 launch; Jan 2016: growing '100% year over year'",
+          "claim": "Due to hit about $10M revenue in 2015; multiple locations; founder said profitable since launch; Jan 2016: growing '100% year over year'",
           "date": "2016-01",
           "url": "https://breezy.substack.com/p/how-a-hot-100-million-home-design"
         }
@@ -2330,15 +2330,15 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Transportation",
-      "hook": "Premium commuter buses with Wi-Fi, comfortable seats and food and drinks ordered by app.",
-      "problem": "Commuters choose between crowded public buses and costlier ride-hailing.",
-      "product": "Buses with laptop counters and charging ports run one fixed route every 10–15 minutes at rush hour. Riders board by phone; a few dollars a ride.",
-      "traction": "Launching now with four buses, after a year of development.",
+      "hook": "A better commute: comfortable shared buses that cost less than a pooled ride.",
+      "problem": "Commuters choose between crowded public buses and pricier ride-hailing.",
+      "product": "Comfortable buses with Wi-Fi and charging ports run a fixed rush-hour route at frequent intervals. Riders book and board by phone, for a few dollars a ride.",
+      "traction": "Launching now with a small fleet, after a year of development.",
       "terms": "Raising $2.5M at a $12.5M post-money valuation",
       "sources": [
         {
           "field": "hook, problem, product, traction",
-          "claim": "Shared buses for regular commuters, priced below on-demand pooled rides; plush seating, Wi-Fi, USB ports, bar stools for laptops; food and drinks via app; Marina-to-downtown route every 10-15 minutes at peak hours; $6 a ride, $5 in 20-packs; board by phone; four buses; launching this week after about a year of development",
+          "claim": "Shared buses for regular commuters, priced below on-demand pooled rides; comfortable seating, Wi-Fi, USB ports; one route at frequent peak-hour intervals; a few dollars a ride; board by phone; small fleet; launching this week after about a year of development",
           "date": "2015-03",
           "url": "https://techcrunch.com/2015/03/17/leap-buses/"
         }

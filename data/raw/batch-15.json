@@ -255,8 +255,8 @@
       "sector": "Transportation",
       "hook": "A plug-in device that turns older cars into connected cars.",
       "problem": "Most cars on the road predate smart dashboards.",
-      "product": "A small device for the car's standard diagnostic port adds GPS, LTE and Wi-Fi, plus an open app platform for developers. About $100 each.",
-      "traction": "About 1,000 developers signed up; 20 apps are planned at launch, with 120 more in development.",
+      "product": "A small device for the car's standard diagnostic port adds a mobile data connection, in-car internet and location, plus an app platform for outside developers.",
+      "traction": "About a thousand developers are building apps for it ahead of launch.",
       "terms": "Raising $6.5M at a $29.5M post-money valuation",
       "sources": [
         {
@@ -267,13 +267,13 @@
         },
         {
           "field": "product",
-          "claim": "Sensor plugs into the OBD II port; includes GPS, LTE and a WiFi hotspot; open app platform; unit price cut from $150 to $100",
+          "claim": "Sensor plugs into the standard diagnostic (OBD II) port; adds cellular data, an in-car hotspot and GPS; open app platform",
           "date": "2015-06",
           "url": "https://techcrunch.com/2015/06/08/connected-car-startup-vinli-raises-6-5m-from-samsung-cox-automotive-and-more/"
         },
         {
           "field": "traction",
-          "claim": "1,000 developers building apps; 20 apps expected at the August launch and 120 more in development",
+          "claim": "1,000 developers building apps; apps expected at the August launch",
           "date": "2015-06",
           "url": "https://techcrunch.com/2015/06/08/connected-car-startup-vinli-raises-6-5m-from-samsung-cox-automotive-and-more/"
         }
@@ -896,9 +896,8 @@
       "region": "Los Angeles area",
       "sector": "Hardware",
       "hook": "Affordable personal robots built to improve people's wellness and quality of life.",
-      "product": "Robots that use machine perception, cognition and learning to support human wellness. In early development.",
-      "team": "Co-founded by a former chief technology officer of a consumer robotics company and a university professor who researches robotics and neuroscience.",
-      "pitch_time": true,
+      "product": "Robots that use machine perception, cognition and learning to support human health and wellbeing. In early development.",
+      "team": "Co-founded by a veteran consumer-robotics technology executive and an academic robotics researcher who studies how people interact with machines.",
       "terms": "Raising $3.8M at a $19M post-money valuation",
       "sources": [
         {
@@ -909,11 +908,12 @@
         },
         {
           "field": "team",
-          "claim": "Founded by former iRobot CTO Paolo Pirjanian and USC robotics and neuroscience professor Maja Mataric",
+          "claim": "Founded by a former senior technology executive at a consumer robotics company and a university robotics and neuroscience professor",
           "date": "2016-10",
           "url": "https://socaltech.com/embodied_gets_funding_from_intel_for_personal_robots/s-0067745.html"
         }
-      ]
+      ],
+      "pitch_time": true
     },
     "verification": {
       "status": "verified",
@@ -1150,8 +1150,8 @@
       "sector": "Hardware",
       "hook": "A dedicated small rocket, so small satellites stop waiting years for a shared ride.",
       "problem": "Small satellites ride along on big shared launches, must fit fixed slots and can wait years.",
-      "product": "Small rockets carrying one 20–40 kg payload, with a reusable first stage, built to fly often.",
-      "traction": "Dozens of suborbital test flights done; orbital tests planned this year.",
+      "product": "Low-cost rockets that carry a single small satellite to its own chosen orbit, built to fly often.",
+      "traction": "Many suborbital test rockets already flown; an orbital test is due this year.",
       "terms": "Raising $1M at a $5M post-money valuation",
       "sources": [
         {
@@ -1162,13 +1162,13 @@
         },
         {
           "field": "product",
-          "claim": "Small rockets with a single 20-40 kg payload; reusable first stage via aerial recovery; could launch weekly or every few days",
+          "claim": "Small rockets carrying a single small (20-40 kg) payload; built to launch frequently (weekly or every few days)",
           "date": "2016-04",
           "url": "https://techcrunch.com/2016/04/26/vector-space-systems-aims-to-launch-satellites-by-the-hundreds/"
         },
         {
           "field": "traction",
-          "claim": "Dozens of sub-orbital flights made; orbital deployment test expected later in 2016",
+          "claim": "Many (dozens of) sub-orbital flights made; orbital deployment test expected later in 2016",
           "date": "2016-04",
           "url": "https://techcrunch.com/2016/04/26/vector-space-systems-aims-to-launch-satellites-by-the-hundreds/"
         }
@@ -1294,8 +1294,8 @@
       "sector": "Hardware",
       "hook": "Factory robots that any worker can set up, with no programmer needed.",
       "problem": "Small and mid-size manufacturers struggle to automate: industrial robots need costly specialist programmers.",
-      "product": "Software, from the founders' university research, that lets non-programmers configure industrial robot arms for new jobs.",
-      "team": "A PhD roboticist who built the core technology, and a former university technology-transfer official.",
+      "product": "Software that lets non-programmers set up industrial robot arms for new jobs.",
+      "team": "A PhD roboticist who built the core software, and a co-founder experienced in turning lab research into businesses.",
       "pitch_time": true,
       "later_sources": true,
       "terms": "Raising $1.8M at a $8.8M post-money valuation",
@@ -1309,14 +1309,14 @@
         },
         {
           "field": "problem, product",
-          "claim": "Johns Hopkins spinout founded in 2016 from PhD research; software lets clients configure industrial robots without specialised coding expertise, reducing the cost of hiring robotics engineers",
+          "claim": "Software lets clients configure industrial robots without specialised coding expertise, reducing the cost of hiring robotics engineers; technology from the founders' PhD research",
           "date": "2016",
           "published": "2020-02-26",
           "url": "https://globalventuring.com/university/ready-robotics-tees-up-23m/"
         },
         {
           "field": "team",
-          "claim": "Technology emerged from Kel Guerin's PhD research at Johns Hopkins; co-founder and CEO Ben Gibbs is a former Hopkins tech-transfer official",
+          "claim": "Technology emerged from the co-founder's robotics PhD research; the CEO co-founder previously worked commercializing university research (tech transfer)",
           "date": "2016",
           "published": "2020-02-26",
           "url": "https://globalventuring.com/university/ready-robotics-tees-up-23m/"
@@ -1595,8 +1595,8 @@
       "sector": "Consumer",
       "hook": "A virtual-reality hangout where friends anywhere can meet and play games together.",
       "problem": "Online socializing has become passive, with no digital 'third place' to hang out outside home and work.",
-      "product": "A social VR space with simple group sports games for consumer headsets. First release in development.",
-      "team": "Six game veterans from a large tech company's headset team.",
+      "product": "A social VR space with casual multiplayer games for the new wave of consumer headsets. First release in development.",
+      "team": "Six experienced game and virtual-reality developers who have shipped products together.",
       "pitch_time": true,
       "later_sources": true,
       "terms": "Raising $815K at a $4.1M post-money valuation",
@@ -1610,14 +1610,14 @@
         },
         {
           "field": "product",
-          "claim": "First game built in just under 100 days in early 2016 for VR headsets; a set of sports-style VR games, launched publicly June 1, 2016",
+          "claim": "First game built in early 2016 for VR headsets: a set of casual multiplayer games",
           "date": "2016",
           "published": "2021-12-07",
           "url": "https://sequoiacap.com/article/nick-fajt-rec-room-spotlight"
         },
         {
           "field": "team",
-          "claim": "Founder left Microsoft in winter 2016 after nearly eight years (HoloLens/Gravity team) and assembled five former colleagues; six people at founding",
+          "claim": "Founder left a large tech company after nearly eight years working on VR/AR and assembled five former colleagues; six people at founding",
           "date": "2016",
           "published": "2021-12-07",
           "url": "https://sequoiacap.com/article/nick-fajt-rec-room-spotlight"

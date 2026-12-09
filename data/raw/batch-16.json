@@ -289,8 +289,8 @@
       "sector": "Hardware",
       "hook": "Cheap, long-lasting batteries to store wind and solar power on the grid.",
       "problem": "Wind and solar output swings with weather; grid storage must be cheap, durable and powerful.",
-      "product": "Batteries using cheap pigment-based electrodes and water-based electrolytes; lab tests kept over 80% capacity after tens of thousands of cycles.",
-      "team": "Led by the materials scientist who developed the electrode at university.",
+      "product": "Batteries with low-cost electrodes and a safe water-based electrolyte; lab cells kept most of their capacity over many thousands of charge cycles.",
+      "team": "Led by the materials scientist who developed the electrode.",
       "pitch_time": true,
       "later_sources": true,
       "terms": "Raising $1M at a $4.7M post-money valuation",
@@ -303,20 +303,20 @@
         },
         {
           "field": "product",
-          "claim": "Electrode made from inexpensive precursors with a water-based electrolyte; survived 40,000 charge cycles retaining over 80 percent of capacity",
+          "claim": "Electrode made from inexpensive precursors with a water-based electrolyte; survived many thousands of charge cycles (40,000) retaining over 80 percent of capacity",
           "date": "2011-11",
           "url": "https://sciencedaily.com/releases/2011/11/111123151916.htm"
         },
         {
           "field": "product",
-          "claim": "The company uses the inexpensive pigment Prussian blue as the electrode active material with an aqueous sodium electrolyte, for grid storage",
+          "claim": "The company uses an inexpensive electrode active material with an aqueous sodium electrolyte, for grid storage",
           "date": "2013",
           "published": "2014-04-01",
           "url": "https://physicstoday.aip.org/news/grid-scale-battery-research-flows-with-arpa-e-support"
         },
         {
           "field": "team",
-          "claim": "Colin Wessells, lead author who synthesized the electrode material as a Stanford materials science graduate student; later CEO of the company",
+          "claim": "Lead author who synthesized the electrode material as a materials science graduate student; later CEO of the company",
           "date": "2011-11",
           "url": "https://sciencedaily.com/releases/2011/11/111123151916.htm"
         }
@@ -495,8 +495,8 @@
       "sector": "Enterprise Software",
       "hook": "Restyle a native mobile app the way designers restyle a website.",
       "problem": "Changing an app's look often means rebuilding the app for each new graphic.",
-      "product": "A framework that styles native mobile apps with familiar web stylesheets and a vector graphics engine. The core engine will be free; more platforms planned.",
-      "traction": "Version 1.0 for one major mobile platform launched in January.",
+      "product": "A toolkit that lets designers restyle native mobile apps with familiar web-style rules and a graphics engine for crisp visuals. Core engine free.",
+      "traction": "Version one shipped this year for a major mobile platform.",
       "terms": "Raising $3.8M at a $17.3M post-money valuation",
       "sources": [
         {
@@ -507,13 +507,13 @@
         },
         {
           "field": "product",
-          "claim": "Framework with CSS for styling native apps and a vector-scalable graphics engine, via SDK; full engine to be released free; Android and Mac versions planned",
+          "claim": "Framework using web stylesheets for styling native apps plus a scalable graphics engine, via SDK; full engine to be released free; other platforms planned",
           "date": "2013-07",
           "url": "https://techcrunch.com/2013/07/01/pixate-seriesa/"
         },
         {
           "field": "traction",
-          "claim": "Pixate 1.0 for iOS launched publicly in January 2013",
+          "claim": "First full version for one mobile platform launched publicly in January 2013",
           "date": "2013-01",
           "url": "https://techcrunch.com/2013/07/01/pixate-seriesa/"
         }
@@ -608,8 +608,8 @@
       "sector": "Hardware",
       "hook": "Jewelry that quietly lets you know when your phone needs you.",
       "problem": "Many people carry their phones deep in a bag and miss important calls and texts.",
-      "product": "A fashion ring that lights up or buzzes for chosen phone alerts, set in a companion app. In development.",
-      "team": "Two co-founders; the CEO worked in product at a large e-commerce company.",
+      "product": "Fashion jewelry that lights up or vibrates for the phone alerts you choose in a companion app. In development.",
+      "team": "Two co-founders; the CEO is a product manager with large-tech-company experience.",
       "pitch_time": true,
       "later_sources": true,
       "terms": "Raising $1M at a $5.1M post-money valuation",
@@ -623,14 +623,14 @@
         },
         {
           "field": "product",
-          "claim": "Wearable fashion technology in the form of finger jewelry; alerts customized in a phone app by color or buzz pattern",
+          "claim": "Wearable fashion technology in the form of jewelry; alerts customized in a phone app by color or buzz pattern",
           "date": "2013",
           "published": "2014-06-10",
           "url": "https://techcrunch.com/2014/06/10/know-whos-calling-by-the-buzz-of-your-finger"
         },
         {
           "field": "team",
-          "claim": "Co-founders Christina Mercando, who had worked in eBay's product department, and Logan Munro; raised about $1M in August 2013",
+          "claim": "Co-founders; the CEO had worked in a large online company's product department; raised about $1M in August 2013",
           "date": "2013-08",
           "published": "2014-06-10",
           "url": "https://techcrunch.com/2014/06/10/know-whos-calling-by-the-buzz-of-your-finger"
@@ -698,7 +698,7 @@
       "sector": "Consumer",
       "hook": "Walk into every meeting already knowing who you are about to meet.",
       "problem": "Leaders get briefing books before meetings; everyone else walks in cold and wastes time on small talk.",
-      "product": "Phone app that reads your calendar and builds an instant profile of each person: career, email history, mutual friends and talking points.",
+      "product": "A phone app that briefs you before each meeting: background on the people you'll see, past emails, shared connections and conversation starters.",
       "team": "Seven staff led by two repeat founders.",
       "terms": "Raising $10M at a $45.5M post-money valuation",
       "sources": [
@@ -710,7 +710,7 @@
         },
         {
           "field": "product",
-          "claim": "Reads your calendar and creates instant dossiers: job, education, email history, mutual friends, shared interests, conversation prompts",
+          "claim": "App creates briefings before meetings: job, education, email history, mutual friends, shared interests, conversation prompts",
           "date": "2013-10",
           "url": "https://techcrunch.com/2013/10/08/refresh-10m-redpoint-crv-foundation/"
         },
@@ -1368,15 +1368,15 @@
       "sector": "Hardware",
       "pitch_time": true,
       "later_sources": true,
-      "hook": "A drone built for speed, with a camera and apps built in.",
-      "product": "A fast, camera-equipped drone with built-in apps for flight control, follow-me filming and gaming. In development.",
-      "team": "A young founder who has built and flown model aircraft for years, including as a part-time test pilot building high-speed drone prototypes.",
-      "traction": "A small pre-revenue round got the company started.",
+      "hook": "A drone built for speed, with a camera and its own apps on board.",
+      "product": "A fast camera drone whose onboard computer runs apps, starting with flight control and automatic follow-me filming. In development.",
+      "team": "A founder with years of hands-on experience designing, building and flying high-performance aircraft prototypes.",
+      "traction": "A small early round got the company started.",
       "terms": "Raising $2.8M at a $14M post-money valuation",
       "sources": [
         {
           "field": "product",
-          "claim": "(plan, described at the 2016 launch) battery-powered camera drone built for high speed with three built-in apps: command and control, follow-me, gaming",
+          "claim": "(plan, described at the 2016 launch) battery-powered camera drone built for high speed with built-in apps, including command and control and follow-me",
           "date": "2016-07",
           "url": "https://fortune.com/2016/07/20/this-teenage-entrepreneur-raised-2-8-million-for-his-drone-startup-in-between-high-school-classes/"
         },
@@ -1388,13 +1388,13 @@
         },
         {
           "field": "team",
-          "claim": "Founder became a part-time test pilot for a hobby-aircraft company as a middle schooler and built prototypes there, including a drone capable of more than 100 mph; began raising a seed round at 16",
+          "claim": "Founder flew and built hobby aircraft for years, including high-speed drone prototypes as a part-time test pilot for a hobby-aircraft company",
           "date": "2016-07",
           "url": "https://fortune.com/2016/07/20/this-teenage-entrepreneur-raised-2-8-million-for-his-drone-startup-in-between-high-school-classes/"
         },
         {
           "field": "traction",
-          "claim": "Founder raised a $150,000 pre-revenue round in 2014 to get started",
+          "claim": "Founder raised a small ($150,000) pre-revenue round in 2014 to get started",
           "date": "2017-02",
           "url": "https://universe.byu.edu/2017/02/09/19-year-old-raises-6m-for-the-worlds-fastest-production-drone/"
         }
@@ -1755,8 +1755,8 @@
       "sector": "Hardware",
       "hook": "New drone pilots need to know where they may fly. This shows them.",
       "problem": "Many drone fliers have no aviation background and no reliable tool showing restricted airspace.",
-      "product": "A free web map of low-altitude airspace: controlled zones, commercial-operator areas and property owners' no-fly requests. In beta since spring.",
-      "team": "An aircraft-brokerage founder and a law professor who studies drone regulation.",
+      "product": "A free web map of low-altitude airspace rules, showing new drone pilots where they may and may not fly. In beta since spring.",
+      "team": "Founders with aviation-industry business experience and expertise in drone law.",
       "terms": "Raising $2.6M at a $12.8M post-money valuation",
       "sources": [
         {
@@ -1773,13 +1773,13 @@
         },
         {
           "field": "product",
-          "claim": "Free digital airspace map with layers for recreational airspace, blanket COA areas for commercial exemption holders, controlled airspace and voluntary no-fly zones; beta, free; released end of April 2015",
+          "claim": "Free digital airspace map with layers for recreational, commercial-operator and controlled airspace and voluntary no-fly zones; beta, free; released end of April 2015",
           "date": "2015-04",
           "url": "https://dronelife.com/2015/04/30/airmap-launches-tool-for-safe-legal-drone-flying/"
         },
         {
           "field": "team",
-          "claim": "Co-founder co-founded an aircraft brokerage; co-founder an associate law professor and UAV law expert",
+          "claim": "One co-founder co-founded an aviation business (aircraft brokerage); the other is a law professor and drone-law expert",
           "date": "2015-04",
           "url": "https://dronelife.com/2015/04/30/airmap-launches-tool-for-safe-legal-drone-flying/"
         }

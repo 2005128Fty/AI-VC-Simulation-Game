@@ -133,20 +133,20 @@
       "region": "New York area",
       "sector": "Media",
       "hook": "Young adults feel left out of the news. Here they write it and debate it.",
-      "product": "Political news and opinion by young contributors. Readers award points for thoughtful comments and level up, with live sessions featuring professors and politicians.",
-      "team": "Two recent-graduate co-founders; one left an investment bank to launch it.",
+      "product": "A site for political news and opinion written by young contributors, with community features that reward thoughtful comments, plus live Q&A sessions with professors and politicians.",
+      "team": "Two co-founders, both recent graduates.",
       "traction": "Several hundred thousand monthly unique visitors last fall.",
       "terms": "Raising $1.2M at a $6.1M post-money valuation",
       "sources": [
         {
           "field": "product",
-          "claim": "Political commentary and discussion site; mostly opinion pieces and comments; users award \"mics\" for good comments and level up to \"pundit\"; live \"office hours\" with professors and politicians",
+          "claim": "Political commentary and discussion site; mostly opinion pieces and comments; users reward good comments; live Q&A sessions with professors and politicians",
           "date": "2011-10",
           "url": "https://thecrimson.com/article/2011/10/3/site-altchek-discussions-harvard"
         },
         {
           "field": "team",
-          "claim": "Co-founders are recent graduates; one left his job at a large investment bank to launch the site",
+          "claim": "Co-founders are recent graduates",
           "date": "2011-10",
           "url": "https://thecrimson.com/article/2011/10/3/site-altchek-discussions-harvard"
         },
@@ -396,21 +396,21 @@
       "stage": "Seed",
       "region": "New York area",
       "sector": "Enterprise Software",
-      "hook": "Stores know who buys. They don't know who walks in, browses and leaves.",
-      "product": "Builds a profile of each shopper across web, mobile and store visits from data stores already collect, including phone location signals.",
-      "team": "A former chief technical architect at a big business-software firm and two social-marketing software veterans.",
-      "traction": "Six months old; pilots with several major chains.",
+      "hook": "Retailers know who buys. They know little about who walks in and leaves empty-handed.",
+      "product": "Software that joins online and in-store behavior into one view of each shopper, built on data stores already collect.",
+      "team": "A former senior technical leader at a large business-software company, plus two marketing-software veterans.",
+      "traction": "Six months old; pilots with several major retailers.",
       "terms": "Raising $3M at a $15M post-money valuation",
       "sources": [
         {
           "field": "hook",
-          "claim": "Stores see in-store purchases but not visitors who leave without buying or passersby",
+          "claim": "Stores see in-store purchases but not visitors who leave without buying",
           "date": "2013-02",
           "url": "https://techcrunch.com/2013/02/11/nomi-seed-funding/"
         },
         {
           "field": "product",
-          "claim": "CRM-style profiles of each customer across web, mobile and in-store, layered on passive data retailers already collect; mobile location data tracks visits without purchase; could personalize mobile loyalty programs",
+          "claim": "CRM-style profiles of each customer across web, mobile and in-store, layered on passive data retailers already collect",
           "date": "2013-02",
           "url": "https://techcrunch.com/2013/02/11/nomi-seed-funding/"
         },
@@ -519,26 +519,26 @@
       "sector": "Real Estate",
       "pitch_time": true,
       "later_sources": true,
-      "hook": "Floor plans haven't changed in decades. This turns real spaces into explorable 3D models.",
-      "problem": "Commercial property is still marketed with flat floor plans that say little about fit.",
-      "product": "Scans offices and homes with 3D cameras into models people walk through on the web or a tablet, adding furniture to test fit. Priced per square foot.",
+      "hook": "Property listings still rely on flat drawings. This turns real spaces into interactive models.",
+      "problem": "Commercial property is marketed with plans and photos that say little about how a space will work.",
+      "product": "Scans real offices and homes into models people can move through and customize on the web or a tablet. Priced per square foot scanned.",
       "terms": "Raising $1M at a $5M post-money valuation",
       "sources": [
         {
           "field": "problem",
-          "claim": "Idea as described at the Apr 2013 launch: commercial real estate marketing \"absolutely abysmal\"; \"The two-dimensional floor plan has not evolved in decades.\"",
+          "claim": "Idea as described at the Apr 2013 launch: commercial real estate marketing is poor; the two-dimensional floor plan has not evolved in decades",
+          "date": "2013-04",
+          "url": "https://techcrunch.com/2013/04/29/floored-generates-customizable-3d-models-for-real-estate/"
+        },
+        {
+          "field": "hook, product",
+          "claim": "Idea and plan as described at the Apr 2013 launch: scans offices, apartments and houses with a sensor device into customizable models to move through in real time, on the web and iPad; charges per square foot for scanning and cleanup (no customer or launch results used)",
           "date": "2013-04",
           "url": "https://techcrunch.com/2013/04/29/floored-generates-customizable-3d-models-for-real-estate/"
         },
         {
           "field": "product",
-          "claim": "Idea and plan as described at the Apr 2013 launch: scans offices, apartments and houses with a 3D sensor device; customizable models to move through in real time and add furniture, on the web and iPad; charges per square foot for scanning and cleanup (no customer or launch results used)",
-          "date": "2013-04",
-          "url": "https://techcrunch.com/2013/04/29/floored-generates-customizable-3d-models-for-real-estate/"
-        },
-        {
-          "field": "product",
-          "claim": "Clients view a virtual model of a property and can add furniture, change materials and move walls",
+          "claim": "Clients view a virtual model of a property and can customize it (add furniture, change materials, move walls)",
           "date": "2013-12",
           "url": "https://www.vcpost.com/articles/20015/20131219/nycs-floored-secures-5-3m-series-round-develop-3d-modeling.htm"
         }
@@ -654,20 +654,20 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Consumer",
-      "hook": "Snap a photo of your parking ticket and let someone else fight it.",
-      "product": "An app checks the ticket for common errors, writes a custom contest letter and files it with the city.",
-      "traction": "Launched this year in one city: 35,000 sign-ups, about 1% of weekly tickets, volume up 25–35% a week, 20–30% of contests won.",
+      "hook": "Fighting a parking ticket is a chore. This app does the work for drivers.",
+      "product": "Drivers send in the ticket; the service checks it for common errors, drafts a contest letter and files it.",
+      "traction": "Launched in January: tens of thousands of sign-ups, weekly volume up 25–35%, and a fifth to a third of contests won.",
       "terms": "Raising $1.2M at a $6M post-money valuation",
       "sources": [
         {
           "field": "product",
-          "claim": "User photographs a ticket; app checks for common errors, writes a customized contest letter and sends it to the city; 10-12 street staff check incoming tickets for errors",
+          "claim": "User submits a photo of the ticket; app checks for common errors, writes a customized contest letter and sends it to the city",
           "date": "2014-07",
           "url": "https://techcrunch.com/2014/07/24/fixed-raises-1-2-million-for-a-mobile-app-that-fights-your-parking-tickets-for-you/"
         },
         {
           "field": "traction",
-          "claim": "Launched January 2014; 35,000 users signed up; about 1% of the city’s ~28,000 weekly tickets; volume growing 25-35% week over week; win rates 20-30%",
+          "claim": "Launched January 2014; 35,000 users signed up; volume growing 25-35% week over week; win rates 20-30%",
           "date": "2014-07",
           "url": "https://techcrunch.com/2014/07/24/fixed-raises-1-2-million-for-a-mobile-app-that-fights-your-parking-tickets-for-you/"
         }
@@ -966,9 +966,9 @@
       "sector": "Consumer",
       "pitch_time": true,
       "later_sources": true,
-      "hook": "Fashion brands want to sell straight to shoppers' phones. This app lets them.",
-      "product": "Brands post their own lifestyle shots and shoppers buy straight from the post. Brands fulfill orders; the app takes a small fee. Major brand partnerships under negotiation.",
-      "team": "Twenty-six staff, including 14 engineers; co-founded by a seasoned startup investor.",
+      "hook": "Fashion brands want to sell straight to shoppers' phones, with no retailer in between.",
+      "product": "A mobile shopping app where brands sell directly, using their own checkout and shipping; the app takes a small fee. Partnerships with major fashion brands are under negotiation.",
+      "team": "Twenty-six full-time staff, 14 of them engineers.",
       "terms": "Raising $7.5M at a $34.2M post-money valuation",
       "sources": [
         {
@@ -978,14 +978,14 @@
           "url": "https://techcrunch.com/2014/07/09/david-tischs-stealthy-mobile-commerce-product-spring-closes-7-5m-series-a/"
         },
         {
-          "field": "product",
-          "claim": "Plan as described at the Aug 2014 launch: brands sell directly to shoppers through their own posts with lifestyle imagery; buy directly from a post; relies on each brand’s own ecommerce systems; minimal transaction fee (no launch figures used)",
+          "field": "hook, product",
+          "claim": "Plan as described at the Aug 2014 launch: brands sell directly to shoppers; relies on each brand’s own ecommerce systems; minimal transaction fee (no launch figures used)",
           "date": "2014-08",
           "url": "https://venturebeat.com/2014/08/14/spring-a-new-mobile-marketplace-from-david-tisch-connects-you-directly-with-fashion-brands/"
         },
         {
           "field": "team",
-          "claim": "26 full-time employees including 14 engineers; chairman runs a seed fund after leading an accelerator; CEO is his brother",
+          "claim": "26 full-time employees including 14 engineers",
           "date": "2014-07",
           "url": "https://techcrunch.com/2014/07/09/david-tischs-stealthy-mobile-commerce-product-spring-closes-7-5m-series-a/"
         }
@@ -1066,20 +1066,20 @@
       "region": "SF Bay Area",
       "sector": "Hardware",
       "pitch_time": true,
-      "hook": "Veteran builders of a major mobile platform want to rethink how a smartphone works.",
-      "product": "A new core user experience for smartphone software. Kept in stealth so bigger rivals can’t copy it. Pre-product and pre-revenue; may launch this year.",
-      "team": "Early mobile-platform insiders: one ran carrier and handset-maker deals and sold a mobile startup; the other led power management.",
+      "hook": "A veteran mobile-software team wants to rethink the core smartphone experience.",
+      "product": "A new core user experience for phone software, kept quiet so bigger rivals can't copy it. Pre-product and pre-revenue; a launch may come this year.",
+      "team": "Two mobile-industry veterans: one in partnerships, with a past startup sale; the other in low-level phone software.",
       "terms": "Raising $17.8M at a $80.7M post-money valuation",
       "sources": [
         {
-          "field": "product",
+          "field": "hook, product",
           "claim": "Idea for changing the core user experience of a mobile OS; stealth to avoid larger competitors copying; pre-product and pre-revenue; might launch in 2014",
           "date": "2014-01",
           "url": "https://techcrunch.com/2014/01/14/nextbit/"
         },
         {
           "field": "team",
-          "claim": "One co-founder brokered carrier and handset-maker relationships for a major mobile OS at launch and sold an enterprise mobile startup; the other led power management for that OS in its early days",
+          "claim": "One co-founder brokered carrier and handset-maker relationships for a major mobile OS and sold an enterprise mobile startup; the other led power management for that OS",
           "date": "2014-01",
           "url": "https://techcrunch.com/2014/01/14/nextbit/"
         }
@@ -1201,9 +1201,9 @@
       "region": "SF Bay Area",
       "sector": "Hardware",
       "pitch_time": true,
-      "hook": "Phone cameras still can't match big cameras. This team wants to reinvent photography.",
-      "product": "Shrinks lenses and cameras without losing quality, with software that merges several shots into one image: less noise, wider dynamic range, depth. In stealth.",
-      "team": "A former CEO of a mobile speech-recognition company and a wireless pioneer who sold his last company to a chipmaker.",
+      "hook": "Phone cameras still can't match big cameras. This team wants to close the gap.",
+      "product": "Small lenses and sensors paired with software that combines several images into one, with less noise, wider dynamic range and depth. In stealth.",
+      "team": "Two experienced tech executives from mobile software and wireless communications; one sold an earlier startup.",
       "terms": "Raising $8M at a $36.4M post-money valuation",
       "sources": [
         {
@@ -1211,12 +1211,6 @@
           "claim": "Founders saw increasing demand for better cameras in smartphones (founded 2013)",
           "date": "2013-01",
           "url": "https://en.wikipedia.org/wiki/Light_(company)"
-        },
-        {
-          "field": "hook",
-          "claim": "Company describes its mission only as reimagining the art and science of photography",
-          "date": "2014-06",
-          "url": "https://prnewswire.com/news-releases/light-raises-97mm-series-a-to-reimagine-photography-262571251.html"
         },
         {
           "field": "product",
@@ -1447,21 +1441,21 @@
       "stage": "Seed",
       "region": "New York area",
       "sector": "Enterprise Software",
-      "hook": "Copy an AI assistant on the email, and it schedules the meeting for you.",
-      "product": "It reads the thread, negotiates a time and place with the other people, and adds the meeting to the calendar. Nothing to install.",
-      "team": "Founder-CEO with three earlier startup exits.",
+      "hook": "Setting up meetings by email wastes time. Here, software handles the back-and-forth.",
+      "product": "Include the assistant on an email thread; it agrees a time and place with the other people and adds the meeting to the calendar. Nothing to install.",
+      "team": "Founder-CEO is a repeat entrepreneur who has sold earlier startups.",
       "traction": "Closed beta; early users already book meetings through it.",
       "terms": "Raising $2.1M at a $10.4M post-money valuation",
       "sources": [
         {
-          "field": "product",
-          "claim": "Users copy the AI assistant on email threads; it finds proposed times and places, negotiates with the other parties and adds the meeting to the calendar; no app, sign-in or download; works with email and popular calendars",
+          "field": "hook, product",
+          "claim": "Users copy the AI assistant on email threads; it finds proposed times and places, negotiates with the other parties and adds the meeting to the calendar; no app, sign-in or download",
           "date": "2014-05",
           "url": "https://techcrunch.com/2014/05/21/x-ai-lands-2m-to-build-amy-an-ai-powered-personal-assistant-for-meetings/"
         },
         {
           "field": "team",
-          "claim": "CEO founded and sold Visual Revenue and Canvas Interactive, and was a shareholder and COO of Indextools, sold to Yahoo",
+          "claim": "CEO founded and sold two earlier companies and was a shareholder and COO of a third that was sold",
           "date": "2014-05",
           "url": "https://techcrunch.com/2014/05/21/x-ai-lands-2m-to-build-amy-an-ai-powered-personal-assistant-for-meetings/"
         },
@@ -1813,10 +1807,10 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "hook": "Describe the app you need; get a guaranteed quote in minutes and a finished product.",
+      "hook": "Describe the software you need; a managed team builds it for an upfront quote.",
       "problem": "Good engineers are hard to hire, and freelance marketplaces leave buyers to vet and manage them.",
-      "product": "A project manager runs a vetted team of freelance engineers and designers, with weekly reports and maintenance. Paid per project.",
-      "traction": "Accepts fewer than one in ten freelance applicants.",
+      "product": "A project manager runs a vetted team of freelance engineers and designers, with weekly reports and ongoing upkeep. Paid per project.",
+      "traction": "Selective: accepts only a small share of freelance applicants.",
       "terms": "Raising $2.5M at a $12.5M post-money valuation",
       "sources": [
         {
@@ -1826,8 +1820,8 @@
           "url": "https://techcrunch.com/2015/07/22/uber-for-developers/"
         },
         {
-          "field": "product",
-          "claim": "Guaranteed quote for cost and timeline in about 10 minutes; a project manager manages the freelance engineers and designer; weekly status reports; code maintained afterward; pay per project",
+          "field": "hook, product",
+          "claim": "Guaranteed quote for cost and timeline; a project manager manages the freelance engineers and designer; weekly status reports; code maintained afterward; pay per project",
           "date": "2015-07",
           "url": "https://techcrunch.com/2015/07/22/uber-for-developers/"
         },

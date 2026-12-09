@@ -91,21 +91,21 @@
       "stage": "Series A",
       "region": "Elsewhere in the US",
       "sector": "Enterprise Software",
-      "hook": "Storage that understands the data it holds.",
-      "problem": "Storage knows a lot about how a company uses and shares data, but mid-sized firms lack data scientists to extract it.",
-      "product": "Storage for mid-market companies with built-in analytics on who shares content, how it is used and how it flows.",
-      "team": "Repeat founders who built and sold an enterprise storage company.",
+      "hook": "Companies store huge amounts of data but learn little from it. Storage that explains itself.",
+      "problem": "Mid-sized firms hold rich information about how their files are used and shared, but lack data scientists to analyze it.",
+      "product": "A storage system with analytics built in: who shares what, how content is used and how it moves.",
+      "team": "Experienced enterprise-infrastructure founders and product leaders.",
       "terms": "Raising $12M at a $54.5M post-money valuation",
       "sources": [
         {
           "field": "team",
-          "claim": "Storage management startup led by alumni of an enterprise storage company",
+          "claim": "Founders are experienced enterprise-infrastructure founders and product leaders",
           "date": "2012-06",
           "url": "https://fortune.com/2012/06/22/venture-capital-deals-159/"
         },
         {
           "field": "team",
-          "claim": "Co-founder was previously a founder of an enterprise storage company acquired in 2008; other co-founder was its VP of marketing and product management",
+          "claim": "Co-founder was previously a founder of an enterprise storage company acquired; other co-founder was its VP of marketing and product management",
           "date": "2012-06",
           "url": "https://techcrunch.com/2013/01/29/stealthy-data-storage-analytics-and-intelligence-startup-datagravity-nabs-30m-from-andreessen-horowitz-and-others/",
           "published": "2013-01-29"
@@ -220,29 +220,29 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "hook": "Use flash memory inside servers to remove the storage bottleneck in virtualized data centers.",
-      "problem": "Storage performance is one of the biggest obstacles to virtualizing more of the data center.",
-      "product": "Software that pools flash across many servers into one fast tier, with no proprietary hardware, so customers keep existing equipment.",
-      "team": "Storage and virtualization leaders from large enterprise-software companies.",
+      "hook": "Make virtualized applications run faster with fast memory already inside the servers.",
+      "problem": "Slow storage is one of the biggest obstacles to virtualizing more of the data center.",
+      "product": "Software that turns fast memory across a cluster of servers into a shared performance tier. It works with the equipment customers already own.",
+      "team": "Senior storage and data-infrastructure engineering leaders.",
       "terms": "Raising $7M at a $31.8M post-money valuation",
       "sources": [
         {
           "field": "problem",
-          "claim": "Storage and performance barriers are among the biggest impediments to virtualization in data centers",
+          "claim": "Storage performance barriers are among the biggest impediments to virtualization in data centers",
           "date": "2012",
           "url": "https://venturebeat.com/business/storage-heavyweights-launch-pernixdata-to-continue-where-vmware-left-off",
           "published": "2013-02-20"
         },
         {
           "field": "product",
-          "claim": "Software that pools flash memory across many servers; runs in software rather than proprietary hardware, avoiding vendor lock-in and preserving existing investments",
+          "claim": "Software that pools fast flash memory across many servers; runs in software and works with customers' existing equipment",
           "date": "2012",
           "url": "https://venturebeat.com/business/storage-heavyweights-launch-pernixdata-to-continue-where-vmware-left-off",
           "published": "2013-02-20"
         },
         {
           "field": "team",
-          "claim": "CEO formerly head of data products at a large virtualization company and co-founder of a database appliance at a large database vendor; CTO formerly technology lead for the virtualization company's storage",
+          "claim": "CEO and CTO were senior storage and data-infrastructure leaders at large enterprise-software companies",
           "date": "2012",
           "url": "https://venturebeat.com/business/storage-heavyweights-launch-pernixdata-to-continue-where-vmware-left-off",
           "published": "2013-02-20"
@@ -354,7 +354,7 @@
       "hook": "Storage is the last data-center layer still tied to hardware. Make it software.",
       "problem": "Computing and networking are moving to software, but storage designs have barely changed in 20 years.",
       "product": "Software-defined storage networking, aimed at virtualized data centers.",
-      "team": "Three co-founders with deep virtualization and storage backgrounds, including co-creators of a widely used open-source virtualization layer.",
+      "team": "Three co-founders with deep experience in storage architecture and virtualization systems research and engineering.",
       "terms": "Raising $11.4M at a $51.8M post-money valuation",
       "sources": [
         {
@@ -371,7 +371,7 @@
         },
         {
           "field": "team",
-          "claim": "Three co-founders: a storage architect who led virtualization initiatives, and two with deep virtualization and storage backgrounds, one of them an inventor of a widely used open-source hypervisor",
+          "claim": "Three co-founders with deep virtualization and storage backgrounds (architecture, research and engineering)",
           "date": "2012-08",
           "url": "https://a16z.com/announcement/coho-data"
         }
@@ -811,26 +811,26 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Education",
-      "hook": "Story-driven tablet games for preschoolers that teach real skills and track each child's progress.",
-      "product": "Animated stories for ages three to five with learning games built in, plus a parent dashboard of strengths and weaknesses. Episodes sold as cheap in-app purchases.",
-      "team": "Founder ran a large animation studio; co-founder trained in cognitive science; creative lead wrote children's TV.",
+      "hook": "Tablet learning for young children that adapts and shows parents each child's progress.",
+      "product": "Animated stories for preschoolers with learning games woven in. Parents see progress, strengths and weaknesses across many skills. Content sold as low-priced in-app purchases.",
+      "team": "Founders combine experience running a large creative business with training in learning science and statistics.",
       "terms": "Raising $1.4M at a $6.1M post-money valuation",
       "sources": [
         {
           "field": "hook, product",
-          "claim": "iPad app for ages 3-5 mixing a story with learning activities (shapes, colors, number sense, letters); 'Kidashboard' shows parents progress, strengths and weaknesses; tracks 25-30 learning dimensions",
+          "claim": "Tablet app for ages 3-5 mixing a story with learning activities (shapes, colors, number sense, letters); a parent view shows progress, strengths and weaknesses; tracks 25-30 learning dimensions",
           "date": "2012-10",
           "url": "https://techcrunch.com/2012/10/12/kidaptive-raises-large-seed-round-from-menlo-crunchfund-others-to-bring-childrens-educational-apps-to-ipad/"
         },
         {
           "field": "product",
-          "claim": "'Appisodes' likely sold as in-app purchases at 99 cents or $1.99 each",
+          "claim": "Story episodes likely sold as low-priced in-app purchases",
           "date": "2012-10",
           "url": "https://techcrunch.com/2012/10/12/kidaptive-raises-large-seed-round-from-menlo-crunchfund-others-to-bring-childrens-educational-apps-to-ipad/"
         },
         {
           "field": "team",
-          "claim": "Founder co-founded and ran a 1,000-person 3D animation studio; co-founder (Chief Learning Officer) has degrees in cognitive science, philosophy and statistics; creative director wrote for children's TV shows",
+          "claim": "Founder co-founded and ran a large 3D animation business; co-founder has degrees in cognitive science, philosophy and statistics",
           "date": "2012-10",
           "url": "https://techcrunch.com/2012/10/12/kidaptive-raises-large-seed-round-from-menlo-crunchfund-others-to-bring-childrens-educational-apps-to-ipad/"
         }
@@ -930,26 +930,26 @@
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
       "hook": "Turning data center performance data into clear answers as infrastructure grows more complex.",
-      "problem": "IT teams running virtualized servers can't easily see how new hardware, like flash storage, will perform for them.",
-      "product": "Software gathers performance data from customer server clusters and analyzes it in the cloud, shown as simple cards.",
-      "team": "Co-founders were senior executives in enterprise virtualization software.",
+      "problem": "IT teams running virtualized servers struggle to predict how new hardware or changes will perform in their own environment.",
+      "product": "Lightweight software collects performance data from customer clusters; analytics in the cloud turn it into simple, actionable answers.",
+      "team": "Co-founders were senior executives at a large enterprise-infrastructure software company.",
       "terms": "Raising $2.5M at a $11.4M post-money valuation",
       "sources": [
         {
           "field": "problem",
-          "claim": "Enterprises need to understand how new storage systems, especially flash, perform within complex virtualized infrastructure",
+          "claim": "Enterprises need to understand how new storage systems and changes perform within complex virtualized infrastructure",
           "date": "2012-08",
           "url": "https://techcrunch.com/2012/08/23/data-center-analytics-startup-cloudphysics-raises-2-5-million-from-mayfield-partners-with-investment-from-vmware-co-founders"
         },
         {
           "field": "product",
-          "claim": "Analytics platform runs on customers' virtualization clusters and sends data to the company for analysis; results displayed as 'cards'",
+          "claim": "Analytics platform runs on customers' virtualization clusters and sends data to the company for cloud analysis; results presented as simple, actionable answers",
           "date": "2012-08",
           "url": "https://techcrunch.com/2012/08/23/data-center-analytics-startup-cloudphysics-raises-2-5-million-from-mayfield-partners-with-investment-from-vmware-co-founders"
         },
         {
           "field": "team",
-          "claim": "Co-founders are both former high-ranking executives of the leading virtualization software company",
+          "claim": "Co-founders are both former high-ranking executives of a leading enterprise infrastructure (virtualization) software company",
           "date": "2012-08",
           "url": "https://techcrunch.com/2012/08/23/data-center-analytics-startup-cloudphysics-raises-2-5-million-from-mayfield-partners-with-investment-from-vmware-co-founders"
         }
@@ -1478,9 +1478,9 @@
       "region": "Los Angeles area",
       "sector": "Media",
       "hook": "Online video channels for young US Latinos, an audience traditional TV underserves.",
-      "product": "Creator channels in English and Spanish, mostly beauty, fashion and food, with plans to earn more from their audience.",
-      "team": "Three founders with television industry backgrounds.",
-      "traction": "More than 350 channels with over 2.3 million subscribers in total.",
+      "product": "A group of creator channels in English and Spanish, focused on lifestyle content, with plans to earn more from its audience through ads and brand deals.",
+      "team": "Three founders with media industry backgrounds.",
+      "traction": "Hundreds of channels with millions of subscribers in total.",
       "terms": "Raising $3M at a $15M post-money valuation",
       "sources": [
         {
@@ -1491,19 +1491,19 @@
         },
         {
           "field": "product",
-          "claim": "Multichannel network of 350+ channels in English and Spanish, mostly lifestyle content such as beauty, fashion and food; aims to better monetize its channels",
+          "claim": "Multichannel network of 350+ channels in English and Spanish, mostly lifestyle content; aims to better monetize its channels",
           "date": "2012-12",
           "url": "https://www.thewrap.com/chernin-group-machinima-ceo-invest-latino-youtube-network-68966"
         },
         {
           "field": "team",
-          "claim": "Founders are TV industry veterans",
+          "claim": "Founders are TV and media industry veterans",
           "date": "2012-12",
           "url": "https://www.thewrap.com/chernin-group-machinima-ceo-invest-latino-youtube-network-68966"
         },
         {
           "field": "traction",
-          "claim": "More than 350 channels and more than 2.3 million subscribers",
+          "claim": "Hundreds of channels (350+) and millions of subscribers (2.3M+)",
           "date": "2012-12",
           "url": "https://www.thewrap.com/chernin-group-machinima-ceo-invest-latino-youtube-network-68966"
         }
@@ -1722,21 +1722,21 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "hook": "Mobile ads that open the exact product inside a shopping app.",
-      "problem": "Most app links open a home screen or app store, so shopping apps struggle to bring buyers back.",
-      "product": "Machine learning picks who sees which product ad. Advertisers pay the media cost plus a fee.",
-      "traction": "A test campaign got about twice the industry-average click-through and return on ad spend.",
+      "hook": "Mobile ads that take shoppers straight to the right item inside a retailer's app.",
+      "problem": "Links to shopping apps usually land on a home screen or app store, so retailers struggle to bring buyers back.",
+      "product": "Machine learning chooses which shopper sees which product and which creative to show.",
+      "traction": "A test campaign roughly doubled industry-average click-through and return on ad spend.",
       "terms": "Raising $3.1M at a $15.5M post-money valuation",
       "sources": [
         {
           "field": "hook, problem",
-          "claim": "Most app links open the homepage, mobile site or app store rather than the product; ecommerce apps struggle to bring users back to purchase; ads deep-link straight to product pages",
+          "claim": "Most app links open the homepage, mobile site or app store rather than the product; ecommerce apps struggle to bring users back to purchase; ads go straight to product pages in the app",
           "date": "2013-10",
           "url": "https://techcrunch.com/2013/10/16/urx-ads/"
         },
         {
           "field": "product",
-          "claim": "Product graph and machine learning predict which users will buy which deal and which creative to show; ecommerce developers pay the ad cost and the company charges a fee on top",
+          "claim": "Product graph and machine learning predict which users will buy which deal and which creative to show",
           "date": "2013-10",
           "url": "https://techcrunch.com/2013/10/16/urx-ads/"
         },
@@ -1883,10 +1883,10 @@
       "stage": "Seed",
       "region": "New York area",
       "sector": "Enterprise Software",
-      "hook": "Quick games built by neuroscientists that match students to careers better than grades do.",
+      "hook": "Short online games that show employers what grades and test scores miss.",
       "problem": "Recruiters rely on grades and test scores, which rarely predict job performance.",
-      "product": "Short games measure cognitive and emotional traits; machine learning suggests careers and companies that fit.",
-      "traction": "Clients include financial and consulting firms. Launching in a dozen top university programs.",
+      "product": "Quick games measure cognitive and emotional traits; machine learning matches students to careers and employers where they fit.",
+      "traction": "Early clients are large professional employers. Launching soon in about a dozen undergraduate and MBA programs.",
       "terms": "Raising $2.5M at a $12.5M post-money valuation",
       "sources": [
         {
@@ -1897,19 +1897,13 @@
         },
         {
           "field": "hook, product",
-          "claim": "Short game-based tasks assess traits; machine learning suggests careers and companies by culture fit; students identified as strong fits can opt in to share their information with clients",
-          "date": "2013-12",
-          "url": "https://techcrunch.com/2013/12/18/pymetrics/"
-        },
-        {
-          "field": "hook",
-          "claim": "Co-founders are neuroscience experts",
+          "claim": "Short game-based tasks assess cognitive and emotional traits; machine learning suggests careers and companies by fit; students identified as strong fits can opt in to share their information with clients",
           "date": "2013-12",
           "url": "https://techcrunch.com/2013/12/18/pymetrics/"
         },
         {
           "field": "traction",
-          "claim": "Began by serving hedge funds, financial services firms and large consulting firms; launching in undergraduate and MBA programs at 12 universities",
+          "claim": "Began by serving large financial-services and consulting employers; launching in undergraduate and MBA programs at 12 universities",
           "date": "2013-12",
           "url": "https://techcrunch.com/2013/12/18/pymetrics/"
         }
@@ -2052,15 +2046,15 @@
       "stage": "Seed",
       "region": "Elsewhere in the US",
       "sector": "Enterprise Software",
-      "hook": "Farm management software that replaces paper records for corn and other row-crop growers.",
+      "hook": "Farm management software that replaces paper records for large-scale crop growers.",
+      "problem": "Most farms still plan fields, track costs and estimate profits with paper records.",
       "product": "Web and phone apps to plan and schedule field operations, track expenses and forecast profits, aiming to raise yields and profitability.",
-      "team": "Two founders who grew up on a family farm.",
-      "traction": "Already in use on six continents.",
+      "traction": "Already used by farmers on six continents.",
       "terms": "Raising $1M at a $5M post-money valuation",
       "sources": [
         {
           "field": "hook",
-          "claim": "Helps farmers plan, manage and analyze operations; replaces paper-based record keeping; says it is the only startup serving row-crop farmers such as corn growers",
+          "claim": "Helps farmers plan, manage and analyze operations; replaces paper-based record keeping; targets row-crop farmers",
           "date": "2013-01",
           "url": "https://thenextweb.com/news/yc-alum-farmlogs-raises-1m-from-huron-river-and-hyde-park-to-modernize-the-farming-industry"
         },
@@ -2071,14 +2065,14 @@
           "url": "https://thenextweb.com/news/yc-alum-farmlogs-raises-1m-from-huron-river-and-hyde-park-to-modernize-the-farming-industry"
         },
         {
-          "field": "team",
-          "claim": "Founders built it from their experience growing up on a family farm",
+          "field": "traction",
+          "claim": "Web and Android apps 'currently in use across six continents'",
           "date": "2013-01",
           "url": "https://thenextweb.com/news/yc-alum-farmlogs-raises-1m-from-huron-river-and-hyde-park-to-modernize-the-farming-industry"
         },
         {
-          "field": "traction",
-          "claim": "Web and Android apps 'currently in use across six continents'",
+          "field": "problem",
+          "claim": "Farm planning and record keeping is still largely paper-based",
           "date": "2013-01",
           "url": "https://thenextweb.com/news/yc-alum-farmlogs-raises-1m-from-huron-river-and-hyde-park-to-modernize-the-farming-industry"
         }

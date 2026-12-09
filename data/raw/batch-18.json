@@ -284,8 +284,7 @@
       "sector": "Enterprise Software",
       "hook": "Testing changes made websites better. This brings live experiments to mobile apps.",
       "problem": "Testing variations is vital on the web, but in mobile apps mostly only the largest developers can do it.",
-      "product": "A small code snippet lets developers switch experiments on and off. A new visual editor lets non-coders test changes.",
-      "team": "Led by a CEO from algorithmic trading.",
+      "product": "A small code snippet lets developers run experiments and switch them on and off. New drag-and-drop tools let non-coders test changes.",
       "terms": "Raising $2.1M at a $10.5M post-money valuation",
       "sources": [
         {
@@ -296,17 +295,18 @@
         },
         {
           "field": "product",
-          "claim": "A/B testing platform for mobile apps launched summer 2013: a small snippet of code; multiple experiments enabled and disabled at will; new WYSIWYG visual editor so product managers and non-technical staff can test small changes without coding",
+          "claim": "Mobile app experiment (A/B testing) platform: a small snippet of code; multiple experiments enabled and disabled at will; new visual editor so non-technical staff can test small changes without coding",
           "date": "2014-01",
           "url": "https://techcrunch.com/2014/01/22/apptimize-seed-funding-visual-editor/"
         },
         {
-          "field": "team",
-          "claim": "CEO and co-founder had past experience in algorithmic trading",
-          "date": "2014-01",
+          "field": "traction",
+          "claim": "Launched summer 2013 as a testing platform tailored to mobile apps",
+          "date": "2013-08",
           "url": "https://techcrunch.com/2014/01/22/apptimize-seed-funding-visual-editor/"
         }
-      ]
+      ],
+      "traction": "Live with app developers since last summer."
     },
     "verification": {
       "status": "verified",
@@ -690,9 +690,9 @@
       "region": "New York area",
       "sector": "Healthcare",
       "hook": "Custom insoles, 3D-printed from a smartphone video of your foot.",
-      "product": "An app scans the foot from video; software adds weight and lifestyle data to print a custom insole. Doctors' patients first, then a cheaper consumer version.",
-      "team": "An industrial designer who built a 3D-printing factory, plus a repeat founder.",
-      "traction": "A beta program with 15 doctors launches within weeks.",
+      "product": "An app captures the foot shape with a phone camera; software adds weight and lifestyle data to print a custom insole. Doctors' patients first, then a cheaper consumer version.",
+      "team": "A CEO with industrial-design and manufacturing experience, plus a repeat founder.",
+      "traction": "A beta program with doctors launches within weeks.",
       "terms": "Raising $1.8M at a $8.8M post-money valuation",
       "sources": [
         {
@@ -703,13 +703,13 @@
         },
         {
           "field": "team",
-          "claim": "CEO has an industrial-design background, founded an earlier design-products company and built a factory for a 3D-printing company; co-founder previously co-founded another startup",
+          "claim": "CEO has an industrial-design background, founded an earlier design-products company and has 3D-printing manufacturing experience; co-founder previously co-founded another startup",
           "date": "2014-01",
           "url": "https://techcrunch.com/2014/01/27/sols-raises-1-75-million-to-make-3d-printed-shoe-insoles-both-sexy-mainstream/"
         },
         {
           "field": "traction",
-          "claim": "Beta program launching in a couple of weeks with fifteen doctors",
+          "claim": "Beta program with doctors (fifteen) launching in a couple of weeks",
           "date": "2014-01",
           "url": "https://techcrunch.com/2014/01/27/sols-raises-1-75-million-to-make-3d-printed-shoe-insoles-both-sexy-mainstream/"
         }

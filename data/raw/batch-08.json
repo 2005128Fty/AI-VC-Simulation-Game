@@ -80,15 +80,15 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Real Estate",
-      "hook": "Online search for office space, with photos of the actual interiors.",
-      "problem": "Brokers all share one listings database, and photos usually show only building exteriors.",
-      "product": "Free search for leases, coworking and sublets, aimed at startups needing small spaces. Staff photograph interiors and book tours.",
-      "team": "Founder earned a broker's license first; ten real-estate veterans invested.",
+      "hook": "Office-space search built for small, growing companies instead of brokers.",
+      "problem": "Brokers all search the same listings database, and listing photos rarely show what a space looks like inside.",
+      "product": "Free search across leases, coworking and sublets, aimed at startups needing small spaces. The company photographs each space itself and books tours.",
+      "team": "Backed by a group of commercial real-estate veterans as angels.",
       "terms": "Raising $5M at a $22.7M post-money valuation",
       "sources": [
         {
           "field": "hook, problem, product, team",
-          "claim": "Brokers return the same results from the same listing database; broker listings show only exteriors, 42Floors photographs interiors free; handles tour scheduling; lease, co-working and shared listings; aimed at startups, 80% of deals under 5,000 sq ft; founder got a broker's license and shadowed a broker six months; ten commercial real estate veterans joined as angels",
+          "claim": "Brokers return the same results from the same listing database; broker listings show only exteriors, the company photographs spaces itself; handles tour scheduling; lease, co-working and shared listings; aimed at startups, 80% of deals under 5,000 sq ft; ten commercial real estate veterans joined as angels",
           "date": "2012-03",
           "url": "https://techcrunch.com/2012/03/19/42floors-takes-commercial-real-estate-online-because-searching-for-office-space-sucks"
         },
@@ -434,15 +434,15 @@
       "stage": "Seed",
       "region": "Elsewhere in the US",
       "sector": "Hardware",
-      "hook": "Turn the old smartphone in a drawer into a talking companion for kids.",
-      "product": "A plush toy with a pocket for a phone or music player; an app adds a voice, games and speech recognition, with new content every two weeks.",
-      "team": "Husband-and-wife founders who run a design agency.",
-      "traction": "Beat its crowdfunding goal; shipping began last week.",
+      "hook": "A plush toy that becomes a talking, playing companion for kids.",
+      "product": "A soft toy holds a smartphone or music player; an app gives it a voice, games and speech recognition, with fresh content added regularly.",
+      "team": "Founders with a background in product design.",
+      "traction": "Met its crowdfunding goal; shipping has begun.",
       "terms": "Raising $1.8M at a $9M post-money valuation",
       "sources": [
         {
           "field": "hook",
-          "claim": "Plush toy that uses an iPhone or iPod touch; reuses older devices sitting unused in drawers",
+          "claim": "Plush toy powered by a smartphone or music player",
           "date": "2012-09",
           "url": "https://techcrunch.com/2012/09/24/ubooly-the-plush-toy-with-an-iphone-brain-grabs-1-5m-in-seed-funding/"
         },
@@ -454,13 +454,13 @@
         },
         {
           "field": "team",
-          "claim": "Husband-and-wife founders, both founders of a design agency",
+          "claim": "Founders run a design agency",
           "date": "2012-09",
           "url": "https://techcrunch.com/2012/09/24/ubooly-the-plush-toy-with-an-iphone-brain-grabs-1-5m-in-seed-funding/"
         },
         {
           "field": "traction",
-          "claim": "Passed its $25,000 Kickstarter goal; began shipping the week before the article",
+          "claim": "Passed its crowdfunding goal; began shipping the week before the article",
           "date": "2012-09",
           "url": "https://techcrunch.com/2012/09/24/ubooly-the-plush-toy-with-an-iphone-brain-grabs-1-5m-in-seed-funding/"
         }
@@ -553,21 +553,21 @@
       "region": "New York area",
       "sector": "Consumer",
       "pitch_time": true,
-      "hook": "Music and video went to unlimited subscriptions. Reading is next, starting on phones.",
-      "problem": "Ebooks are bought one at a time; lending programs allow one book at a time.",
-      "product": "Unlimited reading for a monthly fee, with curated titles and social features. Publishers are paid by how much their titles are read.",
-      "traction": "Pre-launch, with deals signed with several publishers.",
+      "hook": "One monthly price for unlimited ebooks, in an app built for mobile reading.",
+      "problem": "Ebooks are still bought one at a time, and lending programs allow only one title at a time.",
+      "product": "Unlimited reading for a monthly fee, with curated recommendations and social features. Publishers share in the revenue.",
+      "traction": "Pre-launch, with several publisher deals already signed.",
       "terms": "Raising $3M at a $15M post-money valuation",
       "sources": [
         {
           "field": "problem",
-          "claim": "Digital entertainment offers buy-everything or unlimited subscription, but ebooks lag; the leading lending library allows one book at a time and many popular titles are missing",
+          "claim": "Digital entertainment offers unlimited subscriptions but ebooks lag; the leading lending library allows one title at a time",
           "date": "2012-10",
           "url": "https://techcrunch.com/2012/10/10/oyster-raises-3-million-from-founders-fund-to-finally-create-an-unlimited-subscription-service-for-books/"
         },
         {
           "field": "product",
-          "claim": "Subscription service for books focused on smartphone apps; books selected algorithmically and by people; community features; revenue shared with publishers based on how often their books are read",
+          "claim": "Subscription service for ebooks focused on mobile apps; curated selection; community features; revenue shared with publishers",
           "date": "2012-10",
           "url": "https://techcrunch.com/2012/10/10/oyster-raises-3-million-from-founders-fund-to-finally-create-an-unlimited-subscription-service-for-books/"
         },
@@ -704,10 +704,10 @@
       "region": "SF Bay Area",
       "sector": "Hardware",
       "pitch_time": true,
-      "hook": "A Wi-Fi card the size of a memory card that puts any appliance online.",
+      "hook": "A tiny plug-in module that puts any appliance on the internet.",
       "problem": "Each maker builds custom connectivity, so connected devices cost too much and don't work together.",
-      "product": "Makers add a slot for under a dollar; cards cost about $25 plus a small monthly fee. Developer kits ship next month.",
-      "team": "Seven staff, led by a former smartphone engineering manager.",
+      "product": "Makers add a low-cost slot; a removable Wi-Fi module and cloud service handle the rest, for a small monthly fee. Developer kits ship next month.",
+      "team": "Seven staff, led by a veteran consumer-electronics engineering manager.",
       "terms": "Raising $7.9M at a $35.9M post-money valuation",
       "sources": [
         {
@@ -718,13 +718,13 @@
         },
         {
           "field": "product",
-          "claim": "SD-card-sized chip with Wi-Fi and an embedded processor; adding a slot costs vendors less than a dollar; cards about $25 each; small monthly subscription planned; developer preview bundle shipping late June 2012",
+          "claim": "Small removable card with Wi-Fi and an embedded processor; adding a slot costs vendors very little; small monthly subscription planned; developer preview bundle shipping late June 2012",
           "date": "2012-05",
           "url": "https://techcrunch.com/2012/05/16/electric-imp/"
         },
         {
           "field": "team",
-          "claim": "Seven employees; CEO was engineering manager on the first four generations of a leading smartphone",
+          "claim": "Seven employees; CEO was an engineering manager on a leading consumer device",
           "date": "2012-05",
           "url": "https://techcrunch.com/2012/05/16/electric-imp/"
         }
@@ -977,9 +977,9 @@
       "pitch_time": true,
       "later_sources": true,
       "hook": "Airport car rental without the counter: book ahead, unlock with your phone, drive.",
-      "problem": "Airport rentals mean lines, paperwork and a lottery of car models.",
-      "product": "An airport rental fleet of identical premium sedans. Book ahead, unlock with a phone, skip the counter, at prices near a standard full-size rental.",
-      "team": "Led by a car-sharing technology and fleet veteran.",
+      "problem": "Airport rentals mean lines, paperwork and uncertainty about which car you get.",
+      "product": "A premium airport rental fleet run from an app. Book ahead, unlock with a phone and skip the counter, at prices near a standard full-size rental.",
+      "team": "Led by a transportation-technology and fleet-operations executive.",
       "terms": "Raising $11.5M at a $52.4M post-money valuation",
       "sources": [
         {
@@ -990,13 +990,13 @@
         },
         {
           "field": "product",
-          "claim": "Airport rentals managed by smartphone: book in advance, unlock by scanning the car, skip check-in lines; every car the same premium model; prices comparable to standard and full-sized cars from large rental companies; launching \"this winter\" (plan only)",
+          "claim": "Airport rentals managed by smartphone: book in advance, unlock by scanning the car, skip check-in lines; premium fleet; prices comparable to standard and full-sized cars from large rental companies; launching 'this winter' (plan only)",
           "date": "2012-10",
           "url": "https://techcrunch.com/2012/10/10/silvercar-raise/"
         },
         {
           "field": "team",
-          "claim": "CEO formerly CTO of a large car-sharing company and head of its fleet division; earlier worked at another car-sharing company",
+          "claim": "CEO formerly CTO and head of the fleet division at a large shared-car company",
           "date": "2012-10",
           "url": "https://techcrunch.com/2012/10/10/silvercar-raise/"
         }
@@ -1256,14 +1256,14 @@
       "sector": "Hardware",
       "pitch_time": true,
       "later_sources": true,
-      "hook": "Glasses that place 3D virtual objects in the real world, moved with your hands.",
-      "product": "A see-through headset with 3D displays and a depth camera that tracks hand gestures. A developer version comes first; a lighter, sunglasses-style model is the goal.",
-      "team": "A computer science and neuroscience student who built a working prototype from off-the-shelf parts.",
+      "hook": "Augmented-reality glasses that let you grab and move 3D virtual objects with bare hands.",
+      "product": "A see-through headset with stereo displays and a depth camera that tracks hand gestures. A developer version comes first; lighter consumer models follow.",
+      "team": "A technical founder who built a working prototype from off-the-shelf parts.",
       "terms": "Raising $3.4M at a $17M post-money valuation",
       "sources": [
         {
           "field": "team",
-          "claim": "In 2012, while studying computer science and neuroscience, the founder built a prototype AR headset from a pair of 3D glasses and a hand-tracking camera",
+          "claim": "In 2012 the founder built a prototype AR headset from a pair of 3D glasses and a hand-tracking camera",
           "date": "2012-01",
           "url": "https://en.wikipedia.org/wiki/Meron_Gribetz"
         },
@@ -1490,9 +1490,9 @@
       "pitch_time": true,
       "later_sources": true,
       "hook": "Company data is moving to cloud apps and personal phones. Security hasn't kept up.",
-      "problem": "Current tools need software on every device, and employees resist it.",
-      "product": "A cloud service that secures corporate data in cloud apps and on phones, with nothing to install.",
-      "team": "A serial founder with two security and networking exits, and a network-security engineering leader.",
+      "problem": "Current tools need software on every device, and employees resist installing it.",
+      "product": "A cloud service that protects corporate data in cloud apps and on phones, including personal ones, with nothing to install.",
+      "team": "A repeat enterprise founder and a long-time network-security engineering leader.",
       "terms": "Raising $10M at a $45.5M post-money valuation",
       "sources": [
         {
@@ -1509,7 +1509,7 @@
         },
         {
           "field": "team",
-          "claim": "Founded January 2013; CEO founded two earlier companies acquired by large software and networking firms; CTO was a director of engineering at a networking firm and spent 11 years at another, working on network security (backgrounds predate the round)",
+          "claim": "Founded January 2013; CEO founded earlier companies; CTO was a director of engineering and spent over a decade working on network security (backgrounds predate the round)",
           "date": "2013-01",
           "url": "https://techcrunch.com/2014/01/29/backed-by-10m-stealthy-startup-bitglass-reveals-its-enterprise-security-solution-for-mobile-cloud/"
         }

@@ -16918,10 +16918,11 @@
       "stage": "Seed",
       "region": "Elsewhere in the US",
       "sector": "Hardware",
-      "hook": "One box and one phone app to control every connected device in the home.",
-      "problem": "Smart thermostats, locks, lights and garage doors use different wireless standards and don't work together.",
-      "product": "A hub linking devices across brands, controlled by phone from anywhere, with no service contract. Early-adopter testing is open.",
-      "team": "CEO previously led a home-energy software startup.",
+      "pitch_time": true,
+      "hook": "Smart-home gadgets are multiplying, but they don't talk to each other.",
+      "problem": "Thermostats, locks, lights and garage doors from different makers use different wireless standards and don't work together.",
+      "product": "A home hub and phone app that link devices across brands, controllable from anywhere, with no service contract. Pre-launch, with early-adopter sign-ups open.",
+      "team": "CEO is an experienced startup chief executive.",
       "terms": "Raising $2.7M at a $13.5M post-money valuation",
       "sources": [
         {
@@ -16932,12 +16933,11 @@
         },
         {
           "field": "team",
-          "claim": "New CEO Tim Enwall was previously CEO of Tendril, a home energy-management company",
+          "claim": "New CEO was previously CEO of another startup (a home energy-management company)",
           "date": "2012-09",
           "url": "https://techcrunch.com/2012/09/25/smart-money-for-smartphone-controlled-smart-homes-mobiplug-gets-2-7m-led-by-foundry-group"
         }
-      ],
-      "pitch_time": true
+      ]
     },
     "verification": {
       "status": "verified",
@@ -17055,20 +17055,20 @@
       "stage": "Seed",
       "region": "Elsewhere in the US",
       "sector": "Consumer",
-      "hook": "A members-only supper club where rising chefs test new menus on paying diners.",
-      "product": "Members pay a yearly fee, then buy tickets to multi-course pop-up dinners in unusual venues. Chefs get a dashboard scoring their dishes by diner feedback.",
-      "traction": "Bootstrapped to tens of thousands of paying members and 800 dinners in 10 cities, with 50 staff.",
+      "hook": "A paid dining club where up-and-coming chefs cook ticketed multi-course meals in one-off venues.",
+      "product": "Members pay an annual fee, then buy tickets to each meal. Chefs try out new menus and get feedback from guests.",
+      "traction": "Bootstrapped so far, with tens of thousands of paying members, hundreds of events across several cities, and dozens of staff.",
       "terms": "Raising $2.1M at a $10.5M post-money valuation",
       "sources": [
         {
           "field": "hook, product",
-          "claim": "Membership supper club where up-and-coming chefs test recipes at multi-course meals; members pay $100-$175 a year for access and buy tickets to dinners; unusual venues (warehouses, helipads); chefs get a dashboard showing how they scored",
+          "claim": "Membership supper club where up-and-coming chefs test recipes at multi-course meals; members pay an annual fee and buy tickets; unusual venues; chefs see how diners rated them",
           "date": "2014-06",
           "url": "https://techcrunch.com/2014/06/03/dinner-lab-raises-2-1-million-for-its-modern-day-supper-club/"
         },
         {
           "field": "traction",
-          "claim": "Previously bootstrapped; tens of thousands of paying members; 800 pop-up dinners; New Orleans plus nine other cities; 50-person company",
+          "claim": "Previously bootstrapped; tens of thousands of paying members; 800 pop-up events; ten cities; 50-person company",
           "date": "2014-06",
           "url": "https://techcrunch.com/2014/06/03/dinner-lab-raises-2-1-million-for-its-modern-day-supper-club/"
         }
@@ -17306,35 +17306,35 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Consumer",
+      "pitch_time": true,
+      "later_sources": true,
       "hook": "Bringing robotics and artificial intelligence out of the lab and into everyday consumer products.",
-      "product": "First planned product: an entertainment game in which small robotic cars, controlled from smartphones, sense the track and make their own driving decisions.",
-      "team": "Three founders with graduate robotics training, whose research covered space, farm and industrial robots.",
+      "product": "First planned product: a game played with small robotic toys, controlled from smartphones, that sense their surroundings and make their own decisions in real time.",
+      "team": "Technical founders with graduate-level robotics research experience.",
       "terms": "Raising $12.8M at a $58.1M post-money valuation",
       "sources": [
         {
           "field": "hook, product",
-          "claim": "Robotics and AI company aiming to bring AI into everyday consumer products; when they began the company during school, the founders chose an entertainment product (a racing game with motorized, AI-equipped cars) to introduce the technology",
+          "claim": "Robotics and AI company aiming to bring AI into everyday consumer products; founders chose an entertainment product (a game with motorized, AI-equipped toy vehicles) to introduce the technology",
           "date": "2010-2012 (founding plan)",
           "url": "https://www.cmu.edu/homepage/computing/2013/spring/anki.shtml",
           "published": "2013-06"
         },
         {
           "field": "product",
-          "claim": "Racing game with cars that use sensors and software to make thousands of decisions per second, with phones as controllers; company had been in stealth",
+          "claim": "Game in which the toys use sensors and software to make thousands of decisions per second, with phones as controllers; company had been in stealth",
           "date": "2013-06 (launch; used only for the planned product concept)",
           "url": "https://techcrunch.com/2013/06/10/anki-debuts-at-wwdc-with-an-ai-car-racing-game-raises-50m-from-a16z-and-others/",
           "published": "2013-06"
         },
         {
           "field": "team",
-          "claim": "Three co-founders from a university robotics institute (two PhDs, one robotics master's), graduate studies from 2005; research projects related to space, agricultural and industrial technology; co-founded 2010",
+          "claim": "Co-founders from a university robotics institute with graduate robotics degrees (backgrounds predate the round)",
           "date": "2005-2010",
           "url": "https://www.cmu.edu/homepage/computing/2013/spring/anki.shtml",
           "published": "2013-06"
         }
-      ],
-      "pitch_time": true,
-      "later_sources": true
+      ]
     },
     "verification": {
       "status": "verified",
@@ -17456,28 +17456,28 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Consumer",
-      "hook": "Used-car buying and selling, done online, with every car inspected and certified.",
+      "pitch_time": true,
+      "later_sources": true,
+      "hook": "Private used-car sales made easy, without the dealer markup.",
       "problem": "Buying or selling a used car is an outdated process, and dealers add large markups.",
-      "product": "Owners sell directly to buyers. The company handles photos, payment, paperwork and delivery, and takes a percentage of each sale.",
+      "product": "Owners sell directly to buyers online. The company inspects each car and runs the sale end to end for both sides, taking a percentage of the price.",
       "terms": "Raising $1.2M at a $6M post-money valuation",
       "sources": [
         {
           "field": "hook, problem, product",
-          "claim": "Peer-to-peer used-car marketplace replacing an 'increasingly outdated process'; inspection by certified technicians; handles payment and title transfer; takes a 9% cut; beta began Feb 2014 (after the Nov 2013 seed)",
+          "claim": "Peer-to-peer used-car marketplace replacing an 'increasingly outdated process'; each car inspected; handles the sale end to end (payment, title transfer, logistics); takes a percentage cut; dealer markups large",
           "date": "2013-11 (plan; source describes the Feb 2014 beta)",
           "url": "https://techcrunch.com/2014/04/15/beepi-5m-redpoint/",
           "published": "2014-04"
         },
         {
           "field": "hook, problem, product",
-          "claim": "End-to-end platform: inspector certifies each car; handles listing photos, payment, paperwork, pickup and delivery; takes up to 9% vs dealer markups averaging 54%; founded 2013; $1.2M seed in November",
+          "claim": "Peer-to-peer used-car marketplace replacing an 'increasingly outdated process'; each car inspected; handles the sale end to end (payment, title transfer, logistics); takes a percentage cut; dealer markups large",
           "date": "2013-11 (plan)",
           "url": "https://startupbeat.com/?p=12136",
           "published": "2014-04"
         }
-      ],
-      "pitch_time": true,
-      "later_sources": true
+      ]
     },
     "verification": {
       "status": "verified",
@@ -17571,29 +17571,29 @@
       "stage": "Seed",
       "region": "New York area",
       "sector": "Consumer",
-      "hook": "Fresh cold-pressed juice at home, as easy as a single-serve coffee machine.",
+      "pitch_time": true,
+      "later_sources": true,
+      "hook": "Fresh juice at home, with no chopping and no cleanup.",
       "problem": "Home juicing is messy and slow to clean up, so many juicers go unused.",
-      "product": "Planned: a connected countertop press plus a subscription of pre-chopped organic produce packs from partner farms.",
-      "team": "Founder has years of experience building a fresh-juice retail business.",
+      "product": "Planned: a connected countertop machine paired with a subscription of ready-to-use organic produce packs from partner farms.",
+      "team": "Founder previously built and sold a health-food retail business.",
       "terms": "Raising $4M at a $20M post-money valuation",
       "sources": [
         {
           "field": "hook, problem, product",
-          "claim": "Founder's goal: make home juicing easy enough for a mass market ('Keurig for juice'); home juicing is laborious with significant cleanup and many juicers go unused; wifi-connected cold press, weekly subscription of pre-chopped organic produce packs from about a dozen farms",
+          "claim": "Founder's goal: make home juicing easy enough for a mass market; home juicing is laborious with significant cleanup and many juicers go unused; connected press, subscription of pre-chopped organic produce packs from partner farms",
           "date": "2013 (founding idea; source describes the 2016 launched product)",
           "url": "https://fortune.com/2016/04/02/juicero-doug-evans-startup",
           "published": "2016-04"
         },
         {
           "field": "team",
-          "claim": "Founder previously founded a juice chain (Organic Avenue), sold in 2012",
+          "claim": "Founder previously founded a juice retail chain, sold in 2012",
           "date": "2012",
           "url": "https://fortune.com/2016/04/02/juicero-doug-evans-startup",
           "published": "2016-04"
         }
-      ],
-      "pitch_time": true,
-      "later_sources": true
+      ]
     },
     "verification": {
       "status": "verified",
@@ -17690,20 +17690,20 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Consumer",
-      "hook": "Someone to park your car anywhere in the city, at about street-parking prices.",
+      "hook": "Stop circling the block: an app that sends someone to park your car.",
       "problem": "Finding parking in a crowded city is slow and stressful.",
-      "product": "App sends a vetted parking attendant to take the car wherever the driver is, park it in a secure lot, and return it on request. Low hourly rate with a daily cap; washing and fueling on request.",
+      "product": "Request a vetted, insured attendant who meets the driver anywhere in the city, parks the car in a secure lot, and brings it back on request, all for a low hourly rate.",
       "terms": "Raising $5.5M at a $27.5M post-money valuation",
       "sources": [
         {
           "field": "hook, problem, product",
-          "claim": "On-demand app sends a personal valet to park your car anywhere within city limits; $5 an hour, $15 max per day; valets trained and vetted; $1M liability policy",
+          "claim": "On-demand app sends a trained, vetted attendant to park your car anywhere within city limits; low hourly rate; liability insurance policy",
           "date": "2014-10",
           "url": "https://techcrunch.com/2014/10/23/luxe-aims-to-solve-san-franciscans-parking-woes/"
         },
         {
           "field": "hook, product",
-          "claim": "Homepage: valets park the car in secure lots, will wash and fuel it on request, return it anywhere in the city; 'valet parking service at street parking prices' (snapshot 2014-11-01)",
+          "claim": "Homepage: attendants park the car in secure lots and return it anywhere in the city (snapshot 2014-11-01)",
           "date": "2014-11",
           "url": "https://web.archive.org/web/20141101111102/http://www.luxevalet.com/"
         }
@@ -18084,14 +18084,14 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Media",
-      "hook": "Virtual reality today is mostly games. This startup wants to bring it to film.",
-      "product": "A camera rig that captures 360-degree 3D video with surround sound, plus software to stitch, edit and play it on headsets and tablets.",
+      "hook": "Virtual reality today is mostly games. This team wants to bring it to mainstream entertainment.",
+      "product": "A camera system that records immersive live-action video, plus software to process, edit and play it on headsets and tablets.",
       "traction": "About a year old and just out of stealth, with working prototypes and demo content; in talks to produce professional content.",
       "terms": "Raising $6.8M at a $30.9M post-money valuation",
       "sources": [
         {
           "field": "product, traction",
-          "claim": "Emerging from stealth with cinematic VR: camera array capturing 360-degree 3D video with surround sound; software to stitch and encode; player for multiple platforms; tools for producers and editors; demo content only, in talks to produce real content; demos on a headset prototype and an iPad viewer; company about one year old",
+          "claim": "Emerging from stealth: camera array capturing immersive live-action video; software to stitch and encode; player for multiple platforms; tools for producers and editors; demo content only, in talks to produce real content; demos on a headset prototype and a tablet viewer; company about one year old",
           "date": "2014-04",
           "url": "https://roadtovr.com/jaunt-vr-virtual-reality-cinema-platform-6-8-million-funding/"
         },
@@ -18446,14 +18446,14 @@
       "stage": "Series A",
       "region": "Boston area",
       "sector": "Healthcare",
-      "hook": "Precision medicine for kidney disease, using genetics to find the right drug targets.",
-      "problem": "Over 600,000 Americans have kidney failure, most needing regular dialysis. Treatment has barely advanced in decades, relying on drugs made for other diseases.",
-      "product": "Uses genetics to map the specific pathways behind each form of kidney disease, then develops targeted drugs.",
+      "hook": "Human genetics could finally deliver targeted drugs for kidney disease.",
+      "problem": "Hundreds of thousands of Americans live with kidney failure, most on dialysis. Treatment has barely moved in decades and relies on drugs made for other diseases.",
+      "product": "Uses genetics to define the pathways behind different forms of the disease, then develops drugs aimed at them.",
       "terms": "Raising $55M at a $250M post-money valuation",
       "sources": [
         {
           "field": "hook, problem, product",
-          "claim": "Aims to apply precision medicine to kidney disease, using genetics to define targets and pathways behind different forms of the disease; over 661,000 Americans have kidney failure, about 468,000 on dialysis; little progress in 20-30 years, relying on drugs developed for other organs and diseases",
+          "claim": "Uses genetics to define targets and pathways behind different forms of kidney disease; hundreds of thousands of Americans have kidney failure, most on dialysis; little progress in 20-30 years, relying on drugs developed for other organs and diseases",
           "date": "2016-12",
           "url": "https://medcitynews.com/2016/12/third-rock-invests-55m-kidney-renaissance-startup/"
         }
@@ -18552,29 +18552,29 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Fintech",
-      "hook": "Pay any shop straight from your phone, with no card reader and no texting.",
-      "problem": "Paying from a phone still means add-on card readers or text-message workarounds.",
-      "product": "App to pay merchants directly from a phone, sending money between nearby devices. Launching first on a university campus.",
-      "team": "Student founders with computer-science training, building a small engineering team.",
+      "pitch_time": true,
+      "later_sources": true,
+      "hook": "Pay at any shop straight from your phone, with no card and no extra hardware.",
+      "problem": "Paying by phone today still means add-on card readers or text-message workarounds.",
+      "product": "A mobile payments app that lets shoppers pay merchants directly from their phones, using a patent-pending transfer method.",
+      "team": "Technical founders with computer-science training, building a small engineering team.",
       "terms": "Raising $7.9M at a $39.5M post-money valuation",
       "sources": [
         {
           "field": "hook, problem, product",
-          "claim": "Founder wanted an app to pay merchants seamlessly from his phone 'without messing with a dongle' or a text message; told a Sept 2011 demo day it would launch on his campus soon; sound-based transfer between nearby users, patent filed 2012",
+          "claim": "Founder wanted an app to pay merchants seamlessly from his phone without a dongle or a text message; transfer method, patent filed 2012",
           "date": "2011-09 to 2012",
           "url": "https://entrepreneur.com/business-news/30-million-disaster-what-went-wrong-at-clinkle/233084",
           "published": "2014-04"
         },
         {
           "field": "team",
-          "claim": "Founder a computer-science student (degree in three years) building the app with two classmates; one set up technical infrastructure and managed a team of eight",
+          "claim": "Founder trained in computer science, building the app with two classmates; one set up technical infrastructure and managed a team of eight",
           "date": "2011-2012",
           "url": "https://entrepreneur.com/business-news/30-million-disaster-what-went-wrong-at-clinkle/233084",
           "published": "2014-04"
         }
-      ],
-      "pitch_time": true,
-      "later_sources": true
+      ]
     },
     "verification": {
       "status": "verified",
@@ -18694,21 +18694,21 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "hook": "A dedicated personal assistant for busy professionals, without hiring one.",
+      "hook": "A dedicated assistant for busy professionals, without the cost of a hire.",
       "problem": "Entrepreneurs and small-business owners lose hours to scheduling, travel booking and research.",
-      "product": "Members choose a tiered monthly plan and are matched with a trained, college-educated, US-based remote assistant, who keeps half the fee.",
+      "product": "Members pay a monthly subscription and are matched with a trained remote assistant, who keeps half the fee.",
       "traction": "Hundreds of professionals served; about 100 assistants and 13 staff. Invite-only because demand exceeds supply.",
       "terms": "Raising $2M at a $9.1M post-money valuation",
       "sources": [
         {
           "field": "problem, product, traction",
-          "claim": "Matches professionals with virtual assistants for scheduling, research and reservations; three service levels; US-based, college-educated assistants trained by the company; helped hundreds of professionals; over 100 assistants",
+          "claim": "Matches professionals with remote assistants for scheduling, research and reservations; assistants trained by the company; helped hundreds of professionals; over 100 assistants",
           "date": "2013-01",
           "url": "https://techcrunch.com/?p=735868"
         },
         {
           "field": "product, traction",
-          "claim": "Mainly small business owners and entrepreneurs; $197-$997 a month, assistants keep 50%; about 100 US-based assistants; 13 full-time employees; invite-only because demand exceeds supply",
+          "claim": "Mainly small business owners and entrepreneurs; monthly fee, assistants keep 50%; about 100 assistants; 13 full-time employees; invite-only because demand exceeds supply",
           "date": "2013-01",
           "url": "https://venturebeat.com/business/zappos-ceo-invests-in-zirtual-a-virtual-assistant-service"
         },
@@ -18821,14 +18821,14 @@
       "stage": "Series A",
       "region": "New York area",
       "sector": "Consumer",
-      "hook": "Interior design for everyday homes, billed by the hour, with no markups on furniture.",
-      "product": "Matches clients with vetted designers who visit in person. Clients buy blocks of design hours; the company keeps a share of the hourly rate.",
-      "traction": "Self-funded and profitable, per the founders. Revenue approaching $10M a year, doubling annually, across 10 markets.",
+      "hook": "Professional interior design priced for everyday homes, not just the wealthy.",
+      "product": "Matches clients with vetted designers who visit in person. Clients prepay for design time, and the company keeps a share of the designer's rate.",
+      "traction": "Profitable, per the founders, with annual revenue near eight figures and roughly doubling each year, in several markets.",
       "terms": "Raising $17M at a $100M post-money valuation",
       "sources": [
         {
           "field": "hook, product",
-          "claim": "Hourly billing in blocks of hours; company kept a share of the hourly rate; no cut of furniture; designers hand-paired with clients and visit in person; goal of affordable design",
+          "claim": "Clients prepay blocks of design hours; company kept a share of the rate; designers hand-paired with clients and visit in person; goal of affordable design",
           "date": "2012-2015",
           "url": "https://breezy.substack.com/p/how-a-hot-100-million-home-design"
         },
@@ -18841,7 +18841,7 @@
         },
         {
           "field": "traction",
-          "claim": "Due to hit $10M revenue in 2015; in 10 locations by 2015; founder said profitable since 2012 launch; Jan 2016: growing '100% year over year'",
+          "claim": "Due to hit about $10M revenue in 2015; multiple locations; founder said profitable since launch; Jan 2016: growing '100% year over year'",
           "date": "2016-01",
           "url": "https://breezy.substack.com/p/how-a-hot-100-million-home-design"
         }
@@ -18927,15 +18927,15 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Transportation",
-      "hook": "Premium commuter buses with Wi-Fi, comfortable seats and food and drinks ordered by app.",
-      "problem": "Commuters choose between crowded public buses and costlier ride-hailing.",
-      "product": "Buses with laptop counters and charging ports run one fixed route every 10–15 minutes at rush hour. Riders board by phone; a few dollars a ride.",
-      "traction": "Launching now with four buses, after a year of development.",
+      "hook": "A better commute: comfortable shared buses that cost less than a pooled ride.",
+      "problem": "Commuters choose between crowded public buses and pricier ride-hailing.",
+      "product": "Comfortable buses with Wi-Fi and charging ports run a fixed rush-hour route at frequent intervals. Riders book and board by phone, for a few dollars a ride.",
+      "traction": "Launching now with a small fleet, after a year of development.",
       "terms": "Raising $2.5M at a $12.5M post-money valuation",
       "sources": [
         {
           "field": "hook, problem, product, traction",
-          "claim": "Shared buses for regular commuters, priced below on-demand pooled rides; plush seating, Wi-Fi, USB ports, bar stools for laptops; food and drinks via app; Marina-to-downtown route every 10-15 minutes at peak hours; $6 a ride, $5 in 20-packs; board by phone; four buses; launching this week after about a year of development",
+          "claim": "Shared buses for regular commuters, priced below on-demand pooled rides; comfortable seating, Wi-Fi, USB ports; one route at frequent peak-hour intervals; a few dollars a ride; board by phone; small fleet; launching this week after about a year of development",
           "date": "2015-03",
           "url": "https://techcrunch.com/2015/03/17/leap-buses/"
         }
@@ -19028,15 +19028,15 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Real Estate",
-      "hook": "Online search for office space, with photos of the actual interiors.",
-      "problem": "Brokers all share one listings database, and photos usually show only building exteriors.",
-      "product": "Free search for leases, coworking and sublets, aimed at startups needing small spaces. Staff photograph interiors and book tours.",
-      "team": "Founder earned a broker's license first; ten real-estate veterans invested.",
+      "hook": "Office-space search built for small, growing companies instead of brokers.",
+      "problem": "Brokers all search the same listings database, and listing photos rarely show what a space looks like inside.",
+      "product": "Free search across leases, coworking and sublets, aimed at startups needing small spaces. The company photographs each space itself and books tours.",
+      "team": "Backed by a group of commercial real-estate veterans as angels.",
       "terms": "Raising $5M at a $22.7M post-money valuation",
       "sources": [
         {
           "field": "hook, problem, product, team",
-          "claim": "Brokers return the same results from the same listing database; broker listings show only exteriors, 42Floors photographs interiors free; handles tour scheduling; lease, co-working and shared listings; aimed at startups, 80% of deals under 5,000 sq ft; founder got a broker's license and shadowed a broker six months; ten commercial real estate veterans joined as angels",
+          "claim": "Brokers return the same results from the same listing database; broker listings show only exteriors, the company photographs spaces itself; handles tour scheduling; lease, co-working and shared listings; aimed at startups, 80% of deals under 5,000 sq ft; ten commercial real estate veterans joined as angels",
           "date": "2012-03",
           "url": "https://techcrunch.com/2012/03/19/42floors-takes-commercial-real-estate-online-because-searching-for-office-space-sucks"
         },
@@ -19382,15 +19382,15 @@
       "stage": "Seed",
       "region": "Elsewhere in the US",
       "sector": "Hardware",
-      "hook": "Turn the old smartphone in a drawer into a talking companion for kids.",
-      "product": "A plush toy with a pocket for a phone or music player; an app adds a voice, games and speech recognition, with new content every two weeks.",
-      "team": "Husband-and-wife founders who run a design agency.",
-      "traction": "Beat its crowdfunding goal; shipping began last week.",
+      "hook": "A plush toy that becomes a talking, playing companion for kids.",
+      "product": "A soft toy holds a smartphone or music player; an app gives it a voice, games and speech recognition, with fresh content added regularly.",
+      "team": "Founders with a background in product design.",
+      "traction": "Met its crowdfunding goal; shipping has begun.",
       "terms": "Raising $1.8M at a $9M post-money valuation",
       "sources": [
         {
           "field": "hook",
-          "claim": "Plush toy that uses an iPhone or iPod touch; reuses older devices sitting unused in drawers",
+          "claim": "Plush toy powered by a smartphone or music player",
           "date": "2012-09",
           "url": "https://techcrunch.com/2012/09/24/ubooly-the-plush-toy-with-an-iphone-brain-grabs-1-5m-in-seed-funding/"
         },
@@ -19402,13 +19402,13 @@
         },
         {
           "field": "team",
-          "claim": "Husband-and-wife founders, both founders of a design agency",
+          "claim": "Founders run a design agency",
           "date": "2012-09",
           "url": "https://techcrunch.com/2012/09/24/ubooly-the-plush-toy-with-an-iphone-brain-grabs-1-5m-in-seed-funding/"
         },
         {
           "field": "traction",
-          "claim": "Passed its $25,000 Kickstarter goal; began shipping the week before the article",
+          "claim": "Passed its crowdfunding goal; began shipping the week before the article",
           "date": "2012-09",
           "url": "https://techcrunch.com/2012/09/24/ubooly-the-plush-toy-with-an-iphone-brain-grabs-1-5m-in-seed-funding/"
         }
@@ -19501,21 +19501,21 @@
       "region": "New York area",
       "sector": "Consumer",
       "pitch_time": true,
-      "hook": "Music and video went to unlimited subscriptions. Reading is next, starting on phones.",
-      "problem": "Ebooks are bought one at a time; lending programs allow one book at a time.",
-      "product": "Unlimited reading for a monthly fee, with curated titles and social features. Publishers are paid by how much their titles are read.",
-      "traction": "Pre-launch, with deals signed with several publishers.",
+      "hook": "One monthly price for unlimited ebooks, in an app built for mobile reading.",
+      "problem": "Ebooks are still bought one at a time, and lending programs allow only one title at a time.",
+      "product": "Unlimited reading for a monthly fee, with curated recommendations and social features. Publishers share in the revenue.",
+      "traction": "Pre-launch, with several publisher deals already signed.",
       "terms": "Raising $3M at a $15M post-money valuation",
       "sources": [
         {
           "field": "problem",
-          "claim": "Digital entertainment offers buy-everything or unlimited subscription, but ebooks lag; the leading lending library allows one book at a time and many popular titles are missing",
+          "claim": "Digital entertainment offers unlimited subscriptions but ebooks lag; the leading lending library allows one title at a time",
           "date": "2012-10",
           "url": "https://techcrunch.com/2012/10/10/oyster-raises-3-million-from-founders-fund-to-finally-create-an-unlimited-subscription-service-for-books/"
         },
         {
           "field": "product",
-          "claim": "Subscription service for books focused on smartphone apps; books selected algorithmically and by people; community features; revenue shared with publishers based on how often their books are read",
+          "claim": "Subscription service for ebooks focused on mobile apps; curated selection; community features; revenue shared with publishers",
           "date": "2012-10",
           "url": "https://techcrunch.com/2012/10/10/oyster-raises-3-million-from-founders-fund-to-finally-create-an-unlimited-subscription-service-for-books/"
         },
@@ -19652,10 +19652,10 @@
       "region": "SF Bay Area",
       "sector": "Hardware",
       "pitch_time": true,
-      "hook": "A Wi-Fi card the size of a memory card that puts any appliance online.",
+      "hook": "A tiny plug-in module that puts any appliance on the internet.",
       "problem": "Each maker builds custom connectivity, so connected devices cost too much and don't work together.",
-      "product": "Makers add a slot for under a dollar; cards cost about $25 plus a small monthly fee. Developer kits ship next month.",
-      "team": "Seven staff, led by a former smartphone engineering manager.",
+      "product": "Makers add a low-cost slot; a removable Wi-Fi module and cloud service handle the rest, for a small monthly fee. Developer kits ship next month.",
+      "team": "Seven staff, led by a veteran consumer-electronics engineering manager.",
       "terms": "Raising $7.9M at a $35.9M post-money valuation",
       "sources": [
         {
@@ -19666,13 +19666,13 @@
         },
         {
           "field": "product",
-          "claim": "SD-card-sized chip with Wi-Fi and an embedded processor; adding a slot costs vendors less than a dollar; cards about $25 each; small monthly subscription planned; developer preview bundle shipping late June 2012",
+          "claim": "Small removable card with Wi-Fi and an embedded processor; adding a slot costs vendors very little; small monthly subscription planned; developer preview bundle shipping late June 2012",
           "date": "2012-05",
           "url": "https://techcrunch.com/2012/05/16/electric-imp/"
         },
         {
           "field": "team",
-          "claim": "Seven employees; CEO was engineering manager on the first four generations of a leading smartphone",
+          "claim": "Seven employees; CEO was an engineering manager on a leading consumer device",
           "date": "2012-05",
           "url": "https://techcrunch.com/2012/05/16/electric-imp/"
         }
@@ -19925,9 +19925,9 @@
       "pitch_time": true,
       "later_sources": true,
       "hook": "Airport car rental without the counter: book ahead, unlock with your phone, drive.",
-      "problem": "Airport rentals mean lines, paperwork and a lottery of car models.",
-      "product": "An airport rental fleet of identical premium sedans. Book ahead, unlock with a phone, skip the counter, at prices near a standard full-size rental.",
-      "team": "Led by a car-sharing technology and fleet veteran.",
+      "problem": "Airport rentals mean lines, paperwork and uncertainty about which car you get.",
+      "product": "A premium airport rental fleet run from an app. Book ahead, unlock with a phone and skip the counter, at prices near a standard full-size rental.",
+      "team": "Led by a transportation-technology and fleet-operations executive.",
       "terms": "Raising $11.5M at a $52.4M post-money valuation",
       "sources": [
         {
@@ -19938,13 +19938,13 @@
         },
         {
           "field": "product",
-          "claim": "Airport rentals managed by smartphone: book in advance, unlock by scanning the car, skip check-in lines; every car the same premium model; prices comparable to standard and full-sized cars from large rental companies; launching \"this winter\" (plan only)",
+          "claim": "Airport rentals managed by smartphone: book in advance, unlock by scanning the car, skip check-in lines; premium fleet; prices comparable to standard and full-sized cars from large rental companies; launching 'this winter' (plan only)",
           "date": "2012-10",
           "url": "https://techcrunch.com/2012/10/10/silvercar-raise/"
         },
         {
           "field": "team",
-          "claim": "CEO formerly CTO of a large car-sharing company and head of its fleet division; earlier worked at another car-sharing company",
+          "claim": "CEO formerly CTO and head of the fleet division at a large shared-car company",
           "date": "2012-10",
           "url": "https://techcrunch.com/2012/10/10/silvercar-raise/"
         }
@@ -20204,14 +20204,14 @@
       "sector": "Hardware",
       "pitch_time": true,
       "later_sources": true,
-      "hook": "Glasses that place 3D virtual objects in the real world, moved with your hands.",
-      "product": "A see-through headset with 3D displays and a depth camera that tracks hand gestures. A developer version comes first; a lighter, sunglasses-style model is the goal.",
-      "team": "A computer science and neuroscience student who built a working prototype from off-the-shelf parts.",
+      "hook": "Augmented-reality glasses that let you grab and move 3D virtual objects with bare hands.",
+      "product": "A see-through headset with stereo displays and a depth camera that tracks hand gestures. A developer version comes first; lighter consumer models follow.",
+      "team": "A technical founder who built a working prototype from off-the-shelf parts.",
       "terms": "Raising $3.4M at a $17M post-money valuation",
       "sources": [
         {
           "field": "team",
-          "claim": "In 2012, while studying computer science and neuroscience, the founder built a prototype AR headset from a pair of 3D glasses and a hand-tracking camera",
+          "claim": "In 2012 the founder built a prototype AR headset from a pair of 3D glasses and a hand-tracking camera",
           "date": "2012-01",
           "url": "https://en.wikipedia.org/wiki/Meron_Gribetz"
         },
@@ -20438,9 +20438,9 @@
       "pitch_time": true,
       "later_sources": true,
       "hook": "Company data is moving to cloud apps and personal phones. Security hasn't kept up.",
-      "problem": "Current tools need software on every device, and employees resist it.",
-      "product": "A cloud service that secures corporate data in cloud apps and on phones, with nothing to install.",
-      "team": "A serial founder with two security and networking exits, and a network-security engineering leader.",
+      "problem": "Current tools need software on every device, and employees resist installing it.",
+      "product": "A cloud service that protects corporate data in cloud apps and on phones, including personal ones, with nothing to install.",
+      "team": "A repeat enterprise founder and a long-time network-security engineering leader.",
       "terms": "Raising $10M at a $45.5M post-money valuation",
       "sources": [
         {
@@ -20457,7 +20457,7 @@
         },
         {
           "field": "team",
-          "claim": "Founded January 2013; CEO founded two earlier companies acquired by large software and networking firms; CTO was a director of engineering at a networking firm and spent 11 years at another, working on network security (backgrounds predate the round)",
+          "claim": "Founded January 2013; CEO founded earlier companies; CTO was a director of engineering and spent over a decade working on network security (backgrounds predate the round)",
           "date": "2013-01",
           "url": "https://techcrunch.com/2014/01/29/backed-by-10m-stealthy-startup-bitglass-reveals-its-enterprise-security-solution-for-mobile-cloud/"
         }
@@ -20691,20 +20691,20 @@
       "region": "New York area",
       "sector": "Media",
       "hook": "Young adults feel left out of the news. Here they write it and debate it.",
-      "product": "Political news and opinion by young contributors. Readers award points for thoughtful comments and level up, with live sessions featuring professors and politicians.",
-      "team": "Two recent-graduate co-founders; one left an investment bank to launch it.",
+      "product": "A site for political news and opinion written by young contributors, with community features that reward thoughtful comments, plus live Q&A sessions with professors and politicians.",
+      "team": "Two co-founders, both recent graduates.",
       "traction": "Several hundred thousand monthly unique visitors last fall.",
       "terms": "Raising $1.2M at a $6.1M post-money valuation",
       "sources": [
         {
           "field": "product",
-          "claim": "Political commentary and discussion site; mostly opinion pieces and comments; users award \"mics\" for good comments and level up to \"pundit\"; live \"office hours\" with professors and politicians",
+          "claim": "Political commentary and discussion site; mostly opinion pieces and comments; users reward good comments; live Q&A sessions with professors and politicians",
           "date": "2011-10",
           "url": "https://thecrimson.com/article/2011/10/3/site-altchek-discussions-harvard"
         },
         {
           "field": "team",
-          "claim": "Co-founders are recent graduates; one left his job at a large investment bank to launch the site",
+          "claim": "Co-founders are recent graduates",
           "date": "2011-10",
           "url": "https://thecrimson.com/article/2011/10/3/site-altchek-discussions-harvard"
         },
@@ -20954,21 +20954,21 @@
       "stage": "Seed",
       "region": "New York area",
       "sector": "Enterprise Software",
-      "hook": "Stores know who buys. They don't know who walks in, browses and leaves.",
-      "product": "Builds a profile of each shopper across web, mobile and store visits from data stores already collect, including phone location signals.",
-      "team": "A former chief technical architect at a big business-software firm and two social-marketing software veterans.",
-      "traction": "Six months old; pilots with several major chains.",
+      "hook": "Retailers know who buys. They know little about who walks in and leaves empty-handed.",
+      "product": "Software that joins online and in-store behavior into one view of each shopper, built on data stores already collect.",
+      "team": "A former senior technical leader at a large business-software company, plus two marketing-software veterans.",
+      "traction": "Six months old; pilots with several major retailers.",
       "terms": "Raising $3M at a $15M post-money valuation",
       "sources": [
         {
           "field": "hook",
-          "claim": "Stores see in-store purchases but not visitors who leave without buying or passersby",
+          "claim": "Stores see in-store purchases but not visitors who leave without buying",
           "date": "2013-02",
           "url": "https://techcrunch.com/2013/02/11/nomi-seed-funding/"
         },
         {
           "field": "product",
-          "claim": "CRM-style profiles of each customer across web, mobile and in-store, layered on passive data retailers already collect; mobile location data tracks visits without purchase; could personalize mobile loyalty programs",
+          "claim": "CRM-style profiles of each customer across web, mobile and in-store, layered on passive data retailers already collect",
           "date": "2013-02",
           "url": "https://techcrunch.com/2013/02/11/nomi-seed-funding/"
         },
@@ -21077,26 +21077,26 @@
       "sector": "Real Estate",
       "pitch_time": true,
       "later_sources": true,
-      "hook": "Floor plans haven't changed in decades. This turns real spaces into explorable 3D models.",
-      "problem": "Commercial property is still marketed with flat floor plans that say little about fit.",
-      "product": "Scans offices and homes with 3D cameras into models people walk through on the web or a tablet, adding furniture to test fit. Priced per square foot.",
+      "hook": "Property listings still rely on flat drawings. This turns real spaces into interactive models.",
+      "problem": "Commercial property is marketed with plans and photos that say little about how a space will work.",
+      "product": "Scans real offices and homes into models people can move through and customize on the web or a tablet. Priced per square foot scanned.",
       "terms": "Raising $1M at a $5M post-money valuation",
       "sources": [
         {
           "field": "problem",
-          "claim": "Idea as described at the Apr 2013 launch: commercial real estate marketing \"absolutely abysmal\"; \"The two-dimensional floor plan has not evolved in decades.\"",
+          "claim": "Idea as described at the Apr 2013 launch: commercial real estate marketing is poor; the two-dimensional floor plan has not evolved in decades",
+          "date": "2013-04",
+          "url": "https://techcrunch.com/2013/04/29/floored-generates-customizable-3d-models-for-real-estate/"
+        },
+        {
+          "field": "hook, product",
+          "claim": "Idea and plan as described at the Apr 2013 launch: scans offices, apartments and houses with a sensor device into customizable models to move through in real time, on the web and iPad; charges per square foot for scanning and cleanup (no customer or launch results used)",
           "date": "2013-04",
           "url": "https://techcrunch.com/2013/04/29/floored-generates-customizable-3d-models-for-real-estate/"
         },
         {
           "field": "product",
-          "claim": "Idea and plan as described at the Apr 2013 launch: scans offices, apartments and houses with a 3D sensor device; customizable models to move through in real time and add furniture, on the web and iPad; charges per square foot for scanning and cleanup (no customer or launch results used)",
-          "date": "2013-04",
-          "url": "https://techcrunch.com/2013/04/29/floored-generates-customizable-3d-models-for-real-estate/"
-        },
-        {
-          "field": "product",
-          "claim": "Clients view a virtual model of a property and can add furniture, change materials and move walls",
+          "claim": "Clients view a virtual model of a property and can customize it (add furniture, change materials, move walls)",
           "date": "2013-12",
           "url": "https://www.vcpost.com/articles/20015/20131219/nycs-floored-secures-5-3m-series-round-develop-3d-modeling.htm"
         }
@@ -21212,20 +21212,20 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Consumer",
-      "hook": "Snap a photo of your parking ticket and let someone else fight it.",
-      "product": "An app checks the ticket for common errors, writes a custom contest letter and files it with the city.",
-      "traction": "Launched this year in one city: 35,000 sign-ups, about 1% of weekly tickets, volume up 25–35% a week, 20–30% of contests won.",
+      "hook": "Fighting a parking ticket is a chore. This app does the work for drivers.",
+      "product": "Drivers send in the ticket; the service checks it for common errors, drafts a contest letter and files it.",
+      "traction": "Launched in January: tens of thousands of sign-ups, weekly volume up 25–35%, and a fifth to a third of contests won.",
       "terms": "Raising $1.2M at a $6M post-money valuation",
       "sources": [
         {
           "field": "product",
-          "claim": "User photographs a ticket; app checks for common errors, writes a customized contest letter and sends it to the city; 10-12 street staff check incoming tickets for errors",
+          "claim": "User submits a photo of the ticket; app checks for common errors, writes a customized contest letter and sends it to the city",
           "date": "2014-07",
           "url": "https://techcrunch.com/2014/07/24/fixed-raises-1-2-million-for-a-mobile-app-that-fights-your-parking-tickets-for-you/"
         },
         {
           "field": "traction",
-          "claim": "Launched January 2014; 35,000 users signed up; about 1% of the city’s ~28,000 weekly tickets; volume growing 25-35% week over week; win rates 20-30%",
+          "claim": "Launched January 2014; 35,000 users signed up; volume growing 25-35% week over week; win rates 20-30%",
           "date": "2014-07",
           "url": "https://techcrunch.com/2014/07/24/fixed-raises-1-2-million-for-a-mobile-app-that-fights-your-parking-tickets-for-you/"
         }
@@ -21524,9 +21524,9 @@
       "sector": "Consumer",
       "pitch_time": true,
       "later_sources": true,
-      "hook": "Fashion brands want to sell straight to shoppers' phones. This app lets them.",
-      "product": "Brands post their own lifestyle shots and shoppers buy straight from the post. Brands fulfill orders; the app takes a small fee. Major brand partnerships under negotiation.",
-      "team": "Twenty-six staff, including 14 engineers; co-founded by a seasoned startup investor.",
+      "hook": "Fashion brands want to sell straight to shoppers' phones, with no retailer in between.",
+      "product": "A mobile shopping app where brands sell directly, using their own checkout and shipping; the app takes a small fee. Partnerships with major fashion brands are under negotiation.",
+      "team": "Twenty-six full-time staff, 14 of them engineers.",
       "terms": "Raising $7.5M at a $34.2M post-money valuation",
       "sources": [
         {
@@ -21536,14 +21536,14 @@
           "url": "https://techcrunch.com/2014/07/09/david-tischs-stealthy-mobile-commerce-product-spring-closes-7-5m-series-a/"
         },
         {
-          "field": "product",
-          "claim": "Plan as described at the Aug 2014 launch: brands sell directly to shoppers through their own posts with lifestyle imagery; buy directly from a post; relies on each brand’s own ecommerce systems; minimal transaction fee (no launch figures used)",
+          "field": "hook, product",
+          "claim": "Plan as described at the Aug 2014 launch: brands sell directly to shoppers; relies on each brand’s own ecommerce systems; minimal transaction fee (no launch figures used)",
           "date": "2014-08",
           "url": "https://venturebeat.com/2014/08/14/spring-a-new-mobile-marketplace-from-david-tisch-connects-you-directly-with-fashion-brands/"
         },
         {
           "field": "team",
-          "claim": "26 full-time employees including 14 engineers; chairman runs a seed fund after leading an accelerator; CEO is his brother",
+          "claim": "26 full-time employees including 14 engineers",
           "date": "2014-07",
           "url": "https://techcrunch.com/2014/07/09/david-tischs-stealthy-mobile-commerce-product-spring-closes-7-5m-series-a/"
         }
@@ -21624,20 +21624,20 @@
       "region": "SF Bay Area",
       "sector": "Hardware",
       "pitch_time": true,
-      "hook": "Veteran builders of a major mobile platform want to rethink how a smartphone works.",
-      "product": "A new core user experience for smartphone software. Kept in stealth so bigger rivals can’t copy it. Pre-product and pre-revenue; may launch this year.",
-      "team": "Early mobile-platform insiders: one ran carrier and handset-maker deals and sold a mobile startup; the other led power management.",
+      "hook": "A veteran mobile-software team wants to rethink the core smartphone experience.",
+      "product": "A new core user experience for phone software, kept quiet so bigger rivals can't copy it. Pre-product and pre-revenue; a launch may come this year.",
+      "team": "Two mobile-industry veterans: one in partnerships, with a past startup sale; the other in low-level phone software.",
       "terms": "Raising $17.8M at a $80.7M post-money valuation",
       "sources": [
         {
-          "field": "product",
+          "field": "hook, product",
           "claim": "Idea for changing the core user experience of a mobile OS; stealth to avoid larger competitors copying; pre-product and pre-revenue; might launch in 2014",
           "date": "2014-01",
           "url": "https://techcrunch.com/2014/01/14/nextbit/"
         },
         {
           "field": "team",
-          "claim": "One co-founder brokered carrier and handset-maker relationships for a major mobile OS at launch and sold an enterprise mobile startup; the other led power management for that OS in its early days",
+          "claim": "One co-founder brokered carrier and handset-maker relationships for a major mobile OS and sold an enterprise mobile startup; the other led power management for that OS",
           "date": "2014-01",
           "url": "https://techcrunch.com/2014/01/14/nextbit/"
         }
@@ -21759,9 +21759,9 @@
       "region": "SF Bay Area",
       "sector": "Hardware",
       "pitch_time": true,
-      "hook": "Phone cameras still can't match big cameras. This team wants to reinvent photography.",
-      "product": "Shrinks lenses and cameras without losing quality, with software that merges several shots into one image: less noise, wider dynamic range, depth. In stealth.",
-      "team": "A former CEO of a mobile speech-recognition company and a wireless pioneer who sold his last company to a chipmaker.",
+      "hook": "Phone cameras still can't match big cameras. This team wants to close the gap.",
+      "product": "Small lenses and sensors paired with software that combines several images into one, with less noise, wider dynamic range and depth. In stealth.",
+      "team": "Two experienced tech executives from mobile software and wireless communications; one sold an earlier startup.",
       "terms": "Raising $8M at a $36.4M post-money valuation",
       "sources": [
         {
@@ -21769,12 +21769,6 @@
           "claim": "Founders saw increasing demand for better cameras in smartphones (founded 2013)",
           "date": "2013-01",
           "url": "https://en.wikipedia.org/wiki/Light_(company)"
-        },
-        {
-          "field": "hook",
-          "claim": "Company describes its mission only as reimagining the art and science of photography",
-          "date": "2014-06",
-          "url": "https://prnewswire.com/news-releases/light-raises-97mm-series-a-to-reimagine-photography-262571251.html"
         },
         {
           "field": "product",
@@ -22005,21 +21999,21 @@
       "stage": "Seed",
       "region": "New York area",
       "sector": "Enterprise Software",
-      "hook": "Copy an AI assistant on the email, and it schedules the meeting for you.",
-      "product": "It reads the thread, negotiates a time and place with the other people, and adds the meeting to the calendar. Nothing to install.",
-      "team": "Founder-CEO with three earlier startup exits.",
+      "hook": "Setting up meetings by email wastes time. Here, software handles the back-and-forth.",
+      "product": "Include the assistant on an email thread; it agrees a time and place with the other people and adds the meeting to the calendar. Nothing to install.",
+      "team": "Founder-CEO is a repeat entrepreneur who has sold earlier startups.",
       "traction": "Closed beta; early users already book meetings through it.",
       "terms": "Raising $2.1M at a $10.4M post-money valuation",
       "sources": [
         {
-          "field": "product",
-          "claim": "Users copy the AI assistant on email threads; it finds proposed times and places, negotiates with the other parties and adds the meeting to the calendar; no app, sign-in or download; works with email and popular calendars",
+          "field": "hook, product",
+          "claim": "Users copy the AI assistant on email threads; it finds proposed times and places, negotiates with the other parties and adds the meeting to the calendar; no app, sign-in or download",
           "date": "2014-05",
           "url": "https://techcrunch.com/2014/05/21/x-ai-lands-2m-to-build-amy-an-ai-powered-personal-assistant-for-meetings/"
         },
         {
           "field": "team",
-          "claim": "CEO founded and sold Visual Revenue and Canvas Interactive, and was a shareholder and COO of Indextools, sold to Yahoo",
+          "claim": "CEO founded and sold two earlier companies and was a shareholder and COO of a third that was sold",
           "date": "2014-05",
           "url": "https://techcrunch.com/2014/05/21/x-ai-lands-2m-to-build-amy-an-ai-powered-personal-assistant-for-meetings/"
         },
@@ -22371,10 +22365,10 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "hook": "Describe the app you need; get a guaranteed quote in minutes and a finished product.",
+      "hook": "Describe the software you need; a managed team builds it for an upfront quote.",
       "problem": "Good engineers are hard to hire, and freelance marketplaces leave buyers to vet and manage them.",
-      "product": "A project manager runs a vetted team of freelance engineers and designers, with weekly reports and maintenance. Paid per project.",
-      "traction": "Accepts fewer than one in ten freelance applicants.",
+      "product": "A project manager runs a vetted team of freelance engineers and designers, with weekly reports and ongoing upkeep. Paid per project.",
+      "traction": "Selective: accepts only a small share of freelance applicants.",
       "terms": "Raising $2.5M at a $12.5M post-money valuation",
       "sources": [
         {
@@ -22384,8 +22378,8 @@
           "url": "https://techcrunch.com/2015/07/22/uber-for-developers/"
         },
         {
-          "field": "product",
-          "claim": "Guaranteed quote for cost and timeline in about 10 minutes; a project manager manages the freelance engineers and designer; weekly status reports; code maintained afterward; pay per project",
+          "field": "hook, product",
+          "claim": "Guaranteed quote for cost and timeline; a project manager manages the freelance engineers and designer; weekly status reports; code maintained afterward; pay per project",
           "date": "2015-07",
           "url": "https://techcrunch.com/2015/07/22/uber-for-developers/"
         },
@@ -22530,21 +22524,21 @@
       "stage": "Seed",
       "region": "Los Angeles area",
       "sector": "Consumer",
-      "hook": "The thrill of a bargain-bin hunt, rebuilt for shopping on a phone.",
-      "product": "Online-only discount store selling makeup, mugs, decorations and jewelry, most items a couple of dollars. A trendy brand aimed at value-minded young women and moms.",
-      "team": "E-commerce operators, with a serial consumer-brand founder as chairman and a discount-retail strategist.",
+      "hook": "The thrill of a bargain hunt, rebuilt for shopping on a phone.",
+      "product": "An online-only discount store for everyday items like makeup, mugs, decorations and jewelry at very low prices, with trendier picks and a strong brand.",
+      "team": "Former e-commerce executives and a discount-retail strategist.",
       "traction": "30 staff; a mobile app launches within weeks.",
       "terms": "Raising $5.6M at a $27.8M post-money valuation",
       "sources": [
         {
           "field": "product",
-          "claim": "Online-only discount store selling low-cost goods such as makeup, coffee cups, decorations and cheap jewelry, most items $2; trendier items and a strong brand; targets female millennials, Gen-X buyers and moms",
+          "claim": "Online-only discount store selling low-cost goods such as makeup, coffee cups, decorations and cheap jewelry, most items $2; trendier items and a strong brand",
           "date": "2015-12",
           "url": "https://labusinessjournal.com/technology/hollar-raises-12-million-few-months-after-seed-rou/"
         },
         {
           "field": "team",
-          "claim": "Co-founder and executive chairman co-founded several consumer companies; CCO and CTO are former e-commerce executives; COO is a former discount-store strategist",
+          "claim": "CCO and CTO are former e-commerce executives; COO is a former discount-store strategist",
           "date": "2015-12",
           "url": "https://labusinessjournal.com/technology/hollar-raises-12-million-few-months-after-seed-rou/"
         },
@@ -23120,14 +23114,14 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Hardware",
-      "hook": "A wearables veteran raises its first outside money to bring smart glasses to consumers.",
-      "product": "Head-worn displays for hands-free work: checklists, instructions, notifications. The current headset sells to businesses for a few thousand dollars; consumer products come next.",
-      "traction": "Began with military wearables in 1999; has put tens of millions into smart glasses over about eight years and sold some patents.",
+      "hook": "A long-running hardware maker raises its first outside money to bring smart glasses to consumers.",
+      "product": "Head-worn displays for hands-free work like checklists, instructions and notifications. Sold to businesses at a few thousand dollars a headset; consumer products come next.",
+      "traction": "Has spent years and tens of millions of dollars on smart glasses, and sold some patents.",
       "terms": "Raising $57.5M at a $258M post-money valuation",
       "sources": [
         {
           "field": "hook",
-          "claim": "First outside funding; preparing to enter the consumer market",
+          "claim": "Founded 1999; first outside funding; preparing to enter the consumer market",
           "date": "2016-12",
           "url": "https://techcrunch.com/2016/12/01/smartglasses-maker-odg-scores-58m-in-series-a-led-by-21st-century-fox/"
         },
@@ -23139,7 +23133,7 @@
         },
         {
           "field": "traction",
-          "claim": "Founded 1999 building wearables for the military; about eight years and tens of millions of dollars spent on smart glasses; sold a set of wearable AR patents in 2014 for around $150 million",
+          "claim": "About eight years and tens of millions of dollars spent on smart glasses; sold a set of wearable AR patents in 2014",
           "date": "2016-12",
           "url": "https://techcrunch.com/2016/12/01/smartglasses-maker-odg-scores-58m-in-series-a-led-by-21st-century-fox/"
         }
@@ -23410,10 +23404,10 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "hook": "A database that keeps every version of your data and syncs it like code.",
+      "hook": "A database that never forgets: every past version of the data stays available.",
       "problem": "Most databases overwrite old data on each update, so past states are hard to rebuild.",
-      "product": "Decentralized database: copy and edit data offline on many machines, then sync. Edits never erase history; built for very large structured datasets.",
-      "team": "A team of veteran web-browser engineers.",
+      "product": "Data can be copied and edited offline on many machines, then synced. Edits never erase history; built for very large structured datasets.",
+      "team": "Experienced systems engineers from a large tech company.",
       "terms": "Raising $8.1M at a $36.8M post-money valuation",
       "sources": [
         {
@@ -23424,13 +23418,13 @@
         },
         {
           "field": "hook, product",
-          "claim": "Decentralized database inspired by Git: replicate and edit data offline on multiple machines and sync; non-destructive edits; structured data; designed for very large datasets; launched Aug 2, 2016",
+          "claim": "Decentralized database: replicate and edit data offline on multiple machines and sync; non-destructive edits; structured data; designed for very large datasets",
           "date": "2016-08",
           "url": "https://techcrunch.com/2016/08/02/attic-labs-noms-noms/"
         },
         {
           "field": "team",
-          "claim": "Co-founders and team worked on Chrome, Chrome OS and ECMAScript",
+          "claim": "Co-founders and team worked on a large tech company’s browser, operating system and web-language standards",
           "date": "2016-08",
           "url": "https://techcrunch.com/2016/08/02/attic-labs-noms-noms/"
         }
@@ -23535,9 +23529,9 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Hardware",
-      "hook": "Apple harvesting has barely changed in two centuries. This robot picks by sight and suction.",
-      "product": "Computer vision finds ripe apples and a vacuum picker removes them, built to avoid bruising at one fruit per second. Runs off the small tractors farms already use.",
-      "traction": "Field trials in orchards in two countries; an 8-person team spun out of a research institute.",
+      "hook": "Fruit harvesting has barely changed in generations. This robot picks apples by sight.",
+      "product": "Computer vision finds ripe apples and a gentle picking mechanism removes them without bruising, aiming for one fruit per second. Runs off tractors farms already use.",
+      "traction": "Field trials in orchards in two countries; an 8-person robotics team.",
       "terms": "Raising $2M at a $10M post-money valuation",
       "sources": [
         {
@@ -23554,7 +23548,7 @@
         },
         {
           "field": "traction",
-          "claim": "Field trials with orchards in Washington state and Australia; 8-person team spun out of SRI",
+          "claim": "Field trials with orchards in two countries; 8-person robotics team spun out of a research institute",
           "date": "2016-08",
           "url": "https://techcrunch.com/2016/08/10/abundant-robotics-spins-out-of-sri-to-bring-apple-picking-robots-to-the-farm/"
         }
@@ -23910,33 +23904,33 @@
       "stage": "Series A",
       "region": "New York area",
       "sector": "Consumer",
-      "hook": "A tablet sketching app loved by millions; the team plans more creative tools.",
-      "product": "Free drawing app built for creating, not consuming, with paid extras. Next: more apps, possibly hardware such as a stylus.",
-      "team": "Designers and engineers from well-known consumer software, gaming and tablet projects at a big tech company.",
-      "traction": "Over 8 million downloads, 80 million creations and top design awards.",
+      "hook": "A tablet creativity app with a large, loyal audience; the team plans more tools.",
+      "product": "A free tablet app for sketching and making things, with paid extras. Next: more apps and possibly hardware.",
+      "team": "Designers and engineers with experience across major consumer software and hardware products.",
+      "traction": "Millions of downloads, tens of millions of creations and top industry design honors.",
       "terms": "Raising $13.9M at a $63.1M post-money valuation",
       "sources": [
         {
           "field": "product",
-          "claim": "Freemium model; free app with paid extras; aims to show tablets are tools for creation, not just consumption",
+          "claim": "Freemium model; free app with paid extras; tablets as tools for creation",
           "date": "2012-10",
           "url": "https://techcrunch.com/2012/10/04/paper-by-fiftythree-now-on-apple-retail-ipads-tops-3-3m-downloads-and-190-years-spent-in-app/"
         },
         {
           "field": "product",
-          "claim": "Plans more apps and possibly hardware such as a stylus",
+          "claim": "Plans more apps and possibly hardware",
           "date": "2013-06",
           "url": "https://techcrunch.com/2013/06/18/fiftythree-a16z/"
         },
         {
           "field": "team",
-          "claim": "Team previously worked on Office, Kinect, Sonos, Xbox and an early Microsoft tablet prototype",
+          "claim": "Team previously worked on major office software, gaming hardware, home audio and an early tablet prototype at large tech companies",
           "date": "2013-06",
           "url": "https://techcrunch.com/2013/06/18/fiftythree-a16z/"
         },
         {
           "field": "traction",
-          "claim": "Downloaded more than 8 million times, with more than 80 million projects; Apple App of the Year and Apple Design Award",
+          "claim": "Downloaded more than 8 million times, with more than 80 million projects; major platform design awards",
           "date": "2013-06",
           "url": "https://techcrunch.com/2013/06/18/fiftythree-a16z/"
         }
@@ -24213,20 +24207,27 @@
       "stage": "Series A",
       "region": "New York area",
       "sector": "Real Estate",
-      "hook": "Shared city housing rented by the room, with no broker and no strict income tests.",
-      "product": "Private bedrooms in shared homes, with cleaning, supplies, fast Wi-Fi and events included. Building owners sign 5- to 15-year deals and get steady income; the company runs the homes.",
-      "team": "Founder previously co-founded a vocational-education company.",
+      "hook": "Shared city housing rented by the room, with services included.",
+      "problem": "Renting in a big city often means broker fees and strict income requirements.",
+      "product": "Private bedrooms in shared homes, with cleaning, supplies, fast Wi-Fi and events included. Building owners sign 5- to 15-year deals for steady income; the company runs the homes.",
+      "team": "A repeat startup founder.",
       "terms": "Raising $7.4M at a $33.4M post-money valuation",
       "sources": [
         {
+          "field": "problem",
+          "claim": "Application skips brokers and usual income requirements",
+          "date": "2015-07",
+          "url": "https://techcrunch.com/2015/07/16/common-hargreaves/"
+        },
+        {
           "field": "hook, product",
-          "claim": "Flexible shared housing rented by the bedroom, one person per bedroom; application skips brokers and usual income requirements; weekly cleaning, shared supplies, fast Wi-Fi and events included; partners with owners of whole buildings on 5- to 15-year leases for a stable income stream while the company manages property and tenants",
+          "claim": "Flexible shared housing rented by the bedroom; weekly cleaning, shared supplies, fast Wi-Fi and events included; partners with owners of whole buildings on 5- to 15-year leases for a stable income stream while the company manages property and tenants",
           "date": "2015-07",
           "url": "https://techcrunch.com/2015/07/16/common-hargreaves/"
         },
         {
           "field": "team",
-          "claim": "Founder co-founded a vocational education company",
+          "claim": "Founder previously co-founded another startup",
           "date": "2015-07",
           "url": "https://techcrunch.com/2015/07/16/common-hargreaves/"
         }
@@ -24375,21 +24376,23 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Real Estate",
-      "hook": "Bring factory-style supply-chain discipline to the construction industry.",
+      "pitch_time": true,
+      "later_sources": true,
+      "hook": "Bring factory-style supply-chain discipline to building construction.",
       "problem": "Construction is fragmented. Developers see only the general contractor's marked-up quote, not what subcontractors and materials really cost.",
       "product": "One company that designs, sources, manufactures and builds, so the owner deals with a single firm and costs are controlled end to end.",
-      "team": "A veteran manufacturing CEO and a real-estate investor.",
+      "team": "Founders with deep supply-chain and real-estate experience.",
       "terms": "Raising $996K at a $5M post-money valuation",
       "sources": [
         {
           "field": "problem",
-          "claim": "Developers see only the general contractor's quote with markups, not what subcontractors pay; idea came from a real-estate investor friend describing developers' cost-tracking difficulties",
+          "claim": "Developers see only the general contractor's quote with markups, not what subcontractors pay",
           "date": "2015",
           "url": "https://fortune.com/2017/04/13/flex-katerra-construction/",
           "published": "2017-04-13"
         },
         {
-          "field": "product",
+          "field": "hook, product",
           "claim": "Aims to simplify construction by controlling the entire building process, removing subcontractor bidding; applies the founder's supply-chain know-how",
           "date": "2015",
           "url": "https://fortune.com/2017/04/13/flex-katerra-construction/",
@@ -24409,9 +24412,7 @@
           "url": "https://en.wikipedia.org/wiki/Katerra",
           "published": "2026"
         }
-      ],
-      "pitch_time": true,
-      "later_sources": true
+      ]
     },
     "verification": {
       "status": "verified",
@@ -24491,28 +24492,28 @@
       "stage": "Seed",
       "region": "Boston area",
       "sector": "Transportation",
-      "hook": "A ride-hailing app that lets drivers keep the whole fare.",
-      "problem": "Ride-hailing drivers typically give up a fifth to a third of each fare in commission, and riders face surge pricing.",
-      "product": "An app for everyday drivers in their own cars. Drivers pay a small flat fee per ride, or a daily or weekly pass, instead of a percentage. No surge pricing.",
+      "pitch_time": true,
+      "later_sources": true,
+      "hook": "A ride-hailing app built to give drivers a better deal.",
+      "problem": "Ride-hailing drivers typically give up a fifth to a third of each fare in commission, and riders face price spikes at busy times.",
+      "product": "An app for everyday drivers in their own cars. Drivers pay a fixed charge or a time-based pass instead of a percentage, and fares stay steady.",
       "terms": "Raising $9.2M at a $45.8M post-money valuation",
       "sources": [
         {
           "field": "problem, product",
-          "claim": "Works like low-cost ride-hailing with everyday drivers; drivers pay a flat $1 per ride or a fixed daily or weekly fee instead of a 20-30% commission; no surge pricing; riders enter a destination for an upfront fare estimate; began operating in Boston in Sep 2015 (after the round)",
+          "claim": "Low-cost ride-hailing with everyday drivers; drivers pay a fixed amount per ride or a daily or weekly fee instead of a 20-30% commission; no surge pricing (operations began Sep 2015, after the round)",
           "date": "2015-02",
           "url": "https://fortune.com/2015/10/05/uber-challenger-fasten/",
           "published": "2015-10-05"
         },
         {
           "field": "product",
-          "claim": "Fixed $0.99 commission per trip, or $20 daily / $80 weekly fee to keep all fares",
+          "claim": "Fixed commission per trip, or daily / weekly fee",
           "date": "2015-02",
           "url": "https://en.wikipedia.org/wiki/Fasten_(company)",
           "published": "2026"
         }
-      ],
-      "pitch_time": true,
-      "later_sources": true
+      ]
     },
     "verification": {
       "status": "verified",
@@ -24749,28 +24750,28 @@
       "stage": "Seed",
       "region": "New York area",
       "sector": "Consumer",
+      "pitch_time": true,
+      "later_sources": true,
       "hook": "Book a private, ready-to-use campsite on someone's land.",
-      "product": "A booking service for secluded campsites on private land. Each site comes set up with a platform, canvas tent, toilet and storage box; landowners host them.",
-      "team": "A former investment banker who left finance to build it.",
+      "product": "A booking service for secluded campsites hosted by landowners. Each site comes set up with shelter and basic amenities, so campers can simply show up and stay.",
+      "team": "A founder who left a finance career to build it.",
       "terms": "Raising $651K at a $3.3M post-money valuation",
       "sources": [
         {
           "field": "product",
-          "claim": "Founded 2015 as a camping equivalent of a home-sharing marketplace, renting isolated campsites hosted on private land; sites include a wooden tent platform, chemical toilet, storage box and canvas tent; landowners host the sites",
+          "claim": "Founded 2015 to rent isolated campsites hosted on private land; sites include a tent platform, toilet, storage box and tent; landowners host the sites",
           "date": "2015",
           "url": "https://en.wikipedia.org/wiki/Tentrr",
           "published": "2026"
         },
         {
           "field": "team",
-          "claim": "Founder was a New York investment banker who left a stock-exchange job to start the company",
+          "claim": "Founder left a finance job to start the company",
           "date": "2015",
           "url": "https://en.wikipedia.org/wiki/Tentrr",
           "published": "2026"
         }
-      ],
-      "pitch_time": true,
-      "later_sources": true
+      ]
     },
     "verification": {
       "status": "verified",
@@ -25331,36 +25332,36 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "hook": "Run a whole data center as if it were one giant computer.",
+      "pitch_time": true,
+      "later_sources": true,
+      "hook": "Make a company's servers work together as one shared pool of computing power.",
       "problem": "Big applications outgrow single machines, and the open-source software that spreads them across a cluster is complex.",
       "product": "Commercial products and support that make it easy for mainstream enterprise teams, on their own servers or in public clouds.",
-      "team": "Engineers who ran this technology at two large consumer web companies.",
+      "team": "Infrastructure engineers with hands-on experience running large-scale clusters.",
       "terms": "Raising $2.3M at a $11.3M post-money valuation",
       "sources": [
         {
           "field": "problem",
-          "claim": "Large applications outgrew single machines; the open-source cluster manager could run workloads across a datacenter but was complex and needed skilled engineers",
+          "claim": "Large applications outgrew single machines; the open-source cluster manager could run workloads across a datacenter but was complex",
           "date": "2013",
           "url": "https://techcrunch.com/2014/06/09/mesosphere-grabs-10m-in-series-a-funding-to-transform-datacenters/",
           "published": "2014-06-09"
         },
         {
-          "field": "product",
-          "claim": "Pool a datacenter's resources so they act as a single machine; commercializes the open-source project with enterprise products and commercial support for mainstream enterprise developer and ops teams, across on-premises and public clouds",
+          "field": "hook, product",
+          "claim": "Pool a datacenter's resources so they act as one; enterprise products and commercial support for mainstream enterprise teams, across on-premises and public clouds",
           "date": "2013",
           "url": "https://www.datacenterknowledge.com/archives/2014/06/09/mesosphere-raises-10-5m-commercialize-twitter-fail-whale-killer-mesos/",
           "published": "2014-06-09"
         },
         {
           "field": "team",
-          "claim": "Co-founder and CEO helped two large consumer web companies stand up their environments on the technology before founding the company",
+          "claim": "Co-founder and CEO helped large web companies stand up their environments on the technology",
           "date": "2013",
           "url": "https://www.datacenterknowledge.com/archives/2014/06/09/mesosphere-raises-10-5m-commercialize-twitter-fail-whale-killer-mesos/",
           "published": "2014-06-09"
         }
-      ],
-      "pitch_time": true,
-      "later_sources": true
+      ]
     },
     "verification": {
       "status": "verified",
@@ -25564,28 +25565,28 @@
       "stage": "Series A",
       "region": "New York area",
       "sector": "Media",
-      "hook": "Pro athletes telling their own stories, directly to fans, with no filter.",
-      "problem": "Athletes have few ways to speak directly to fans in their own words.",
-      "product": "A digital publication of first-person stories by athletes, built from long conversations with editors and approved by the athlete before publishing. Video is part of the plan.",
+      "pitch_time": true,
+      "later_sources": true,
+      "hook": "A sports media outlet where the athletes themselves tell the story.",
+      "problem": "Athletes have few ways to reach fans in their own words.",
+      "product": "First-person stories built from long conversations with editors; each athlete approves the piece before it runs. Video is part of the plan.",
       "terms": "Raising $3M at a $13.6M post-money valuation",
       "sources": [
         {
-          "field": "problem, product",
-          "claim": "Created as a means for athletes to offer more direct insight into their lives; first-person pieces built from monologues with questions; staff write from interviews and athletes sign off before publication; launched Oct 2014",
+          "field": "hook, problem, product",
+          "claim": "Created as a means for athletes to offer more direct insight into their lives; first-person pieces; staff write from interviews and athletes sign off before publication",
           "date": "2014-07",
           "url": "https://en.wikipedia.org/wiki/The_Players%27_Tribune",
           "published": "2026"
         },
         {
           "field": "product",
-          "claim": "Athlete-driven media outlet; vision to give athletes a way to connect directly to their fans through authentic editorial content",
+          "claim": "Athlete-driven media outlet connecting athletes directly to fans through editorial content, including video",
           "date": "2014-07",
           "url": "https://techcrunch.com/2015/06/15/derek-jeters-players-club-raises-9-5-million-led-by-nea/",
           "published": "2015-06-15"
         }
-      ],
-      "pitch_time": true,
-      "later_sources": true
+      ]
     },
     "verification": {
       "status": "verified",
@@ -25798,25 +25799,25 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Consumer",
-      "hook": "Hang out with friends in virtual reality, and bring the web along.",
-      "product": "A shared virtual space where people meet as avatars and open web pages together: watch videos, hold meetings, shop. Works with current headsets; plans for non-headset users to join. Monetization comes later.",
-      "team": "A mechanical engineer and repeat founder leads a 10-person team, backed by about 25 seed investors.",
+      "pitch_time": true,
+      "hook": "Meet friends in virtual reality and do things together, wherever they live.",
+      "product": "A shared virtual space where people meet as avatars: watch videos, hold meetings, shop together. Works with current headsets; non-headset users can join later. Revenue comes later.",
+      "team": "A repeat founder with an engineering background leads a 10-person team, with about 25 seed backers.",
       "terms": "Raising $5.2M at a $26M post-money valuation",
       "sources": [
         {
-          "field": "product",
-          "claim": "Brings 2D web content into shared virtual spaces: watching video together, remote meetings, shopping together; multiplayer environment with floating browser windows; private demos on current VR headsets; planned mouse and keyboard support for non-VR users; monetization not worth exploring until user base is large; in stealth since early 2013, no public demo",
+          "field": "hook, product",
+          "claim": "Shared virtual spaces: watching video together, remote meetings, shopping together; multiplayer environment; demos on current VR headsets; planned mouse and keyboard support for non-VR users; monetization later",
           "date": "2014-07",
           "url": "https://roadtovr.com/altspace-investment-venture-capital-2-5-million-google-ventures-formation-8-shared-vr-browsing-environment/"
         },
         {
           "field": "team",
-          "claim": "Founder and CEO: mechanical-engineering master's, early aerospace employee, MBA, founded a solar company in 2006; 10 employees; about 25 seed investors",
+          "claim": "Founder and CEO: engineering degree, founded a company in 2006; 10 employees; about 25 seed investors",
           "date": "2014-07",
           "url": "https://roadtovr.com/altspace-investment-venture-capital-2-5-million-google-ventures-formation-8-shared-vr-browsing-environment/"
         }
-      ],
-      "pitch_time": true
+      ]
     },
     "verification": {
       "status": "verified",
@@ -26208,21 +26209,21 @@
       "stage": "Series A",
       "region": "Elsewhere in the US",
       "sector": "Enterprise Software",
-      "hook": "Storage that understands the data it holds.",
-      "problem": "Storage knows a lot about how a company uses and shares data, but mid-sized firms lack data scientists to extract it.",
-      "product": "Storage for mid-market companies with built-in analytics on who shares content, how it is used and how it flows.",
-      "team": "Repeat founders who built and sold an enterprise storage company.",
+      "hook": "Companies store huge amounts of data but learn little from it. Storage that explains itself.",
+      "problem": "Mid-sized firms hold rich information about how their files are used and shared, but lack data scientists to analyze it.",
+      "product": "A storage system with analytics built in: who shares what, how content is used and how it moves.",
+      "team": "Experienced enterprise-infrastructure founders and product leaders.",
       "terms": "Raising $12M at a $54.5M post-money valuation",
       "sources": [
         {
           "field": "team",
-          "claim": "Storage management startup led by alumni of an enterprise storage company",
+          "claim": "Founders are experienced enterprise-infrastructure founders and product leaders",
           "date": "2012-06",
           "url": "https://fortune.com/2012/06/22/venture-capital-deals-159/"
         },
         {
           "field": "team",
-          "claim": "Co-founder was previously a founder of an enterprise storage company acquired in 2008; other co-founder was its VP of marketing and product management",
+          "claim": "Co-founder was previously a founder of an enterprise storage company acquired; other co-founder was its VP of marketing and product management",
           "date": "2012-06",
           "url": "https://techcrunch.com/2013/01/29/stealthy-data-storage-analytics-and-intelligence-startup-datagravity-nabs-30m-from-andreessen-horowitz-and-others/",
           "published": "2013-01-29"
@@ -26337,29 +26338,29 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "hook": "Use flash memory inside servers to remove the storage bottleneck in virtualized data centers.",
-      "problem": "Storage performance is one of the biggest obstacles to virtualizing more of the data center.",
-      "product": "Software that pools flash across many servers into one fast tier, with no proprietary hardware, so customers keep existing equipment.",
-      "team": "Storage and virtualization leaders from large enterprise-software companies.",
+      "hook": "Make virtualized applications run faster with fast memory already inside the servers.",
+      "problem": "Slow storage is one of the biggest obstacles to virtualizing more of the data center.",
+      "product": "Software that turns fast memory across a cluster of servers into a shared performance tier. It works with the equipment customers already own.",
+      "team": "Senior storage and data-infrastructure engineering leaders.",
       "terms": "Raising $7M at a $31.8M post-money valuation",
       "sources": [
         {
           "field": "problem",
-          "claim": "Storage and performance barriers are among the biggest impediments to virtualization in data centers",
+          "claim": "Storage performance barriers are among the biggest impediments to virtualization in data centers",
           "date": "2012",
           "url": "https://venturebeat.com/business/storage-heavyweights-launch-pernixdata-to-continue-where-vmware-left-off",
           "published": "2013-02-20"
         },
         {
           "field": "product",
-          "claim": "Software that pools flash memory across many servers; runs in software rather than proprietary hardware, avoiding vendor lock-in and preserving existing investments",
+          "claim": "Software that pools fast flash memory across many servers; runs in software and works with customers' existing equipment",
           "date": "2012",
           "url": "https://venturebeat.com/business/storage-heavyweights-launch-pernixdata-to-continue-where-vmware-left-off",
           "published": "2013-02-20"
         },
         {
           "field": "team",
-          "claim": "CEO formerly head of data products at a large virtualization company and co-founder of a database appliance at a large database vendor; CTO formerly technology lead for the virtualization company's storage",
+          "claim": "CEO and CTO were senior storage and data-infrastructure leaders at large enterprise-software companies",
           "date": "2012",
           "url": "https://venturebeat.com/business/storage-heavyweights-launch-pernixdata-to-continue-where-vmware-left-off",
           "published": "2013-02-20"
@@ -26471,7 +26472,7 @@
       "hook": "Storage is the last data-center layer still tied to hardware. Make it software.",
       "problem": "Computing and networking are moving to software, but storage designs have barely changed in 20 years.",
       "product": "Software-defined storage networking, aimed at virtualized data centers.",
-      "team": "Three co-founders with deep virtualization and storage backgrounds, including co-creators of a widely used open-source virtualization layer.",
+      "team": "Three co-founders with deep experience in storage architecture and virtualization systems research and engineering.",
       "terms": "Raising $11.4M at a $51.8M post-money valuation",
       "sources": [
         {
@@ -26488,7 +26489,7 @@
         },
         {
           "field": "team",
-          "claim": "Three co-founders: a storage architect who led virtualization initiatives, and two with deep virtualization and storage backgrounds, one of them an inventor of a widely used open-source hypervisor",
+          "claim": "Three co-founders with deep virtualization and storage backgrounds (architecture, research and engineering)",
           "date": "2012-08",
           "url": "https://a16z.com/announcement/coho-data"
         }
@@ -26928,26 +26929,26 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Education",
-      "hook": "Story-driven tablet games for preschoolers that teach real skills and track each child's progress.",
-      "product": "Animated stories for ages three to five with learning games built in, plus a parent dashboard of strengths and weaknesses. Episodes sold as cheap in-app purchases.",
-      "team": "Founder ran a large animation studio; co-founder trained in cognitive science; creative lead wrote children's TV.",
+      "hook": "Tablet learning for young children that adapts and shows parents each child's progress.",
+      "product": "Animated stories for preschoolers with learning games woven in. Parents see progress, strengths and weaknesses across many skills. Content sold as low-priced in-app purchases.",
+      "team": "Founders combine experience running a large creative business with training in learning science and statistics.",
       "terms": "Raising $1.4M at a $6.1M post-money valuation",
       "sources": [
         {
           "field": "hook, product",
-          "claim": "iPad app for ages 3-5 mixing a story with learning activities (shapes, colors, number sense, letters); 'Kidashboard' shows parents progress, strengths and weaknesses; tracks 25-30 learning dimensions",
+          "claim": "Tablet app for ages 3-5 mixing a story with learning activities (shapes, colors, number sense, letters); a parent view shows progress, strengths and weaknesses; tracks 25-30 learning dimensions",
           "date": "2012-10",
           "url": "https://techcrunch.com/2012/10/12/kidaptive-raises-large-seed-round-from-menlo-crunchfund-others-to-bring-childrens-educational-apps-to-ipad/"
         },
         {
           "field": "product",
-          "claim": "'Appisodes' likely sold as in-app purchases at 99 cents or $1.99 each",
+          "claim": "Story episodes likely sold as low-priced in-app purchases",
           "date": "2012-10",
           "url": "https://techcrunch.com/2012/10/12/kidaptive-raises-large-seed-round-from-menlo-crunchfund-others-to-bring-childrens-educational-apps-to-ipad/"
         },
         {
           "field": "team",
-          "claim": "Founder co-founded and ran a 1,000-person 3D animation studio; co-founder (Chief Learning Officer) has degrees in cognitive science, philosophy and statistics; creative director wrote for children's TV shows",
+          "claim": "Founder co-founded and ran a large 3D animation business; co-founder has degrees in cognitive science, philosophy and statistics",
           "date": "2012-10",
           "url": "https://techcrunch.com/2012/10/12/kidaptive-raises-large-seed-round-from-menlo-crunchfund-others-to-bring-childrens-educational-apps-to-ipad/"
         }
@@ -27047,26 +27048,26 @@
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
       "hook": "Turning data center performance data into clear answers as infrastructure grows more complex.",
-      "problem": "IT teams running virtualized servers can't easily see how new hardware, like flash storage, will perform for them.",
-      "product": "Software gathers performance data from customer server clusters and analyzes it in the cloud, shown as simple cards.",
-      "team": "Co-founders were senior executives in enterprise virtualization software.",
+      "problem": "IT teams running virtualized servers struggle to predict how new hardware or changes will perform in their own environment.",
+      "product": "Lightweight software collects performance data from customer clusters; analytics in the cloud turn it into simple, actionable answers.",
+      "team": "Co-founders were senior executives at a large enterprise-infrastructure software company.",
       "terms": "Raising $2.5M at a $11.4M post-money valuation",
       "sources": [
         {
           "field": "problem",
-          "claim": "Enterprises need to understand how new storage systems, especially flash, perform within complex virtualized infrastructure",
+          "claim": "Enterprises need to understand how new storage systems and changes perform within complex virtualized infrastructure",
           "date": "2012-08",
           "url": "https://techcrunch.com/2012/08/23/data-center-analytics-startup-cloudphysics-raises-2-5-million-from-mayfield-partners-with-investment-from-vmware-co-founders"
         },
         {
           "field": "product",
-          "claim": "Analytics platform runs on customers' virtualization clusters and sends data to the company for analysis; results displayed as 'cards'",
+          "claim": "Analytics platform runs on customers' virtualization clusters and sends data to the company for cloud analysis; results presented as simple, actionable answers",
           "date": "2012-08",
           "url": "https://techcrunch.com/2012/08/23/data-center-analytics-startup-cloudphysics-raises-2-5-million-from-mayfield-partners-with-investment-from-vmware-co-founders"
         },
         {
           "field": "team",
-          "claim": "Co-founders are both former high-ranking executives of the leading virtualization software company",
+          "claim": "Co-founders are both former high-ranking executives of a leading enterprise infrastructure (virtualization) software company",
           "date": "2012-08",
           "url": "https://techcrunch.com/2012/08/23/data-center-analytics-startup-cloudphysics-raises-2-5-million-from-mayfield-partners-with-investment-from-vmware-co-founders"
         }
@@ -27595,9 +27596,9 @@
       "region": "Los Angeles area",
       "sector": "Media",
       "hook": "Online video channels for young US Latinos, an audience traditional TV underserves.",
-      "product": "Creator channels in English and Spanish, mostly beauty, fashion and food, with plans to earn more from their audience.",
-      "team": "Three founders with television industry backgrounds.",
-      "traction": "More than 350 channels with over 2.3 million subscribers in total.",
+      "product": "A group of creator channels in English and Spanish, focused on lifestyle content, with plans to earn more from its audience through ads and brand deals.",
+      "team": "Three founders with media industry backgrounds.",
+      "traction": "Hundreds of channels with millions of subscribers in total.",
       "terms": "Raising $3M at a $15M post-money valuation",
       "sources": [
         {
@@ -27608,19 +27609,19 @@
         },
         {
           "field": "product",
-          "claim": "Multichannel network of 350+ channels in English and Spanish, mostly lifestyle content such as beauty, fashion and food; aims to better monetize its channels",
+          "claim": "Multichannel network of 350+ channels in English and Spanish, mostly lifestyle content; aims to better monetize its channels",
           "date": "2012-12",
           "url": "https://www.thewrap.com/chernin-group-machinima-ceo-invest-latino-youtube-network-68966"
         },
         {
           "field": "team",
-          "claim": "Founders are TV industry veterans",
+          "claim": "Founders are TV and media industry veterans",
           "date": "2012-12",
           "url": "https://www.thewrap.com/chernin-group-machinima-ceo-invest-latino-youtube-network-68966"
         },
         {
           "field": "traction",
-          "claim": "More than 350 channels and more than 2.3 million subscribers",
+          "claim": "Hundreds of channels (350+) and millions of subscribers (2.3M+)",
           "date": "2012-12",
           "url": "https://www.thewrap.com/chernin-group-machinima-ceo-invest-latino-youtube-network-68966"
         }
@@ -27839,21 +27840,21 @@
       "stage": "Seed",
       "region": "SF Bay Area",
       "sector": "Enterprise Software",
-      "hook": "Mobile ads that open the exact product inside a shopping app.",
-      "problem": "Most app links open a home screen or app store, so shopping apps struggle to bring buyers back.",
-      "product": "Machine learning picks who sees which product ad. Advertisers pay the media cost plus a fee.",
-      "traction": "A test campaign got about twice the industry-average click-through and return on ad spend.",
+      "hook": "Mobile ads that take shoppers straight to the right item inside a retailer's app.",
+      "problem": "Links to shopping apps usually land on a home screen or app store, so retailers struggle to bring buyers back.",
+      "product": "Machine learning chooses which shopper sees which product and which creative to show.",
+      "traction": "A test campaign roughly doubled industry-average click-through and return on ad spend.",
       "terms": "Raising $3.1M at a $15.5M post-money valuation",
       "sources": [
         {
           "field": "hook, problem",
-          "claim": "Most app links open the homepage, mobile site or app store rather than the product; ecommerce apps struggle to bring users back to purchase; ads deep-link straight to product pages",
+          "claim": "Most app links open the homepage, mobile site or app store rather than the product; ecommerce apps struggle to bring users back to purchase; ads go straight to product pages in the app",
           "date": "2013-10",
           "url": "https://techcrunch.com/2013/10/16/urx-ads/"
         },
         {
           "field": "product",
-          "claim": "Product graph and machine learning predict which users will buy which deal and which creative to show; ecommerce developers pay the ad cost and the company charges a fee on top",
+          "claim": "Product graph and machine learning predict which users will buy which deal and which creative to show",
           "date": "2013-10",
           "url": "https://techcrunch.com/2013/10/16/urx-ads/"
         },
@@ -28000,10 +28001,10 @@
       "stage": "Seed",
       "region": "New York area",
       "sector": "Enterprise Software",
-      "hook": "Quick games built by neuroscientists that match students to careers better than grades do.",
+      "hook": "Short online games that show employers what grades and test scores miss.",
       "problem": "Recruiters rely on grades and test scores, which rarely predict job performance.",
-      "product": "Short games measure cognitive and emotional traits; machine learning suggests careers and companies that fit.",
-      "traction": "Clients include financial and consulting firms. Launching in a dozen top university programs.",
+      "product": "Quick games measure cognitive and emotional traits; machine learning matches students to careers and employers where they fit.",
+      "traction": "Early clients are large professional employers. Launching soon in about a dozen undergraduate and MBA programs.",
       "terms": "Raising $2.5M at a $12.5M post-money valuation",
       "sources": [
         {
@@ -28014,19 +28015,13 @@
         },
         {
           "field": "hook, product",
-          "claim": "Short game-based tasks assess traits; machine learning suggests careers and companies by culture fit; students identified as strong fits can opt in to share their information with clients",
-          "date": "2013-12",
-          "url": "https://techcrunch.com/2013/12/18/pymetrics/"
-        },
-        {
-          "field": "hook",
-          "claim": "Co-founders are neuroscience experts",
+          "claim": "Short game-based tasks assess cognitive and emotional traits; machine learning suggests careers and companies by fit; students identified as strong fits can opt in to share their information with clients",
           "date": "2013-12",
           "url": "https://techcrunch.com/2013/12/18/pymetrics/"
         },
         {
           "field": "traction",
-          "claim": "Began by serving hedge funds, financial services firms and large consulting firms; launching in undergraduate and MBA programs at 12 universities",
+          "claim": "Began by serving large financial-services and consulting employers; launching in undergraduate and MBA programs at 12 universities",
           "date": "2013-12",
           "url": "https://techcrunch.com/2013/12/18/pymetrics/"
         }
@@ -28169,15 +28164,15 @@
       "stage": "Seed",
       "region": "Elsewhere in the US",
       "sector": "Enterprise Software",
-      "hook": "Farm management software that replaces paper records for corn and other row-crop growers.",
+      "hook": "Farm management software that replaces paper records for large-scale crop growers.",
+      "problem": "Most farms still plan fields, track costs and estimate profits with paper records.",
       "product": "Web and phone apps to plan and schedule field operations, track expenses and forecast profits, aiming to raise yields and profitability.",
-      "team": "Two founders who grew up on a family farm.",
-      "traction": "Already in use on six continents.",
+      "traction": "Already used by farmers on six continents.",
       "terms": "Raising $1M at a $5M post-money valuation",
       "sources": [
         {
           "field": "hook",
-          "claim": "Helps farmers plan, manage and analyze operations; replaces paper-based record keeping; says it is the only startup serving row-crop farmers such as corn growers",
+          "claim": "Helps farmers plan, manage and analyze operations; replaces paper-based record keeping; targets row-crop farmers",
           "date": "2013-01",
           "url": "https://thenextweb.com/news/yc-alum-farmlogs-raises-1m-from-huron-river-and-hyde-park-to-modernize-the-farming-industry"
         },
@@ -28188,14 +28183,14 @@
           "url": "https://thenextweb.com/news/yc-alum-farmlogs-raises-1m-from-huron-river-and-hyde-park-to-modernize-the-farming-industry"
         },
         {
-          "field": "team",
-          "claim": "Founders built it from their experience growing up on a family farm",
+          "field": "traction",
+          "claim": "Web and Android apps 'currently in use across six continents'",
           "date": "2013-01",
           "url": "https://thenextweb.com/news/yc-alum-farmlogs-raises-1m-from-huron-river-and-hyde-park-to-modernize-the-farming-industry"
         },
         {
-          "field": "traction",
-          "claim": "Web and Android apps 'currently in use across six continents'",
+          "field": "problem",
+          "claim": "Farm planning and record keeping is still largely paper-based",
           "date": "2013-01",
           "url": "https://thenextweb.com/news/yc-alum-farmlogs-raises-1m-from-huron-river-and-hyde-park-to-modernize-the-farming-industry"
         }
@@ -28343,9 +28338,9 @@
       "stage": "Series A",
       "region": "Boston area",
       "sector": "Hardware",
-      "hook": "A complete farm inside a shipping container, growing leafy greens year-round almost anywhere.",
+      "hook": "A complete indoor farm in a box, growing leafy greens year-round almost anywhere.",
       "product": "Insulated containers with hydroponic racks, LED lights and climate controls, simple enough for novice growers. Customers buy units outright.",
-      "team": "Two co-founders who designed hydroponic rooftop farms.",
+      "team": "Two co-founders with hands-on hydroponic design and growing experience.",
       "traction": "Six units in use, about a dozen more committed, and roughly $450,000 in sales over a recent three-month stretch.",
       "terms": "Raising $1.2M at a $5.5M post-money valuation",
       "sources": [
@@ -28369,7 +28364,7 @@
         },
         {
           "field": "team",
-          "claim": "Founders came up with the idea while consulting on hydroponic rooftop design; CEO had grown hydroponically",
+          "claim": "Founders came up with the idea while consulting on hydroponic design; CEO had grown hydroponically",
           "date": "2013-07",
           "url": "https://tarynplumb.blogspot.com/2013/07/shipping-containers-new-vehicle-for.html"
         },
@@ -28475,15 +28470,15 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Consumer",
-      "hook": "Group workouts in parks and local spaces, cheaper the more often you go.",
-      "product": "App to find, book and pay for nearby classes from certified trainers who design their own workouts. Price per class falls with weekly attendance.",
+      "hook": "Affordable group workouts led by local trainers in parks and neighborhood spaces.",
+      "product": "An app to find, book and pay for nearby classes. Certified trainers design and run their own workouts, and the company takes care of bookings and payment.",
       "team": "A former consumer-internet CEO turned investor, plus a startup engineer.",
       "traction": "Launching with about 30 weekly workouts at three locations.",
       "terms": "Raising $6.5M at a $29.5M post-money valuation",
       "sources": [
         {
           "field": "hook, product",
-          "claim": "Marketplace for local group workouts in parks and indoor facilities; find, sign up and pay via app or website; certified trainers create their own workouts; drop-in price falls from $15 to $10 to $5 with weekly attendance; first week free",
+          "claim": "Marketplace for local group workouts in parks and indoor facilities; find, sign up and pay via app or website; certified trainers create their own workouts; low drop-in prices",
           "date": "2014-01",
           "url": "https://techcrunch.com/2014/01/23/backed-with-9-8m-from-mayfield-fitmob-wants-to-reinvent-local-group-fitness/"
         },
@@ -28677,7 +28672,7 @@
       "sector": "Healthcare",
       "hook": "Mobile coaching that helps overweight kids and their families eat healthier.",
       "problem": "Over 30% of US kids are overweight; clinic programs are costly, run during work hours and stigmatizing.",
-      "product": "Food diary, games and coaching built on a licensed clinical eating program. Free automated tier; paid text or live coaching.",
+      "product": "Food diary, games and coaching based on a long-established eating approach. Free automated tier; paid text or live coaching.",
       "traction": "In a 50-child private beta, more than half were losing weight.",
       "terms": "Raising $1.8M at a $9M post-money valuation",
       "sources": [
@@ -28689,7 +28684,7 @@
         },
         {
           "field": "hook, product",
-          "claim": "Mobile subscription service with food diary, games, challenges and coaching for kids and families; adapts a long-used color-coded diet program licensed from a university clinic; free virtual coaching, $35/month text coaching, $85/month live coaching",
+          "claim": "Mobile subscription service with food diary, games, challenges and coaching for kids and families; adapts a long-used diet program from a clinic; free virtual coaching, paid text and live coaching tiers",
           "date": "2014-05",
           "url": "https://techcrunch.com/2014/05/05/kurbo-health-debuts-a-mobile-service-to-help-fight-childhood-obesity/"
         },
@@ -28774,13 +28769,13 @@
       "sector": "Hardware",
       "hook": "Wine by the glass at home, without the rest of the bottle going bad.",
       "problem": "Once a bottle is opened, the wine spoils quickly.",
-      "product": "A smart dispenser keeps opened wine fresh for weeks; a touchscreen shows wine details and pairings and takes reorders. Sells the device and refill wines.",
+      "product": "A connected dispenser keeps opened wine fresh far longer, shows details and pairings for each wine and handles reorders. Sells the device and refill wines.",
       "team": "A serial entrepreneur with several successful companies and a veteran consumer-hardware engineer.",
       "terms": "Raising $2.3M at a $11.3M post-money valuation",
       "sources": [
         {
           "field": "problem, product",
-          "claim": "Refillable smart bottle keeps opened wine fresh up to 30 days; touchscreen shows wine history, food pairings and recommendations; reorder from the device; sells the bottle and wines (idea and plan only; no launch results used)",
+          "claim": "Refillable connected bottle keeps opened wine fresh far longer; shows wine history, food pairings and recommendations; reorder from the device; sells the bottle and wines (idea and plan only; no launch results used)",
           "date": "2014",
           "published": "2016-03-28",
           "url": "https://techcrunch.com/2016/03/28/kuvee-raises-6-million-for-smart-wine-bottles/"
@@ -28931,26 +28926,26 @@
       "region": "Seattle area",
       "sector": "Hardware",
       "hook": "A countertop appliance that brews craft beer at the push of a button.",
-      "product": "Automates all-grain brewing in a few hours; web software logs each batch and shares recipes so beers can be repeated.",
-      "team": "Founders include former big-tech leaders who built mobile and wearable devices.",
-      "traction": "A crowdfunding pre-sale far above its goal, several hundred more pre-orders, first units shipping now.",
+      "product": "Automates the full brewing process in a few hours; web software logs each batch and shares recipes so beers can be repeated.",
+      "team": "Founders include longtime engineering leaders from a large tech company.",
+      "traction": "Strong pre-sales and a backlog of several hundred orders; first units shipping now.",
       "terms": "Raising $2.8M at a $14M post-money valuation",
       "sources": [
         {
           "field": "hook, product",
-          "claim": "Fully automatic all-grain brewing system; add ingredients, set a recipe, beer in about 3.5 hours plus a week of fermentation; web software logs data and records recipes; brewers share and import recipes",
+          "claim": "Fully automatic brewing system; add ingredients, set a recipe, beer in a few hours plus a week of fermentation; web software logs data and records recipes; brewers share and import recipes",
           "date": "2014-05",
           "url": "https://www.geekwire.com/2014/picobrew-raises-1-2m/"
         },
         {
           "field": "team",
-          "claim": "Co-founder spent nearly two decades at a large software company leading teams that developed PDAs, smartphones and wearable computing; another co-founder also a former employee there",
+          "claim": "Co-founder spent nearly two decades at a large software company leading device engineering teams; another co-founder also a former employee there",
           "date": "2014-05",
           "url": "https://www.geekwire.com/2014/picobrew-raises-1-2m/"
         },
         {
           "field": "traction",
-          "claim": "Obliterated its crowdfunding goal, raising $661,026; backlog of 420 crowdfunding units plus several hundred pre-orders; started shipping last week; 16 employees",
+          "claim": "Strong pre-sales (crowdfunding far above goal); backlog of several hundred units plus several hundred pre-orders; started shipping last week",
           "date": "2014-05",
           "url": "https://www.geekwire.com/2014/picobrew-raises-1-2m/"
         }
@@ -29166,15 +29161,15 @@
       "stage": "Seed",
       "region": "Seattle area",
       "sector": "Enterprise Software",
-      "hook": "An app that pays vetted people for quick expert tasks in their spare time.",
+      "hook": "An app that pays vetted people for quick expert tasks in a few free minutes.",
       "problem": "Online stores need accurate image tags and clean product data so shoppers can find things.",
       "product": "Matches users to short tagging and data tasks by experience, hobbies and answer quality.",
-      "team": "Consumer-internet product and engineering veterans, built inside a venture firm's startup studio.",
+      "team": "Product and engineering veterans from several consumer-internet companies.",
       "terms": "Raising $3.2M at a $16.2M post-money valuation",
       "sources": [
         {
           "field": "hook, product",
-          "claim": "Mobile app pays users for short 'expert insights' tasks in their spare time; matches users to tasks by experience, hobbies and response quality on dozens of criteria",
+          "claim": "Mobile app pays users for short expert-insight tasks in their free time; matches users to tasks by experience, hobbies and response quality on dozens of criteria",
           "date": "2014-12",
           "url": "https://prnewswire.com/news-releases/on-demand-insights-platform-spare5-secures-325-million-from-nea-foundry-group-and-madrona-venture-group-300005890.html"
         },
@@ -29186,7 +29181,7 @@
         },
         {
           "field": "team",
-          "claim": "Founding team includes former product and engineering leaders from several consumer-internet companies; first spinout of a venture firm's startup studio",
+          "claim": "Founding team includes former product and engineering leaders from several consumer-internet companies",
           "date": "2014-12",
           "url": "https://prnewswire.com/news-releases/on-demand-insights-platform-spare5-secures-325-million-from-nea-foundry-group-and-madrona-venture-group-300005890.html"
         }
@@ -29313,8 +29308,8 @@
       "sector": "Consumer",
       "hook": "A social network with no ads that never sells its users' data.",
       "problem": "Mainstream social networks are built around advertising and user data.",
-      "product": "Simple network allowing real or anonymous identities, still in invite-only beta. Revenue will come from small paid features; ads and data sales are legally ruled out.",
-      "traction": "Invite requests surged last month, peaking at tens of thousands an hour.",
+      "product": "A simple network that allows real or anonymous identities, still in invite-only beta. Revenue will come from small paid features instead of ads.",
+      "traction": "Demand for invitations is running far ahead of what the beta can admit.",
       "terms": "Raising $5.5M at a $25.1M post-money valuation",
       "sources": [
         {
@@ -29325,13 +29320,13 @@
         },
         {
           "field": "hook, product",
-          "claim": "Ad-free network allowing real or anonymous identities, in beta; will not sell ads or user data; plans revenue from small-priced features; legal structure makes ads and data sales impossible",
+          "claim": "Ad-free network allowing real or anonymous identities, in beta; will not sell ads or user data; plans revenue from small-priced features",
           "date": "2014-10",
           "url": "https://techcrunch.com/2014/10/23/ello-raises-5-5-million-legally-files-as-public-benefit-corp-meaning-no-ads-ever/"
         },
         {
           "field": "traction",
-          "claim": "Reportedly about 40,000 invite requests an hour at its peak in September",
+          "claim": "Very high demand for invites at its peak in September (reportedly tens of thousands of requests an hour)",
           "date": "2014-09",
           "url": "https://techcrunch.com/2014/10/23/ello-raises-5-5-million-legally-files-as-public-benefit-corp-meaning-no-ads-ever/"
         }
@@ -29486,9 +29481,9 @@
       "stage": "Series A",
       "region": "SF Bay Area",
       "sector": "Healthcare",
-      "hook": "AI that suggests diagnoses and next steps from a vast medical knowledge map.",
-      "problem": "Care is costly and uneven; nurses and front-line staff need fast help choosing tests and treatments.",
-      "product": "A knowledge graph built from textbooks, journals, public data and anonymized records, sold as APIs inside hospital and insurer systems.",
+      "hook": "Software that helps nurses and front-line clinicians pick the right tests and treatments.",
+      "problem": "Care is costly and uneven; front-line staff need fast, reliable guidance during visits.",
+      "product": "Predictive analytics trained on medical literature, public health data and anonymized records, plugged into hospital and insurer software.",
       "traction": "10 to 20 hospitals, health systems and insurers are piloting it.",
       "terms": "Raising $9M at a $40.9M post-money valuation",
       "sources": [
@@ -29500,7 +29495,7 @@
         },
         {
           "field": "hook, product",
-          "claim": "Medical graph-based predictive analytics engine: predictions about symptoms, medications, risk factors and diagnoses; delivered via APIs into hospital and insurer systems; built from textbooks, journals, public health data and de-identified records",
+          "claim": "Predictive analytics engine: predictions about symptoms, medications, risk factors and diagnoses; delivered via APIs into hospital and insurer systems; built from textbooks, journals, public health data and de-identified records",
           "date": "2014-01",
           "url": "https://www.healthcareittoday.com/2014/01/08/lumiata-raises-4-million-in-series-a-financing-from-khosla-ventures/"
         },
@@ -29867,8 +29862,8 @@
       "sector": "Transportation",
       "hook": "A plug-in device that turns older cars into connected cars.",
       "problem": "Most cars on the road predate smart dashboards.",
-      "product": "A small device for the car's standard diagnostic port adds GPS, LTE and Wi-Fi, plus an open app platform for developers. About $100 each.",
-      "traction": "About 1,000 developers signed up; 20 apps are planned at launch, with 120 more in development.",
+      "product": "A small device for the car's standard diagnostic port adds a mobile data connection, in-car internet and location, plus an app platform for outside developers.",
+      "traction": "About a thousand developers are building apps for it ahead of launch.",
       "terms": "Raising $6.5M at a $29.5M post-money valuation",
       "sources": [
         {
@@ -29879,13 +29874,13 @@
         },
         {
           "field": "product",
-          "claim": "Sensor plugs into the OBD II port; includes GPS, LTE and a WiFi hotspot; open app platform; unit price cut from $150 to $100",
+          "claim": "Sensor plugs into the standard diagnostic (OBD II) port; adds cellular data, an in-car hotspot and GPS; open app platform",
           "date": "2015-06",
           "url": "https://techcrunch.com/2015/06/08/connected-car-startup-vinli-raises-6-5m-from-samsung-cox-automotive-and-more/"
         },
         {
           "field": "traction",
-          "claim": "1,000 developers building apps; 20 apps expected at the August launch and 120 more in development",
+          "claim": "1,000 developers building apps; apps expected at the August launch",
           "date": "2015-06",
           "url": "https://techcrunch.com/2015/06/08/connected-car-startup-vinli-raises-6-5m-from-samsung-cox-automotive-and-more/"
         }
@@ -30508,9 +30503,8 @@
       "region": "Los Angeles area",
       "sector": "Hardware",
       "hook": "Affordable personal robots built to improve people's wellness and quality of life.",
-      "product": "Robots that use machine perception, cognition and learning to support human wellness. In early development.",
-      "team": "Co-founded by a former chief technology officer of a consumer robotics company and a university professor who researches robotics and neuroscience.",
-      "pitch_time": true,
+      "product": "Robots that use machine perception, cognition and learning to support human health and wellbeing. In early development.",
+      "team": "Co-founded by a veteran consumer-robotics technology executive and an academic robotics researcher who studies how people interact with machines.",
       "terms": "Raising $3.8M at a $19M post-money valuation",
       "sources": [
         {
@@ -30521,11 +30515,12 @@
         },
         {
           "field": "team",
-          "claim": "Founded by former iRobot CTO Paolo Pirjanian and USC robotics and neuroscience professor Maja Mataric",
+          "claim": "Founded by a former senior technology executive at a consumer robotics company and a university robotics and neuroscience professor",
           "date": "2016-10",
           "url": "https://socaltech.com/embodied_gets_funding_from_intel_for_personal_robots/s-0067745.html"
         }
-      ]
+      ],
+      "pitch_time": true
     },
     "verification": {
       "status": "verified",
@@ -30762,8 +30757,8 @@
       "sector": "Hardware",
       "hook": "A dedicated small rocket, so small satellites stop waiting years for a shared ride.",
       "problem": "Small satellites ride along on big shared launches, must fit fixed slots and can wait years.",
-      "product": "Small rockets carrying one 20–40 kg payload, with a reusable first stage, built to fly often.",
-      "traction": "Dozens of suborbital test flights done; orbital tests planned this year.",
+      "product": "Low-cost rockets that carry a single small satellite to its own chosen orbit, built to fly often.",
+      "traction": "Many suborbital test rockets already flown; an orbital test is due this year.",
       "terms": "Raising $1M at a $5M post-money valuation",
       "sources": [
         {
@@ -30774,13 +30769,13 @@
         },
         {
           "field": "product",
-          "claim": "Small rockets with a single 20-40 kg payload; reusable first stage via aerial recovery; could launch weekly or every few days",
+          "claim": "Small rockets carrying a single small (20-40 kg) payload; built to launch frequently (weekly or every few days)",
           "date": "2016-04",
           "url": "https://techcrunch.com/2016/04/26/vector-space-systems-aims-to-launch-satellites-by-the-hundreds/"
         },
         {
           "field": "traction",
-          "claim": "Dozens of sub-orbital flights made; orbital deployment test expected later in 2016",
+          "claim": "Many (dozens of) sub-orbital flights made; orbital deployment test expected later in 2016",
           "date": "2016-04",
           "url": "https://techcrunch.com/2016/04/26/vector-space-systems-aims-to-launch-satellites-by-the-hundreds/"
         }
@@ -30906,8 +30901,8 @@
       "sector": "Hardware",
       "hook": "Factory robots that any worker can set up, with no programmer needed.",
       "problem": "Small and mid-size manufacturers struggle to automate: industrial robots need costly specialist programmers.",
-      "product": "Software, from the founders' university research, that lets non-programmers configure industrial robot arms for new jobs.",
-      "team": "A PhD roboticist who built the core technology, and a former university technology-transfer official.",
+      "product": "Software that lets non-programmers set up industrial robot arms for new jobs.",
+      "team": "A PhD roboticist who built the core software, and a co-founder experienced in turning lab research into businesses.",
       "pitch_time": true,
       "later_sources": true,
       "terms": "Raising $1.8M at a $8.8M post-money valuation",
@@ -30921,14 +30916,14 @@
         },
         {
           "field": "problem, product",
-          "claim": "Johns Hopkins spinout founded in 2016 from PhD research; software lets clients configure industrial robots without specialised coding expertise, reducing the cost of hiring robotics engineers",
+          "claim": "Software lets clients configure industrial robots without specialised coding expertise, reducing the cost of hiring robotics engineers; technology from the founders' PhD research",
           "date": "2016",
           "published": "2020-02-26",
           "url": "https://globalventuring.com/university/ready-robotics-tees-up-23m/"
         },
         {
           "field": "team",
-          "claim": "Technology emerged from Kel Guerin's PhD research at Johns Hopkins; co-founder and CEO Ben Gibbs is a former Hopkins tech-transfer official",
+          "claim": "Technology emerged from the co-founder's robotics PhD research; the CEO co-founder previously worked commercializing university research (tech transfer)",
           "date": "2016",
           "published": "2020-02-26",
           "url": "https://globalventuring.com/university/ready-robotics-tees-up-23m/"
@@ -31207,8 +31202,8 @@
       "sector": "Consumer",
       "hook": "A virtual-reality hangout where friends anywhere can meet and play games together.",
       "problem": "Online socializing has become passive, with no digital 'third place' to hang out outside home and work.",
-      "product": "A social VR space with simple group sports games for consumer headsets. First release in development.",
-      "team": "Six game veterans from a large tech company's headset team.",
+      "product": "A social VR space with casual multiplayer games for the new wave of consumer headsets. First release in development.",
+      "team": "Six experienced game and virtual-reality developers who have shipped products together.",
       "pitch_time": true,
       "later_sources": true,
       "terms": "Raising $815K at a $4.1M post-money valuation",
@@ -31222,14 +31217,14 @@
         },
         {
           "field": "product",
-          "claim": "First game built in just under 100 days in early 2016 for VR headsets; a set of sports-style VR games, launched publicly June 1, 2016",
+          "claim": "First game built in early 2016 for VR headsets: a set of casual multiplayer games",
           "date": "2016",
           "published": "2021-12-07",
           "url": "https://sequoiacap.com/article/nick-fajt-rec-room-spotlight"
         },
         {
           "field": "team",
-          "claim": "Founder left Microsoft in winter 2016 after nearly eight years (HoloLens/Gravity team) and assembled five former colleagues; six people at founding",
+          "claim": "Founder left a large tech company after nearly eight years working on VR/AR and assembled five former colleagues; six people at founding",
           "date": "2016",
           "published": "2021-12-07",
           "url": "https://sequoiacap.com/article/nick-fajt-rec-room-spotlight"
@@ -31532,8 +31527,8 @@
       "sector": "Hardware",
       "hook": "Cheap, long-lasting batteries to store wind and solar power on the grid.",
       "problem": "Wind and solar output swings with weather; grid storage must be cheap, durable and powerful.",
-      "product": "Batteries using cheap pigment-based electrodes and water-based electrolytes; lab tests kept over 80% capacity after tens of thousands of cycles.",
-      "team": "Led by the materials scientist who developed the electrode at university.",
+      "product": "Batteries with low-cost electrodes and a safe water-based electrolyte; lab cells kept most of their capacity over many thousands of charge cycles.",
+      "team": "Led by the materials scientist who developed the electrode.",
       "pitch_time": true,
       "later_sources": true,
       "terms": "Raising $1M at a $4.7M post-money valuation",
@@ -31546,20 +31541,20 @@
         },
         {
           "field": "product",
-          "claim": "Electrode made from inexpensive precursors with a water-based electrolyte; survived 40,000 charge cycles retaining over 80 percent of capacity",
+          "claim": "Electrode made from inexpensive precursors with a water-based electrolyte; survived many thousands of charge cycles (40,000) retaining over 80 percent of capacity",
           "date": "2011-11",
           "url": "https://sciencedaily.com/releases/2011/11/111123151916.htm"
         },
         {
           "field": "product",
-          "claim": "The company uses the inexpensive pigment Prussian blue as the electrode active material with an aqueous sodium electrolyte, for grid storage",
+          "claim": "The company uses an inexpensive electrode active material with an aqueous sodium electrolyte, for grid storage",
           "date": "2013",
           "published": "2014-04-01",
           "url": "https://physicstoday.aip.org/news/grid-scale-battery-research-flows-with-arpa-e-support"
         },
         {
           "field": "team",
-          "claim": "Colin Wessells, lead author who synthesized the electrode material as a Stanford materials science graduate student; later CEO of the company",
+          "claim": "Lead author who synthesized the electrode material as a materials science graduate student; later CEO of the company",
           "date": "2011-11",
           "url": "https://sciencedaily.com/releases/2011/11/111123151916.htm"
         }
@@ -31738,8 +31733,8 @@
       "sector": "Enterprise Software",
       "hook": "Restyle a native mobile app the way designers restyle a website.",
       "problem": "Changing an app's look often means rebuilding the app for each new graphic.",
-      "product": "A framework that styles native mobile apps with familiar web stylesheets and a vector graphics engine. The core engine will be free; more platforms planned.",
-      "traction": "Version 1.0 for one major mobile platform launched in January.",
+      "product": "A toolkit that lets designers restyle native mobile apps with familiar web-style rules and a graphics engine for crisp visuals. Core engine free.",
+      "traction": "Version one shipped this year for a major mobile platform.",
       "terms": "Raising $3.8M at a $17.3M post-money valuation",
       "sources": [
         {
@@ -31750,13 +31745,13 @@
         },
         {
           "field": "product",
-          "claim": "Framework with CSS for styling native apps and a vector-scalable graphics engine, via SDK; full engine to be released free; Android and Mac versions planned",
+          "claim": "Framework using web stylesheets for styling native apps plus a scalable graphics engine, via SDK; full engine to be released free; other platforms planned",
           "date": "2013-07",
           "url": "https://techcrunch.com/2013/07/01/pixate-seriesa/"
         },
         {
           "field": "traction",
-          "claim": "Pixate 1.0 for iOS launched publicly in January 2013",
+          "claim": "First full version for one mobile platform launched publicly in January 2013",
           "date": "2013-01",
           "url": "https://techcrunch.com/2013/07/01/pixate-seriesa/"
         }
@@ -31851,8 +31846,8 @@
       "sector": "Hardware",
       "hook": "Jewelry that quietly lets you know when your phone needs you.",
       "problem": "Many people carry their phones deep in a bag and miss important calls and texts.",
-      "product": "A fashion ring that lights up or buzzes for chosen phone alerts, set in a companion app. In development.",
-      "team": "Two co-founders; the CEO worked in product at a large e-commerce company.",
+      "product": "Fashion jewelry that lights up or vibrates for the phone alerts you choose in a companion app. In development.",
+      "team": "Two co-founders; the CEO is a product manager with large-tech-company experience.",
       "pitch_time": true,
       "later_sources": true,
       "terms": "Raising $1M at a $5.1M post-money valuation",
@@ -31866,14 +31861,14 @@
         },
         {
           "field": "product",
-          "claim": "Wearable fashion technology in the form of finger jewelry; alerts customized in a phone app by color or buzz pattern",
+          "claim": "Wearable fashion technology in the form of jewelry; alerts customized in a phone app by color or buzz pattern",
           "date": "2013",
           "published": "2014-06-10",
           "url": "https://techcrunch.com/2014/06/10/know-whos-calling-by-the-buzz-of-your-finger"
         },
         {
           "field": "team",
-          "claim": "Co-founders Christina Mercando, who had worked in eBay's product department, and Logan Munro; raised about $1M in August 2013",
+          "claim": "Co-founders; the CEO had worked in a large online company's product department; raised about $1M in August 2013",
           "date": "2013-08",
           "published": "2014-06-10",
           "url": "https://techcrunch.com/2014/06/10/know-whos-calling-by-the-buzz-of-your-finger"
@@ -31941,7 +31936,7 @@
       "sector": "Consumer",
       "hook": "Walk into every meeting already knowing who you are about to meet.",
       "problem": "Leaders get briefing books before meetings; everyone else walks in cold and wastes time on small talk.",
-      "product": "Phone app that reads your calendar and builds an instant profile of each person: career, email history, mutual friends and talking points.",
+      "product": "A phone app that briefs you before each meeting: background on the people you'll see, past emails, shared connections and conversation starters.",
       "team": "Seven staff led by two repeat founders.",
       "terms": "Raising $10M at a $45.5M post-money valuation",
       "sources": [
@@ -31953,7 +31948,7 @@
         },
         {
           "field": "product",
-          "claim": "Reads your calendar and creates instant dossiers: job, education, email history, mutual friends, shared interests, conversation prompts",
+          "claim": "App creates briefings before meetings: job, education, email history, mutual friends, shared interests, conversation prompts",
           "date": "2013-10",
           "url": "https://techcrunch.com/2013/10/08/refresh-10m-redpoint-crv-foundation/"
         },
@@ -32611,15 +32606,15 @@
       "sector": "Hardware",
       "pitch_time": true,
       "later_sources": true,
-      "hook": "A drone built for speed, with a camera and apps built in.",
-      "product": "A fast, camera-equipped drone with built-in apps for flight control, follow-me filming and gaming. In development.",
-      "team": "A young founder who has built and flown model aircraft for years, including as a part-time test pilot building high-speed drone prototypes.",
-      "traction": "A small pre-revenue round got the company started.",
+      "hook": "A drone built for speed, with a camera and its own apps on board.",
+      "product": "A fast camera drone whose onboard computer runs apps, starting with flight control and automatic follow-me filming. In development.",
+      "team": "A founder with years of hands-on experience designing, building and flying high-performance aircraft prototypes.",
+      "traction": "A small early round got the company started.",
       "terms": "Raising $2.8M at a $14M post-money valuation",
       "sources": [
         {
           "field": "product",
-          "claim": "(plan, described at the 2016 launch) battery-powered camera drone built for high speed with three built-in apps: command and control, follow-me, gaming",
+          "claim": "(plan, described at the 2016 launch) battery-powered camera drone built for high speed with built-in apps, including command and control and follow-me",
           "date": "2016-07",
           "url": "https://fortune.com/2016/07/20/this-teenage-entrepreneur-raised-2-8-million-for-his-drone-startup-in-between-high-school-classes/"
         },
@@ -32631,13 +32626,13 @@
         },
         {
           "field": "team",
-          "claim": "Founder became a part-time test pilot for a hobby-aircraft company as a middle schooler and built prototypes there, including a drone capable of more than 100 mph; began raising a seed round at 16",
+          "claim": "Founder flew and built hobby aircraft for years, including high-speed drone prototypes as a part-time test pilot for a hobby-aircraft company",
           "date": "2016-07",
           "url": "https://fortune.com/2016/07/20/this-teenage-entrepreneur-raised-2-8-million-for-his-drone-startup-in-between-high-school-classes/"
         },
         {
           "field": "traction",
-          "claim": "Founder raised a $150,000 pre-revenue round in 2014 to get started",
+          "claim": "Founder raised a small ($150,000) pre-revenue round in 2014 to get started",
           "date": "2017-02",
           "url": "https://universe.byu.edu/2017/02/09/19-year-old-raises-6m-for-the-worlds-fastest-production-drone/"
         }
@@ -32998,8 +32993,8 @@
       "sector": "Hardware",
       "hook": "New drone pilots need to know where they may fly. This shows them.",
       "problem": "Many drone fliers have no aviation background and no reliable tool showing restricted airspace.",
-      "product": "A free web map of low-altitude airspace: controlled zones, commercial-operator areas and property owners' no-fly requests. In beta since spring.",
-      "team": "An aircraft-brokerage founder and a law professor who studies drone regulation.",
+      "product": "A free web map of low-altitude airspace rules, showing new drone pilots where they may and may not fly. In beta since spring.",
+      "team": "Founders with aviation-industry business experience and expertise in drone law.",
       "terms": "Raising $2.6M at a $12.8M post-money valuation",
       "sources": [
         {
@@ -33016,13 +33011,13 @@
         },
         {
           "field": "product",
-          "claim": "Free digital airspace map with layers for recreational airspace, blanket COA areas for commercial exemption holders, controlled airspace and voluntary no-fly zones; beta, free; released end of April 2015",
+          "claim": "Free digital airspace map with layers for recreational, commercial-operator and controlled airspace and voluntary no-fly zones; beta, free; released end of April 2015",
           "date": "2015-04",
           "url": "https://dronelife.com/2015/04/30/airmap-launches-tool-for-safe-legal-drone-flying/"
         },
         {
           "field": "team",
-          "claim": "Co-founder co-founded an aircraft brokerage; co-founder an associate law professor and UAV law expert",
+          "claim": "One co-founder co-founded an aviation business (aircraft brokerage); the other is a law professor and drone-law expert",
           "date": "2015-04",
           "url": "https://dronelife.com/2015/04/30/airmap-launches-tool-for-safe-legal-drone-flying/"
         }
@@ -33345,14 +33340,14 @@
       "stage": "Series A",
       "region": "New York area",
       "sector": "Consumer",
-      "hook": "A delivery-only restaurant pairing a well-known restaurant group with startup logistics tech.",
-      "product": "Dishes are tested for how they travel. Data on orders, kitchen speed and couriers guides the menu; customers can try dishes in development.",
+      "hook": "A restaurant built only for delivery, with every dish designed to travel well.",
+      "product": "Dishes are tested for how they hold up on the way. Data on orders, kitchen speed and couriers guides the menu.",
       "traction": "Launched this spring; has since widened its delivery area and added dinner.",
       "terms": "Raising $10.4M at a $47.4M post-money valuation",
       "sources": [
         {
           "field": "product",
-          "claim": "Delivery-only online restaurant; rigorous testing of dishes; analytics on ordering patterns, kitchen efficiency and delivery partners; Labs lets customers order items in development",
+          "claim": "Delivery-only online restaurant; rigorous testing of dishes; analytics on ordering patterns, kitchen efficiency and delivery partners",
           "date": "2016-11",
           "url": "https://www.nrn.com/restaurant-finance/david-chang-s-delivery-service-attracts-7m-in-funding"
         },
@@ -33443,20 +33438,20 @@
       "region": "SF Bay Area",
       "sector": "Hardware",
       "hook": "Self-driving robots to carry the last stretch of local deliveries.",
-      "product": "A sidewalk robot with four compartments customers unlock by app; it carries up to 100 pounds. Plan: charge for fleet use, not sell robots.",
+      "product": "A sidewalk robot with several lockable compartments that customers open by app. Plan: charge for fleet use, not sell robots.",
       "team": "Three co-founders and one engineer.",
-      "traction": "Pilots on a couple of school campuses; talks with delivery services and large retailers.",
+      "traction": "Early pilot programs under way; talks with delivery services and large retailers.",
       "terms": "Raising $2.1M at a $10.4M post-money valuation",
       "sources": [
         {
           "field": "product",
-          "claim": "Self-driving delivery vehicle with four compartments opened via mobile app; carries up to 100 pounds; plans to sell access and charge for use, not sell robots",
+          "claim": "Self-driving delivery vehicle with lockable compartments opened via mobile app; plans to sell access and charge for use, not sell robots",
           "date": "2016-04",
           "url": "https://fortune.com/2016/04/06/dispatch-carry-delivery-robot/"
         },
         {
           "field": "traction",
-          "claim": "Pilot programs on a couple of school campuses; talks with on-demand delivery services and large retailers",
+          "claim": "Pilot programs (on a couple of campuses); talks with on-demand delivery services and large retailers",
           "date": "2016-04",
           "url": "https://fortune.com/2016/04/06/dispatch-carry-delivery-robot/"
         },
@@ -33597,19 +33592,19 @@
       "region": "Elsewhere in the US",
       "sector": "Consumer",
       "hook": "Keep your job and live somewhere new every month, alongside a group of peers.",
-      "product": "Professionals travel together for about twelve months; the company handles travel, housing and workspace. Participants pay a deposit plus a monthly fee.",
-      "traction": "Tens of thousands applied for the first group of under 100. About 500 people now travel in six programs.",
+      "product": "Professionals keep their jobs and travel together for a year, moving each month. The company handles travel, housing and workspace for a monthly fee.",
+      "traction": "Applications far outnumbered spots in the first group. About 500 people now travel across several programs.",
       "terms": "Raising $12M at a $54.5M post-money valuation",
       "sources": [
         {
           "field": "product",
-          "claim": "Participants spend a year working abroad, moving each month; covers travel, accommodation and workspace with internet; $5,000 down payment plus $2,000 a month",
+          "claim": "Participants spend a year working abroad, moving each month; covers travel, accommodation and workspace with internet; down payment plus a monthly fee",
           "date": "2016-10",
           "url": "https://techcrunch.com/2016/10/11/remote-year-series-a/"
         },
         {
           "field": "traction",
-          "claim": "About 25,000 applied for the first group of 75; about 500 participants across six programs; 85 employees",
+          "claim": "Far more applicants (about 25,000) than spots (75) in the first group; about 500 participants across six programs",
           "date": "2016-10",
           "url": "https://techcrunch.com/2016/10/11/remote-year-series-a/"
         }
@@ -34510,26 +34505,26 @@
       "region": "SF Bay Area",
       "sector": "Hardware",
       "hook": "Mobile gaming is solitary. This turns a phone into a living-room console for friends.",
-      "product": "An app plus wireless controllers make an Android device plugged into a TV a multiplayer console. No cut of game sales.",
-      "team": "A CEO who co-founded and sold a successful video-game company.",
-      "traction": "A handful of in-house titles; open to outside developers; iOS version coming.",
+      "product": "An app plus wireless controllers turn a phone or tablet connected to a TV into a multiplayer console. No cut of game sales.",
+      "team": "A repeat video-game industry founder.",
+      "traction": "A handful of in-house titles; open to outside developers; a second mobile platform coming.",
       "terms": "Raising $6M at a $27.3M post-money valuation",
       "sources": [
         {
           "field": "product",
-          "claim": "Arena app on Android devices with HDMI output plus Bluetooth controllers; multiple players on a TV; takes no percentage of game sales",
+          "claim": "App on mobile devices with TV output plus wireless controllers; multiple players on a TV; takes no percentage of game sales",
           "date": "2012-12",
           "url": "https://techcrunch.com/2012/12/04/green-throttle-the-new-startup-from-guitar-hero-creator-charles-huang-gets-6m-to-redefine-console-gaming/"
         },
         {
           "field": "team",
-          "claim": "CEO co-founded the game publisher behind a hit franchise, sold to a large game company for a reported $100 million",
+          "claim": "CEO previously co-founded a game publisher that was acquired",
           "date": "2012-12",
           "url": "https://techcrunch.com/2012/12/04/green-throttle-the-new-startup-from-guitar-hero-creator-charles-huang-gets-6m-to-redefine-console-gaming/"
         },
         {
           "field": "traction",
-          "claim": "Built a handful of its own games; opened the platform with an SDK; iOS version in development",
+          "claim": "Built a handful of its own games; opened the platform with an SDK; a version for a second mobile platform in development",
           "date": "2012-12",
           "url": "https://techcrunch.com/2012/12/04/green-throttle-the-new-startup-from-guitar-hero-creator-charles-huang-gets-6m-to-redefine-console-gaming/"
         }
@@ -34923,8 +34918,7 @@
       "sector": "Enterprise Software",
       "hook": "Testing changes made websites better. This brings live experiments to mobile apps.",
       "problem": "Testing variations is vital on the web, but in mobile apps mostly only the largest developers can do it.",
-      "product": "A small code snippet lets developers switch experiments on and off. A new visual editor lets non-coders test changes.",
-      "team": "Led by a CEO from algorithmic trading.",
+      "product": "A small code snippet lets developers run experiments and switch them on and off. New drag-and-drop tools let non-coders test changes.",
       "terms": "Raising $2.1M at a $10.5M post-money valuation",
       "sources": [
         {
@@ -34935,17 +34929,18 @@
         },
         {
           "field": "product",
-          "claim": "A/B testing platform for mobile apps launched summer 2013: a small snippet of code; multiple experiments enabled and disabled at will; new WYSIWYG visual editor so product managers and non-technical staff can test small changes without coding",
+          "claim": "Mobile app experiment (A/B testing) platform: a small snippet of code; multiple experiments enabled and disabled at will; new visual editor so non-technical staff can test small changes without coding",
           "date": "2014-01",
           "url": "https://techcrunch.com/2014/01/22/apptimize-seed-funding-visual-editor/"
         },
         {
-          "field": "team",
-          "claim": "CEO and co-founder had past experience in algorithmic trading",
-          "date": "2014-01",
+          "field": "traction",
+          "claim": "Launched summer 2013 as a testing platform tailored to mobile apps",
+          "date": "2013-08",
           "url": "https://techcrunch.com/2014/01/22/apptimize-seed-funding-visual-editor/"
         }
-      ]
+      ],
+      "traction": "Live with app developers since last summer."
     },
     "verification": {
       "status": "verified",
@@ -35329,9 +35324,9 @@
       "region": "New York area",
       "sector": "Healthcare",
       "hook": "Custom insoles, 3D-printed from a smartphone video of your foot.",
-      "product": "An app scans the foot from video; software adds weight and lifestyle data to print a custom insole. Doctors' patients first, then a cheaper consumer version.",
-      "team": "An industrial designer who built a 3D-printing factory, plus a repeat founder.",
-      "traction": "A beta program with 15 doctors launches within weeks.",
+      "product": "An app captures the foot shape with a phone camera; software adds weight and lifestyle data to print a custom insole. Doctors' patients first, then a cheaper consumer version.",
+      "team": "A CEO with industrial-design and manufacturing experience, plus a repeat founder.",
+      "traction": "A beta program with doctors launches within weeks.",
       "terms": "Raising $1.8M at a $8.8M post-money valuation",
       "sources": [
         {
@@ -35342,13 +35337,13 @@
         },
         {
           "field": "team",
-          "claim": "CEO has an industrial-design background, founded an earlier design-products company and built a factory for a 3D-printing company; co-founder previously co-founded another startup",
+          "claim": "CEO has an industrial-design background, founded an earlier design-products company and has 3D-printing manufacturing experience; co-founder previously co-founded another startup",
           "date": "2014-01",
           "url": "https://techcrunch.com/2014/01/27/sols-raises-1-75-million-to-make-3d-printed-shoe-insoles-both-sexy-mainstream/"
         },
         {
           "field": "traction",
-          "claim": "Beta program launching in a couple of weeks with fifteen doctors",
+          "claim": "Beta program with doctors (fifteen) launching in a couple of weeks",
           "date": "2014-01",
           "url": "https://techcrunch.com/2014/01/27/sols-raises-1-75-million-to-make-3d-printed-shoe-insoles-both-sexy-mainstream/"
         }
@@ -35480,19 +35475,19 @@
       "region": "Seattle area",
       "sector": "Education",
       "hook": "Expert classes for creative professionals, streamed live and free. Profitable already.",
-      "product": "Studio-quality courses in photography and other creative skills, broadcast live in HD from its own studios. Watching live is free; viewers pay to own the recording.",
-      "traction": "About one million students from over 200 countries and 60 instructors. Profitable since early on.",
+      "product": "Courses in photography and other creative skills, broadcast live from its own studios. Watching live is free; viewers pay to keep the recording.",
+      "traction": "A large worldwide student base and dozens of instructors. Profitable since early on.",
       "terms": "Raising $3.8M at a $17M post-money valuation",
       "sources": [
         {
           "field": "product",
-          "claim": "Live online classroom for creative entrepreneurs; own studios streaming cable-quality HD classes; live classes free, recordings sold at $29 to $149; started with photography and expanded to other subjects",
+          "claim": "Live online classroom for creative entrepreneurs; own studios streaming classes; live classes free, recordings sold; started with photography and expanded to other subjects",
           "date": "2012-10",
           "url": "https://techcrunch.com/2012/10/09/creativelive/"
         },
         {
           "field": "traction",
-          "claim": "One million students from over 200 countries; roster of 60 instructors; the model led to profitability early on and it has remained profitable",
+          "claim": "Students from around the world (one million, 200+ countries); dozens (60) of instructors; profitable early on and since",
           "date": "2012-10",
           "url": "https://techcrunch.com/2012/10/09/creativelive/"
         }
@@ -35798,8 +35793,8 @@
       "sector": "Enterprise Software",
       "hook": "Big data is everywhere, but building apps on it is hard. This makes it easy.",
       "problem": "Companies want value from fast-growing data, but building applications on big-data infrastructure takes rare specialists.",
-      "product": "A platform, still in stealth, so ordinary developers can build, deploy and run real-time big-data applications.",
-      "team": "Led by the former chief cloud architect of a large web company.",
+      "product": "A developer platform, still in stealth, to build, deploy and run real-time big-data applications.",
+      "team": "Led by a senior infrastructure executive from a large web company.",
       "terms": "Raising $2.5M at a $12.5M post-money valuation",
       "sources": [
         {
@@ -35824,7 +35819,7 @@
         },
         {
           "field": "team",
-          "claim": "Founder formerly VP and Chief Cloud Architect at a large web company",
+          "claim": "Founder formerly a senior (VP-level) cloud-infrastructure executive at a large web company",
           "date": "2012-01",
           "url": "https://techcrunch.com/2012/01/25/big-vcs-invest-in-big-data-startup-continuuity/"
         }
@@ -36408,8 +36403,8 @@
       "sector": "Transportation",
       "hook": "Bike sharing for places the big city programs can't reach: hotels, offices and apartments.",
       "problem": "Public bike shares serve short one-way trips between docks, not round trips from home, work or a hotel.",
-      "product": "A turnkey fleet placed at the host property. Members text for an unlock code and can lock up mid-trip.",
-      "team": "Founders who have run bike-sharing software since 2007.",
+      "product": "A turnkey, fully managed bike fleet at the host property. Members unlock bikes by phone and can lock up mid-trip.",
+      "team": "Founders who have run bike sharing for years.",
       "terms": "Raising $1.1M at a $5.6M post-money valuation",
       "sources": [
         {
@@ -36420,13 +36415,13 @@
         },
         {
           "field": "product",
-          "claim": "Turnkey bikes-as-a-service for property managers, hotels, employers and universities; members get a code by phone to unlock the bike and can lock it during the trip",
+          "claim": "Turnkey bikes-as-a-service for property managers, hotels, employers and universities; members unlock bikes by phone and can lock them during the trip",
           "date": "2012-10",
           "url": "https://rss.globenewswire.com/news-release/2012/10/18/1005777/0/en/Zagster-Raises-1-000-000-to-Accelerate-National-Rollout-of-Bike-Sharing-Programs-for-Hotels-Employers-and-Real-Estate-Managers.html"
         },
         {
           "field": "team",
-          "claim": "Founded in 2007 under an earlier name as a bike-sharing company",
+          "claim": "Company has run bike sharing for several years (founded 2007 under an earlier name)",
           "date": "2012-10",
           "url": "https://rss.globenewswire.com/news-release/2012/10/18/1005777/0/en/Zagster-Raises-1-000-000-to-Accelerate-National-Rollout-of-Bike-Sharing-Programs-for-Hotels-Employers-and-Real-Estate-Managers.html"
         }
@@ -36507,20 +36502,20 @@
       "region": "SF Bay Area",
       "sector": "Consumer",
       "hook": "Plan a trip by asking in plain English, like talking to a smart travel agent.",
-      "product": "Free tablet app that reads reviews across the web to sum up each place and remembers context between questions. Earns hotel booking fees.",
-      "team": "Led by a founder who just sold a travel app.",
+      "product": "A free app that reads reviews across the web to sum up each place and remembers context between questions. Earns hotel booking fees.",
+      "team": "Led by a repeat founder from mobile travel software.",
       "traction": "Two months of private beta; public beta launching now.",
       "terms": "Raising $1M at a $5M post-money valuation",
       "sources": [
         {
           "field": "product",
-          "claim": "iPad app; users ask in natural language; pulls data from around the web and extracts meaningful facts and sentiment from reviews; context-sensitive follow-up searches; save items into collections; free; takes affiliate fees for hotels booked through the app",
+          "claim": "Tablet app; users ask in natural language; pulls data from around the web and extracts facts and sentiment from reviews; context-sensitive follow-up searches; free; takes affiliate fees for hotels booked through the app",
           "date": "2012-11",
           "url": "https://betakit.com/desti-launches-out-of-sri-to-apply-siri-like-technology-to-travel-planning/"
         },
         {
           "field": "team",
-          "claim": "Emerged in 2011 from a major research institute; CEO founded a mobile travel planning company that was acquired in October 2012",
+          "claim": "CEO previously founded a mobile travel planning company (acquired)",
           "date": "2012-11",
           "url": "https://betakit.com/desti-launches-out-of-sri-to-apply-siri-like-technology-to-travel-planning/"
         },
@@ -36966,20 +36961,20 @@
       "region": "SF Bay Area",
       "sector": "Consumer",
       "hook": "Getting a new gadget into stores takes months. This store takes days.",
-      "problem": "Nine in ten shoppers in a recent survey prefer buying in physical stores.",
-      "product": "A software-run store where shoppers try new devices. Makers pay a monthly subscription, control pricing and marketing, and see real-time conversion data.",
+      "problem": "Most shoppers in a recent survey still prefer buying in physical stores.",
+      "product": "A software-run store where shoppers try new devices. Makers pay a recurring fee, keep control of pricing and marketing, and get live in-store data.",
       "team": "Four founders with hardware engineering, retail marketing and operations experience.",
       "terms": "Raising $2.8M at a $13.8M post-money valuation",
       "sources": [
         {
           "field": "problem",
-          "claim": "Survey: 90 percent of 2,500 shoppers prefer to buy in brick-and-mortar stores; it traditionally takes several months for new companies to get products into retail stores, and with this store only days",
+          "claim": "Survey: most (90 percent of 2,500) shoppers prefer to buy in brick-and-mortar stores; it traditionally takes several months for new companies to get products into retail stores, and with this store only days",
           "date": "2015-12",
           "url": "https://techcrunch.com/2015/12/09/four-nest-alums-are-opening-a-retail-store-to-sell-trendy-tech-gadgets/"
         },
         {
           "field": "product",
-          "claim": "Software-driven brick-and-mortar store for connected gadgets, first store opening that week; companies pay monthly subscriptions for real-time conversion metrics and control over marketing, pricing, inventory and training; staff educate rather than sell",
+          "claim": "Software-driven store for connected gadgets, first store opening that week; companies pay recurring (monthly) fees for in-store metrics and control over marketing, pricing, inventory and training",
           "date": "2015-12",
           "url": "https://techcrunch.com/2015/12/09/four-nest-alums-are-opening-a-retail-store-to-sell-trendy-tech-gadgets/"
         },
