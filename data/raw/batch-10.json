@@ -109,7 +109,38 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Gneiss",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "Los Angeles area",
+      "sector": "Consumer",
+      "hook": "The thrill of a bargain-bin hunt, rebuilt for shopping on a phone.",
+      "product": "Online-only discount store selling makeup, mugs, decorations and jewelry, most items a couple of dollars. A trendy brand aimed at value-minded young women and moms.",
+      "team": "E-commerce operators, with a serial consumer-brand founder as chairman and a discount-retail strategist.",
+      "traction": "30 staff; a mobile app launches within weeks.",
+      "terms": "Raising $5.6M at a $27.8M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Online-only discount store selling low-cost goods such as makeup, coffee cups, decorations and cheap jewelry, most items $2; trendier items and a strong brand; targets female millennials, Gen-X buyers and moms",
+          "date": "2015-12",
+          "url": "https://labusinessjournal.com/technology/hollar-raises-12-million-few-months-after-seed-rou/"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founder and executive chairman co-founded several consumer companies; CCO and CTO are former e-commerce executives; COO is a former discount-store strategist",
+          "date": "2015-12",
+          "url": "https://labusinessjournal.com/technology/hollar-raises-12-million-few-months-after-seed-rou/"
+        },
+        {
+          "field": "traction",
+          "claim": "30-person company plans to launch an app in the next couple of weeks",
+          "date": "2015-12",
+          "url": "https://labusinessjournal.com/technology/hollar-raises-12-million-few-months-after-seed-rou/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -173,7 +204,49 @@
       "Sutter Hill Ventures",
       "Redpoint Ventures"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Isthmus",
+      "year": 2015,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "hook": "A search engine for your interests, bringing the best of the web to you.",
+      "problem": "Information overload buries what people care about, and few tools surface diverse views on a topic.",
+      "product": "Machine learning that searches the web for news, videos and sites matching each person's interests, and delivers them as a personal stream.",
+      "team": "Founded by veteran web-search engineers.",
+      "terms": "Raising $4.2M at a $19M post-money valuation",
+      "sources": [
+        {
+          "field": "problem, product",
+          "claim": "Mission: deliver high quality information and diverse perspectives on any topic from the entire web; help users cut through information overload; an interest search engine using discovery and personalization machine learning for news, web, video and local content",
+          "date": "2015 (founding idea; company about four years old in Mar 2019)",
+          "published": "2019-03-13",
+          "url": "https://www.macrumors.com/2019/03/13/apple-acquires-machine-learning-startup-laserlike/"
+        },
+        {
+          "field": "product",
+          "claim": "Interest search engine surfacing news and videos matching personal interests; machine learning searches the web and delivers personalized results",
+          "date": "2015 (founding idea)",
+          "published": "2019-03-13",
+          "url": "https://siliconangle.com/2019/03/13/apple-reveals-acquired-ai-startup-called-laserlike-last-year-aiming-improve-siri/"
+        },
+        {
+          "field": "team",
+          "claim": "Founded about four years earlier by three ex-Google engineers",
+          "date": "2015",
+          "published": "2019-03-13",
+          "url": "https://siliconangle.com/2019/03/13/apple-reveals-acquired-ai-startup-called-laserlike-last-year-aiming-improve-siri/"
+        },
+        {
+          "field": "evidence (stealth)",
+          "claim": "Form D: $4,175,000 sold, first sale 2015-09-09, Palo Alto; co-founders listed; no press report of the round",
+          "date": "2015-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1649543/000164954315000001/primary_doc.xml"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -219,7 +292,42 @@
       "notes": "TechCrunch (Nov 1, 2016): Talkshow removed from the App Store immediately; shows became read-only Nov 8 and the service shut down completely on Dec 1, 2016. No sale reported."
     },
     "real_investors": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Trillium",
+      "year": 2015,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "hook": "Group chat as a public show: friends text, and anyone can follow along.",
+      "problem": "Public feeds are noisy; there is no easy way to hold a simple conversation in public.",
+      "product": "Mobile app where a host starts a titled conversation with co-hosts; the audience reads along in the app or embedded on websites.",
+      "team": "Led by a veteran social-app product executive.",
+      "terms": "Raising $2.3M at a $10.7M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, problem, product",
+          "claim": "Messaging app that let anyone exchange text messages in front of an audience, to give people an easy way to have simple, uncluttered conversations in public; a host picks co-hosts and a title, and shows can be followed in the app or embedded on any website",
+          "date": "2015-10 (idea at the round; launched Apr 2016)",
+          "published": "2016-11-01",
+          "url": "https://techcrunch.com/2016/11/01/its-curtains-for-talkshow-launched-by-former-twitter-vp-michael-sippey/"
+        },
+        {
+          "field": "team",
+          "claim": "Founder is a former VP of product at a large social network",
+          "date": "2015",
+          "published": "2016-11-01",
+          "url": "https://techcrunch.com/2016/11/01/its-curtains-for-talkshow-launched-by-former-twitter-vp-michael-sippey/"
+        },
+        {
+          "field": "evidence (stealth)",
+          "claim": "Form D: Series A preferred, $2,349,999 sold, first sale 2015-10-09; funding never publicly announced",
+          "date": "2015-10",
+          "url": "https://www.sec.gov/Archives/edgar/data/1656163/000165616315000001/primary_doc.xml"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -274,7 +382,44 @@
       "Formation 8",
       "Core Innovation Capital"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Woodcock",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "Elsewhere in the US",
+      "sector": "Fintech",
+      "hook": "Over 70 million US workers lack a workplace retirement plan. This makes one cheap.",
+      "problem": "Plans are costly and burdensome for small employers, and typical fees eat into savings.",
+      "product": "Connects to payroll and sets up IRA-based plans with a few low-fee index funds. No setup fee; a small monthly fee per employee.",
+      "team": "A design-agency co-founder and a former retirement-plan adviser.",
+      "terms": "Raising $3M at a $15M post-money valuation",
+      "sources": [
+        {
+          "field": "hook",
+          "claim": "More than 70 million individuals in the U.S. do not have access to a retirement plan",
+          "date": "2015-03",
+          "url": "https://techcrunch.com/2015/03/15/honest-dollar/"
+        },
+        {
+          "field": "problem",
+          "claim": "Plans are often costly and burdensome for employers; typical 401(k) fees about 2%, sometimes up to 4%",
+          "date": "2015-03",
+          "url": "https://techcrunch.com/2015/03/15/honest-dollar/"
+        },
+        {
+          "field": "product",
+          "claim": "Connects to payroll; Simple IRA plans with a handful of ETFs at 0.09%; no setup fees; $10 per employee per month",
+          "date": "2015-03",
+          "url": "https://techcrunch.com/2015/03/15/honest-dollar/"
+        },
+        {
+          "field": "team",
+          "claim": "Founder co-founded an Austin design and development shop; co-founder is a former retirement plan adviser",
+          "date": "2015-03",
+          "url": "https://techcrunch.com/2015/03/15/honest-dollar/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -360,7 +505,38 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Mulberry",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Healthcare",
+      "hook": "Getting your own medical records still means faxes and phone calls. This moves it online.",
+      "problem": "Each hospital has its own release process, and records often arrive late.",
+      "product": "Patients sign online; the company requests, digitizes and summarizes records to share with doctors. A flat fee per record.",
+      "traction": "Over 11,000 requests completed, from more than 2,500 hospitals.",
+      "terms": "Raising $2.2M at a $11M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Each hospital has its own records-release procedure (fax, phone, in person); the 30-day legal right is not always honored",
+          "date": "2016-12",
+          "url": "https://hitconsultant.net/2016/12/13/patientbank-lands-2-2m-f/"
+        },
+        {
+          "field": "product",
+          "claim": "Users list where they received care and e-sign; the company obtains, digitizes and compiles records into a shareable summary; $30 processing fee per record",
+          "date": "2016-12",
+          "url": "https://hitconsultant.net/2016/12/13/patientbank-lands-2-2m-f/"
+        },
+        {
+          "field": "traction",
+          "claim": "Over 11,000 record requests completed; records obtained from over 2,500 hospitals",
+          "date": "2016-12",
+          "url": "https://hitconsultant.net/2016/12/13/patientbank-lands-2-2m-f/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -417,7 +593,38 @@
       "Stanford University"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Locust",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "Elsewhere in the US",
+      "sector": "Enterprise Software",
+      "hook": "Add polished charts and dashboards to any web or mobile app, with no code.",
+      "product": "Connects to a company's database; teams map columns to metrics and drag and drop dashboards styled to their brand. Developers get an API.",
+      "team": "A CEO with six years in data visualization.",
+      "traction": "Demand exceeds capacity; a few partners in private beta, self-serve launch planned this winter.",
+      "terms": "Raising $2.5M at a $12.5M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, product",
+          "claim": "Visualization as a service for web and mobile apps; agent connects to the database, users map columns to dimensions and metrics and build dashboards by drag and drop, restyled to match their brand; no code needed, API available",
+          "date": "2016-07",
+          "url": "https://techcrunch.com/2016/07/26/data-visualization-service-reflect-raises-2-5m-seed-round-led-by-dfj/"
+        },
+        {
+          "field": "team",
+          "claim": "CEO and co-founder has six years of data visualization experience",
+          "date": "2016-07",
+          "url": "https://techcrunch.com/2016/07/26/data-visualization-service-reflect-raises-2-5m-seed-round-led-by-dfj/"
+        },
+        {
+          "field": "traction",
+          "claim": "Demand exceeded what the team could handle; working with a few select partners in private beta; self-serve public beta expected that winter",
+          "date": "2016-07",
+          "url": "https://techcrunch.com/2016/07/26/data-visualization-service-reflect-raises-2-5m-seed-round-led-by-dfj/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -492,7 +699,37 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Bayou",
+      "year": 2016,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Hardware",
+      "hook": "A wearables veteran raises its first outside money to bring smart glasses to consumers.",
+      "product": "Head-worn displays for hands-free work: checklists, instructions, notifications. The current headset sells to businesses for a few thousand dollars; consumer products come next.",
+      "traction": "Began with military wearables in 1999; has put tens of millions into smart glasses over about eight years and sold some patents.",
+      "terms": "Raising $57.5M at a $258M post-money valuation",
+      "sources": [
+        {
+          "field": "hook",
+          "claim": "First outside funding; preparing to enter the consumer market",
+          "date": "2016-12",
+          "url": "https://techcrunch.com/2016/12/01/smartglasses-maker-odg-scores-58m-in-series-a-led-by-21st-century-fox/"
+        },
+        {
+          "field": "product",
+          "claim": "Latest model costs $2,750; enterprise focus on hands-free checklists, instructions and notifications; consumer products planned",
+          "date": "2016-12",
+          "url": "https://techcrunch.com/2016/12/01/smartglasses-maker-odg-scores-58m-in-series-a-led-by-21st-century-fox/"
+        },
+        {
+          "field": "traction",
+          "claim": "Founded 1999 building wearables for the military; about eight years and tens of millions of dollars spent on smart glasses; sold a set of wearable AR patents in 2014 for around $150 million",
+          "date": "2016-12",
+          "url": "https://techcrunch.com/2016/12/01/smartglasses-maker-odg-scores-58m-in-series-a-led-by-21st-century-fox/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -581,7 +818,42 @@
       "Robert Bosch Venture Capital",
       "Nvidia"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Inlet",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Transportation",
+      "hook": "Self-driving cars need far more precise maps than today's. This team builds them.",
+      "product": "High-definition mapping and real-time positioning software for autonomous cars and trucks, plus the infrastructure to deploy it to vehicles at scale.",
+      "team": "Mapping veterans from large tech companies, led by a CEO who built mapping products at three of them.",
+      "terms": "Raising $7M at a $35M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, product",
+          "claim": "Founded early 2016; software for high-definition mapping and real-time localization plus infrastructure to deploy it to cars at scale; goal to help self-driving cars and trucks drive safely; little was known about the company before May 2017",
+          "date": "2016 (founding plan)",
+          "published": "2017-05-04",
+          "url": "https://venturebeat.com/business/founded-by-former-google-and-apple-engineers-deepmap-is-building-maps-for-self-driving-cars"
+        },
+        {
+          "field": "team",
+          "claim": "CEO previously worked on mapping products at Google, Apple and Baidu; CTO from Google and Apple; COO a former product manager on Google Maps and Earth",
+          "date": "2016",
+          "published": "2017-05-04",
+          "url": "https://venturebeat.com/business/founded-by-former-google-and-apple-engineers-deepmap-is-building-maps-for-self-driving-cars"
+        },
+        {
+          "field": "evidence (stealth)",
+          "claim": "$7 million raised in initial funding in 2016",
+          "date": "2016",
+          "published": "2017-05-04",
+          "url": "https://rss.globenewswire.com/news-release/2017/05/04/1052969/0/en/DeepMap-Announces-32-Million-Investment-from-Accel-Andreessen-Horowitz-and-GSR-Ventures-to-Map-the-Future-of-Self-Driving-Vehicles.html"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -634,7 +906,38 @@
     "real_investors": [
       "8VC"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Kyanite",
+      "year": 2016,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Big companies run key work through email and meetings. This turns it into trackable plans.",
+      "problem": "Big finance, energy and telecom firms run critical, top-down workflows with no easy way to share what works.",
+      "product": "Leaders lay out initiatives as shared action plans; staff follow the steps, analytics show progress.",
+      "team": "Joined by a former senior executive of two large social networks.",
+      "terms": "Raising $6M at a $27.3M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, product",
+          "claim": "Transparent action plans so employees can track new projects, with analytics to measure progress; leaders organize initiatives and check status; supports front-line staff who handle emails and meetings; ",
+          "date": "2016-09",
+          "url": "https://techcrunch.com/2016/09/20/business-process-platform-progressly-nabs-ruslan-belkin-and-announces-6m-series-a-from-8vc/"
+        },
+        {
+          "field": "problem",
+          "claim": "Targets financial services, energy and telecom enterprises with critical, non-technical, top-down workflows; no comparable way to share business practices",
+          "date": "2016-09",
+          "url": "https://techcrunch.com/2016/09/20/business-process-platform-progressly-nabs-ruslan-belkin-and-announces-6m-series-a-from-8vc/"
+        },
+        {
+          "field": "team",
+          "claim": "Hire of a former top executive at Twitter and LinkedIn announced with the round",
+          "date": "2016-09",
+          "url": "https://techcrunch.com/2016/09/20/business-process-platform-progressly-nabs-ruslan-belkin-and-announces-6m-series-a-from-8vc/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -686,7 +989,38 @@
       "Greylock Partners",
       "Harrison Metal"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Regulus",
+      "year": 2016,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "A database that keeps every version of your data and syncs it like code.",
+      "problem": "Most databases overwrite old data on each update, so past states are hard to rebuild.",
+      "product": "Decentralized database: copy and edit data offline on many machines, then sync. Edits never erase history; built for very large structured datasets.",
+      "team": "A team of veteran web-browser engineers.",
+      "terms": "Raising $8.1M at a $36.8M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Most databases model data as a single point in time; updates overwrite earlier states, so previous states are hard to reconstruct",
+          "date": "2016-08",
+          "url": "https://techcrunch.com/2016/08/02/attic-labs-noms-noms/"
+        },
+        {
+          "field": "hook, product",
+          "claim": "Decentralized database inspired by Git: replicate and edit data offline on multiple machines and sync; non-destructive edits; structured data; designed for very large datasets; launched Aug 2, 2016",
+          "date": "2016-08",
+          "url": "https://techcrunch.com/2016/08/02/attic-labs-noms-noms/"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founders and team worked on Chrome, Chrome OS and ECMAScript",
+          "date": "2016-08",
+          "url": "https://techcrunch.com/2016/08/02/attic-labs-noms-noms/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -780,7 +1114,37 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Pintail",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Hardware",
+      "hook": "Apple harvesting has barely changed in two centuries. This robot picks by sight and suction.",
+      "product": "Computer vision finds ripe apples and a vacuum picker removes them, built to avoid bruising at one fruit per second. Runs off the small tractors farms already use.",
+      "traction": "Field trials in orchards in two countries; an 8-person team spun out of a research institute.",
+      "terms": "Raising $2M at a $10M post-money valuation",
+      "sources": [
+        {
+          "field": "hook",
+          "claim": "The way apples are harvested has not changed much in two centuries",
+          "date": "2016-08",
+          "url": "https://techcrunch.com/2016/08/10/abundant-robotics-spins-out-of-sri-to-bring-apple-picking-robots-to-the-farm/"
+        },
+        {
+          "field": "product",
+          "claim": "Computer vision identifies ripe apples and a vacuum mechanism removes them; designed to remove one fruit per second; powered by tractors common on fruit farms; picking without bruising is the key challenge",
+          "date": "2016-08",
+          "url": "https://techcrunch.com/2016/08/10/abundant-robotics-spins-out-of-sri-to-bring-apple-picking-robots-to-the-farm/"
+        },
+        {
+          "field": "traction",
+          "claim": "Field trials with orchards in Washington state and Australia; 8-person team spun out of SRI",
+          "date": "2016-08",
+          "url": "https://techcrunch.com/2016/08/10/abundant-robotics-spins-out-of-sri-to-bring-apple-picking-robots-to-the-farm/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -882,7 +1246,38 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Whimbrel",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "Boston area",
+      "sector": "Transportation",
+      "hook": "Fully self-driving vehicles, and new kinds of transport services built around them.",
+      "product": "High-level autonomy systems aimed at new transportation services, not only at selling to carmakers.",
+      "team": "University spinout; PhDs in robotics and perception, some on autonomy for nearly a decade.",
+      "traction": "An early version was tested on a school campus last month. A major chipmaker invested as a strategic partner.",
+      "terms": "Raising $4.2M at a $21.2M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, product",
+          "claim": "Building self-driving vehicles or systems based on level 4 autonomy; working on new transportation systems and the business model of transportation",
+          "date": "2016-10",
+          "url": "https://techcrunch.com/2016/10/11/self-driving-tech-startup-optimus-ride-raises-5-25m-seed-round/"
+        },
+        {
+          "field": "team",
+          "claim": "MIT spinout; CEO an MIT PhD who co-invented an electric city car; CTO an MIT PhD and former lead perception engineer; team members working on autonomous vehicles for almost a decade",
+          "date": "2016-10",
+          "url": "https://techcrunch.com/2016/10/11/self-driving-tech-startup-optimus-ride-raises-5-25m-seed-round/"
+        },
+        {
+          "field": "traction",
+          "claim": "Tested early versions of the platform, including a September test at a school campus; Nvidia participated and is a strategic partner",
+          "date": "2016-09",
+          "url": "https://techcrunch.com/2016/10/11/self-driving-tech-startup-optimus-ride-raises-5-25m-seed-round/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed. Tianyun 2026-12-06: keep the 2016 entry (the Oct 2015 debt-only Form D is ignored)."

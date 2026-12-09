@@ -112,7 +112,31 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Mica",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "Seattle area",
+      "sector": "Education",
+      "hook": "Expert classes for creative professionals, streamed live and free. Profitable already.",
+      "product": "Studio-quality courses in photography and other creative skills, broadcast live in HD from its own studios. Watching live is free; viewers pay to own the recording.",
+      "traction": "About one million students from over 200 countries and 60 instructors. Profitable since early on.",
+      "terms": "Raising $3.8M at a $17M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Live online classroom for creative entrepreneurs; own studios streaming cable-quality HD classes; live classes free, recordings sold at $29 to $149; started with photography and expanded to other subjects",
+          "date": "2012-10",
+          "url": "https://techcrunch.com/2012/10/09/creativelive/"
+        },
+        {
+          "field": "traction",
+          "claim": "One million students from over 200 countries; roster of 60 instructors; the model led to profitability early on and it has remained profitable",
+          "date": "2012-10",
+          "url": "https://techcrunch.com/2012/10/09/creativelive/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."
@@ -175,7 +199,44 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Chalcedony",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "hook": "Never text \"running late\" again: your arrival time, sent automatically.",
+      "product": "Free iPhone app. Set a meeting and the others get automatic ETA updates as you travel, adjusted for traffic and how you are getting there.",
+      "team": "A serial founder with several exits and a veteran browser engineer.",
+      "traction": "Up to 98% ETA accuracy in testing.",
+      "terms": "Raising $6M at a $27.3M post-money valuation",
+      "sources": [
+        {
+          "field": "hook",
+          "claim": "Harris Interactive survey: 24 percent of Americans have sent a text or email while driving to say they are running late",
+          "date": "2012-07",
+          "url": "https://techcrunch.com/2012/07/18/twist/"
+        },
+        {
+          "field": "product",
+          "claim": "Enter destination, time and contacts; participants get automatic messages about your ETA, updated for traffic; works for driving, biking, walking or transit; free iOS app",
+          "date": "2012-07",
+          "url": "https://thenextweb.com/news/with-a-6-million-series-a-twist-for-ios-wants-to-ensure-youll-never-wait-for-someone-again"
+        },
+        {
+          "field": "team",
+          "claim": "CEO led several companies to acquisitions; CTO a former browser-team engineer with 15+ years of engineering management",
+          "date": "2012-07",
+          "url": "https://thenextweb.com/news/with-a-6-million-series-a-twist-for-ios-wants-to-ensure-youll-never-wait-for-someone-again"
+        },
+        {
+          "field": "traction",
+          "claim": "Among early users and testers, ETA accuracy is up to 98 percent",
+          "date": "2012-07",
+          "url": "https://techcrunch.com/2012/07/18/twist/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."
@@ -245,7 +306,39 @@
       "Flybridge Capital Partners"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Grackle",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "Boston area",
+      "sector": "Enterprise Software",
+      "hook": "Apps are moving to public clouds, but no one dominates the tools to manage them.",
+      "problem": "A founder survey of cloud-heavy companies found many pain points with availability, performance and cost, and no dominant tool provider.",
+      "product": "Software to manage cloud-hosted applications, now being built.",
+      "team": "Two co-founders who worked together in business development and consulting at a big enterprise software company.",
+      "terms": "Raising $5M at a $22.7M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Founders surveyed companies that depend on the public cloud; many pain points across thousands of customers; tools will address availability, performance and cost; no dominant player providing tools for the cloud",
+          "date": "2012-09",
+          "url": "https://web.archive.org/web/20121226114441/http://www.bizjournals.com/boston/blog/startups/2012/09/stackdriver-bain-capital-ventures.html"
+        },
+        {
+          "field": "product",
+          "claim": "Company now building a technical team and developing its software for managing applications in the cloud",
+          "date": "2012-09",
+          "url": "https://web.archive.org/web/20121226114441/http://www.bizjournals.com/boston/blog/startups/2012/09/stackdriver-bain-capital-ventures.html"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founders worked together at a large enterprise software company, one as director of corporate business development and the other as consulting practice manager; one later a product-management director at a cloud startup",
+          "date": "2012-09",
+          "url": "https://web.archive.org/web/20121226114441/http://www.bizjournals.com/boston/blog/startups/2012/09/stackdriver-bain-capital-ventures.html"
+        }
+      ],
+      "pitch_time": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."
@@ -336,7 +429,48 @@
       "Ericsson"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Markab",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Big data is everywhere, but building apps on it is hard. This makes it easy.",
+      "problem": "Companies want value from fast-growing data, but building applications on big-data infrastructure takes rare specialists.",
+      "product": "A platform, still in stealth, so ordinary developers can build, deploy and run real-time big-data applications.",
+      "team": "Led by the former chief cloud architect of a large web company.",
+      "terms": "Raising $2.5M at a $12.5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Investor: companies are striving to derive value from ever-growing data; the platform makes it possible for existing legions of competent developers to build such apps",
+          "date": "2012-01",
+          "published": "2012-11",
+          "url": "https://techcrunch.com/2012/11/14/big-data-app-platform-continuuity-raises-10m-from-battery-andreessen-horowitz-and-others/"
+        },
+        {
+          "field": "product",
+          "claim": "Stealth startup; goal is to enable development of the next wave of real-time Big Data applications",
+          "date": "2012-01",
+          "url": "https://techcrunch.com/2012/01/25/big-vcs-invest-in-big-data-startup-continuuity/"
+        },
+        {
+          "field": "product",
+          "claim": "Big-data platform for developers to build, deploy, scale and manage big-data apps",
+          "date": "2012-01",
+          "published": "2012-11",
+          "url": "https://techcrunch.com/2012/11/14/big-data-app-platform-continuuity-raises-10m-from-battery-andreessen-horowitz-and-others/"
+        },
+        {
+          "field": "team",
+          "claim": "Founder formerly VP and Chief Cloud Architect at a large web company",
+          "date": "2012-01",
+          "url": "https://techcrunch.com/2012/01/25/big-vcs-invest-in-big-data-startup-continuuity/"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."
@@ -420,7 +554,39 @@
       "Neu Venture Capital"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Rigel",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Turn your own data into clear charts, with no SQL or data wrangling.",
+      "problem": "Business intelligence tools are antiquated and hard to use, so non-experts rarely analyze their own data.",
+      "product": "Web service that imports data from online services or spreadsheet files and picks the best chart. Power users can customize everything.",
+      "team": "A big-data analytics veteran and a consumer-product designer.",
+      "terms": "Raising $865K at a $4.3M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Current business intelligence tools are often antiquated and hard to use; non-expert data analysis is still hard in most businesses",
+          "date": "2012-05",
+          "url": "https://techcrunch.com/2012/05/31/datahero-wants-to-democratize-data-visualization-and-analysis-raises-1m-round-led-by-foundry-group/"
+        },
+        {
+          "field": "product",
+          "claim": "Web-based service, launching private alpha; import data from partner services or CSV files; figures out how best to interpret and display it; no data formats or SQL queries; power users can manipulate data and visualization",
+          "date": "2012-05",
+          "url": "https://techcrunch.com/2012/05/31/datahero-wants-to-democratize-data-visualization-and-analysis-raises-1m-round-led-by-foundry-group/"
+        },
+        {
+          "field": "team",
+          "claim": "One co-founder from a big-data analytics company; the other worked on consumer-facing products at a car maker's tech lab",
+          "date": "2012-05",
+          "url": "https://techcrunch.com/2012/05/31/datahero-wants-to-democratize-data-visualization-and-analysis-raises-1m-round-led-by-foundry-group/"
+        }
+      ],
+      "pitch_time": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."
@@ -484,7 +650,38 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Boxelder",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "hook": "Fans film concerts from many angles. This turns their clips into one multi-camera show.",
+      "product": "Matches fan videos from popular video sites by their audio, stitches them into a single timeline and shows the best angle. Viewers can switch cameras at will.",
+      "team": "A four-person team, hiring three more.",
+      "traction": "Working with event promoters; media partnerships next.",
+      "terms": "Raising $1.2M at a $6M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Collects videos from major video sites, orders them using audio recognition, stitches them into one video timeline, shows the best stream by quality and lets users switch between angles; concerts, rallies, conferences",
+          "date": "2012-06",
+          "url": "https://techcrunch.com/2012/06/14/switchcam-1-2m-mark-cuban/"
+        },
+        {
+          "field": "team",
+          "claim": "Headcount of four, plans to add three more employees",
+          "date": "2012-06",
+          "url": "https://techcrunch.com/2012/06/14/switchcam-1-2m-mark-cuban/"
+        },
+        {
+          "field": "traction",
+          "claim": "Mostly busy working with event promoters; seeking exposure to big media companies to partner with",
+          "date": "2012-06",
+          "url": "https://techcrunch.com/2012/06/14/switchcam-1-2m-mark-cuban/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."
@@ -595,7 +792,35 @@
       "AirTree Ventures"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Columba",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Analysts must clean data before they can analyze it. This software does it for them.",
+      "problem": "Before any analysis, business analysts must combine data from many sources and fix duplicates, gaps and outliers, usually waiting on technical staff.",
+      "product": "Self-service software, still in stealth, that uses algorithms and machine learning to automate data cleaning, in a familiar spreadsheet-style interface.",
+      "terms": "Raising $1.5M at a $6.8M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Software intended for business analysts, as opposed to technical staff, who need to combine data from a variety of sources and check it for duplicates, empty fields, outliers and integrity issues before analysis",
+          "date": "2012-10",
+          "published": "2026-12",
+          "url": "https://en.wikipedia.org/wiki/Paxata"
+        },
+        {
+          "field": "product",
+          "claim": "Self-service data preparation software using algorithms and machine learning to automate parts of data preparation, with a spreadsheet-like interface; company founded January 2012 and in stealth until October 2013",
+          "date": "2012-10",
+          "published": "2026-12",
+          "url": "https://en.wikipedia.org/wiki/Paxata"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."
@@ -654,7 +879,39 @@
       "Jeff Weiner"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Sandpiper",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Media",
+      "hook": "A video news network for young viewers, who answer the news with their own clips.",
+      "problem": "Traditional news outlets are not talking to millennials, who grew up making video, not just watching it.",
+      "product": "A personalized newswire built from your social feeds: original videos hosted by young anchors, plus licensed clips, alongside viewers' video replies.",
+      "team": "Co-founders with deep digital media experience.",
+      "terms": "Raising $1.8M at a $8.8M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Founder: traditional news sources are not talking to millennials; target audience is the generation growing up with video as a format for creation, not just consumption",
+          "date": "2012-06",
+          "url": "https://techcrunch.com/2012/06/30/waywire/"
+        },
+        {
+          "field": "product",
+          "claim": "Pre-launch, taking private beta registrations; pulls data from social sites to build a personalized newswire; original video content hosted by all-millennial newscasters plus syndicated clips; video responses from the community; badges for curators",
+          "date": "2012-06",
+          "url": "https://techcrunch.com/2012/06/30/waywire/"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founders with deep digital experience; CEO formerly ran an online news unit and a flash-sale city site",
+          "date": "2012-06",
+          "url": "https://techcrunch.com/2012/06/30/waywire/"
+        }
+      ],
+      "pitch_time": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."
@@ -782,7 +1039,38 @@
       "John Landry"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Estuary",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "Boston area",
+      "sector": "Transportation",
+      "hook": "Bike sharing for places the big city programs can't reach: hotels, offices and apartments.",
+      "problem": "Public bike shares serve short one-way trips between docks, not round trips from home, work or a hotel.",
+      "product": "A turnkey fleet placed at the host property. Members text for an unlock code and can lock up mid-trip.",
+      "team": "Founders who have run bike-sharing software since 2007.",
+      "terms": "Raising $1.1M at a $5.6M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Public bike share systems are typically designed for short, one-way trips and require locking at official docking stations; the company serves the places the big city programs cannot",
+          "date": "2012-10",
+          "url": "https://rss.globenewswire.com/news-release/2012/10/18/1005777/0/en/Zagster-Raises-1-000-000-to-Accelerate-National-Rollout-of-Bike-Sharing-Programs-for-Hotels-Employers-and-Real-Estate-Managers.html"
+        },
+        {
+          "field": "product",
+          "claim": "Turnkey bikes-as-a-service for property managers, hotels, employers and universities; members get a code by phone to unlock the bike and can lock it during the trip",
+          "date": "2012-10",
+          "url": "https://rss.globenewswire.com/news-release/2012/10/18/1005777/0/en/Zagster-Raises-1-000-000-to-Accelerate-National-Rollout-of-Bike-Sharing-Programs-for-Hotels-Employers-and-Real-Estate-Managers.html"
+        },
+        {
+          "field": "team",
+          "claim": "Founded in 2007 under an earlier name as a bike-sharing company",
+          "date": "2012-10",
+          "url": "https://rss.globenewswire.com/news-release/2012/10/18/1005777/0/en/Zagster-Raises-1-000-000-to-Accelerate-National-Rollout-of-Bike-Sharing-Programs-for-Hotels-Employers-and-Real-Estate-Managers.html"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."
@@ -851,7 +1139,38 @@
       "SRI International"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Galena",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "hook": "Plan a trip by asking in plain English, like talking to a smart travel agent.",
+      "product": "Free tablet app that reads reviews across the web to sum up each place and remembers context between questions. Earns hotel booking fees.",
+      "team": "Led by a founder who just sold a travel app.",
+      "traction": "Two months of private beta; public beta launching now.",
+      "terms": "Raising $1M at a $5M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "iPad app; users ask in natural language; pulls data from around the web and extracts meaningful facts and sentiment from reviews; context-sensitive follow-up searches; save items into collections; free; takes affiliate fees for hotels booked through the app",
+          "date": "2012-11",
+          "url": "https://betakit.com/desti-launches-out-of-sri-to-apply-siri-like-technology-to-travel-planning/"
+        },
+        {
+          "field": "team",
+          "claim": "Emerged in 2011 from a major research institute; CEO founded a mobile travel planning company that was acquired in October 2012",
+          "date": "2012-11",
+          "url": "https://betakit.com/desti-launches-out-of-sri-to-apply-siri-like-technology-to-travel-planning/"
+        },
+        {
+          "field": "traction",
+          "claim": "App in private beta for the past two months; opening it up now as a public beta, showcasing one region first",
+          "date": "2012-11",
+          "url": "https://betakit.com/desti-launches-out-of-sri-to-apply-siri-like-technology-to-travel-planning/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."
@@ -969,9 +1288,69 @@
         "sources": [
           "https://techcrunch.com/2012/10/25/crowdsourcing-in-the-classroom-flashnotes-gets-1-8m-seed-round-from-atlas-softbank-and-angels-for-its-notes-and-flashcard-marketplace/"
         ]
+      },
+      {
+        "date": "2012-10",
+        "metric": "schools",
+        "value": "75",
+        "quote": "from 75 schools in the U.S. it is in today",
+        "sources": [
+          "https://techcrunch.com/2012/10/25/crowdsourcing-in-the-classroom-flashnotes-gets-1-8m-seed-round-from-atlas-softbank-and-angels-for-its-notes-and-flashcard-marketplace/"
+        ]
+      },
+      {
+        "date": "2012-10",
+        "metric": "adoption growth",
+        "value": "1,000% month-on-month (company claim)",
+        "quote": "the company has had 1,000% growth month-on-month in terms of adoption",
+        "sources": [
+          "https://techcrunch.com/2012/10/25/crowdsourcing-in-the-classroom-flashnotes-gets-1-8m-seed-round-from-atlas-softbank-and-angels-for-its-notes-and-flashcard-marketplace/"
+        ]
+      },
+      {
+        "date": "2012-10",
+        "metric": "top seller earnings",
+        "value": "over $500 a week",
+        "quote": "Flashnotes has had students who have made over $500 a week selling their notes",
+        "sources": [
+          "https://techcrunch.com/2012/10/25/crowdsourcing-in-the-classroom-flashnotes-gets-1-8m-seed-round-from-atlas-softbank-and-angels-for-its-notes-and-flashcard-marketplace/"
+        ]
+      },
+      {
+        "date": "2012-10",
+        "metric": "average price per note",
+        "value": "about $7.88",
+        "quote": "Our average price per note is around $7.88, with a range of $1.99-$36.00",
+        "sources": [
+          "https://techcrunch.com/2012/10/25/crowdsourcing-in-the-classroom-flashnotes-gets-1-8m-seed-round-from-atlas-softbank-and-angels-for-its-notes-and-flashcard-marketplace/"
+        ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Meadowlark",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "Boston area",
+      "sector": "Education",
+      "hook": "Students already take notes. This marketplace lets the best ones sell them.",
+      "product": "Students set prices for notes and flashcards and keep 80% of each sale. Ratings push the best note-takers up; buyers get a money-back guarantee.",
+      "traction": "Live at 75 schools, with adoption growing fast month over month. Top sellers earn over $500 a week.",
+      "terms": "Raising $1.8M at a $9M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Students set their own price for notes or flashcards and upload them; sellers keep 80%, the company 20%; community ratings; follow top note-takers; money-back guarantee",
+          "date": "2012-10",
+          "url": "https://techcrunch.com/2012/10/25/crowdsourcing-in-the-classroom-flashnotes-gets-1-8m-seed-round-from-atlas-softbank-and-angels-for-its-notes-and-flashcard-marketplace/"
+        },
+        {
+          "field": "traction",
+          "claim": "In 75 US schools; claims 1,000% month-on-month growth in adoption; some students have made over $500 a week; average note price about $7.88",
+          "date": "2012-10",
+          "url": "https://techcrunch.com/2012/10/25/crowdsourcing-in-the-classroom-flashnotes-gets-1-8m-seed-round-from-atlas-softbank-and-angels-for-its-notes-and-flashcard-marketplace/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verifier 2026-12-09: The Bookseller added as a shutdown source (EdSurge link returns 404)."
@@ -1050,7 +1429,37 @@
       "Jeff Carter"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Carina",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "Elsewhere in the US",
+      "sector": "Enterprise Software",
+      "hook": "Companies spend billions on outings and client events. Planning them is still a chore.",
+      "product": "An online marketplace where office event planners get free planning help, venue ideas and exclusive pre-negotiated packages, from team outings to client dinners.",
+      "traction": "Strong early demand in its home city, with members planning events for leading local companies. National expansion next.",
+      "terms": "Raising $1.3M at a $5.7M post-money valuation",
+      "sources": [
+        {
+          "field": "hook",
+          "claim": "Investor: billions spent every year on company outings, team building events and client entertainment",
+          "date": "2012-06",
+          "url": "https://prnewswire.com/news-releases/kapow-events-raises-700000-from-leading-chicago-venture-funds-and-angel-investors-160231785.html"
+        },
+        {
+          "field": "product",
+          "claim": "Event marketplace where business professionals planning team building, client entertainment and company events get free planning, exclusive promotions, venues, ideas and pre-negotiated packaged events",
+          "date": "2012-06",
+          "url": "https://prnewswire.com/news-releases/kapow-events-raises-700000-from-leading-chicago-venture-funds-and-angel-investors-160231785.html"
+        },
+        {
+          "field": "traction",
+          "claim": "CEO: fantastic early stage demand in its home city, plans to expand nationally and internationally; members plan events for some of the most successful companies in the city",
+          "date": "2012-06",
+          "url": "https://prnewswire.com/news-releases/kapow-events-raises-700000-from-leading-chicago-venture-funds-and-angel-investors-160231785.html"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."
@@ -1189,7 +1598,39 @@
       "Graphene Ventures"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Sabik",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "hook": "Getting a new gadget into stores takes months. This store takes days.",
+      "problem": "Nine in ten shoppers in a recent survey prefer buying in physical stores.",
+      "product": "A software-run store where shoppers try new devices. Makers pay a monthly subscription, control pricing and marketing, and see real-time conversion data.",
+      "team": "Four founders with hardware engineering, retail marketing and operations experience.",
+      "terms": "Raising $2.8M at a $13.8M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Survey: 90 percent of 2,500 shoppers prefer to buy in brick-and-mortar stores; it traditionally takes several months for new companies to get products into retail stores, and with this store only days",
+          "date": "2015-12",
+          "url": "https://techcrunch.com/2015/12/09/four-nest-alums-are-opening-a-retail-store-to-sell-trendy-tech-gadgets/"
+        },
+        {
+          "field": "product",
+          "claim": "Software-driven brick-and-mortar store for connected gadgets, first store opening that week; companies pay monthly subscriptions for real-time conversion metrics and control over marketing, pricing, inventory and training; staff educate rather than sell",
+          "date": "2015-12",
+          "url": "https://techcrunch.com/2015/12/09/four-nest-alums-are-opening-a-retail-store-to-sell-trendy-tech-gadgets/"
+        },
+        {
+          "field": "team",
+          "claim": "Four founders from a connected-home hardware company: a lead engineer, the head of global channel marketing, an early operations hire and a partner-program manager",
+          "date": "2015-12",
+          "url": "https://techcrunch.com/2015/12/09/four-nest-alums-are-opening-a-retail-store-to-sell-trendy-tech-gadgets/"
+        }
+      ],
+      "pitch_time": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Verifier 2026-12-09: entry date 2015-07 -> 2015-12 (first press report)."

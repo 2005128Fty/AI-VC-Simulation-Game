@@ -77,7 +77,38 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Scheat",
+      "year": 2013,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Sales teams chase too many dead leads. Machine learning can predict which ones will close.",
+      "product": "Plugs into the CRM, blends sales data with web signals like hiring, financials and filings, and builds each customer a model of which leads convert.",
+      "team": "Data scientists and engineers from large search and web companies.",
+      "traction": "Well-known software companies are customers, many on multi-year deals.",
+      "terms": "Raising $9.7M at a $44M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, product",
+          "claim": "Predictive lead scoring that plugs into CRMs; combines CRM and marketing data with web signals such as job listings, company financials, legal filings and social media; machine learning adapts to each client",
+          "date": "2013-04",
+          "url": "https://techcrunch.com/2013/04/23/infer/"
+        },
+        {
+          "field": "team",
+          "claim": "Founder a data scientist with roles at Yahoo, Google and Microsoft; co-founders from Google, Microsoft and Yahoo",
+          "date": "2013-04",
+          "url": "https://techcrunch.com/2013/04/23/infer/"
+        },
+        {
+          "field": "traction",
+          "claim": "Customers include Box, Jive, Tableau, Yammer and Zendesk; many committed to multi-year deals",
+          "date": "2013-04",
+          "url": "https://techcrunch.com/2013/04/23/infer/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -173,7 +204,44 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Finch",
+      "year": 2013,
+      "stage": "Series A",
+      "region": "New York area",
+      "sector": "Consumer",
+      "hook": "A tablet sketching app loved by millions; the team plans more creative tools.",
+      "product": "Free drawing app built for creating, not consuming, with paid extras. Next: more apps, possibly hardware such as a stylus.",
+      "team": "Designers and engineers from well-known consumer software, gaming and tablet projects at a big tech company.",
+      "traction": "Over 8 million downloads, 80 million creations and top design awards.",
+      "terms": "Raising $13.9M at a $63.1M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Freemium model; free app with paid extras; aims to show tablets are tools for creation, not just consumption",
+          "date": "2012-10",
+          "url": "https://techcrunch.com/2012/10/04/paper-by-fiftythree-now-on-apple-retail-ipads-tops-3-3m-downloads-and-190-years-spent-in-app/"
+        },
+        {
+          "field": "product",
+          "claim": "Plans more apps and possibly hardware such as a stylus",
+          "date": "2013-06",
+          "url": "https://techcrunch.com/2013/06/18/fiftythree-a16z/"
+        },
+        {
+          "field": "team",
+          "claim": "Team previously worked on Office, Kinect, Sonos, Xbox and an early Microsoft tablet prototype",
+          "date": "2013-06",
+          "url": "https://techcrunch.com/2013/06/18/fiftythree-a16z/"
+        },
+        {
+          "field": "traction",
+          "claim": "Downloaded more than 8 million times, with more than 80 million projects; Apple App of the Year and Apple Design Award",
+          "date": "2013-06",
+          "url": "https://techcrunch.com/2013/06/18/fiftythree-a16z/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. Asset sale confirmed (apps, IP and team to WeTransfer) -> $0."
@@ -267,8 +335,51 @@
       "Resolute.VC (Mike Hirshland)",
       "Amplify LA (accelerator)"
     ],
-    "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_facts": [
+      {
+        "date": "2013-04",
+        "metric": "beta customers",
+        "value": "30",
+        "quote": "During beta it integrated with more than 300 applications and had 30 customers",
+        "sources": [
+          "https://thenextweb.com/news/bitium-raises-2-4-million-as-it-launches-a-saas-operating-system-for-the-enterprise"
+        ]
+      },
+      {
+        "date": "2013-04",
+        "metric": "app integrations",
+        "value": "more than 300",
+        "quote": "integrated with more than 300 applications",
+        "sources": [
+          "https://thenextweb.com/news/bitium-raises-2-4-million-as-it-launches-a-saas-operating-system-for-the-enterprise"
+        ]
+      }
+    ],
+    "pitch_card": {
+      "codename": "Project Larkspur",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "Los Angeles area",
+      "sector": "Enterprise Software",
+      "hook": "Companies now run on dozens of cloud apps. This manages them all from one place.",
+      "product": "Single sign-on plus app management: admins grant or revoke each employee's app access anytime. Free tier; flat-price paid plans with unlimited users.",
+      "traction": "Launching now after a beta with 30 customers and over 300 app integrations.",
+      "terms": "Raising $2.4M at a $11.8M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Single sign-on and SaaS application management; admins add or remove employees and delegate or revoke app access at any time; free version; premium plans with no per-seat charges and unlimited users",
+          "date": "2013-04",
+          "url": "https://thenextweb.com/news/bitium-raises-2-4-million-as-it-launches-a-saas-operating-system-for-the-enterprise"
+        },
+        {
+          "field": "traction",
+          "claim": "Launch announced with the seed round; during beta integrated with more than 300 applications and had 30 customers",
+          "date": "2013-04",
+          "url": "https://thenextweb.com/news/bitium-raises-2-4-million-as-it-launches-a-saas-operating-system-for-the-enterprise"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. Correction (wrong date): entry 2013-03 -> 2013-04 (The Next Web, 2013-04-17, within 6 months of the Form D first sale); lead Resolute.VC. CB Insights (not an allowed source) lists an Aug 2012 note of unknown size, matching the timing of the accelerator note. Tianyun 2026-12-06: keep."
@@ -396,7 +507,31 @@
       "Kinnevik"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Kingfisher",
+      "year": 2015,
+      "stage": "Series A",
+      "region": "New York area",
+      "sector": "Real Estate",
+      "hook": "Shared city housing rented by the room, with no broker and no strict income tests.",
+      "product": "Private bedrooms in shared homes, with cleaning, supplies, fast Wi-Fi and events included. Building owners sign 5- to 15-year deals and get steady income; the company runs the homes.",
+      "team": "Founder previously co-founded a vocational-education company.",
+      "terms": "Raising $7.4M at a $33.4M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, product",
+          "claim": "Flexible shared housing rented by the bedroom, one person per bedroom; application skips brokers and usual income requirements; weekly cleaning, shared supplies, fast Wi-Fi and events included; partners with owners of whole buildings on 5- to 15-year leases for a stable income stream while the company manages property and tenants",
+          "date": "2015-07",
+          "url": "https://techcrunch.com/2015/07/16/common-hargreaves/"
+        },
+        {
+          "field": "team",
+          "claim": "Founder co-founded a vocational education company",
+          "date": "2015-07",
+          "url": "https://techcrunch.com/2015/07/16/common-hargreaves/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -534,7 +669,50 @@
       "Soros Fund Management"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Vireo",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Real Estate",
+      "hook": "Bring factory-style supply-chain discipline to the construction industry.",
+      "problem": "Construction is fragmented. Developers see only the general contractor's marked-up quote, not what subcontractors and materials really cost.",
+      "product": "One company that designs, sources, manufactures and builds, so the owner deals with a single firm and costs are controlled end to end.",
+      "team": "A veteran manufacturing CEO and a real-estate investor.",
+      "terms": "Raising $996K at a $5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Developers see only the general contractor's quote with markups, not what subcontractors pay; idea came from a real-estate investor friend describing developers' cost-tracking difficulties",
+          "date": "2015",
+          "url": "https://fortune.com/2017/04/13/flex-katerra-construction/",
+          "published": "2017-04-13"
+        },
+        {
+          "field": "product",
+          "claim": "Aims to simplify construction by controlling the entire building process, removing subcontractor bidding; applies the founder's supply-chain know-how",
+          "date": "2015",
+          "url": "https://fortune.com/2017/04/13/flex-katerra-construction/",
+          "published": "2017-04-13"
+        },
+        {
+          "field": "product",
+          "claim": "Founded 2015; acts as manufacturer, architect and on-site contractor, contracting directly with owners",
+          "date": "2015",
+          "url": "https://en.wikipedia.org/wiki/Katerra",
+          "published": "2026"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founded in 2015 by a former CEO of a large electronics contract manufacturer and the executive chairman of a real-estate investment firm",
+          "date": "2015",
+          "url": "https://en.wikipedia.org/wiki/Katerra",
+          "published": "2026"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -607,7 +785,35 @@
       "UFG Private Equity"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Sedge",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "Boston area",
+      "sector": "Transportation",
+      "hook": "A ride-hailing app that lets drivers keep the whole fare.",
+      "problem": "Ride-hailing drivers typically give up a fifth to a third of each fare in commission, and riders face surge pricing.",
+      "product": "An app for everyday drivers in their own cars. Drivers pay a small flat fee per ride, or a daily or weekly pass, instead of a percentage. No surge pricing.",
+      "terms": "Raising $9.2M at a $45.8M post-money valuation",
+      "sources": [
+        {
+          "field": "problem, product",
+          "claim": "Works like low-cost ride-hailing with everyday drivers; drivers pay a flat $1 per ride or a fixed daily or weekly fee instead of a 20-30% commission; no surge pricing; riders enter a destination for an upfront fare estimate; began operating in Boston in Sep 2015 (after the round)",
+          "date": "2015-02",
+          "url": "https://fortune.com/2015/10/05/uber-challenger-fasten/",
+          "published": "2015-10-05"
+        },
+        {
+          "field": "product",
+          "claim": "Fixed $0.99 commission per trip, or $20 daily / $80 weekly fee to keep all fares",
+          "date": "2015-02",
+          "url": "https://en.wikipedia.org/wiki/Fasten_(company)",
+          "published": "2026"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. Entry round came entirely from chairman and majority shareholder Evgeny Lvov (not a founder), counted as an outside angel round. Majority ownership implies a real post-money of about $18M or less vs the $45.75M estimate. Tianyun 2026-12-06: keep the estimate-rule post-money."
@@ -700,7 +906,38 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Betelgeuse",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Make every app on your phone load faster, not just your browser.",
+      "product": "A mobile app that routes traffic through its own delivery network, tuned for the last mile, with optional encryption. Free starter allowance, then in-app purchases or referrals.",
+      "team": "Founders from networking-equipment and content-delivery companies.",
+      "traction": "Android app launched last month; a reviewer measured about 35% faster connections on average.",
+      "terms": "Raising $2.3M at a $11.5M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Android app combining a VPN service and application delivery network; mobile WAN acceleration and specialized last-mile and middle-mile routing; encryption tool; new users get three free gigabytes, then in-app purchases or referrals",
+          "date": "2015-05",
+          "url": "https://techcrunch.com/2015/05/13/neumob-promises-to-speed-up-your-mobile-apps-raises-2-3m-seed-round/"
+        },
+        {
+          "field": "team",
+          "claim": "Founding team has networks and CDN background, with prior experience at major CDN and networking-equipment companies",
+          "date": "2015-05",
+          "url": "https://techcrunch.com/2015/05/13/neumob-promises-to-speed-up-your-mobile-apps-raises-2-3m-seed-round/"
+        },
+        {
+          "field": "traction",
+          "claim": "Android app quietly hit the Play Store the previous month; reviewer testing showed about 35% faster connections on average",
+          "date": "2015-05",
+          "url": "https://techcrunch.com/2015/05/13/neumob-promises-to-speed-up-your-mobile-apps-raises-2-3m-seed-round/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -806,7 +1043,35 @@
       "Tribeca Venture Partners (via Tribeca ESP SPV)"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Auriga",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Consumer",
+      "hook": "Book a private, ready-to-use campsite on someone's land.",
+      "product": "A booking service for secluded campsites on private land. Each site comes set up with a platform, canvas tent, toilet and storage box; landowners host them.",
+      "team": "A former investment banker who left finance to build it.",
+      "terms": "Raising $651K at a $3.3M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Founded 2015 as a camping equivalent of a home-sharing marketplace, renting isolated campsites hosted on private land; sites include a wooden tent platform, chemical toilet, storage box and canvas tent; landowners host the sites",
+          "date": "2015",
+          "url": "https://en.wikipedia.org/wiki/Tentrr",
+          "published": "2026"
+        },
+        {
+          "field": "team",
+          "claim": "Founder was a New York investment banker who left a stock-exchange job to start the company",
+          "date": "2015",
+          "url": "https://en.wikipedia.org/wiki/Tentrr",
+          "published": "2026"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed. Second outcome sources added."
@@ -881,9 +1146,48 @@
         "sources": [
           "https://businessden.com/?p=3054"
         ]
+      },
+      {
+        "date": "2015-04",
+        "metric": "crowdfunding pre-sale",
+        "value": "$67,321 from 769 backers (goal $75,000, 11 days left)",
+        "quote": "$67,321 from 769 backers",
+        "sources": [
+          "https://builtin.com/articles/5-cool-colorado-kickstarters-need-funding-now"
+        ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Kestrel",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "Elsewhere in the US",
+      "sector": "Consumer",
+      "hook": "A discreet wearable button that alerts loved ones with your location when you need help.",
+      "product": "A coin-sized button that pairs with your phone. One press sends your GPS location to contacts chosen in advance. Also suits children and solo hikers.",
+      "traction": "A crowdfunding pre-sale drew hundreds of backers, and the team went through an accelerator program.",
+      "terms": "Raising $3M at a $15M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Quarter-sized dongle transmits your position and a help request; one press sends GPS coordinates to pre-chosen contacts; can be attached to a child or used when lost backcountry hiking",
+          "date": "2015-04",
+          "url": "https://builtin.com/articles/5-cool-colorado-kickstarters-need-funding-now"
+        },
+        {
+          "field": "traction",
+          "claim": "Crowdfunding campaign: $67,321 from 769 backers toward a $75,000 goal with 11 days to go",
+          "date": "2015-04",
+          "url": "https://builtin.com/articles/5-cool-colorado-kickstarters-need-funding-now"
+        },
+        {
+          "field": "traction",
+          "claim": "Hundreds of crowdfunding backers; received accelerator funding when it joined a 13-week program; production planned to start in August",
+          "date": "2015-06",
+          "url": "https://businessden.com/?p=3054"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -1032,7 +1336,31 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Plover",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "Elsewhere in the US",
+      "sector": "Consumer",
+      "hook": "One small sensor tells you what's happening at home: doors, leaks, temperature and more.",
+      "product": "Stick-anywhere sensors, each packing several sensors for motion, light, temperature, water and proximity that cross-check one another. Integrations and an open developer interface are planned.",
+      "traction": "A crowdfunding pre-sale last year raised over a quarter-million dollars; beta units are shipping now.",
+      "terms": "Raising $1.5M at a $7.5M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Small sensors stuck to a window or placed in a fridge; seven sensors per device detecting movement, light, temperature, water, proximity and more, working as checks on each other; smart-home integrations in August and a public API planned",
+          "date": "2015-05",
+          "url": "https://techcrunch.com/2015/05/26/notion-seed"
+        },
+        {
+          "field": "traction",
+          "claim": "Raised just over $280,000 in crowdfunding pre-sales in 2014; shipping beta units, main backer fulfillment expected late July/August",
+          "date": "2015-05",
+          "url": "https://techcrunch.com/2015/05/26/notion-seed"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. TechCrunch calls the Jun 2016 money the 'second tranche' of the 2015 seed (separate Form D 13 months later). Tianyun 2026-12-06: keep it as its own round."
@@ -1126,7 +1454,44 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Bootes",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "hook": "Short-term rental hosting, fully handled: cleaning, keys, pricing and guest support.",
+      "product": "Manages homes listed on vacation-rental sites: cleaning, key handoff, listing photos, data-driven pricing and 24/7 guest support. Takes 15% of bookings and guarantees hosts a minimum monthly income.",
+      "team": "Repeat founders who sold their previous startup.",
+      "traction": "Earned clients $200K in its first three months; now live in three markets.",
+      "terms": "Raising $2.65M at a $13.3M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Cleaning, sheet changes, key handoff, scheduling, listing content and photos, rates set from comparable listings, standardized amenities and 24/7 guest support across rental platforms; takes a 15% cut of rentals booked while managing a property; guarantees hosts a minimum monthly income",
+          "date": "2015-01",
+          "url": "https://techcrunch.com/2015/01/20/pillow-2-65m/"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founders previously founded a student startup that was sold in 2011",
+          "date": "2015-01",
+          "url": "https://techcrunch.com/2015/01/20/pillow-2-65m/"
+        },
+        {
+          "field": "traction",
+          "claim": "Earned its clients $200K in revenue during its first three months",
+          "date": "2014-03",
+          "url": "https://techcrunch.com/2014/03/26/three-classes-in-boost-vc-is-raising-a-new-fund-with-plans-to-incubate-100-bitcoin-startups-by-2016/"
+        },
+        {
+          "field": "traction",
+          "claim": "Available in three markets, with plans for 10 US markets over the next year",
+          "date": "2015-01",
+          "url": "https://techcrunch.com/2015/01/20/pillow-2-65m/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."

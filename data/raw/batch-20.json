@@ -110,7 +110,39 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Ironwood",
+      "year": 2013,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Businesses run on many cloud apps. This platform analyzes their data together.",
+      "problem": "Most cloud business apps offer weak analytics, so customers must piece data together themselves.",
+      "product": "A cloud platform that pulls data from business apps and automates its storage for cross-app analysis. Sales and marketing come first.",
+      "team": "Led by a former product-strategy VP at a large enterprise software company.",
+      "terms": "Raising $8.3M at a $37.5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Investor: most SaaS applications have no easy way to provide robust analytics; customers often have to piece applications together to get meaningful results",
+          "date": "2013-10",
+          "url": "https://techcrunch.com/2013/10/07/numerifys-stealth-mode-status-poses-a-paradox-for-the-cloud-analytics-company/"
+        },
+        {
+          "field": "product",
+          "claim": "Technology combines data from separate business applications and analyzes them together, automating data warehousing and management; in stealth until a planned 2014 launch; initial use cases for sales and marketing",
+          "date": "2013-10",
+          "url": "https://www.theregister.com/2013/10/02/numerify_funding/"
+        },
+        {
+          "field": "team",
+          "claim": "CEO previously vice president of product management and strategy at a large enterprise software company; about 50 employees",
+          "date": "2013-10",
+          "url": "https://techcrunch.com/2013/10/07/numerifys-stealth-mode-status-poses-a-paradox-for-the-cloud-analytics-company/"
+        }
+      ],
+      "pitch_time": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."
@@ -205,7 +237,43 @@
       "Tiger Global Management"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Basswood",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Big tech firms build in-house tools to run their Macs. Smaller ones work by hand.",
+      "problem": "Setting up, updating and securing Macs by hand eats IT time at smaller companies.",
+      "product": "A hosted, self-serve service, still in stealth, to deploy apps, force updates and manage encryption on every company Mac.",
+      "team": "Founders who ran IT and laptop management at tech companies.",
+      "terms": "Raising $3.1M at a $15.5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Updating apps across every Mac one by one becomes a rabbit hole of time; larger organizations have their own in-house Mac management tools",
+          "date": "2016-03",
+          "published": "2016-11",
+          "url": "https://venturebeat.com/business/mac-management-startup-fleetsmith-launches-out-of-stealth-with-3-1-million"
+        },
+        {
+          "field": "product",
+          "claim": "Software that automates managing multiple Macs: deploy applications, force app and OS updates, centrally manage disk encryption and firewalls; company started in 2016 and came out of stealth in November 2016",
+          "date": "2016-03",
+          "published": "2016-11",
+          "url": "https://venturebeat.com/business/mac-management-startup-fleetsmith-launches-out-of-stealth-with-3-1-million"
+        },
+        {
+          "field": "team",
+          "claim": "CEO previously director of IT at a large web company; co-founder helped build a centralized laptop management system at a cloud-storage company",
+          "date": "2016-03",
+          "published": "2016-11",
+          "url": "https://venturebeat.com/business/mac-management-startup-fleetsmith-launches-out-of-stealth-with-3-1-million"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-09 (fresh verifier): entry round and outcome confirmed."

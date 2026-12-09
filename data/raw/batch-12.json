@@ -126,7 +126,43 @@
       "Qatar Investment Authority"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Rime",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Run a whole data center as if it were one giant computer.",
+      "problem": "Big applications outgrow single machines, and the open-source software that spreads them across a cluster is complex.",
+      "product": "Commercial products and support that make it easy for mainstream enterprise teams, on their own servers or in public clouds.",
+      "team": "Engineers who ran this technology at two large consumer web companies.",
+      "terms": "Raising $2.3M at a $11.3M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Large applications outgrew single machines; the open-source cluster manager could run workloads across a datacenter but was complex and needed skilled engineers",
+          "date": "2013",
+          "url": "https://techcrunch.com/2014/06/09/mesosphere-grabs-10m-in-series-a-funding-to-transform-datacenters/",
+          "published": "2014-06-09"
+        },
+        {
+          "field": "product",
+          "claim": "Pool a datacenter's resources so they act as a single machine; commercializes the open-source project with enterprise products and commercial support for mainstream enterprise developer and ops teams, across on-premises and public clouds",
+          "date": "2013",
+          "url": "https://www.datacenterknowledge.com/archives/2014/06/09/mesosphere-raises-10-5m-commercialize-twitter-fail-whale-killer-mesos/",
+          "published": "2014-06-09"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founder and CEO helped two large consumer web companies stand up their environments on the technology before founding the company",
+          "date": "2013",
+          "url": "https://www.datacenterknowledge.com/archives/2014/06/09/mesosphere-raises-10-5m-commercialize-twitter-fail-whale-killer-mesos/",
+          "published": "2014-06-09"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed. Second outcome sources added."
@@ -199,7 +235,39 @@
       "Storm Ventures"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Sorrel",
+      "year": 2015,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Business-to-business marketing aimed at specific target accounts, not broad audiences.",
+      "problem": "Mass-reach marketing doesn't fit companies selling six- and seven-figure deals to a few target accounts.",
+      "product": "Software that maps a target company's hierarchy, tracks progress toward the decision-maker, personalizes the website for that company's visitors and targets ads at it, with engagement dashboards.",
+      "team": "A repeat enterprise-software founder; beta sign-ups are open.",
+      "terms": "Raising $10M at a $45.5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Traditional marketing measures total reach; 'fishing with a net just won't work' for companies selling six- and seven-figure deals",
+          "date": "2015-04",
+          "url": "https://techcrunch.com/2015/04/08/marketo-founder-raises-10m-for-engagio-his-b2b-sequel/"
+        },
+        {
+          "field": "product",
+          "claim": "Identifies the decision-maker and tracks progress toward them; maps organization hierarchy; personalizes website content for visitors from a specific company; buys social ads aimed at an organization; dashboards on account engagement",
+          "date": "2015-04",
+          "url": "https://techcrunch.com/2015/04/08/marketo-founder-raises-10m-for-engagio-his-b2b-sequel/"
+        },
+        {
+          "field": "team",
+          "claim": "Founder previously built a marketing software company that went public in 2013; company not yet in beta, beta sign-ups open",
+          "date": "2015-04",
+          "url": "https://techcrunch.com/2015/04/08/marketo-founder-raises-10m-for-engagio-his-b2b-sequel/"
+        }
+      ],
+      "pitch_time": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -291,7 +359,35 @@
       "Kobe Bryant"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Fomalhaut",
+      "year": 2014,
+      "stage": "Series A",
+      "region": "New York area",
+      "sector": "Media",
+      "hook": "Pro athletes telling their own stories, directly to fans, with no filter.",
+      "problem": "Athletes have few ways to speak directly to fans in their own words.",
+      "product": "A digital publication of first-person stories by athletes, built from long conversations with editors and approved by the athlete before publishing. Video is part of the plan.",
+      "terms": "Raising $3M at a $13.6M post-money valuation",
+      "sources": [
+        {
+          "field": "problem, product",
+          "claim": "Created as a means for athletes to offer more direct insight into their lives; first-person pieces built from monologues with questions; staff write from interviews and athletes sign off before publication; launched Oct 2014",
+          "date": "2014-07",
+          "url": "https://en.wikipedia.org/wiki/The_Players%27_Tribune",
+          "published": "2026"
+        },
+        {
+          "field": "product",
+          "claim": "Athlete-driven media outlet; vision to give athletes a way to connect directly to their fans through authentic editorial content",
+          "date": "2014-07",
+          "url": "https://techcrunch.com/2015/06/15/derek-jeters-players-club-raises-9-5-million-led-by-nea/",
+          "published": "2015-06-15"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -392,7 +488,38 @@
       "GV"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Willet",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "Elsewhere in the US",
+      "sector": "Hardware",
+      "hook": "Home Wi-Fi with no dead spots, set up in minutes from your phone.",
+      "problem": "Getting Wi-Fi into every corner of a home is hard; coverage often drops in back rooms and outdoors.",
+      "product": "Small, good-looking units that form a self-tuning mesh network, with parental controls, device scheduling and built-in security. Sold singly or in multi-packs.",
+      "traction": "Now open for pre-orders, shipping next year.",
+      "terms": "Raising $2.5M at a $12.5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Home Wi-Fi coverage is hard to get right; you can't watch video from the picnic table",
+          "date": "2015-11",
+          "url": "https://techcrunch.com/2015/11/06/luma-quite-improbably-makes-wi-fi-setup-fun/"
+        },
+        {
+          "field": "product",
+          "claim": "Small hotspots form a private mesh network that adjusts automatically to traffic and interference; parental controls, scheduled device shutoff, cybersecurity; app-guided setup; one unit $99, three for $249",
+          "date": "2015-11",
+          "url": "https://techcrunch.com/2015/11/06/luma-quite-improbably-makes-wi-fi-setup-fun/"
+        },
+        {
+          "field": "traction",
+          "claim": "Available now for pre-order; ships in 2016",
+          "date": "2015-11",
+          "url": "https://techcrunch.com/2015/11/06/luma-quite-improbably-makes-wi-fi-setup-fun/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. Seed $2.5M kept: TechCrunch's later correction and Global Venturing say $2.5M (earlier TechCrunch articles said $3.5M)."
@@ -466,7 +593,32 @@
       "SV Angel"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Buckeye",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "hook": "Hang out with friends in virtual reality, and bring the web along.",
+      "product": "A shared virtual space where people meet as avatars and open web pages together: watch videos, hold meetings, shop. Works with current headsets; plans for non-headset users to join. Monetization comes later.",
+      "team": "A mechanical engineer and repeat founder leads a 10-person team, backed by about 25 seed investors.",
+      "terms": "Raising $5.2M at a $26M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Brings 2D web content into shared virtual spaces: watching video together, remote meetings, shopping together; multiplayer environment with floating browser windows; private demos on current VR headsets; planned mouse and keyboard support for non-VR users; monetization not worth exploring until user base is large; in stealth since early 2013, no public demo",
+          "date": "2014-07",
+          "url": "https://roadtovr.com/altspace-investment-venture-capital-2-5-million-google-ventures-formation-8-shared-vr-browsing-environment/"
+        },
+        {
+          "field": "team",
+          "claim": "Founder and CEO: mechanical-engineering master's, early aerospace employee, MBA, founded a solar company in 2006; 10 employees; about 25 seed investors",
+          "date": "2014-07",
+          "url": "https://roadtovr.com/altspace-investment-venture-capital-2-5-million-google-ventures-formation-8-shared-vr-browsing-environment/"
+        }
+      ],
+      "pitch_time": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -536,7 +688,42 @@
       "Slow Ventures"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Merganser",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Fintech",
+      "hook": "Small-business loans in days, at fair rates, instead of months at a bank.",
+      "problem": "Small businesses need cash to grow, but bank loans can take months to approve, and fast alternatives often charge very high rates with daily repayments.",
+      "product": "An online lender offering small businesses multi-year term loans, using automated review of their financial and bank data to decide quickly.",
+      "terms": "Raising $1.5M at a $7.5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Traditional banks can take months to approve a small-business loan; 'the current process of small business lending is broken'; company described as year-old in June 2015",
+          "date": "2014-02",
+          "url": "https://fortune.com/2015/06/18/online-lending-small-business/",
+          "published": "2015-06-18"
+        },
+        {
+          "field": "product",
+          "claim": "One- to three-year term loans for small and mid-sized firms; underwriting reviews accounting-software data and bank account information; decisions in a day",
+          "date": "2014-02",
+          "url": "https://fortune.com/2015/06/18/online-lending-small-business/",
+          "published": "2015-06-18"
+        },
+        {
+          "field": "problem, product",
+          "claim": "Automates review of tax returns, bank statements and credit profiles; contrasts with lenders charging APRs over 90% and daily cash repayments",
+          "date": "2014-02",
+          "url": "https://web.archive.org/web/20170223012310/https://medium.com/upstartcity/bond-street-services-a-funding-gap-to-fuel-small-business-growth-8d366d78aa62",
+          "published": "2016-09-14"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed. Second outcome sources added."
@@ -605,7 +792,43 @@
       "Jonathan Zweig"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Aquila",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "Seattle area",
+      "sector": "Media",
+      "hook": "Help advertisers find the right online video creators and run campaigns with them.",
+      "product": "Software for brands to find, analyze and run campaigns with video influencers, built on the team's hands-on campaign work.",
+      "team": "Co-founders with years at a large search company and a mobile ad network.",
+      "traction": "Self-funded so far by running influencer campaigns for game makers, with enough revenue to hire.",
+      "terms": "Raising $685K at a $3.4M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Original concept the round was raised on: a platform for advertisers to find, analyze and run campaigns with online video influencers; raised 'from an idea and a presentation'",
+          "date": "2016-12",
+          "url": "https://www.failory.com/interview/gawkbox",
+          "published": "no date shown (published after the 2019 shutdown)"
+        },
+        {
+          "field": "team",
+          "claim": "CEO and co-founder spent about four years at a large search company and about four at a mobile advertising company; co-founded with a former colleague",
+          "date": "2016-12",
+          "url": "https://www.failory.com/interview/gawkbox",
+          "published": "no date shown (published after the 2019 shutdown)"
+        },
+        {
+          "field": "traction",
+          "claim": "Before the round, ran the business like an agency producing game-integrated influencer content for game publishers; this generated enough capital to make hires; entirely self-funded until the round",
+          "date": "2016-12",
+          "url": "https://www.failory.com/interview/gawkbox",
+          "published": "no date shown (published after the 2019 shutdown)"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed. Second outcome sources added."
@@ -656,7 +879,38 @@
       "Draper Laboratory"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Fescue",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "Boston area",
+      "sector": "Enterprise Software",
+      "hook": "Nearly all software now relies on open-source code. Who checks it for vulnerabilities?",
+      "problem": "Products embed open-source components with known security flaws; embedded systems are especially underserved.",
+      "product": "A cloud service that indexes open-source code, checks a customer's components against known vulnerabilities and keeps monitoring them as new flaws appear.",
+      "team": "Three co-founders who spent about five years building their code index.",
+      "terms": "Raising $4.9M at a $24.4M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "95% of mainstream IT organizations use open source for mission-critical IT; vulnerable components found in a central repository; 'an unmet need in embedded systems'",
+          "date": "2016-02",
+          "url": "https://vcpost.com/articles/115504/20160202/lexumo-accomplice-dfj-venture-capital-406-ventures.htm"
+        },
+        {
+          "field": "product",
+          "claim": "Cloud-based service that indexes open source code, checks it against known security vulnerabilities, and monitors submitted code for updates, for embedded, enterprise and cloud products",
+          "date": "2016-02",
+          "url": "https://vcpost.com/articles/115504/20160202/lexumo-accomplice-dfj-venture-capital-406-ventures.htm"
+        },
+        {
+          "field": "team",
+          "claim": "CEO and two co-founders; founders began building an index of open source code about five years earlier; founded March 2015",
+          "date": "2016-02",
+          "url": "https://vcpost.com/articles/115504/20160202/lexumo-accomplice-dfj-venture-capital-406-ventures.htm"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."

@@ -66,7 +66,39 @@
       "Lightspeed Venture Partners",
       "Jafco Ventures"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Tundra",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Networking rebuilt for the cloud era: big-company capabilities for small IT teams.",
+      "problem": "Securely linking staff and partners to company systems, onsite, on the road or in the cloud, is hard for small IT teams.",
+      "product": "Cloud networking software built for simplicity and security. In development; beta sign-up open.",
+      "team": "Networking and security veterans; the CEO previously led a network-equipment company.",
+      "terms": "Raising $8.8M at a $40.2M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, problem, product",
+          "claim": "Cloud networking software company aiming to simplify how businesses securely connect people and partners to IT resources onsite, on the road and in the cloud; targets organizations with limited IT resources",
+          "date": "2012-04",
+          "url": "https://vcnewsdaily.com/pertino-networks/venture-capital-funding/wdppprvrmr"
+        },
+        {
+          "field": "hook, product",
+          "claim": "Homepage: 'reinventing networking for the cloud era by delivering big IT capabilities to anyone with revolutionary simplicity, security and flexibility'; beta signup link (snapshot 2012-04-20)",
+          "date": "2012-04",
+          "url": "https://web.archive.org/web/20120420113751/http://www.pertino.com/"
+        },
+        {
+          "field": "team",
+          "claim": "Founded in 2011 by networking and security veterans; CEO previously led Packeteer",
+          "date": "2012-04",
+          "url": "https://vcnewsdaily.com/pertino-networks/venture-capital-funding/wdppprvrmr"
+        }
+      ],
+      "pitch_time": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-05: verified"
@@ -171,7 +203,32 @@
       "GE Ventures",
       "Hearst Ventures"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Bora",
+      "year": 2013,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Fast, private mobile messaging for coworkers, because email is too slow for quick chats.",
+      "product": "Mobile app for one-to-one and group chats between colleagues, with links and files; messages reach only the people addressed. Free basic app, paid business tier planned. Launches this year.",
+      "team": "Former product and engineering leaders from an enterprise software company.",
+      "terms": "Raising $5.5M at a $25M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, product",
+          "claim": "Still in stealth; mobile messaging app for business users, one-to-one and group chats, links and files, messages go only to those addressed; email has overhead; free basic app, paid business tier planned; first iOS and Android app to launch later in 2013",
+          "date": "2013-05",
+          "url": "https://techcrunch.com/2013/05/29/ex-yammer-execs-raise-5-5m-for-cotap-a-mobile-messaging-app-aiming-to-be-whatsapp-for-the-workplace/"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founded by Yammer's former chief product officer and former senior director of engineering",
+          "date": "2013-05",
+          "url": "https://techcrunch.com/2013/05/29/ex-yammer-execs-raise-5-5m-for-cotap-a-mobile-messaging-app-aiming-to-be-whatsapp-for-the-workplace/"
+        }
+      ],
+      "pitch_time": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-05: verified Outcome corrected to the acquirer SEC filing price ($9.4M), read in the 424B3 by the main session."
@@ -258,7 +315,33 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Tourmaline",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "Elsewhere in the US",
+      "sector": "Hardware",
+      "hook": "One box and one phone app to control every connected device in the home.",
+      "problem": "Smart thermostats, locks, lights and garage doors use different wireless standards and don't work together.",
+      "product": "A hub linking devices across brands, controlled by phone from anywhere, with no service contract. Early-adopter testing is open.",
+      "team": "CEO previously led a home-energy software startup.",
+      "terms": "Raising $2.7M at a $13.5M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, problem, product",
+          "claim": "One box connects WiFi-enabled thermostats, door locks, lights, TVs, garage doors and security systems, controlled from a smartphone app from anywhere, across manufacturers and protocols, without expensive service contracts; not yet available for purchase; early-adopter sign-up open; devices from different makers on different protocols don't work together",
+          "date": "2012-09",
+          "url": "https://techcrunch.com/2012/09/25/smart-money-for-smartphone-controlled-smart-homes-mobiplug-gets-2-7m-led-by-foundry-group"
+        },
+        {
+          "field": "team",
+          "claim": "New CEO Tim Enwall was previously CEO of Tendril, a home energy-management company",
+          "date": "2012-09",
+          "url": "https://techcrunch.com/2012/09/25/smart-money-for-smartphone-controlled-smart-homes-mobiplug-gets-2-7m-led-by-foundry-group"
+        }
+      ],
+      "pitch_time": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-05: verified"
@@ -369,7 +452,31 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Gale",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "Elsewhere in the US",
+      "sector": "Consumer",
+      "hook": "A members-only supper club where rising chefs test new menus on paying diners.",
+      "product": "Members pay a yearly fee, then buy tickets to multi-course pop-up dinners in unusual venues. Chefs get a dashboard scoring their dishes by diner feedback.",
+      "traction": "Bootstrapped to tens of thousands of paying members and 800 dinners in 10 cities, with 50 staff.",
+      "terms": "Raising $2.1M at a $10.5M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, product",
+          "claim": "Membership supper club where up-and-coming chefs test recipes at multi-course meals; members pay $100-$175 a year for access and buy tickets to dinners; unusual venues (warehouses, helipads); chefs get a dashboard showing how they scored",
+          "date": "2014-06",
+          "url": "https://techcrunch.com/2014/06/03/dinner-lab-raises-2-1-million-for-its-modern-day-supper-club/"
+        },
+        {
+          "field": "traction",
+          "claim": "Previously bootstrapped; tens of thousands of paying members; 800 pop-up dinners; New Orleans plus nine other cities; 50-person company",
+          "date": "2014-06",
+          "url": "https://techcrunch.com/2014/06/03/dinner-lab-raises-2-1-million-for-its-modern-day-supper-club/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-05: verified"
@@ -453,7 +560,32 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Norma",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Enterprise Software",
+      "hook": "Website-style shopper data for physical stores, from the security cameras they already have.",
+      "problem": "Retailers lack data on checkout waits, staffing and why shoppers leave without buying.",
+      "product": "Software that analyzes existing camera footage: no new hardware, no facial recognition, setup in days.",
+      "traction": "Pilots underway with some Fortune 500 retailers. An early study linked longer waits to abandoned purchases.",
+      "terms": "Raising $1M at a $5M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, problem, product, traction",
+          "claim": "Uses existing security cameras, no new hardware; no facial recognition; retailers lack data on why customers leave, staffing and checkout lines; setup takes days; pilot underway, customers include some Fortune 500 companies (office supplies, department stores, apparel, fast food)",
+          "date": "2015-08",
+          "url": "https://venturebeat.com/business/y-combinator-backed-prayas-analytics-gives-retailers-in-store-analytics-to-help-increase-sales"
+        },
+        {
+          "field": "hook, traction",
+          "claim": "Web-style analytics for brick-and-mortar stores from in-store security footage; case study at 'a Fortune 200 retailer': 4% of customers abandoned purchases after waiting 1 min 21 s longer than average",
+          "date": "2014-08",
+          "url": "https://techcrunch.com/2014/08/14/prayas-analytics/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-05: verified"
@@ -571,7 +703,42 @@
       "Two Sigma Ventures",
       "J.P. Morgan"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Caldera",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "hook": "Bringing robotics and artificial intelligence out of the lab and into everyday consumer products.",
+      "product": "First planned product: an entertainment game in which small robotic cars, controlled from smartphones, sense the track and make their own driving decisions.",
+      "team": "Three founders with graduate robotics training, whose research covered space, farm and industrial robots.",
+      "terms": "Raising $12.8M at a $58.1M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, product",
+          "claim": "Robotics and AI company aiming to bring AI into everyday consumer products; when they began the company during school, the founders chose an entertainment product (a racing game with motorized, AI-equipped cars) to introduce the technology",
+          "date": "2010-2012 (founding plan)",
+          "url": "https://www.cmu.edu/homepage/computing/2013/spring/anki.shtml",
+          "published": "2013-06"
+        },
+        {
+          "field": "product",
+          "claim": "Racing game with cars that use sensors and software to make thousands of decisions per second, with phones as controllers; company had been in stealth",
+          "date": "2013-06 (launch; used only for the planned product concept)",
+          "url": "https://techcrunch.com/2013/06/10/anki-debuts-at-wwdc-with-an-ai-car-racing-game-raises-50m-from-a16z-and-others/",
+          "published": "2013-06"
+        },
+        {
+          "field": "team",
+          "claim": "Three co-founders from a university robotics institute (two PhDs, one robotics master's), graduate studies from 2005; research projects related to space, agricultural and industrial technology; co-founded 2010",
+          "date": "2005-2010",
+          "url": "https://www.cmu.edu/homepage/computing/2013/spring/anki.shtml",
+          "published": "2013-06"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-05: verified"
@@ -686,7 +853,35 @@
       "Yuri Milner",
       "Fabrice Grinda"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Tansy",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "hook": "Used-car buying and selling, done online, with every car inspected and certified.",
+      "problem": "Buying or selling a used car is an outdated process, and dealers add large markups.",
+      "product": "Owners sell directly to buyers. The company handles photos, payment, paperwork and delivery, and takes a percentage of each sale.",
+      "terms": "Raising $1.2M at a $6M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, problem, product",
+          "claim": "Peer-to-peer used-car marketplace replacing an 'increasingly outdated process'; inspection by certified technicians; handles payment and title transfer; takes a 9% cut; beta began Feb 2014 (after the Nov 2013 seed)",
+          "date": "2013-11 (plan; source describes the Feb 2014 beta)",
+          "url": "https://techcrunch.com/2014/04/15/beepi-5m-redpoint/",
+          "published": "2014-04"
+        },
+        {
+          "field": "hook, problem, product",
+          "claim": "End-to-end platform: inspector certifies each car; handles listing photos, payment, paperwork, pickup and delivery; takes up to 9% vs dealer markups averaging 54%; founded 2013; $1.2M seed in November",
+          "date": "2013-11 (plan)",
+          "url": "https://startupbeat.com/?p=12136",
+          "published": "2014-04"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-05: verified"
@@ -773,7 +968,36 @@
       "Two Sigma Ventures",
       "DBL Partners"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Killdeer",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Consumer",
+      "hook": "Fresh cold-pressed juice at home, as easy as a single-serve coffee machine.",
+      "problem": "Home juicing is messy and slow to clean up, so many juicers go unused.",
+      "product": "Planned: a connected countertop press plus a subscription of pre-chopped organic produce packs from partner farms.",
+      "team": "Founder has years of experience building a fresh-juice retail business.",
+      "terms": "Raising $4M at a $20M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, problem, product",
+          "claim": "Founder's goal: make home juicing easy enough for a mass market ('Keurig for juice'); home juicing is laborious with significant cleanup and many juicers go unused; wifi-connected cold press, weekly subscription of pre-chopped organic produce packs from about a dozen farms",
+          "date": "2013 (founding idea; source describes the 2016 launched product)",
+          "url": "https://fortune.com/2016/04/02/juicero-doug-evans-startup",
+          "published": "2016-04"
+        },
+        {
+          "field": "team",
+          "claim": "Founder previously founded a juice chain (Organic Avenue), sold in 2012",
+          "date": "2012",
+          "url": "https://fortune.com/2016/04/02/juicero-doug-evans-startup",
+          "published": "2016-04"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-05: verified"
@@ -863,7 +1087,31 @@
       "Sherpa Ventures",
       "Data Collective"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Alphard",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "hook": "Someone to park your car anywhere in the city, at about street-parking prices.",
+      "problem": "Finding parking in a crowded city is slow and stressful.",
+      "product": "App sends a vetted parking attendant to take the car wherever the driver is, park it in a secure lot, and return it on request. Low hourly rate with a daily cap; washing and fueling on request.",
+      "terms": "Raising $5.5M at a $27.5M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, problem, product",
+          "claim": "On-demand app sends a personal valet to park your car anywhere within city limits; $5 an hour, $15 max per day; valets trained and vetted; $1M liability policy",
+          "date": "2014-10",
+          "url": "https://techcrunch.com/2014/10/23/luxe-aims-to-solve-san-franciscans-parking-woes/"
+        },
+        {
+          "field": "hook, product",
+          "claim": "Homepage: valets park the car in secure lots, will wash and fuel it on request, return it anywhere in the city; 'valet parking service at street parking prices' (snapshot 2014-11-01)",
+          "date": "2014-11",
+          "url": "https://web.archive.org/web/20141101111102/http://www.luxevalet.com/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-05: verified"
@@ -976,7 +1224,32 @@
       "Cross Creek Advisors",
       "500 Startups"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Witchhazel",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Fintech",
+      "hook": "Invest online in individual real-estate projects, starting at $1,000.",
+      "problem": "Developers usually raise from banks and a few large investors.",
+      "product": "Accredited investors pick projects and choose an equity share or a fixed-interest loan. The platform handles escrow, payments and documents.",
+      "traction": "Launched months ago: 26 projects in eight states funded, often within a day of listing.",
+      "terms": "Raising $1.9M at a $9.5M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, problem, product, traction",
+          "claim": "Crowdfunds real estate; developers traditionally raise from outside investors and banks; investors from $1,000 choose equity or debt (fixed monthly interest); accredited investors; handles payments and paperwork; launched late 2013; 26 projects in eight states; projects typically fund within 12-24 hours",
+          "date": "2014-04",
+          "url": "https://techcrunch.com/2014/04/16/realtyshares-1-9m-general-catalyst/"
+        },
+        {
+          "field": "product",
+          "claim": "Funds held in escrow until the funding goal is reached; paperwork signed electronically (snapshot 2014-04-29)",
+          "date": "2014-04",
+          "url": "https://web.archive.org/web/20140429122733/https://www.realtyshares.com/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-05: verified"
@@ -997,6 +1270,15 @@
         "metric": "team size",
         "value": "4 people, planning to grow to 8",
         "quote": "looking to double its team from four to eight",
+        "sources": [
+          "https://techcrunch.com/2014/04/16/realtyshares-1-9m-general-catalyst/"
+        ]
+      },
+      {
+        "date": "2014-04",
+        "metric": "property value funded and funding speed",
+        "value": "more than $70 million of property; projects typically fund within 12-24 hours of listing",
+        "quote": "projects typically fund within 12 to 24 hours",
         "sources": [
           "https://techcrunch.com/2014/04/16/realtyshares-1-9m-general-catalyst/"
         ]
@@ -1053,7 +1335,36 @@
       "Expa"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Shrike",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "Seattle area",
+      "sector": "Enterprise Software",
+      "hook": "Corporate-grade cybersecurity for individuals and families, run by human analysts plus software.",
+      "problem": "Organized criminals increasingly target individuals and families, and basic antivirus tools can't keep up.",
+      "product": "Planned: an app on every device that blocks phishing and malware, with traffic monitored around the clock by analysts.",
+      "team": "Spun out of a security consultancy that serves high-profile clients.",
+      "terms": "Raising $1.6M at a $8M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, problem, product",
+          "claim": "Began as a boutique cybersecurity consulting service for high-profile individuals; cybercrime moving toward individuals and families; antivirus ineffective; goal: protection strong enough for a corporation, designed for consumers; app on all devices against phishing and malware, monitored 24/7 by tools and human analysts; launched Dec 2016 (after the Aug 2016 round)",
+          "date": "2016 (plan)",
+          "url": "https://grahamwalker.com/blog/female-founder-feature-frances-dewing-rubica",
+          "published": "2018-10"
+        },
+        {
+          "field": "problem, product, team",
+          "claim": "Born from Concentric Advisors, a consultancy providing physical and digital security for prominent individuals; criminals target individuals and families; basic tools insufficient; human experts plus machine learning",
+          "date": "2016 (origin)",
+          "url": "https://www.prweb.com/releases/rubicaseedseries/may2017/prweb14326805.htm",
+          "published": "2017-05"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-05: verified. Decision for Tianyun: Entry amount: press $5.6M (closed Jan 2017) vs last SEC figure $1.6M sold (Decision 2)."
@@ -1170,7 +1481,31 @@
       "Axel Springer",
       "The Madison Square Garden Company"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Bunting",
+      "year": 2014,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Media",
+      "hook": "Virtual reality today is mostly games. This startup wants to bring it to film.",
+      "product": "A camera rig that captures 360-degree 3D video with surround sound, plus software to stitch, edit and play it on headsets and tablets.",
+      "traction": "About a year old and just out of stealth, with working prototypes and demo content; in talks to produce professional content.",
+      "terms": "Raising $6.8M at a $30.9M post-money valuation",
+      "sources": [
+        {
+          "field": "product, traction",
+          "claim": "Emerging from stealth with cinematic VR: camera array capturing 360-degree 3D video with surround sound; software to stitch and encode; player for multiple platforms; tools for producers and editors; demo content only, in talks to produce real content; demos on a headset prototype and an iPad viewer; company about one year old",
+          "date": "2014-04",
+          "url": "https://roadtovr.com/jaunt-vr-virtual-reality-cinema-platform-6-8-million-funding/"
+        },
+        {
+          "field": "hook",
+          "claim": "CEO: 'VR as it exists today is mainly about video games'; wants to bring VR to mainstream entertainment",
+          "date": "2014-04",
+          "url": "https://globalventuring.com/blog/2014/04/07/bskyb-goes-for-jaunt/?format=md"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-05: verified. Decision for Tianyun: Undisclosed asset-only sale (no company, no team): rules.md row 1 says 0.5x ($50.8M) but line 153 implies shutdown $0; pick one and apply it to Jaunt and Luxe alike."
@@ -1303,7 +1638,25 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Godwit",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "Elsewhere in the US",
+      "sector": "Consumer",
+      "hook": "Storage without the storage unit: book a pickup online and get items back on request.",
+      "product": "Free pickup; barcoded, photographed items kept in a climate-controlled warehouse and tracked in an online dashboard. Delivery back for a fee. Plans from $12 a month.",
+      "traction": "Revenue doubled every month in the months after launch in its first city.",
+      "terms": "Raising $1.8M at a $9.1M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, product, traction",
+          "claim": "Valet self-storage: schedule free pickup online, barcodes on boxes, photos and private online dashboard; climate-controlled warehouse; delivery back for a fee; rent from $12/month; launched May 2014 in Denver; revenue doubled each month since",
+          "date": "2014-09",
+          "url": "https://www.insideselfstorage.com/suppliers-products/valet-self-storage-startup-closetbox-launches-service-in-denver"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-05: verified"
@@ -1357,12 +1710,53 @@
     "real_investors": [
       "Tom Golisano"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Aldebaran",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "Elsewhere in the US",
+      "sector": "Hardware",
+      "hook": "Tablet computers assembled by hand in the US, customized for schools, health care and business.",
+      "product": "8-inch tablets, each built by one trained operator and triple-checked, loaded with custom software such as classroom management tools. Also sold online.",
+      "traction": "Local government departments use them for inspections and storm response; a city budget proposes 500 for a school program.",
+      "terms": "Raising $4M at a $20M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, product",
+          "claim": "Locally assembled 8-inch tablets customized for business, healthcare and education customers; retail sales via website",
+          "date": "2015-05",
+          "url": "https://www.prnewswire.com/news-releases/golisano-makes-major-investment-in-buffalo-tablet-maker-bak-usa-300076688.html"
+        },
+        {
+          "field": "product",
+          "claim": "Each tablet manually assembled by a single operator and triple quality checked; customized for educational organizations with classroom management software (snapshot 2015-05-12)",
+          "date": "2015-05",
+          "url": "https://web.archive.org/web/20150512123122/http://www.bakusa.com/"
+        },
+        {
+          "field": "traction",
+          "claim": "County health department uses tablets for inspections and emergency services during storms; city's proposed 2015-16 budget includes 500 tablets for a schools program, pending bidding",
+          "date": "2015-05",
+          "url": "https://btpm.org/business-economy/2015-05-04/golisano-makes-major-investment-in-tablet-maker-bak-usa"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-05: verified. Decision for Tianyun: Post-money: keep the estimate rule ($20M) or use the reported-50%-stake implied ~$8M (Decision 3)."
     },
-    "research_notes": "Buffalo maker of rugged tablets and PCs, started under New York's START-UP NY program by the Bak family (who came from a small European computer company). Only one Form D found (the $4M 2015 equity sale). Golisano later held 67% (4 million shares) per the bankruptcy filing reported by WKBW, so some later equity or conversion may exist, but no amount is sourced; his other money appears as liabilities (loans), which are ignored. total_funding is therefore the $4M Form D (could be understated; the record is a $0 shutdown either way). Weak spot: post-money estimate (20M) vs. the implied ~8M from the reported 50% stake."
+    "research_notes": "Buffalo maker of rugged tablets and PCs, started under New York's START-UP NY program by the Bak family (who came from a small European computer company). Only one Form D found (the $4M 2015 equity sale). Golisano later held 67% (4 million shares) per the bankruptcy filing reported by WKBW, so some later equity or conversion may exist, but no amount is sourced; his other money appears as liabilities (loans), which are ignored. total_funding is therefore the $4M Form D (could be understated; the record is a $0 shutdown either way). Weak spot: post-money estimate (20M) vs. the implied ~8M from the reported 50% stake.",
+    "pitch_facts": [
+      {
+        "date": "2015-05",
+        "metric": "public-sector demand",
+        "value": "county departments use the tablets; proposed city budget includes 500 tablets for a schools program, pending bidding",
+        "quote": "purchase of 500 tablets",
+        "sources": [
+          "https://btpm.org/business-economy/2015-05-04/golisano-makes-major-investment-in-tablet-maker-bak-usa"
+        ]
+      }
+    ]
   },
   {
     "id": "c0134",
@@ -1449,7 +1843,25 @@
       "Yonjin Capital",
       "Schroder Adveq"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Milkweed",
+      "year": 2016,
+      "stage": "Series A",
+      "region": "Boston area",
+      "sector": "Healthcare",
+      "hook": "Precision medicine for kidney disease, using genetics to find the right drug targets.",
+      "problem": "Over 600,000 Americans have kidney failure, most needing regular dialysis. Treatment has barely advanced in decades, relying on drugs made for other diseases.",
+      "product": "Uses genetics to map the specific pathways behind each form of kidney disease, then develops targeted drugs.",
+      "terms": "Raising $55M at a $250M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, problem, product",
+          "claim": "Aims to apply precision medicine to kidney disease, using genetics to define targets and pathways behind different forms of the disease; over 661,000 Americans have kidney failure, about 468,000 on dialysis; little progress in 20-30 years, relying on drugs developed for other organs and diseases",
+          "date": "2016-12",
+          "url": "https://medcitynews.com/2016/12/third-rock-invests-55m-kidney-renaissance-startup/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-05: verified"
@@ -1537,7 +1949,36 @@
       "Richard Branson",
       "StartX"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Buttonbush",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Fintech",
+      "hook": "Pay any shop straight from your phone, with no card reader and no texting.",
+      "problem": "Paying from a phone still means add-on card readers or text-message workarounds.",
+      "product": "App to pay merchants directly from a phone, sending money between nearby devices. Launching first on a university campus.",
+      "team": "Student founders with computer-science training, building a small engineering team.",
+      "terms": "Raising $7.9M at a $39.5M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, problem, product",
+          "claim": "Founder wanted an app to pay merchants seamlessly from his phone 'without messing with a dongle' or a text message; told a Sept 2011 demo day it would launch on his campus soon; sound-based transfer between nearby users, patent filed 2012",
+          "date": "2011-09 to 2012",
+          "url": "https://entrepreneur.com/business-news/30-million-disaster-what-went-wrong-at-clinkle/233084",
+          "published": "2014-04"
+        },
+        {
+          "field": "team",
+          "claim": "Founder a computer-science student (degree in three years) building the app with two classmates; one set up technical infrastructure and managed a team of eight",
+          "date": "2011-2012",
+          "url": "https://entrepreneur.com/business-news/30-million-disaster-what-went-wrong-at-clinkle/233084",
+          "published": "2014-04"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-05: verified. Decision for Tianyun: Decision 1 is narrower than stated: merging the 2012 and 2013 notes into one round keeps the entry date at 2012-06 (SEC first-sale rule) and only raises the amount to ~$30M; separate SEC offerings support keeping $7.9M."
@@ -1650,7 +2091,38 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Vetch",
+      "year": 2013,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "A dedicated personal assistant for busy professionals, without hiring one.",
+      "problem": "Entrepreneurs and small-business owners lose hours to scheduling, travel booking and research.",
+      "product": "Members choose a tiered monthly plan and are matched with a trained, college-educated, US-based remote assistant, who keeps half the fee.",
+      "traction": "Hundreds of professionals served; about 100 assistants and 13 staff. Invite-only because demand exceeds supply.",
+      "terms": "Raising $2M at a $9.1M post-money valuation",
+      "sources": [
+        {
+          "field": "problem, product, traction",
+          "claim": "Matches professionals with virtual assistants for scheduling, research and reservations; three service levels; US-based, college-educated assistants trained by the company; helped hundreds of professionals; over 100 assistants",
+          "date": "2013-01",
+          "url": "https://techcrunch.com/?p=735868"
+        },
+        {
+          "field": "product, traction",
+          "claim": "Mainly small business owners and entrepreneurs; $197-$997 a month, assistants keep 50%; about 100 US-based assistants; 13 full-time employees; invite-only because demand exceeds supply",
+          "date": "2013-01",
+          "url": "https://venturebeat.com/business/zappos-ceo-invests-in-zirtual-a-virtual-assistant-service"
+        },
+        {
+          "field": "hook, problem",
+          "claim": "Homepage: 'Virtual Assistants For Busy People'; delegate scheduling, travel and research; save your valuable time (snapshot 2013-01-28)",
+          "date": "2013-01",
+          "url": "https://web.archive.org/web/20130128070108/http://zirtual.com/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-05: verified"
@@ -1735,9 +2207,49 @@
           "https://businessofhome.com/articles/what-s-going-on-with-homepolish",
           "https://skift.com/2016/11/04/how-the-founder-of-homepolish-is-disrupting-the-interior-design-industry/"
         ]
+      },
+      {
+        "date": "2016-01",
+        "metric": "growth",
+        "value": "growing about 100% year over year (investor quote to Forbes)",
+        "quote": "100% year over year",
+        "sources": [
+          "https://breezy.substack.com/p/how-a-hot-100-million-home-design"
+        ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Mistral",
+      "year": 2016,
+      "stage": "Series A",
+      "region": "New York area",
+      "sector": "Consumer",
+      "hook": "Interior design for everyday homes, billed by the hour, with no markups on furniture.",
+      "product": "Matches clients with vetted designers who visit in person. Clients buy blocks of design hours; the company keeps a share of the hourly rate.",
+      "traction": "Self-funded and profitable, per the founders. Revenue approaching $10M a year, doubling annually, across 10 markets.",
+      "terms": "Raising $17M at a $100M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, product",
+          "claim": "Hourly billing in blocks of hours; company kept a share of the hourly rate; no cut of furniture; designers hand-paired with clients and visit in person; goal of affordable design",
+          "date": "2012-2015",
+          "url": "https://breezy.substack.com/p/how-a-hot-100-million-home-design"
+        },
+        {
+          "field": "hook",
+          "claim": "Dropped the commission model that encouraged upselling; self-funded for its first three and a half years",
+          "date": "2012-2015",
+          "url": "https://skift.com/2016/11/04/how-the-founder-of-homepolish-is-disrupting-the-interior-design-industry/",
+          "published": "2016-11"
+        },
+        {
+          "field": "traction",
+          "claim": "Due to hit $10M revenue in 2015; in 10 locations by 2015; founder said profitable since 2012 launch; Jan 2016: growing '100% year over year'",
+          "date": "2016-01",
+          "url": "https://breezy.substack.com/p/how-a-hot-100-million-home-design"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-05: verified. Decision for Tianyun: Press $20M vs SEC $16.97M sold (Decision 2)."
@@ -1812,7 +2324,26 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Elnath",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Transportation",
+      "hook": "Premium commuter buses with Wi-Fi, comfortable seats and food and drinks ordered by app.",
+      "problem": "Commuters choose between crowded public buses and costlier ride-hailing.",
+      "product": "Buses with laptop counters and charging ports run one fixed route every 10–15 minutes at rush hour. Riders board by phone; a few dollars a ride.",
+      "traction": "Launching now with four buses, after a year of development.",
+      "terms": "Raising $2.5M at a $12.5M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, problem, product, traction",
+          "claim": "Shared buses for regular commuters, priced below on-demand pooled rides; plush seating, Wi-Fi, USB ports, bar stools for laptops; food and drinks via app; Marina-to-downtown route every 10-15 minutes at peak hours; $6 a ride, $5 in 20-packs; board by phone; four buses; launching this week after about a year of development",
+          "date": "2015-03",
+          "url": "https://techcrunch.com/2015/03/17/leap-buses/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-05: verified. Decision for Tianyun: Round was probably raised in 2014 but first reported Mar 2015 with no Form D; keep in the 2015 pool under the rule, or skip?"

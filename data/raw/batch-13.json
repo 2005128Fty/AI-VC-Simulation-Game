@@ -85,7 +85,42 @@
       "Accel Partners"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Graupel",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "Elsewhere in the US",
+      "sector": "Enterprise Software",
+      "hook": "Storage that understands the data it holds.",
+      "problem": "Storage knows a lot about how a company uses and shares data, but mid-sized firms lack data scientists to extract it.",
+      "product": "Storage for mid-market companies with built-in analytics on who shares content, how it is used and how it flows.",
+      "team": "Repeat founders who built and sold an enterprise storage company.",
+      "terms": "Raising $12M at a $54.5M post-money valuation",
+      "sources": [
+        {
+          "field": "team",
+          "claim": "Storage management startup led by alumni of an enterprise storage company",
+          "date": "2012-06",
+          "url": "https://fortune.com/2012/06/22/venture-capital-deals-159/"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founder was previously a founder of an enterprise storage company acquired in 2008; other co-founder was its VP of marketing and product management",
+          "date": "2012-06",
+          "url": "https://techcrunch.com/2013/01/29/stealthy-data-storage-analytics-and-intelligence-startup-datagravity-nabs-30m-from-andreessen-horowitz-and-others/",
+          "published": "2013-01-29"
+        },
+        {
+          "field": "problem, product",
+          "claim": "Storage knows more about businesses than current systems reveal; aims to simplify pulling intelligence from storage (who shares content, how people interact with it, how it flows); targets the mid-market, which lacks in-house data scientists; still in stealth",
+          "date": "2012-06",
+          "url": "https://techcrunch.com/2013/01/29/stealthy-data-storage-analytics-and-intelligence-startup-datagravity-nabs-30m-from-andreessen-horowitz-and-others/",
+          "published": "2013-01-29"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -179,7 +214,43 @@
       "Lane Bess"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Wigeon",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Use flash memory inside servers to remove the storage bottleneck in virtualized data centers.",
+      "problem": "Storage performance is one of the biggest obstacles to virtualizing more of the data center.",
+      "product": "Software that pools flash across many servers into one fast tier, with no proprietary hardware, so customers keep existing equipment.",
+      "team": "Storage and virtualization leaders from large enterprise-software companies.",
+      "terms": "Raising $7M at a $31.8M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Storage and performance barriers are among the biggest impediments to virtualization in data centers",
+          "date": "2012",
+          "url": "https://venturebeat.com/business/storage-heavyweights-launch-pernixdata-to-continue-where-vmware-left-off",
+          "published": "2013-02-20"
+        },
+        {
+          "field": "product",
+          "claim": "Software that pools flash memory across many servers; runs in software rather than proprietary hardware, avoiding vendor lock-in and preserving existing investments",
+          "date": "2012",
+          "url": "https://venturebeat.com/business/storage-heavyweights-launch-pernixdata-to-continue-where-vmware-left-off",
+          "published": "2013-02-20"
+        },
+        {
+          "field": "team",
+          "claim": "CEO formerly head of data products at a large virtualization company and co-founder of a database appliance at a large database vendor; CTO formerly technology lead for the virtualization company's storage",
+          "date": "2012",
+          "url": "https://venturebeat.com/business/storage-heavyweights-launch-pernixdata-to-continue-where-vmware-left-off",
+          "published": "2013-02-20"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -274,7 +345,39 @@
       "HP"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Crocus",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Storage is the last data-center layer still tied to hardware. Make it software.",
+      "problem": "Computing and networking are moving to software, but storage designs have barely changed in 20 years.",
+      "product": "Software-defined storage networking, aimed at virtualized data centers.",
+      "team": "Three co-founders with deep virtualization and storage backgrounds, including co-creators of a widely used open-source virtualization layer.",
+      "terms": "Raising $11.4M at a $51.8M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Storage designs have not changed fundamentally over the past 20 years; compute and networking are moving to software but storage is not",
+          "date": "2012-08",
+          "url": "https://a16z.com/announcement/coho-data"
+        },
+        {
+          "field": "product",
+          "claim": "Software-defined storage networking, completing the software-defined datacenter",
+          "date": "2012-08",
+          "url": "https://a16z.com/announcement/coho-data"
+        },
+        {
+          "field": "team",
+          "claim": "Three co-founders: a storage architect who led virtualization initiatives, and two with deep virtualization and storage backgrounds, one of them an inventor of a widely used open-source hypervisor",
+          "date": "2012-08",
+          "url": "https://a16z.com/announcement/coho-data"
+        }
+      ],
+      "pitch_time": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -346,7 +449,38 @@
       "Tenaya Capital"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Thistle",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Personal phones and tablets are flooding the workplace. Protecting company data on them is unsolved.",
+      "product": "An undisclosed new approach to protecting enterprise data on mobile devices; not a device-management tool. Beta planned by year-end.",
+      "team": "A team of eight, led by veteran software-defense executives from a large tech company and a cloud platform.",
+      "terms": "Raising $9.5M at a $43.2M post-money valuation",
+      "sources": [
+        {
+          "field": "hook",
+          "claim": "Rapid adoption of personal tablets and phones has outpaced predictions; enterprise mobile security 'is not solved, not even closely'",
+          "date": "2012-06",
+          "url": "https://techcrunch.com/2012/06/19/bluebox-raises-9-5-million-from-andreessen-horowitz-others-for-its-stealthy-disruptive-mobile-security-solution/"
+        },
+        {
+          "field": "product",
+          "claim": "Company not saying what it is building; 'not anything you've ever seen before'; should not be grouped with mobile device management; talking with potential customers; beta by the end of the year",
+          "date": "2012-06",
+          "url": "https://techcrunch.com/2012/06/19/bluebox-raises-9-5-million-from-andreessen-horowitz-others-for-its-stealthy-disruptive-mobile-security-solution/"
+        },
+        {
+          "field": "team",
+          "claim": "Team of eight; CEO previously CTO of a large tech company's application security center; co-founder previously chief information security officer of a cloud platform",
+          "date": "2012-06",
+          "url": "https://techcrunch.com/2012/06/19/bluebox-raises-9-5-million-from-andreessen-horowitz-others-for-its-stealthy-disruptive-mobile-security-solution/"
+        }
+      ],
+      "pitch_time": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -412,7 +546,36 @@
     },
     "real_investors": [],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Goldenrod",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Hardware",
+      "hook": "Big-data computing where every processor reaches huge pools of flash directly.",
+      "problem": "Data-heavy workloads stall when data must be shuffled between flash storage and a server's main memory.",
+      "product": "A server and flash system, with custom hardware and software, in which each processor addresses solid-state memory directly, designed to scale to very large capacities.",
+      "team": "Storage-industry veterans, including a former data-storage company CTO.",
+      "terms": "Raising $1.5M at a $7.5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem, product",
+          "claim": "Server/flash array with low latency and high throughput, using custom FPGA hardware and its own software; patent filings describe each CPU directly accessing bulk solid-state memory without swapping into main memory, scaling to petabyte levels; in stealth; co-founded April 2012",
+          "date": "2012-05",
+          "url": "https://www.theregister.com/2015/09/29/emc_dssd_bought_startup_graphite_systems/",
+          "published": "2015-09-29"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founder was a former CTO at a data-protection vendor; co-founder and CTO; engineering leadership from hardware backgrounds",
+          "date": "2012-05",
+          "url": "https://www.theregister.com/2015/09/29/emc_dssd_bought_startup_graphite_systems/",
+          "published": "2015-09-29"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -506,7 +669,44 @@
       "Qualcomm Ventures"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Bayberry",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "Elsewhere in the US",
+      "sector": "Healthcare",
+      "hook": "Predictive machine learning on each health plan's own data.",
+      "problem": "Health reform pushes payers and providers to control costs; typical analytics trim data down to simple rules.",
+      "product": "A platform that builds predictive models on each client's own data, helping health plans and providers improve care, keep members and manage costs.",
+      "traction": "In market for about a year, serving health plans and providers.",
+      "terms": "Raising $6.1M at a $27.6M post-money valuation",
+      "sources": [
+        {
+          "field": "hook",
+          "claim": "Applies machine learning to large datasets to produce analytics for health plans and providers",
+          "date": "2012-09",
+          "url": "https://www.mrweb.com/drno/news16036.htm"
+        },
+        {
+          "field": "problem",
+          "claim": "Healthcare reform pushing payers and providers toward fiscal discipline; competitors 'build binary rules and trim data down to manageable amounts'",
+          "date": "2012-09",
+          "url": "https://medcitynews.com/?p=60403"
+        },
+        {
+          "field": "product",
+          "claim": "Builds predictive models and analytic rules tailored to each client's data to improve care quality, retain members, manage costs, generate revenue and coordinate care",
+          "date": "2012-09",
+          "url": "https://medcitynews.com/?p=60403"
+        },
+        {
+          "field": "traction",
+          "claim": "Operating for about a year; business has 'stayed pretty consistent' since launch; customers are health plans and providers",
+          "date": "2012-09",
+          "url": "https://medcitynews.com/?p=60403"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -605,7 +805,37 @@
       "Prana Studios"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Kinglet",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Education",
+      "hook": "Story-driven tablet games for preschoolers that teach real skills and track each child's progress.",
+      "product": "Animated stories for ages three to five with learning games built in, plus a parent dashboard of strengths and weaknesses. Episodes sold as cheap in-app purchases.",
+      "team": "Founder ran a large animation studio; co-founder trained in cognitive science; creative lead wrote children's TV.",
+      "terms": "Raising $1.4M at a $6.1M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, product",
+          "claim": "iPad app for ages 3-5 mixing a story with learning activities (shapes, colors, number sense, letters); 'Kidashboard' shows parents progress, strengths and weaknesses; tracks 25-30 learning dimensions",
+          "date": "2012-10",
+          "url": "https://techcrunch.com/2012/10/12/kidaptive-raises-large-seed-round-from-menlo-crunchfund-others-to-bring-childrens-educational-apps-to-ipad/"
+        },
+        {
+          "field": "product",
+          "claim": "'Appisodes' likely sold as in-app purchases at 99 cents or $1.99 each",
+          "date": "2012-10",
+          "url": "https://techcrunch.com/2012/10/12/kidaptive-raises-large-seed-round-from-menlo-crunchfund-others-to-bring-childrens-educational-apps-to-ipad/"
+        },
+        {
+          "field": "team",
+          "claim": "Founder co-founded and ran a 1,000-person 3D animation studio; co-founder (Chief Learning Officer) has degrees in cognitive science, philosophy and statistics; creative director wrote for children's TV shows",
+          "date": "2012-10",
+          "url": "https://techcrunch.com/2012/10/12/kidaptive-raises-large-seed-round-from-menlo-crunchfund-others-to-bring-childrens-educational-apps-to-ipad/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. Corrections (bad source): Series C amount 19.1M -> 8,123,754 (SEC, rule b); Series C and B post-money by estimate rule; total funding 20,855,296; value 0.5x = 10,427,648."
@@ -693,7 +923,38 @@
       "Peter Wagner"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Megrez",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Turning data center performance data into clear answers as infrastructure grows more complex.",
+      "problem": "IT teams running virtualized servers can't easily see how new hardware, like flash storage, will perform for them.",
+      "product": "Software gathers performance data from customer server clusters and analyzes it in the cloud, shown as simple cards.",
+      "team": "Co-founders were senior executives in enterprise virtualization software.",
+      "terms": "Raising $2.5M at a $11.4M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Enterprises need to understand how new storage systems, especially flash, perform within complex virtualized infrastructure",
+          "date": "2012-08",
+          "url": "https://techcrunch.com/2012/08/23/data-center-analytics-startup-cloudphysics-raises-2-5-million-from-mayfield-partners-with-investment-from-vmware-co-founders"
+        },
+        {
+          "field": "product",
+          "claim": "Analytics platform runs on customers' virtualization clusters and sends data to the company for analysis; results displayed as 'cards'",
+          "date": "2012-08",
+          "url": "https://techcrunch.com/2012/08/23/data-center-analytics-startup-cloudphysics-raises-2-5-million-from-mayfield-partners-with-investment-from-vmware-co-founders"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founders are both former high-ranking executives of the leading virtualization software company",
+          "date": "2012-08",
+          "url": "https://techcrunch.com/2012/08/23/data-center-analytics-startup-cloudphysics-raises-2-5-million-from-mayfield-partners-with-investment-from-vmware-co-founders"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -802,7 +1063,39 @@
       "Andy Rachleff"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Fornax",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Analytics on huge datasets is built for specialists. This is for everyday business users.",
+      "problem": "Companies struggle to combine internal and outside information, and current tools need specialists.",
+      "product": "Connects company databases, large-scale storage systems and web sources, with visual tools to explore them together. Not yet released.",
+      "team": "A veteran enterprise software CEO and two engineers from an analytics database startup.",
+      "terms": "Raising $1.5M at a $7.5M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, problem",
+          "claim": "Big data tools are used mainly by data scientists and quants; businesses find it hard to combine internal and public data; aims at self-driven exploration for non-specialists",
+          "date": "2012-03",
+          "url": "https://techcrunch.com/2012/03/19/google-ventures-andreessen-horowitz-and-khosla-back-big-data-startup-clearstory/"
+        },
+        {
+          "field": "product",
+          "claim": "Connects to corporate databases, Hadoop and web sources, with a visual discovery component; product not yet released",
+          "date": "2012-03",
+          "url": "https://techcrunch.com/2012/03/19/google-ventures-andreessen-horowitz-and-khosla-back-big-data-startup-clearstory/"
+        },
+        {
+          "field": "team",
+          "claim": "CEO previously held roles at several enterprise software companies; two co-founders are alumni of an analytics database company that was acquired",
+          "date": "2012-03",
+          "url": "https://techcrunch.com/2012/03/19/google-ventures-andreessen-horowitz-and-khosla-back-big-data-startup-clearstory/"
+        }
+      ],
+      "pitch_time": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -932,7 +1225,43 @@
       "Anthemis Group"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Mallard",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Fintech",
+      "hook": "A secure online record of a household's valuables, always up to date.",
+      "problem": "Valuables like art, wine and jewelry are often poorly documented, so owners and insurers lack current values.",
+      "product": "A cloud \"locker\" to itemize and value possessions, shared with insurers, brokers and appraisers. Paid membership, starting with wealthy households.",
+      "team": "Founder is a serial tech entrepreneur and venture investor.",
+      "terms": "Raising $2M at a $9.1M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, problem",
+          "claim": "Service to itemize, appraise and track the value of tangible assets such as wine, art and collectibles that often go uncounted; values tracked over time (idea and plan only)",
+          "date": "2012",
+          "published": "2013-07-30",
+          "url": "https://techcrunch.com/?p=853255"
+        },
+        {
+          "field": "product",
+          "claim": "Cloud-hosted digital 'lockers' of high-end possessions (art, cars, wine, jewelry), shared with brokers, planners and appraisers; insurers and brokers as distribution; initial target high and ultra-high net-worth individuals; membership fees (idea and plan only; no traction used)",
+          "date": "2012",
+          "published": "2013-09-25",
+          "url": "https://www.insurancejournal.com/news/national/2013/09/25/306253.htm"
+        },
+        {
+          "field": "team",
+          "claim": "Founder and CEO is a serial high-tech entrepreneur and venture capitalist",
+          "date": "2012",
+          "published": "2013-09-25",
+          "url": "https://www.insurancejournal.com/news/national/2013/09/25/306253.htm"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -987,7 +1316,38 @@
       "Jeffrey Katz"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Peridot",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Fintech",
+      "hook": "Mobile ordering, payments and loyalty that merchants brand as their own.",
+      "problem": "Merchants want mobile payments, but third-party apps put another company between them and their customers.",
+      "product": "White-label promotions, mobile payment, loyalty and order-ahead, with analytics. Works with most point-of-sale systems.",
+      "team": "Executives who launched mobile payment apps for major national brands, chaired by a payment-processor founder.",
+      "terms": "Raising $5M at a $22.7M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Merchants are tired of third-party payment startups whose interests may not align with theirs; pitch keeps merchants at the center of customer relationships rather than inside third-party apps or wallets",
+          "date": "2012-12",
+          "url": "https://techcrunch.com/2012/12/10/with-10m-in-the-bank-cardfree-launches-to-take-on-levelup-and-square-in-mobile-payments"
+        },
+        {
+          "field": "hook, product",
+          "claim": "White-label merchant platform: personalized promotions, mobile payments, loyalty, order-ahead, social engagement, reporting and analytics; prepaid digital cards compatible with about 90% of point-of-sale systems",
+          "date": "2012-12",
+          "url": "https://techcrunch.com/2012/12/10/with-10m-in-the-bank-cardfree-launches-to-take-on-levelup-and-square-in-mobile-payments"
+        },
+        {
+          "field": "team",
+          "claim": "CEO led mobile efforts for a national restaurant chain and was payments SVP at the firm that built a large coffee chain's mobile payment app; other leaders helped launch that app; chairman founded a payments processor",
+          "date": "2012-12",
+          "url": "https://techcrunch.com/2012/12/10/with-10m-in-the-bank-cardfree-launches-to-take-on-levelup-and-square-in-mobile-payments"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -1111,7 +1471,44 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Vela",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "Los Angeles area",
+      "sector": "Media",
+      "hook": "Online video channels for young US Latinos, an audience traditional TV underserves.",
+      "product": "Creator channels in English and Spanish, mostly beauty, fashion and food, with plans to earn more from their audience.",
+      "team": "Three founders with television industry backgrounds.",
+      "traction": "More than 350 channels with over 2.3 million subscribers in total.",
+      "terms": "Raising $3M at a $15M post-money valuation",
+      "sources": [
+        {
+          "field": "hook",
+          "claim": "Targets younger Latinos, 'one of the fastest-growing and youngest demographics', whose needs are unmet by traditional television",
+          "date": "2012-12",
+          "url": "https://www.thewrap.com/chernin-group-machinima-ceo-invest-latino-youtube-network-68966"
+        },
+        {
+          "field": "product",
+          "claim": "Multichannel network of 350+ channels in English and Spanish, mostly lifestyle content such as beauty, fashion and food; aims to better monetize its channels",
+          "date": "2012-12",
+          "url": "https://www.thewrap.com/chernin-group-machinima-ceo-invest-latino-youtube-network-68966"
+        },
+        {
+          "field": "team",
+          "claim": "Founders are TV industry veterans",
+          "date": "2012-12",
+          "url": "https://www.thewrap.com/chernin-group-machinima-ceo-invest-latino-youtube-network-68966"
+        },
+        {
+          "field": "traction",
+          "claim": "More than 350 channels and more than 2.3 million subscribers",
+          "date": "2012-12",
+          "url": "https://www.thewrap.com/chernin-group-machinima-ceo-invest-latino-youtube-network-68966"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -1194,7 +1591,38 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Hematite",
+      "year": 2013,
+      "stage": "Series A",
+      "region": "Elsewhere in the US",
+      "sector": "Hardware",
+      "hook": "Software that lets connected home devices work together, all controlled from one app.",
+      "product": "A smart-home software platform and app that retailers and service providers offer with the devices they sell. It makes no hardware itself.",
+      "team": "Spun out of a decade-old smart-home product design firm. CEO previously founded and sold a digital media company.",
+      "traction": "A team of 18, now growing development.",
+      "terms": "Raising $3.8M at a $17.2M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, product",
+          "claim": "Software that lets household devices communicate with each other and the user, plus the app to control them; works with retailers and service providers that make the hardware; does not make hardware",
+          "date": "2013-04",
+          "url": "https://technical.ly/startups/zonoff-raises-3-8m-series-a.md"
+        },
+        {
+          "field": "team",
+          "claim": "Spun off in 2011 from a 10-year-old smart home product design and certification company; CEO previously sold a digital media company",
+          "date": "2013-04",
+          "url": "https://technical.ly/startups/zonoff-raises-3-8m-series-a.md"
+        },
+        {
+          "field": "traction",
+          "claim": "18 employees; funding to grow the development team and infrastructure",
+          "date": "2013-04",
+          "url": "https://technical.ly/startups/zonoff-raises-3-8m-series-a.md"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -1288,7 +1716,38 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Grosbeak",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Mobile ads that open the exact product inside a shopping app.",
+      "problem": "Most app links open a home screen or app store, so shopping apps struggle to bring buyers back.",
+      "product": "Machine learning picks who sees which product ad. Advertisers pay the media cost plus a fee.",
+      "traction": "A test campaign got about twice the industry-average click-through and return on ad spend.",
+      "terms": "Raising $3.1M at a $15.5M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, problem",
+          "claim": "Most app links open the homepage, mobile site or app store rather than the product; ecommerce apps struggle to bring users back to purchase; ads deep-link straight to product pages",
+          "date": "2013-10",
+          "url": "https://techcrunch.com/2013/10/16/urx-ads/"
+        },
+        {
+          "field": "product",
+          "claim": "Product graph and machine learning predict which users will buy which deal and which creative to show; ecommerce developers pay the ad cost and the company charges a fee on top",
+          "date": "2013-10",
+          "url": "https://techcrunch.com/2013/10/16/urx-ads/"
+        },
+        {
+          "field": "traction",
+          "claim": "Test campaign reached 0.8% CTR and a high return on ad spend, both about double the industry average",
+          "date": "2013-10",
+          "url": "https://techcrunch.com/2013/10/16/urx-ads/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -1418,7 +1877,44 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Lapwing",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Enterprise Software",
+      "hook": "Quick games built by neuroscientists that match students to careers better than grades do.",
+      "problem": "Recruiters rely on grades and test scores, which rarely predict job performance.",
+      "product": "Short games measure cognitive and emotional traits; machine learning suggests careers and companies that fit.",
+      "traction": "Clients include financial and consulting firms. Launching in a dozen top university programs.",
+      "terms": "Raising $2.5M at a $12.5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Recruiters rely on grades and test scores, which 'rarely correlate with actual job performance'",
+          "date": "2013-12",
+          "url": "https://techcrunch.com/2013/12/18/pymetrics/"
+        },
+        {
+          "field": "hook, product",
+          "claim": "Short game-based tasks assess traits; machine learning suggests careers and companies by culture fit; students identified as strong fits can opt in to share their information with clients",
+          "date": "2013-12",
+          "url": "https://techcrunch.com/2013/12/18/pymetrics/"
+        },
+        {
+          "field": "hook",
+          "claim": "Co-founders are neuroscience experts",
+          "date": "2013-12",
+          "url": "https://techcrunch.com/2013/12/18/pymetrics/"
+        },
+        {
+          "field": "traction",
+          "claim": "Began by serving hedge funds, financial services firms and large consulting firms; launching in undergraduate and MBA programs at 12 universities",
+          "date": "2013-12",
+          "url": "https://techcrunch.com/2013/12/18/pymetrics/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -1550,7 +2046,44 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Corundum",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "Elsewhere in the US",
+      "sector": "Enterprise Software",
+      "hook": "Farm management software that replaces paper records for corn and other row-crop growers.",
+      "product": "Web and phone apps to plan and schedule field operations, track expenses and forecast profits, aiming to raise yields and profitability.",
+      "team": "Two founders who grew up on a family farm.",
+      "traction": "Already in use on six continents.",
+      "terms": "Raising $1M at a $5M post-money valuation",
+      "sources": [
+        {
+          "field": "hook",
+          "claim": "Helps farmers plan, manage and analyze operations; replaces paper-based record keeping; says it is the only startup serving row-crop farmers such as corn growers",
+          "date": "2013-01",
+          "url": "https://thenextweb.com/news/yc-alum-farmlogs-raises-1m-from-huron-river-and-hyde-park-to-modernize-the-farming-industry"
+        },
+        {
+          "field": "product",
+          "claim": "Runs on smartphones and web browsers; forecast and measure profits, track expenses, schedule operations; aim to increase yield and profitability",
+          "date": "2013-01",
+          "url": "https://thenextweb.com/news/yc-alum-farmlogs-raises-1m-from-huron-river-and-hyde-park-to-modernize-the-farming-industry"
+        },
+        {
+          "field": "team",
+          "claim": "Founders built it from their experience growing up on a family farm",
+          "date": "2013-01",
+          "url": "https://thenextweb.com/news/yc-alum-farmlogs-raises-1m-from-huron-river-and-hyde-park-to-modernize-the-farming-industry"
+        },
+        {
+          "field": "traction",
+          "claim": "Web and Android apps 'currently in use across six continents'",
+          "date": "2013-01",
+          "url": "https://thenextweb.com/news/yc-alum-farmlogs-raises-1m-from-huron-river-and-hyde-park-to-modernize-the-farming-industry"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."

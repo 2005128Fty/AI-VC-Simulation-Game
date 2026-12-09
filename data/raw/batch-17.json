@@ -118,7 +118,38 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Izar",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Everyone dreads the annual review. This replaces it with feedback all year.",
+      "problem": "Annual reviews look back once and set vague, far-off goals.",
+      "product": "Real-time feedback from inside email and team chat: colleagues praise good work anytime, managers coach, and reviews draw on many data points.",
+      "traction": "More than 50 paying clients, including well-known tech companies. 13 staff.",
+      "terms": "Raising $3.6M at a $18M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Yearly sit-down outlines past work and sets a vague improvement plan with far-off objectives",
+          "date": "2015-10",
+          "url": "https://techcrunch.com/2015/10/08/reflektive-raises-3-6-million-from-andreessen-horowitz-to-rethink-annual-performance-reviews/"
+        },
+        {
+          "field": "product",
+          "claim": "Real-time feedback from Gmail, Outlook and Slack; praise any time, constructive feedback from managers; more data points for reviews",
+          "date": "2015-10",
+          "url": "https://techcrunch.com/2015/10/08/reflektive-raises-3-6-million-from-andreessen-horowitz-to-rethink-annual-performance-reviews/"
+        },
+        {
+          "field": "traction",
+          "claim": "More than 50 paying clients including well-known tech companies; 13-person team",
+          "date": "2015-10",
+          "url": "https://techcrunch.com/2015/10/08/reflektive-raises-3-6-million-from-andreessen-horowitz-to-rethink-annual-performance-reviews/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verifier 2026-12-08: missing 2018 Series C ($60M, TPG Growth) added; total funding 100M -> 101.6M; LTG's $13.7M confirmed as gross consideration."
@@ -181,7 +212,31 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Bloodroot",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "hook": "People want beautiful homes, but most never get a designer's help.",
+      "product": "Online interior design: a style quiz builds a profile, professional designers pick products, and customers buy them on the site. Full room makeovers start at a low flat fee.",
+      "traction": "Launched last year. The average customer's cart is about $3,000.",
+      "terms": "Raising $3.9M at a $19.6M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Users design an ideal room to build a style profile; designer-filtered recommendations bought on the site; Ask a Designer or full room makeovers from $199",
+          "date": "2015-05",
+          "url": "https://techcrunch.com/2015/05/15/decorist-seed-funding/"
+        },
+        {
+          "field": "traction",
+          "claim": "Launched in 2014; average customer shopping cart about $3,000",
+          "date": "2015-05",
+          "url": "https://techcrunch.com/2015/05/15/decorist-seed-funding/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
@@ -249,7 +304,31 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Ravine",
+      "year": 2016,
+      "stage": "Series A",
+      "region": "New York area",
+      "sector": "Consumer",
+      "hook": "A delivery-only restaurant pairing a well-known restaurant group with startup logistics tech.",
+      "product": "Dishes are tested for how they travel. Data on orders, kitchen speed and couriers guides the menu; customers can try dishes in development.",
+      "traction": "Launched this spring; has since widened its delivery area and added dinner.",
+      "terms": "Raising $10.4M at a $47.4M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Delivery-only online restaurant; rigorous testing of dishes; analytics on ordering patterns, kitchen efficiency and delivery partners; Labs lets customers order items in development",
+          "date": "2016-11",
+          "url": "https://www.nrn.com/restaurant-finance/david-chang-s-delivery-service-attracts-7m-in-funding"
+        },
+        {
+          "field": "traction",
+          "claim": "Launched spring 2016; delivery zone recently expanded; added dinner hours",
+          "date": "2016-11",
+          "url": "https://www.nrn.com/restaurant-finance/david-chang-s-delivery-service-attracts-7m-in-funding"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Tianyun 2026-12-08: keep; the $5.1M of converted notes in the Series A Form D are treated as studio/founder money rolled into the Series A."
@@ -322,7 +401,38 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Bulrush",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Hardware",
+      "hook": "Self-driving robots to carry the last stretch of local deliveries.",
+      "product": "A sidewalk robot with four compartments customers unlock by app; it carries up to 100 pounds. Plan: charge for fleet use, not sell robots.",
+      "team": "Three co-founders and one engineer.",
+      "traction": "Pilots on a couple of school campuses; talks with delivery services and large retailers.",
+      "terms": "Raising $2.1M at a $10.4M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Self-driving delivery vehicle with four compartments opened via mobile app; carries up to 100 pounds; plans to sell access and charge for use, not sell robots",
+          "date": "2016-04",
+          "url": "https://fortune.com/2016/04/06/dispatch-carry-delivery-robot/"
+        },
+        {
+          "field": "traction",
+          "claim": "Pilot programs on a couple of school campuses; talks with on-demand delivery services and large retailers",
+          "date": "2016-04",
+          "url": "https://fortune.com/2016/04/06/dispatch-carry-delivery-robot/"
+        },
+        {
+          "field": "team",
+          "claim": "Three co-founders and one early engineer; about nine months working on the vehicle",
+          "date": "2016-04",
+          "url": "https://fortune.com/2016/04/06/dispatch-carry-delivery-robot/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
@@ -445,7 +555,31 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Bracken",
+      "year": 2016,
+      "stage": "Series A",
+      "region": "Elsewhere in the US",
+      "sector": "Consumer",
+      "hook": "Keep your job and live somewhere new every month, alongside a group of peers.",
+      "product": "Professionals travel together for about twelve months; the company handles travel, housing and workspace. Participants pay a deposit plus a monthly fee.",
+      "traction": "Tens of thousands applied for the first group of under 100. About 500 people now travel in six programs.",
+      "terms": "Raising $12M at a $54.5M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Participants spend a year working abroad, moving each month; covers travel, accommodation and workspace with internet; $5,000 down payment plus $2,000 a month",
+          "date": "2016-10",
+          "url": "https://techcrunch.com/2016/10/11/remote-year-series-a/"
+        },
+        {
+          "field": "traction",
+          "claim": "About 25,000 applied for the first group of 75; about 500 participants across six programs; 85 employees",
+          "date": "2016-10",
+          "url": "https://techcrunch.com/2016/10/11/remote-year-series-a/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
@@ -578,8 +712,49 @@
       "Pioneer Square Labs (PSL Ventures)",
       "Imagen Capital Partners"
     ],
-    "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_facts": [
+      {
+        "date": "2016-11",
+        "metric": "employees",
+        "value": "9",
+        "quote": "JetClosing employs nine people.",
+        "sources": [
+          "http://web.archive.org/web/20260522131306/https://www.geekwire.com/2016/jetclosing-raises-2-3m-trilogy-maveron-digitize-real-estate-closing-process/"
+        ]
+      }
+    ],
+    "pitch_card": {
+      "codename": "Project Epidote",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "Seattle area",
+      "sector": "Fintech",
+      "hook": "Home search moved online. Closing on a home still runs on paper.",
+      "problem": "Closings shuffle paper, faxes and re-keyed data among banks, title and escrow firms, so they're slow and costly.",
+      "product": "Cloud and mobile closings for buyers, sellers and agents, with a fee per closed deal.",
+      "team": "An online-investing veteran as CEO, a real estate entrepreneur and a veteran engineer. Nine staff.",
+      "terms": "Raising $2.2M at a $11.1M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Closing involves banks, title and escrow companies; highly regulated, costly and slow; re-sending, re-faxing, fixing inaccurate data entry",
+          "date": "2016-11",
+          "url": "http://web.archive.org/web/20260522131306/https://www.geekwire.com/2016/jetclosing-raises-2-3m-trilogy-maveron-digitize-real-estate-closing-process/"
+        },
+        {
+          "field": "product",
+          "claim": "Help buyers, sellers and realtors move the closing process to the cloud, mobile-first; charges a fee as part of the transaction when it closes",
+          "date": "2016-11",
+          "url": "http://web.archive.org/web/20260522131306/https://www.geekwire.com/2016/jetclosing-raises-2-3m-trilogy-maveron-digitize-real-estate-closing-process/"
+        },
+        {
+          "field": "team",
+          "claim": "CEO spent nearly 15 years helping run an online brokerage that digitized investing; COO a real estate entrepreneur; CTO a large-tech and real-estate-startup engineering veteran; nine employees",
+          "date": "2016-11",
+          "url": "http://web.archive.org/web/20260522131306/https://www.geekwire.com/2016/jetclosing-raises-2-3m-trilogy-maveron-digitize-real-estate-closing-process/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
@@ -737,7 +912,39 @@
       "Vulcan Capital"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Phoebe",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "Seattle area",
+      "sector": "Hardware",
+      "pitch_time": true,
+      "later_sources": true,
+      "hook": "Two engineers building robotic automation that many kinds of businesses could put to use.",
+      "product": "Automation equipment meant for businesses across several industries. Very early, and building quietly in stealth.",
+      "team": "Two mechanical engineers. The CEO left an engineering job at a consumer-hardware company to start it.",
+      "terms": "Raising $1.5M at a $7.5M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "(idea at founding, described in 2020) two mechanical engineers founded the company in 2016 to produce automation tools for different industries; it later focused on restaurants",
+          "date": "2020-01",
+          "url": "https://asme.org/topics-resources/content/how-automation-is-changing-food"
+        },
+        {
+          "field": "product",
+          "claim": "(stealth period, described in 2019) the company worked quietly for three years before emerging from stealth",
+          "date": "2019-10",
+          "url": "http://web.archive.org/web/20261004152007/https://www.geekwire.com/2019/secretive-seattle-startup-picnic-unveils-pizza-making-robot-heres-delivers-300-pies-hour/"
+        },
+        {
+          "field": "team",
+          "claim": "Founded and led by a mechanical engineer who left a job at a virtual-reality hardware company",
+          "date": "2019-10",
+          "url": "http://web.archive.org/web/20261004152007/https://www.geekwire.com/2019/secretive-seattle-startup-picnic-unveils-pizza-making-robot-heres-delivers-300-pies-hour/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
@@ -907,7 +1114,40 @@
       "JS Capital"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Sanderling",
+      "year": 2016,
+      "stage": "Series A",
+      "region": "Elsewhere in the US",
+      "sector": "Healthcare",
+      "pitch_time": true,
+      "later_sources": true,
+      "hook": "Gene editing is slow, manual lab work. This aims to make it routine.",
+      "problem": "Making many precise edits to a cell's genome is complex and costly.",
+      "product": "CRISPR-based tools: design software, a benchtop instrument and custom reagents for making many defined edits at once.",
+      "team": "Spun out of a university engineering lab that developed the core method.",
+      "terms": "Raising $6M at a $27.4M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "(idea, from 2017 release) aim to simplify single-cell, multiple-edit genome engineering into an automated benchtop process; multiple defined modifications in a high-throughput, cost-effective way",
+          "date": "2017-02",
+          "url": "https://www.biospace.com/colorado-s-muse-bio-secures-23-million-series-b"
+        },
+        {
+          "field": "product",
+          "claim": "(idea, from 2017 release) computer-aided design software, a proprietary benchtop biofoundry and custom reagents; CRISPR-based",
+          "date": "2017-02",
+          "url": "https://www.biospace.com/colorado-s-muse-bio-secures-23-million-series-b"
+        },
+        {
+          "field": "team",
+          "claim": "CRISPR technology developed in a university chemical and biological engineering lab; the lab's work led to forming the company in 2015",
+          "date": "2025-09",
+          "url": "https://www.colorado.edu/venturepartners/startup-portfolio/inscripta-inc-now-manus-bio-inc"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
@@ -1054,7 +1294,39 @@
       "Samsung Next"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Rhyolite",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Fintech",
+      "pitch_time": true,
+      "later_sources": true,
+      "hook": "Many Americans have no credit score. This lender wants to approve them anyway.",
+      "problem": "Scores rely on borrowing history, so young people and immigrants with thin files are treated as subprime and shut out of most products.",
+      "product": "A consumer credit line approved on what applicants earn, spend and save each month, analyzed with machine learning. Not launched yet.",
+      "terms": "Raising $1.6M at a $7.9M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "(idea, described in 2018) no score means being treated as subprime; thin or no credit files are common among young people and immigrants",
+          "date": "2018-01",
+          "url": "https://techcrunch.com/2018/01/10/petal-gets-13-million-to-build-a-credit-card-for-those-without-a-credit-history/"
+        },
+        {
+          "field": "product",
+          "claim": "(idea, described in 2018) qualification based on a digital record of monthly earning, spending and saving; machine-learning cash-flow underwriting",
+          "date": "2018-01",
+          "url": "https://fintech.global/2018/01/11/petal-raises-13m-just-months-after-its-seed-round/"
+        },
+        {
+          "field": "product",
+          "claim": "Seed capital was raised to support the product's launch",
+          "date": "2018-01",
+          "url": "https://fintech.global/2018/01/11/petal-raises-13m-just-months-after-its-seed-round/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
@@ -1110,7 +1382,39 @@
       "Storm Ventures"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Saguaro",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "pitch_time": true,
+      "hook": "Employees want work documents on their phones. Companies need them kept secure.",
+      "problem": "Sensitive company documents pose different problems on mobile devices than on PCs.",
+      "product": "Lets employees share company documents on phones and tablets. In testing, with release planned later this year.",
+      "team": "Co-founders from senior engineering roles at large software and mobile companies; one co-founded an acquired mobile startup.",
+      "terms": "Raising $6M at a $27.3M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Large companies managing sensitive data and documents face different challenges on mobile than on PCs",
+          "date": "2012-03",
+          "url": "https://techcrunch.com/2012/03/20/averail-raises-6m-to-help-enterprises-share-documents-on-mobile-devices/"
+        },
+        {
+          "field": "product",
+          "claim": "Mobile content management to share enterprise documents on mobile devices; in testing, available second half of 2012",
+          "date": "2012-03",
+          "url": "https://techcrunch.com/2012/03/20/averail-raises-6m-to-help-enterprises-share-documents-on-mobile-devices/"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founders held roles at large mobile, networking and software companies; one co-founded a mobile enterprise startup acquired in 2006",
+          "date": "2012-03",
+          "url": "https://techcrunch.com/2012/03/20/averail-raises-6m-to-help-enterprises-share-documents-on-mobile-devices/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
@@ -1164,7 +1468,38 @@
       "DCM"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Cowbird",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Hardware",
+      "hook": "Mobile gaming is solitary. This turns a phone into a living-room console for friends.",
+      "product": "An app plus wireless controllers make an Android device plugged into a TV a multiplayer console. No cut of game sales.",
+      "team": "A CEO who co-founded and sold a successful video-game company.",
+      "traction": "A handful of in-house titles; open to outside developers; iOS version coming.",
+      "terms": "Raising $6M at a $27.3M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Arena app on Android devices with HDMI output plus Bluetooth controllers; multiple players on a TV; takes no percentage of game sales",
+          "date": "2012-12",
+          "url": "https://techcrunch.com/2012/12/04/green-throttle-the-new-startup-from-guitar-hero-creator-charles-huang-gets-6m-to-redefine-console-gaming/"
+        },
+        {
+          "field": "team",
+          "claim": "CEO co-founded the game publisher behind a hit franchise, sold to a large game company for a reported $100 million",
+          "date": "2012-12",
+          "url": "https://techcrunch.com/2012/12/04/green-throttle-the-new-startup-from-guitar-hero-creator-charles-huang-gets-6m-to-redefine-console-gaming/"
+        },
+        {
+          "field": "traction",
+          "claim": "Built a handful of its own games; opened the platform with an SDK; iOS version in development",
+          "date": "2012-12",
+          "url": "https://techcrunch.com/2012/12/04/green-throttle-the-new-startup-from-guitar-hero-creator-charles-huang-gets-6m-to-redefine-console-gaming/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
@@ -1237,7 +1572,31 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Serpentine",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "hook": "Brands can't see who buys their products in stores. Shoppers' receipts can show them.",
+      "product": "Shoppers pick favorite brands and send in store receipts for cash back; each line item is digitized. A phone-photo app is coming, plus brand-funded rewards and referrals.",
+      "traction": "A three-month beta with no marketing grew to about 15,000 shoppers and 150,000 receipts.",
+      "terms": "Raising $4.3M at a $19.6M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Shoppers choose brands, mail receipts, get 10% cash back in beta; line items digitized; mobile app to photograph receipts planned; brand incentives and referral links",
+          "date": "2012-01",
+          "url": "https://techcrunch.com/2012/01/25/endorse-accel-4-25-million/"
+        },
+        {
+          "field": "traction",
+          "claim": "Beta grew from five women with no marketing to about 15,000 customers who sent 150,000 receipts",
+          "date": "2012-01",
+          "url": "https://techcrunch.com/2012/01/25/endorse-accel-4-25-million/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."

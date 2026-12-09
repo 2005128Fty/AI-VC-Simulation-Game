@@ -231,7 +231,8 @@ function checkPitchCard(rec, entryYear, err, warn) {
   if (words < PITCH_WORDS[0] || words > PITCH_WORDS[1]) err(`pitch_card has ${words} words in hook + lines (must be ${PITCH_WORDS[0]}–${PITCH_WORDS[1]})`);
   if (c.hook && c.hook.split(/\s+/).filter(Boolean).length > 20) warn('pitch_card.hook is longer than 20 words (aim for one line)');
   // Name check: the full name and each distinctive word of it.
-  const all = Object.values(c).filter((v) => typeof v === 'string').join(' ').toLowerCase();
+  // stage is a fixed label ("Seed", "Series A"); one company is named Seed, so stage is left out.
+  const all = Object.entries(c).filter(([k, v]) => k !== 'stage' && typeof v === 'string').map(([, v]) => v).join(' ').toLowerCase();
   const name = String(rec.real_name || '').toLowerCase();
   const stop = new Set(['inc', 'inc.', 'the', 'co', 'co.', 'corp', 'labs', 'app', 'company', 'technologies', 'media', 'health']);
   const parts = name.replace(/[()]/g, ' ').split(/\s+/).filter((w) => w.length >= 4 && !stop.has(w));

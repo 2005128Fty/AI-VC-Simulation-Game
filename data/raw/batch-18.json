@@ -48,7 +48,32 @@
       "Amplify Partners"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Turnstone",
+      "year": 2014,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "pitch_time": true,
+      "hook": "The biggest tech companies run on machine learning. This offers it to every developer.",
+      "product": "A cloud machine-learning service for web and mobile apps: developers describe the problem and the system picks the method. First APIs: pattern detection, predicting user actions, and ranking.",
+      "team": "Two founders with long careers building machine-learning systems at a major search company. Still in stealth.",
+      "terms": "Raising $13.7M at a $62.1M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Cloud AI service for web and mobile apps; developers only describe the problem; three planned API sets: pattern and anomaly recognition, predicting user actions, ranking",
+          "date": "2014-07",
+          "url": "https://techcrunch.com/2014/07/29/scaled-inference-2/"
+        },
+        {
+          "field": "team",
+          "claim": "One founder joined a major search company in 2001; the other an eight-year veteran who worked on its machine-learning system; company still in stealth",
+          "date": "2014-07",
+          "url": "https://techcrunch.com/2014/07/29/scaled-inference-2/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verifier 2026-12-08: entry date 2014-11 -> 2014-07 (TechCrunch Jul 29, 2014 first reported the round's money; multi-closing rule). Tianyun 2026-12-08: keep as one $13.67M round (single Form D), dated 2014-07 (first announcement)."
@@ -120,7 +145,39 @@
       "LiveOak Venture Partners"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Alnilam",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "Elsewhere in the US",
+      "sector": "Enterprise Software",
+      "pitch_time": true,
+      "hook": "Developers love software containers. Operations teams have no good way to run them.",
+      "problem": "Developers are adopting containers fast, but operations teams lack commercial tools to manage them at scale.",
+      "product": "Software to monitor, script, start, stop and move containers across virtual machines and clouds. Private alpha; public beta next month.",
+      "team": "Two co-founders with operations-software backgrounds.",
+      "terms": "Raising $1M at a $5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Operations teams lacked management tools for Docker; few commercial solutions for managing it at scale",
+          "date": "2014-10",
+          "url": "https://techcrunch.com/2014/10/01/stackengine-emerges-from-stealth-to-add-operational-layer-for-docker/"
+        },
+        {
+          "field": "product",
+          "claim": "Scripts to start, stop or move containers; visibility into hosts and containers; across VMware VMs and cloud; scale to thousands; private alpha, public beta next month",
+          "date": "2014-10",
+          "url": "https://techcrunch.com/2014/10/01/stackengine-emerges-from-stealth-to-add-operational-layer-for-docker/"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founders both with operations backgrounds at three infrastructure-software companies",
+          "date": "2014-10",
+          "url": "https://www.siliconhillsnews.com/2014/10/02/stackengine-launches-in-austin-and-raises-1-million-in-funding/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
@@ -208,8 +265,49 @@
       "U.S. Venture Partners",
       "Glynn Capital Management"
     ],
-    "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_facts": [
+      {
+        "date": "2013-08",
+        "metric": "launch",
+        "value": "launched summer 2013",
+        "quote": "Apptimize launched last summer, pitching itself as an A/B testing platform ... tailored to mobile",
+        "sources": [
+          "https://techcrunch.com/2014/01/22/apptimize-seed-funding-visual-editor/"
+        ]
+      }
+    ],
+    "pitch_card": {
+      "codename": "Project Sagitta",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Testing changes made websites better. This brings live experiments to mobile apps.",
+      "problem": "Testing variations is vital on the web, but in mobile apps mostly only the largest developers can do it.",
+      "product": "A small code snippet lets developers switch experiments on and off. A new visual editor lets non-coders test changes.",
+      "team": "Led by a CEO from algorithmic trading.",
+      "terms": "Raising $2.1M at a $10.5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Investor statement: A/B testing has been vital to the web and should be more so on mobile; you should not have to be the largest app in the world to have that power",
+          "date": "2014-01",
+          "url": "https://techcrunch.com/2014/01/22/apptimize-seed-funding-visual-editor/"
+        },
+        {
+          "field": "product",
+          "claim": "A/B testing platform for mobile apps launched summer 2013: a small snippet of code; multiple experiments enabled and disabled at will; new WYSIWYG visual editor so product managers and non-technical staff can test small changes without coding",
+          "date": "2014-01",
+          "url": "https://techcrunch.com/2014/01/22/apptimize-seed-funding-visual-editor/"
+        },
+        {
+          "field": "team",
+          "claim": "CEO and co-founder had past experience in algorithmic trading",
+          "date": "2014-01",
+          "url": "https://techcrunch.com/2014/01/22/apptimize-seed-funding-visual-editor/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
@@ -311,7 +409,41 @@
       "Apple Tree Partners"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Skylark",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "Boston area",
+      "sector": "Healthcare",
+      "hook": "Tumor tests reveal a cancer's profile. This turns those results into treatment options.",
+      "problem": "Precision medicine is changing cancer care, but patients struggle to find trials and treatments matching their tumor.",
+      "product": "A website where patients pull in their molecular test results, learn what they mean, meet similar patients, and receive clinical-trial invitations directly. Trial sponsors could fill studies faster.",
+      "terms": "Raising $4M at a $20M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Company plan: harness molecular science to connect patients with relevant information, treatment options and similar patients; aims to help patients identify all relevant treatment options and bridge the gap to precision medicine, beginning in cancer",
+          "date": "2014-10",
+          "published": "2015-06",
+          "url": "https://www.biospace.com/b-cure-forward-b-receives-15-million-in-series-a-financing"
+        },
+        {
+          "field": "product",
+          "claim": "Planned multisided platform: patients retrieve molecular diagnostic results ordered by their physicians, access education, collaborate with other patients and investigate treatment options including clinical trials; trial invitations brought directly to patients; potential to fill trials more quickly for sponsors",
+          "date": "2014-10",
+          "published": "2015-09",
+          "url": "https://www.biospace.com/b-cure-forward-b-launches-precision-medicine-engagement-platform-for-cancer-patients"
+        },
+        {
+          "field": "product",
+          "claim": "Form D: equity round with first sale 2014-10-24; company incorporated 2012, no public launch until 2015 (private beta announced June 2015)",
+          "date": "2014-10",
+          "url": "https://www.sec.gov/Archives/edgar/data/1624526/000114036114042143/primary_doc.xml"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Tianyun 2026-12-08: keep; Apple Tree Partners is a venture fund, so its $4M seed counts as an outside round (not an accelerator deal)."
@@ -379,8 +511,60 @@
       "Rothenberg Ventures",
       "SherpaVentures"
     ],
-    "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_facts": [
+      {
+        "date": "2014-02",
+        "metric": "sales growth",
+        "value": "doubling every other month",
+        "quote": "Schwab added that sales are doubling every other month.",
+        "sources": [
+          "https://techcrunch.com/2014/02/06/bloomthat-funding/"
+        ]
+      },
+      {
+        "date": "2014-02",
+        "metric": "repeat orders",
+        "value": "two bouquets in the first 60 days",
+        "quote": "customers typically order two bouquets in their first 60 days",
+        "sources": [
+          "https://techcrunch.com/2014/02/06/bloomthat-funding/"
+        ]
+      },
+      {
+        "date": "2014-02",
+        "metric": "unit economics",
+        "value": "profitable per unit, not yet profitable overall",
+        "quote": "Bloomthat is profitable per unit, but the company hasn't reached bottom-line profitability yet.",
+        "sources": [
+          "https://techcrunch.com/2014/02/06/bloomthat-funding/"
+        ]
+      }
+    ],
+    "pitch_card": {
+      "codename": "Project Thuban",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "hook": "Curated flowers, hand-delivered in under two hours, ordered from your phone.",
+      "product": "A short curated menu of bouquets and plants in a mid-range price band. A florist assembles each order and a courier delivers it. New iPhone app.",
+      "traction": "Sales doubling every other month and profitable per order. Customers typically order twice in their first 60 days.",
+      "terms": "Raising $2M at a $10M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Four bouquets or two succulents, $35 to $65; a florist assembles the order and a bike messenger (cars in the suburbs) delivers it in about an hour and a half; burlap or tin packaging; just launched an iOS app; deliberately small curated selection",
+          "date": "2014-02",
+          "url": "https://techcrunch.com/2014/02/06/bloomthat-funding/"
+        },
+        {
+          "field": "traction",
+          "claim": "Sales doubling every other month; profitable per unit but not yet at the bottom line; customers typically order two bouquets in their first 60 days",
+          "date": "2014-02",
+          "url": "https://techcrunch.com/2014/02/06/bloomthat-funding/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Tianyun 2026-12-08: use FTD's $2.5M (net of cash acquired), flagged as an estimate."
@@ -499,7 +683,38 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Scaup",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Healthcare",
+      "hook": "Custom insoles, 3D-printed from a smartphone video of your foot.",
+      "product": "An app scans the foot from video; software adds weight and lifestyle data to print a custom insole. Doctors' patients first, then a cheaper consumer version.",
+      "team": "An industrial designer who built a 3D-printing factory, plus a repeat founder.",
+      "traction": "A beta program with 15 doctors launches within weeks.",
+      "terms": "Raising $1.8M at a $8.8M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "iOS/Android app scans the foot by video; processing algorithms plus weight, lifestyle and use data create a custom 3D-printed nylon insole; first targeting the medical market at about $300-500 for patients, with a consumer version around $100 planned for next year",
+          "date": "2014-01",
+          "url": "https://techcrunch.com/2014/01/27/sols-raises-1-75-million-to-make-3d-printed-shoe-insoles-both-sexy-mainstream/"
+        },
+        {
+          "field": "team",
+          "claim": "CEO has an industrial-design background, founded an earlier design-products company and built a factory for a 3D-printing company; co-founder previously co-founded another startup",
+          "date": "2014-01",
+          "url": "https://techcrunch.com/2014/01/27/sols-raises-1-75-million-to-make-3d-printed-shoe-insoles-both-sexy-mainstream/"
+        },
+        {
+          "field": "traction",
+          "claim": "Beta program launching in a couple of weeks with fifteen doctors",
+          "date": "2014-01",
+          "url": "https://techcrunch.com/2014/01/27/sols-raises-1-75-million-to-make-3d-printed-shoe-insoles-both-sexy-mainstream/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."

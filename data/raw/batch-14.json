@@ -100,8 +100,79 @@
       "Spark Capital",
       "Ospraie Ag Science"
     ],
-    "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_facts": [
+      {
+        "date": "2013-07",
+        "metric": "units in use / committed",
+        "value": "6 in use, about 12 more committed",
+        "quote": "The startup has six units now in use, McNamara said, with commitments by buyers for another dozen or so.",
+        "sources": [
+          "https://tarynplumb.blogspot.com/2013/07/shipping-containers-new-vehicle-for.html"
+        ]
+      },
+      {
+        "date": "2013-07",
+        "metric": "sales (past three months)",
+        "value": "about $450,000",
+        "quote": "The company has also closed on about $450,000 in sales over the past three months",
+        "sources": [
+          "https://tarynplumb.blogspot.com/2013/07/shipping-containers-new-vehicle-for.html"
+        ]
+      },
+      {
+        "date": "2013-07",
+        "metric": "unit price",
+        "value": "about $60,000",
+        "quote": "Customers buy the containers outright, at a cost of about $60,000 apiece.",
+        "sources": [
+          "https://tarynplumb.blogspot.com/2013/07/shipping-containers-new-vehicle-for.html"
+        ]
+      }
+    ],
+    "pitch_card": {
+      "codename": "Project Magnetite",
+      "year": 2013,
+      "stage": "Series A",
+      "region": "Boston area",
+      "sector": "Hardware",
+      "hook": "A complete farm inside a shipping container, growing leafy greens year-round almost anywhere.",
+      "product": "Insulated containers with hydroponic racks, LED lights and climate controls, simple enough for novice growers. Customers buy units outright.",
+      "team": "Two co-founders who designed hydroponic rooftop farms.",
+      "traction": "Six units in use, about a dozen more committed, and roughly $450,000 in sales over a recent three-month stretch.",
+      "terms": "Raising $1.2M at a $5.5M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, product",
+          "claim": "Recycled shipping container with insulation, hydroponic growing system, LED grow lights and environmental controls; harvest 365 days a year; grow food in any environment; monitoring lets a novice manage a full harvest",
+          "date": "2011-12",
+          "url": "https://www.kickstarter.com/projects/488253196/freight-farms-grow-fresh-food-in-any-environment"
+        },
+        {
+          "field": "product",
+          "claim": "Customers buy the containers outright (about $60,000 apiece)",
+          "date": "2013-07",
+          "url": "https://tarynplumb.blogspot.com/2013/07/shipping-containers-new-vehicle-for.html"
+        },
+        {
+          "field": "product",
+          "claim": "Turnkey container farm; no agricultural degree required",
+          "date": "2013-12",
+          "url": "https://vcnewsdaily.com/freight-farms/venture-capital-funding/chycjmtmvl"
+        },
+        {
+          "field": "team",
+          "claim": "Founders came up with the idea while consulting on hydroponic rooftop design; CEO had grown hydroponically",
+          "date": "2013-07",
+          "url": "https://tarynplumb.blogspot.com/2013/07/shipping-containers-new-vehicle-for.html"
+        },
+        {
+          "field": "traction",
+          "claim": "Six units in use, commitments for another dozen or so; about $450,000 in sales over the past three months",
+          "date": "2013-07",
+          "url": "https://tarynplumb.blogspot.com/2013/07/shipping-containers-new-vehicle-for.html"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. Correction (wrong date): entry 2013-11 -> 2013-12 (VC News Daily); press labels Series A / Series B, post-money estimates recomputed."
@@ -190,7 +261,38 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Knoll",
+      "year": 2014,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "hook": "Group workouts in parks and local spaces, cheaper the more often you go.",
+      "product": "App to find, book and pay for nearby classes from certified trainers who design their own workouts. Price per class falls with weekly attendance.",
+      "team": "A former consumer-internet CEO turned investor, plus a startup engineer.",
+      "traction": "Launching with about 30 weekly workouts at three locations.",
+      "terms": "Raising $6.5M at a $29.5M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, product",
+          "claim": "Marketplace for local group workouts in parks and indoor facilities; find, sign up and pay via app or website; certified trainers create their own workouts; drop-in price falls from $15 to $10 to $5 with weekly attendance; first week free",
+          "date": "2014-01",
+          "url": "https://techcrunch.com/2014/01/23/backed-with-9-8m-from-mayfield-fitmob-wants-to-reinvent-local-group-fitness/"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founders: a former consumer-internet CEO and venture investor, and a startup co-founder and former engineer",
+          "date": "2014-01",
+          "url": "https://techcrunch.com/2014/01/23/backed-with-9-8m-from-mayfield-fitmob-wants-to-reinvent-local-group-fitness/"
+        },
+        {
+          "field": "traction",
+          "claim": "Launching with about 30 workouts per week at three locations",
+          "date": "2014-01",
+          "url": "https://techcrunch.com/2014/01/23/backed-with-9-8m-from-mayfield-fitmob-wants-to-reinvent-local-group-fitness/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -246,7 +348,38 @@
       "Cherubic Ventures"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Gadwall",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "hook": "One inbox for every messaging app on your phone.",
+      "problem": "Conversations are scattered across many separate chat apps.",
+      "product": "Free phone app that gathers about ten chat services into one floating bubble with unread counts; tap to reply. New services take days to add.",
+      "team": "Repeat founders who sold a mobile startup and led mobile products at large tech companies.",
+      "terms": "Raising $2.3M at a $11.5M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, problem",
+          "claim": "Contacts and conversations spread across many separate apps: 'fragmented, siloed social experiences'",
+          "date": "2014-10",
+          "url": "https://techcrunch.com/2014/10/08/snowball-debuts-a-unified-inbox-for-all-your-messaging-apps/"
+        },
+        {
+          "field": "product",
+          "claim": "Free Android app combining notifications from about nine messaging services and SMS into one floating icon with unread counts; tap opens the app to reply; each integration takes about an hour plus a day or two of testing",
+          "date": "2014-10",
+          "url": "https://techcrunch.com/2014/10/08/snowball-debuts-a-unified-inbox-for-all-your-messaging-apps/"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founders sold an earlier mobile social games company to a large tech company and held mobile product roles at large tech companies",
+          "date": "2014-10",
+          "url": "https://techcrunch.com/2014/10/08/snowball-debuts-a-unified-inbox-for-all-your-messaging-apps/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. Correction (wrong outcome): acquired 0.5x -> shutdown $0 (team-only deal, no price)."
@@ -317,8 +450,49 @@
       "Susan Wojcicki",
       "Greg Badros"
     ],
-    "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_facts": [
+      {
+        "date": "2014-05",
+        "metric": "private beta",
+        "value": "50 kids, over half losing weight; about 200 users including parents",
+        "quote": "Private beta with 50 kids, over half of whom were losing weight",
+        "sources": [
+          "https://techcrunch.com/2014/05/05/kurbo-health-debuts-a-mobile-service-to-help-fight-childhood-obesity/"
+        ]
+      }
+    ],
+    "pitch_card": {
+      "codename": "Project Aster",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Healthcare",
+      "hook": "Mobile coaching that helps overweight kids and their families eat healthier.",
+      "problem": "Over 30% of US kids are overweight; clinic programs are costly, run during work hours and stigmatizing.",
+      "product": "Food diary, games and coaching built on a licensed clinical eating program. Free automated tier; paid text or live coaching.",
+      "traction": "In a 50-child private beta, more than half were losing weight.",
+      "terms": "Raising $1.8M at a $9M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Over 30% of US kids overweight; hospital programs costly, held during work hours and branded as 'obesity centers'",
+          "date": "2014-05",
+          "url": "https://techcrunch.com/2014/05/05/kurbo-health-debuts-a-mobile-service-to-help-fight-childhood-obesity/"
+        },
+        {
+          "field": "hook, product",
+          "claim": "Mobile subscription service with food diary, games, challenges and coaching for kids and families; adapts a long-used color-coded diet program licensed from a university clinic; free virtual coaching, $35/month text coaching, $85/month live coaching",
+          "date": "2014-05",
+          "url": "https://techcrunch.com/2014/05/05/kurbo-health-debuts-a-mobile-service-to-help-fight-childhood-obesity/"
+        },
+        {
+          "field": "traction",
+          "claim": "Private beta with 50 kids, over half of whom were losing weight",
+          "date": "2014-05",
+          "url": "https://techcrunch.com/2014/05/05/kurbo-health-debuts-a-mobile-service-to-help-fight-childhood-obesity/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. Correction (wrong date/round): the entry round is the May 2014 $1.8M seed (notes), not the July $5.83M Series A (which includes it). Total funding unchanged ($5.83M). Outcome stays WW's SEC asset price $3.063M (asset sale with an SEC price; failure either way). Removed pitch facts dated 2014-07 (after the corrected entry date)."
@@ -384,7 +558,36 @@
       "Bolt"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Ilmenite",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "Boston area",
+      "sector": "Hardware",
+      "hook": "Wine by the glass at home, without the rest of the bottle going bad.",
+      "problem": "Once a bottle is opened, the wine spoils quickly.",
+      "product": "A smart dispenser keeps opened wine fresh for weeks; a touchscreen shows wine details and pairings and takes reorders. Sells the device and refill wines.",
+      "team": "A serial entrepreneur with several successful companies and a veteran consumer-hardware engineer.",
+      "terms": "Raising $2.3M at a $11.3M post-money valuation",
+      "sources": [
+        {
+          "field": "problem, product",
+          "claim": "Refillable smart bottle keeps opened wine fresh up to 30 days; touchscreen shows wine history, food pairings and recommendations; reorder from the device; sells the bottle and wines (idea and plan only; no launch results used)",
+          "date": "2014",
+          "published": "2016-03-28",
+          "url": "https://techcrunch.com/2016/03/28/kuvee-raises-6-million-for-smart-wine-bottles/"
+        },
+        {
+          "field": "team",
+          "claim": "CEO is a serial entrepreneur who has started five successful businesses; co-founder is an engineer with 15+ years of experience who rose to principal engineer at a consumer robotics company",
+          "date": "2014",
+          "published": "2016-04-20",
+          "url": "https://gordon.tufts.edu/news-events/news/msem-alumnus-and-worlds-first-smart-wine-bottle"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -502,9 +705,49 @@
         "sources": [
           "https://www.geekwire.com/2014/picobrew-raises-1-2m/"
         ]
+      },
+      {
+        "date": "2014-05",
+        "metric": "order backlog",
+        "value": "420 Kickstarter units plus several hundred pre-orders",
+        "quote": "we have to work through our healthy order backlog of 420 Kickstarter units and then another several hundred pre-orders",
+        "sources": [
+          "https://www.geekwire.com/2014/picobrew-raises-1-2m/"
+        ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Kochab",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "Seattle area",
+      "sector": "Hardware",
+      "hook": "A countertop appliance that brews craft beer at the push of a button.",
+      "product": "Automates all-grain brewing in a few hours; web software logs each batch and shares recipes so beers can be repeated.",
+      "team": "Founders include former big-tech leaders who built mobile and wearable devices.",
+      "traction": "A crowdfunding pre-sale far above its goal, several hundred more pre-orders, first units shipping now.",
+      "terms": "Raising $2.8M at a $14M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, product",
+          "claim": "Fully automatic all-grain brewing system; add ingredients, set a recipe, beer in about 3.5 hours plus a week of fermentation; web software logs data and records recipes; brewers share and import recipes",
+          "date": "2014-05",
+          "url": "https://www.geekwire.com/2014/picobrew-raises-1-2m/"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founder spent nearly two decades at a large software company leading teams that developed PDAs, smartphones and wearable computing; another co-founder also a former employee there",
+          "date": "2014-05",
+          "url": "https://www.geekwire.com/2014/picobrew-raises-1-2m/"
+        },
+        {
+          "field": "traction",
+          "claim": "Obliterated its crowdfunding goal, raising $661,026; backlog of 420 crowdfunding units plus several hundred pre-orders; started shipping last week; 16 employees",
+          "date": "2014-05",
+          "url": "https://www.geekwire.com/2014/picobrew-raises-1-2m/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -583,7 +826,31 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Mirach",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "Los Angeles area",
+      "sector": "Enterprise Software",
+      "hook": "Turn any internet-connected TV into a smart digital sign that runs apps.",
+      "product": "Display software for shops, restaurants and cafes, with apps that show live social media posts; outside developers can build and sell apps. Monthly fee per location, cheaper if screens carry ads.",
+      "traction": "Hundreds of business customers in 40 cities; 30 employees.",
+      "terms": "Raising $2.5M at a $12.5M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, product",
+          "claim": "Software-driven display platform for any off-the-shelf internet-connected TV; apps pull in social media activity; SDK lets developers build and sell apps; monthly fee per location from $99 with advertising, $299 without",
+          "date": "2014-04",
+          "url": "https://techcrunch.com/2014/04/17/enplug-2-5m"
+        },
+        {
+          "field": "traction",
+          "claim": "Customers in 40 cities and hundreds of businesses; 30 employees",
+          "date": "2014-04",
+          "url": "https://techcrunch.com/2014/04/17/enplug-2-5m"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -674,8 +941,49 @@
       "Accenture Ventures",
       "Oren Etzioni"
     ],
-    "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_facts": [
+      {
+        "date": "2014-12",
+        "metric": "customers",
+        "value": "two large ecommerce companies",
+        "quote": "two large ecommerce companies",
+        "sources": [
+          "https://prnewswire.com/news-releases/on-demand-insights-platform-spare5-secures-325-million-from-nea-foundry-group-and-madrona-venture-group-300005890.html"
+        ]
+      }
+    ],
+    "pitch_card": {
+      "codename": "Project Tuff",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "Seattle area",
+      "sector": "Enterprise Software",
+      "hook": "An app that pays vetted people for quick expert tasks in their spare time.",
+      "problem": "Online stores need accurate image tags and clean product data so shoppers can find things.",
+      "product": "Matches users to short tagging and data tasks by experience, hobbies and answer quality.",
+      "team": "Consumer-internet product and engineering veterans, built inside a venture firm's startup studio.",
+      "terms": "Raising $3.2M at a $16.2M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, product",
+          "claim": "Mobile app pays users for short 'expert insights' tasks in their spare time; matches users to tasks by experience, hobbies and response quality on dozens of criteria",
+          "date": "2014-12",
+          "url": "https://prnewswire.com/news-releases/on-demand-insights-platform-spare5-secures-325-million-from-nea-foundry-group-and-madrona-venture-group-300005890.html"
+        },
+        {
+          "field": "problem",
+          "claim": "Ecommerce companies need accurate, detailed image descriptions and clean data so customers can find products",
+          "date": "2014-12",
+          "url": "https://prnewswire.com/news-releases/on-demand-insights-platform-spare5-secures-325-million-from-nea-foundry-group-and-madrona-venture-group-300005890.html"
+        },
+        {
+          "field": "team",
+          "claim": "Founding team includes former product and engineering leaders from several consumer-internet companies; first spinout of a venture firm's startup studio",
+          "date": "2014-12",
+          "url": "https://prnewswire.com/news-releases/on-demand-insights-platform-spare5-secures-325-million-from-nea-foundry-group-and-madrona-venture-group-300005890.html"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -789,7 +1097,38 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Khamsin",
+      "year": 2014,
+      "stage": "Series A",
+      "region": "Elsewhere in the US",
+      "sector": "Consumer",
+      "hook": "A social network with no ads that never sells its users' data.",
+      "problem": "Mainstream social networks are built around advertising and user data.",
+      "product": "Simple network allowing real or anonymous identities, still in invite-only beta. Revenue will come from small paid features; ads and data sales are legally ruled out.",
+      "traction": "Invite requests surged last month, peaking at tens of thousands an hour.",
+      "terms": "Raising $5.5M at a $25.1M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "CEO describes the modern internet as a 'giant billboard'; positioned against ad-driven platforms",
+          "date": "2014-10",
+          "url": "https://techcrunch.com/2014/10/23/ello-raises-5-5-million-legally-files-as-public-benefit-corp-meaning-no-ads-ever/"
+        },
+        {
+          "field": "hook, product",
+          "claim": "Ad-free network allowing real or anonymous identities, in beta; will not sell ads or user data; plans revenue from small-priced features; legal structure makes ads and data sales impossible",
+          "date": "2014-10",
+          "url": "https://techcrunch.com/2014/10/23/ello-raises-5-5-million-legally-files-as-public-benefit-corp-meaning-no-ads-ever/"
+        },
+        {
+          "field": "traction",
+          "claim": "Reportedly about 40,000 invite requests an hour at its peak in September",
+          "date": "2014-09",
+          "url": "https://techcrunch.com/2014/10/23/ello-raises-5-5-million-legally-files-as-public-benefit-corp-meaning-no-ads-ever/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. Second outcome source added (TLNT Holdings release, Dec 2019)."
@@ -933,7 +1272,44 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Haboob",
+      "year": 2014,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Healthcare",
+      "hook": "AI that suggests diagnoses and next steps from a vast medical knowledge map.",
+      "problem": "Care is costly and uneven; nurses and front-line staff need fast help choosing tests and treatments.",
+      "product": "A knowledge graph built from textbooks, journals, public data and anonymized records, sold as APIs inside hospital and insurer systems.",
+      "traction": "10 to 20 hospitals, health systems and insurers are piloting it.",
+      "terms": "Raising $9M at a $40.9M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Health care delivery lacking in quality and affordability; aims to let nurses and physician assistants give higher-quality care at lower cost",
+          "date": "2014-01",
+          "url": "https://www.healthcareittoday.com/2014/01/08/lumiata-raises-4-million-in-series-a-financing-from-khosla-ventures/"
+        },
+        {
+          "field": "hook, product",
+          "claim": "Medical graph-based predictive analytics engine: predictions about symptoms, medications, risk factors and diagnoses; delivered via APIs into hospital and insurer systems; built from textbooks, journals, public health data and de-identified records",
+          "date": "2014-01",
+          "url": "https://www.healthcareittoday.com/2014/01/08/lumiata-raises-4-million-in-series-a-financing-from-khosla-ventures/"
+        },
+        {
+          "field": "problem, product",
+          "claim": "Nurses use the tool before and during visits to guide lab test orders and procedure recommendations; data from textbooks, journals, CDC, NIH and de-identified records",
+          "date": "2014-01",
+          "url": "https://medcitynews.com/2014/01/inspired-google-facebook-predictive-analytics-platform-raises-4m-khosla-ventures/"
+        },
+        {
+          "field": "traction",
+          "claim": "10 to 20 hospitals, health systems and payers are piloting the platform",
+          "date": "2014-01",
+          "url": "https://medcitynews.com/2014/01/inspired-google-facebook-predictive-analytics-platform-raises-4m-khosla-ventures/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -992,7 +1368,35 @@
       "Ming Tsai"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Cove",
+      "year": 2015,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "hook": "Live, interactive food shows that anyone can host, alongside professional chefs.",
+      "product": "A live video network and app for food lovers. Hosts mix video, photos and clips, switch between cameras, and chat with viewers in real time without delay.",
+      "team": "Two co-founders with long experience building consumer video products at scale.",
+      "terms": "Raising $4.6M at a $21M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, product",
+          "claim": "Live, interactive video community and app for foodies; mixes professional cooks with an open platform where anyone can host a food show; mix videos, photos and GIFs into live broadcasts; no-delay two-way chat; multiple cameras (idea and plan only; no launch results used)",
+          "date": "2015-09",
+          "published": "2016-03-09",
+          "url": "https://techcrunch.com/2016/03/09/nom-com-a-foodie-focused-live-video-network-from-youtubes-steve-chen-launches-with-4-7m"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founders: the first head of engineering at a leading online video site, and a co-founder of that site",
+          "date": "2015-09",
+          "published": "2016-03-09",
+          "url": "https://techcrunch.com/2016/03/09/nom-com-a-foodie-focused-live-video-network-from-youtubes-steve-chen-launches-with-4-7m"
+        }
+      ],
+      "pitch_time": true,
+      "later_sources": true
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."

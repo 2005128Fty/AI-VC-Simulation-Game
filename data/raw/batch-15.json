@@ -114,7 +114,38 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Dipper",
+      "year": 2015,
+      "stage": "Series A",
+      "region": "New York area",
+      "sector": "Fintech",
+      "hook": "Commercial real estate still raises money by phone and spreadsheet. This moves it online.",
+      "problem": "Billions in property capital sit in spreadsheets, and investors and operators still meet deals offline.",
+      "product": "A technology platform that connects institutional investors with commercial real estate deals.",
+      "traction": "About 50 family offices and endowments have joined; a large family office committed a nine-figure backstop.",
+      "terms": "Raising $17.3M at a $78.7M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Billions in real estate capital managed in spreadsheets; deals still happen offline by phone and email",
+          "date": "2015-03",
+          "url": "https://techcrunch.com/2015/03/24/cadre/"
+        },
+        {
+          "field": "product",
+          "claim": "A technology-driven framework connecting institutional capital with real estate opportunities",
+          "date": "2015-03",
+          "url": "https://techcrunch.com/2015/03/24/cadre/"
+        },
+        {
+          "field": "traction",
+          "claim": "Brought 50 family offices and endowments onto its platform; secured a $250 million backstop from a large family office",
+          "date": "2015-03",
+          "url": "https://techcrunch.com/2015/03/24/cadre/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -205,9 +236,49 @@
         "sources": [
           "https://techcrunch.com/2015/06/08/connected-car-startup-vinli-raises-6-5m-from-samsung-cox-automotive-and-more/"
         ]
+      },
+      {
+        "date": "2015-06",
+        "metric": "device price",
+        "value": "$100 (cut from $150)",
+        "quote": "cut the $150 unit to $100",
+        "sources": [
+          "https://techcrunch.com/2015/06/08/connected-car-startup-vinli-raises-6-5m-from-samsung-cox-automotive-and-more/"
+        ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Junco",
+      "year": 2015,
+      "stage": "Series A",
+      "region": "Elsewhere in the US",
+      "sector": "Transportation",
+      "hook": "A plug-in device that turns older cars into connected cars.",
+      "problem": "Most cars on the road predate smart dashboards.",
+      "product": "A small device for the car's standard diagnostic port adds GPS, LTE and Wi-Fi, plus an open app platform for developers. About $100 each.",
+      "traction": "About 1,000 developers signed up; 20 apps are planned at launch, with 120 more in development.",
+      "terms": "Raising $6.5M at a $29.5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Aimed at cars bought before infotainment systems became smart",
+          "date": "2015-06",
+          "url": "https://techcrunch.com/2015/06/08/connected-car-startup-vinli-raises-6-5m-from-samsung-cox-automotive-and-more/"
+        },
+        {
+          "field": "product",
+          "claim": "Sensor plugs into the OBD II port; includes GPS, LTE and a WiFi hotspot; open app platform; unit price cut from $150 to $100",
+          "date": "2015-06",
+          "url": "https://techcrunch.com/2015/06/08/connected-car-startup-vinli-raises-6-5m-from-samsung-cox-automotive-and-more/"
+        },
+        {
+          "field": "traction",
+          "claim": "1,000 developers building apps; 20 apps expected at the August launch and 120 more in development",
+          "date": "2015-06",
+          "url": "https://techcrunch.com/2015/06/08/connected-car-startup-vinli-raises-6-5m-from-samsung-cox-automotive-and-more/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -276,7 +347,38 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Mintaka",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Salespeople drown in emails, meetings and follow-ups. This workspace remembers for them.",
+      "problem": "A rep's accounts create thousands of signals a month, scattered across email, calendars, spreadsheets and the CRM.",
+      "product": "Online workspace that drafts thank-you notes, confirms meetings and uses machine learning to suggest follow-ups. Sold bottom-up to mid-size companies.",
+      "traction": "About 70 active beta users, including two well-known software companies.",
+      "terms": "Raising $2.5M at a $12.5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "A salesperson's book of business generates more than 5,000 signals a month across email, calendars, spreadsheets, CRM and phones",
+          "date": "2016-05",
+          "url": "https://techcrunch.com/2016/05/24/ex-%c2%adgooglers-raise-2-5-million-for-pattern-a-friendly-workspace-for-salespeople/"
+        },
+        {
+          "field": "product",
+          "claim": "Drafts thank-you notes, automatic meeting confirmations, machine-learning follow-up suggestions; bottom-up sale to mid-size businesses",
+          "date": "2016-05",
+          "url": "https://techcrunch.com/2016/05/24/ex-%c2%adgooglers-raise-2-5-million-for-pattern-a-friendly-workspace-for-salespeople/"
+        },
+        {
+          "field": "traction",
+          "claim": "70 active users; early users include DataDog and Zendesk",
+          "date": "2016-05",
+          "url": "https://techcrunch.com/2016/05/24/ex-%c2%adgooglers-raise-2-5-million-for-pattern-a-friendly-workspace-for-salespeople/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -327,12 +429,47 @@
     "real_investors": [
       "Index Ventures"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Yucca",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Everyone at work has ideas, but most go unshared. This makes writing them easy.",
+      "product": "A workplace platform for long-form writing: tutorials, specs, memos and onboarding docs. Posts start team-chat discussions, and built-in assistants help tighten prose. Free beta; monthly paid plans to follow.",
+      "team": "A four-person team led by a repeat consumer-app founder and former large-tech engineer.",
+      "terms": "Raising $1.2M at a $6M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Platform for writing long-form content at work (tutorials, specs, memos, onboarding docs); Discuss on Slack button; writing assistants; free private beta, plans to charge monthly",
+          "date": "2016-06",
+          "url": "https://techcrunch.com/2016/06/07/bold/"
+        },
+        {
+          "field": "team",
+          "claim": "Four-person team; founder previously ran a consumer app startup and worked at Google",
+          "date": "2016-06",
+          "url": "https://techcrunch.com/2016/06/07/bold/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
     },
-    "research_notes": "WEAK SPOTS: (1) Date judgment: Form D first sale Dec 28, 2015 vs first press report Jun 7, 2016 (about 5 months 10 days later, so the press date is used and the company is in the 2016 pool; if a verifier counts it as over 6 months, it would move to 2015). (2) SEC amount $1.2M (Sep 2016 amendment) vs press $1M. (3) Acqui-hire coded as $0 shutdown (no price; the product shut down). Founder is a co-founder of an earlier anonymous-app company that is already in the game (Secret, Inc.); the pitch card must not hint at it. Product at the round: long-form writing platform for work, in free private beta, Slack 'Discuss' button, writing 'assistants'; plans per-use monthly pricing. No traction metrics reported before the round. Mix rule: shutdown, failure."
+    "research_notes": "WEAK SPOTS: (1) Date judgment: Form D first sale Dec 28, 2015 vs first press report Jun 7, 2016 (about 5 months 10 days later, so the press date is used and the company is in the 2016 pool; if a verifier counts it as over 6 months, it would move to 2015). (2) SEC amount $1.2M (Sep 2016 amendment) vs press $1M. (3) Acqui-hire coded as $0 shutdown (no price; the product shut down). Founder is a co-founder of an earlier anonymous-app company that is already in the game (Secret, Inc.); the pitch card must not hint at it. Product at the round: long-form writing platform for work, in free private beta, Slack 'Discuss' button, writing 'assistants'; plans per-use monthly pricing. No traction metrics reported before the round. Mix rule: shutdown, failure.",
+    "pitch_facts": [
+      {
+        "date": "2016-06",
+        "metric": "employees",
+        "value": "4",
+        "quote": "his four-person team pulled in $1 million from Index Ventures",
+        "sources": [
+          "https://techcrunch.com/2016/06/07/bold/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0290",
@@ -378,7 +515,39 @@
       "General Catalyst",
       "Slack Fund"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Larch",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Ask a bot a question, and it finds the answer in your work documents.",
+      "product": "A fully automated assistant that searches a user's work documents and other data to answer questions. Still in stealth.",
+      "team": "Founded by a former vice president of product at a popular productivity app, with colleagues from the same company.",
+      "traction": "Pre-launch; launch planned later this year.",
+      "pitch_time": true,
+      "terms": "Raising $3M at a $15M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Productivity app in stealth; users find things in work documents and other data by asking the bot questions; fully automated",
+          "date": "2016-07",
+          "url": "https://techcrunch.com/2016/07/07/bot-or-not/"
+        },
+        {
+          "field": "team",
+          "claim": "Started by a team of ex-Evernoters; CEO is Evernote's former VP of product",
+          "date": "2016-07",
+          "url": "https://techcrunch.com/2016/07/07/bot-or-not/"
+        },
+        {
+          "field": "traction",
+          "claim": "Still in stealth; should launch later this year",
+          "date": "2016-07",
+          "url": "https://techcrunch.com/2016/07/07/bot-or-not/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -452,7 +621,38 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Columbine",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Fintech",
+      "hook": "Point-of-care loans, so patients and pet owners don't skip care over cost.",
+      "problem": "Nearly half of US patients skip elective care when out-of-pocket costs top $1,000.",
+      "product": "Online marketplace to book and pay, with clinic loans from under 7% APR. Veterinary care first, human care next.",
+      "traction": "About 160,000 people used the pet-care site in its first two weeks.",
+      "terms": "Raising $5M at a $24.8M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "45 percent of US patients knowingly skip elective care when out-of-pocket costs exceed $1,000",
+          "date": "2016-10",
+          "url": "https://techcrunch.com/2016/10/19/finrise-just-raised-5-4-million-to-lend-money-to-people-at-doctors-offices/"
+        },
+        {
+          "field": "product",
+          "claim": "Healthcare marketplace for booking and payments; loans from 6.95% APR directly from the doctor's office; launched in veterinary offices, human care next",
+          "date": "2016-10",
+          "url": "https://techcrunch.com/2016/10/19/finrise-just-raised-5-4-million-to-lend-money-to-people-at-doctors-offices/"
+        },
+        {
+          "field": "traction",
+          "claim": "160,000 people interacted with the veterinary site in the two weeks since launch",
+          "date": "2016-10",
+          "url": "https://techcrunch.com/2016/10/19/finrise-just-raised-5-4-million-to-lend-money-to-people-at-doctors-offices/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. Tianyun 2026-12-07: subtract the documented loans: entry 5.4M -> 4,960,076; total funding 4,960,076; value 0.5x = 2,480,038."
@@ -517,7 +717,38 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Nunki",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "See which software similar companies use, and pay less for it.",
+      "problem": "Every tool category has dozens of options, and learning what peers use means asking around.",
+      "product": "A database of company software stacks that compares similar companies and recommends tools. Members get negotiated discounts and see typical discounts for their size.",
+      "traction": "Some larger companies already use it.",
+      "terms": "Raising $4M at a $20M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Companies paralyzed by choice (30 different marketing solutions); finding out what others used meant asking around",
+          "date": "2016-02",
+          "url": "https://techcrunch.com/2016/02/02/siftery-a-database-of-what-services-companies-are-using-raises-4m/"
+        },
+        {
+          "field": "product",
+          "claim": "Database of the services companies use; compares similar software stacks and recommends alternatives; negotiates discounts for members and aggregates discount data",
+          "date": "2016-02",
+          "url": "https://techcrunch.com/2016/02/02/siftery-a-database-of-what-services-companies-are-using-raises-4m/"
+        },
+        {
+          "field": "traction",
+          "claim": "Some of the bigger companies have been using it",
+          "date": "2016-02",
+          "url": "https://techcrunch.com/2016/02/02/siftery-a-database-of-what-services-companies-are-using-raises-4m/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -658,7 +889,32 @@
       "Vulcan Ventures"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Yarrow",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "Los Angeles area",
+      "sector": "Hardware",
+      "hook": "Affordable personal robots built to improve people's wellness and quality of life.",
+      "product": "Robots that use machine perception, cognition and learning to support human wellness. In early development.",
+      "team": "Co-founded by a former chief technology officer of a consumer robotics company and a university professor who researches robotics and neuroscience.",
+      "pitch_time": true,
+      "terms": "Raising $3.8M at a $19M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Developing affordable personal robots that improve human wellness and quality of life, using machine perception, cognition and learning",
+          "date": "2016-10",
+          "url": "https://socaltech.com/embodied_gets_funding_from_intel_for_personal_robots/s-0067745.html"
+        },
+        {
+          "field": "team",
+          "claim": "Founded by former iRobot CTO Paolo Pirjanian and USC robotics and neuroscience professor Maja Mataric",
+          "date": "2016-10",
+          "url": "https://socaltech.com/embodied_gets_funding_from_intel_for_personal_robots/s-0067745.html"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -739,7 +995,39 @@
       "AXA Strategic Ventures"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Albireo",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Healthcare",
+      "hook": "A private, digital alternative to rehab for heavy drinkers who still hold down jobs.",
+      "problem": "Many heavy drinkers earn good salaries but never seek help, since they don't think they have a problem.",
+      "product": "Telehealth program guiding users through a continuum of care, sold to employers. Launching next year.",
+      "team": "A repeat digital-health founder and a veteran addiction psychiatrist as medical chief.",
+      "pitch_time": true,
+      "terms": "Raising $2.5M at a $12.5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Many binge drinkers hold jobs earning $75,000 or more (CDC); many heavy drinkers don't seek help because they don't view themselves as heavy drinkers",
+          "date": "2016-11",
+          "url": "https://medcitynews.com/2016/11/michael-laskoff-digital-health-startup/"
+        },
+        {
+          "field": "product",
+          "claim": "Telehealth support for heavy drinkers as a private alternative to rehab; takes users through a continuum of care; employers are target customers; launch targeted for mid-2017",
+          "date": "2016-11",
+          "url": "https://medcitynews.com/2016/11/michael-laskoff-digital-health-startup/"
+        },
+        {
+          "field": "team",
+          "claim": "Founder previously founded a digital behavioral health company; CMO is an addiction psychiatrist with 30+ years in the field",
+          "date": "2016-11",
+          "url": "https://medcitynews.com/2016/11/michael-laskoff-digital-health-startup/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -854,7 +1142,38 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Bushtit",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "Elsewhere in the US",
+      "sector": "Hardware",
+      "hook": "A dedicated small rocket, so small satellites stop waiting years for a shared ride.",
+      "problem": "Small satellites ride along on big shared launches, must fit fixed slots and can wait years.",
+      "product": "Small rockets carrying one 20–40 kg payload, with a reusable first stage, built to fly often.",
+      "traction": "Dozens of suborbital test flights done; orbital tests planned this year.",
+      "terms": "Raising $1M at a $5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Satellites wait long for rides; shared launches require fitting container slots, with delays stretching to years",
+          "date": "2016-04",
+          "url": "https://techcrunch.com/2016/04/26/vector-space-systems-aims-to-launch-satellites-by-the-hundreds/"
+        },
+        {
+          "field": "product",
+          "claim": "Small rockets with a single 20-40 kg payload; reusable first stage via aerial recovery; could launch weekly or every few days",
+          "date": "2016-04",
+          "url": "https://techcrunch.com/2016/04/26/vector-space-systems-aims-to-launch-satellites-by-the-hundreds/"
+        },
+        {
+          "field": "traction",
+          "claim": "Dozens of sub-orbital flights made; orbital deployment test expected later in 2016",
+          "date": "2016-04",
+          "url": "https://techcrunch.com/2016/04/26/vector-space-systems-aims-to-launch-satellites-by-the-hundreds/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -967,7 +1286,43 @@
       "Rockwell Automation"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Snipe",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "Elsewhere in the US",
+      "sector": "Hardware",
+      "hook": "Factory robots that any worker can set up, with no programmer needed.",
+      "problem": "Small and mid-size manufacturers struggle to automate: industrial robots need costly specialist programmers.",
+      "product": "Software, from the founders' university research, that lets non-programmers configure industrial robot arms for new jobs.",
+      "team": "A PhD roboticist who built the core technology, and a former university technology-transfer official.",
+      "pitch_time": true,
+      "later_sources": true,
+      "terms": "Raising $1.8M at a $8.8M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Aim: help small and mid-sized companies deploy robots; software meant for non-programmers",
+          "date": "2016",
+          "published": "2017-10-11",
+          "url": "https://technical.ly/baltimore/2017/10/11/ready-robotics-arnold-deal"
+        },
+        {
+          "field": "problem, product",
+          "claim": "Johns Hopkins spinout founded in 2016 from PhD research; software lets clients configure industrial robots without specialised coding expertise, reducing the cost of hiring robotics engineers",
+          "date": "2016",
+          "published": "2020-02-26",
+          "url": "https://globalventuring.com/university/ready-robotics-tees-up-23m/"
+        },
+        {
+          "field": "team",
+          "claim": "Technology emerged from Kel Guerin's PhD research at Johns Hopkins; co-founder and CEO Ben Gibbs is a former Hopkins tech-transfer official",
+          "date": "2016",
+          "published": "2020-02-26",
+          "url": "https://globalventuring.com/university/ready-robotics-tees-up-23m/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. Correction: Series A and B post-money now reported ($32.5M, $70M, Forbes citing PitchBook); the $42M figure was total funding. Value stays $0."
@@ -1057,7 +1412,38 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Andesite",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "Los Angeles area",
+      "sector": "Media",
+      "hook": "A new studio building fully interactive virtual-reality worlds for every major headset.",
+      "product": "Virtual- and mixed-reality experiences that viewers can step into and fully interact with.",
+      "team": "Gaming and film veterans: a former game-publisher vice president, an animation studio's VR lead and a theme-park writer.",
+      "traction": "Already doing VR projects for a large software company and a major media company.",
+      "terms": "Raising $3M at a $15M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Specialises in virtual reality and mixed reality experiences; builds fully dimensional spaces in which viewers can completely interact; targets all major platforms",
+          "date": "2016-05",
+          "url": "https://mcvuk.com/development-news/dreamworks-veterans-form-new-vr-firm-spaces/"
+        },
+        {
+          "field": "team",
+          "claim": "Headed by former THQ VP Shiraz Akmal and DreamWorks Animation VR lead Brad Herman; executive creative director wrote for TV and theme park attractions",
+          "date": "2016-05",
+          "url": "https://mcvuk.com/development-news/dreamworks-veterans-form-new-vr-firm-spaces/"
+        },
+        {
+          "field": "traction",
+          "claim": "Already working on VR projects for Microsoft, NBCUniversal and others",
+          "date": "2016-05",
+          "url": "https://www.pocketgamer.com/news/dreamworks-veterans-come-together-to-form-new-vr-outfit-spaces"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. All game-driving checks confirmed."
@@ -1201,7 +1587,43 @@
       "The Venture Reality Fund"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Musca",
+      "year": 2016,
+      "stage": "Seed",
+      "region": "Seattle area",
+      "sector": "Consumer",
+      "hook": "A virtual-reality hangout where friends anywhere can meet and play games together.",
+      "problem": "Online socializing has become passive, with no digital 'third place' to hang out outside home and work.",
+      "product": "A social VR space with simple group sports games for consumer headsets. First release in development.",
+      "team": "Six game veterans from a large tech company's headset team.",
+      "pitch_time": true,
+      "later_sources": true,
+      "terms": "Raising $815K at a $4.1M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Founder saw online interaction becoming delayed and passive, with no equivalent of the 'third place'; wanted a place to hang out and play games together across the world or next door",
+          "date": "2016",
+          "published": "2021-12-07",
+          "url": "https://sequoiacap.com/article/nick-fajt-rec-room-spotlight"
+        },
+        {
+          "field": "product",
+          "claim": "First game built in just under 100 days in early 2016 for VR headsets; a set of sports-style VR games, launched publicly June 1, 2016",
+          "date": "2016",
+          "published": "2021-12-07",
+          "url": "https://sequoiacap.com/article/nick-fajt-rec-room-spotlight"
+        },
+        {
+          "field": "team",
+          "claim": "Founder left Microsoft in winter 2016 after nearly eight years (HoloLens/Gravity team) and assembled five former colleagues; six people at founding",
+          "date": "2016",
+          "published": "2021-12-07",
+          "url": "https://sequoiacap.com/article/nick-fajt-rec-room-spotlight"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-07. Tianyun 2026-12-07: keep; the entry Form D ticks Debt plus Security to be Acquired (convertible-note filing), not debt-only."

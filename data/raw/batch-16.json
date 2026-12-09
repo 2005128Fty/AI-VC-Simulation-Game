@@ -101,7 +101,38 @@
       "TiVo",
       "Duke University"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Lupus",
+      "year": 2013,
+      "stage": "Series A",
+      "region": "Boston area",
+      "sector": "Media",
+      "hook": "TV ads are still sold the old way. This brings online-style ad buying to TV.",
+      "problem": "TV advertising has been linear since broadcasting began; operators need new models to capture digital ad spending.",
+      "product": "An ad exchange for interactive TV and video, with real-time contextual bidding and interactive placements.",
+      "team": "Two ad-tech executives with product, operations and revenue-growth experience.",
+      "terms": "Raising $2.5M at a $11.2M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "TV advertising has been linear since the beginning of broadcast; operators need to move beyond linear ad models to capture digital ad spending",
+          "date": "2013-03",
+          "url": "https://vcnewsdaily.com/clypd/venture-capital-funding/pvjccrtjgz"
+        },
+        {
+          "field": "product",
+          "claim": "Interactive television and video ad exchange; real-time bidding using deeply contextual information and interactive placements",
+          "date": "2013-03",
+          "url": "https://vcnewsdaily.com/clypd/venture-capital-funding/pvjccrtjgz"
+        },
+        {
+          "field": "team",
+          "claim": "Founder/CEO and co-founder are former PayPal Media Network executives with ad-tech, operations, product, business development and revenue-growth experience",
+          "date": "2013-03",
+          "url": "https://vcnewsdaily.com/clypd/venture-capital-funding/pvjccrtjgz"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
@@ -250,12 +281,63 @@
       "Liberty Oilfield Services",
       "United Airlines Ventures"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Chickadee",
+      "year": 2013,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Hardware",
+      "hook": "Cheap, long-lasting batteries to store wind and solar power on the grid.",
+      "problem": "Wind and solar output swings with weather; grid storage must be cheap, durable and powerful.",
+      "product": "Batteries using cheap pigment-based electrodes and water-based electrolytes; lab tests kept over 80% capacity after tens of thousands of cycles.",
+      "team": "Led by the materials scientist who developed the electrode at university.",
+      "pitch_time": true,
+      "later_sources": true,
+      "terms": "Raising $1M at a $4.7M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Wind and solar output can drop sharply with weather; storage must be efficient, durable, high-power, rechargeable and cheap",
+          "date": "2011-11",
+          "url": "https://sciencedaily.com/releases/2011/11/111123151916.htm"
+        },
+        {
+          "field": "product",
+          "claim": "Electrode made from inexpensive precursors with a water-based electrolyte; survived 40,000 charge cycles retaining over 80 percent of capacity",
+          "date": "2011-11",
+          "url": "https://sciencedaily.com/releases/2011/11/111123151916.htm"
+        },
+        {
+          "field": "product",
+          "claim": "The company uses the inexpensive pigment Prussian blue as the electrode active material with an aqueous sodium electrolyte, for grid storage",
+          "date": "2013",
+          "published": "2014-04-01",
+          "url": "https://physicstoday.aip.org/news/grid-scale-battery-research-flows-with-arpa-e-support"
+        },
+        {
+          "field": "team",
+          "claim": "Colin Wessells, lead author who synthesized the electrode material as a Stanford materials science graduate student; later CEO of the company",
+          "date": "2011-11",
+          "url": "https://sciencedaily.com/releases/2011/11/111123151916.htm"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
-    "research_notes": "WEAK SPOTS: (1) Entry is the Jan 2013 $1,025,000 Series A from the first Form D (no press; stealth); check no earlier outside money (incorporated 2012, Stanford PhD founder). (2) Global Corporate Venturing (Jul 2020) says 'more than $70m' raised by then, but Form Ds through the Series D sum to only $28.9M (with the press $35M Series D, about $50M); the gap may be ARPA-E grants (not equity), later Series D closings, or rounds with no Form D between 2013 and 2016. Missing rounds would only add dilution; the outcome is $0 either way. (3) Series D uses the SEC $13,732,097 (rule b), not the press $35M. (4) Labels for the 2017 (C) and 2021 (E) rounds are assumed from order. (5) The Series F Form D ticks Equity and Debt with no split, so all counted as equity (total_funding_estimated). (6) Total funding = sum of Form D amounts plus the press $55.4M F top-up = $331,340,682; Latitude Media says 'over $363 million'; investors named in opened sources: Khosla, Prelude (Form D director), ABB, Volta, NanoDimension, Chevron (GCV) and Liberty Oilfield Services and United Airlines (Latitude). (7) HQ at entry: Palo Alto, CA (Form D); later Santa Clara, CA."
+    "research_notes": "WEAK SPOTS: (1) Entry is the Jan 2013 $1,025,000 Series A from the first Form D (no press; stealth); check no earlier outside money (incorporated 2012, Stanford PhD founder). (2) Global Corporate Venturing (Jul 2020) says 'more than $70m' raised by then, but Form Ds through the Series D sum to only $28.9M (with the press $35M Series D, about $50M); the gap may be ARPA-E grants (not equity), later Series D closings, or rounds with no Form D between 2013 and 2016. Missing rounds would only add dilution; the outcome is $0 either way. (3) Series D uses the SEC $13,732,097 (rule b), not the press $35M. (4) Labels for the 2017 (C) and 2021 (E) rounds are assumed from order. (5) The Series F Form D ticks Equity and Debt with no split, so all counted as equity (total_funding_estimated). (6) Total funding = sum of Form D amounts plus the press $55.4M F top-up = $331,340,682; Latitude Media says 'over $363 million'; investors named in opened sources: Khosla, Prelude (Form D director), ABB, Volta, NanoDimension, Chevron (GCV) and Liberty Oilfield Services and United Airlines (Latitude). (7) HQ at entry: Palo Alto, CA (Form D); later Santa Clara, CA.",
+    "pitch_facts": [
+      {
+        "date": "2011-11",
+        "metric": "electrode cycle life in lab tests",
+        "value": "over 80% of capacity after 40,000 cycles",
+        "quote": "survived 40,000 cycles of charging and discharging",
+        "sources": [
+          "https://sciencedaily.com/releases/2011/11/111123151916.htm"
+        ]
+      }
+    ]
   },
   {
     "id": "c0302",
@@ -311,12 +393,54 @@
       "notes": "CoinTerra filed a Chapter 7 (liquidation) petition in the US Bankruptcy Court for the Western District of Texas, Austin Division, reported Jan 28, 2015 (Finance Magnates; Data Center Knowledge, citing the Austin Business Journal). Finance Magnates: 'after secured creditors have been paid, it is estimated that no funds will be available for unsecured creditors'; the website showed only a notice of the filing. Chapter 7 liquidation with nothing for unsecured creditors, so equity got nothing: shutdown ($0)."
     },
     "real_investors": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Chestnut",
+      "year": 2013,
+      "stage": "Series A",
+      "region": "Elsewhere in the US",
+      "sector": "Hardware",
+      "hook": "Custom chips built to win the race to mine digital currency.",
+      "problem": "Mining-hardware makers often ship late, sometimes a year after taking orders.",
+      "product": "A purpose-built mining chip on a leading-edge process, sold alone and in complete rigs, with late-delivery credits. Pre-orders open for year-end delivery.",
+      "team": "Founded by a former lead processor architect at major chip companies.",
+      "terms": "Raising $1.3M at a $5.9M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Bitcoin hardware vendors fail to deliver products that can be up to a year late after taking orders",
+          "date": "2013-08",
+          "url": "https://prnewswire.co.uk/news-releases/cointerra-announces-highest-performance-2-terahash-per-second-bitcoin-asic--mining-rig-221306861.html"
+        },
+        {
+          "field": "product",
+          "claim": "28nm ASIC sold as a standalone chip and inside a 2 TH/s rig; credits for late delivery; pre-orders for December 2013 delivery",
+          "date": "2013-08",
+          "url": "https://prnewswire.co.uk/news-releases/cointerra-announces-highest-performance-2-terahash-per-second-bitcoin-asic--mining-rig-221306861.html"
+        },
+        {
+          "field": "team",
+          "claim": "CEO and founder former Lead CPU Architect at Samsung, with senior design roles at Qualcomm, NVIDIA and Intel",
+          "date": "2013-08",
+          "url": "https://prnewswire.co.uk/news-releases/cointerra-announces-highest-performance-2-terahash-per-second-bitcoin-asic--mining-rig-221306861.html"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verifier 2026-12-08: entry date 2013-07 -> 2013-08 (first press report, PR Newswire Aug 27, 2013, within 6 months of the Form D first sale)."
     },
-    "research_notes": "WEAK SPOTS: (1) Entry round is Form D only (no press found); investors are not named anywhere I opened, so real_investors is empty. (2) The 2014 note Form D reports $960,000 in Item 13 but says $4,150,000 of notes were sold in total; I used $4.15M (money received). If Tianyun prefers the Item 13 figure, the round is $960,000 and total funding $2,260,000 (still a $0 shutdown; the entry round is unaffected). A search snippet citing the Austin Business Journal said the company was founded in 2013 'with at least $2 million in investor funding' (not opened; not used). (3) Customer pre-orders and mining-contract sales are not equity and are excluded. (4) Small entry round ($1.3M), under the $5M target."
+    "research_notes": "WEAK SPOTS: (1) Entry round is Form D only (no press found); investors are not named anywhere I opened, so real_investors is empty. (2) The 2014 note Form D reports $960,000 in Item 13 but says $4,150,000 of notes were sold in total; I used $4.15M (money received). If Tianyun prefers the Item 13 figure, the round is $960,000 and total funding $2,260,000 (still a $0 shutdown; the entry round is unaffected). A search snippet citing the Austin Business Journal said the company was founded in 2013 'with at least $2 million in investor funding' (not opened; not used). (3) Customer pre-orders and mining-contract sales are not equity and are excluded. (4) Small entry round ($1.3M), under the $5M target.",
+    "pitch_facts": [
+      {
+        "date": "2013-08",
+        "metric": "chip performance",
+        "value": "500 GH/s at 0.5 W per GH/s; rigs above 2 TH/s; pre-orders for December 2013 delivery",
+        "quote": "processing hash calculations at an unprecedented 500 Gigahash/s",
+        "sources": [
+          "https://prnewswire.co.uk/news-releases/cointerra-announces-highest-performance-2-terahash-per-second-bitcoin-asic--mining-rig-221306861.html"
+        ]
+      }
+    ]
   },
   {
     "id": "c0303",
@@ -363,12 +487,54 @@
       "Accel Partners",
       "Y Combinator"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Tupelo",
+      "year": 2013,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Restyle a native mobile app the way designers restyle a website.",
+      "problem": "Changing an app's look often means rebuilding the app for each new graphic.",
+      "product": "A framework that styles native mobile apps with familiar web stylesheets and a vector graphics engine. The core engine will be free; more platforms planned.",
+      "traction": "Version 1.0 for one major mobile platform launched in January.",
+      "terms": "Raising $3.8M at a $17.3M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Goal: easier image-focused apps without rebuilding the entire app each time a new graphic is added; designers edit stylesheets",
+          "date": "2013-07",
+          "url": "https://techcrunch.com/2013/07/01/pixate-seriesa/"
+        },
+        {
+          "field": "product",
+          "claim": "Framework with CSS for styling native apps and a vector-scalable graphics engine, via SDK; full engine to be released free; Android and Mac versions planned",
+          "date": "2013-07",
+          "url": "https://techcrunch.com/2013/07/01/pixate-seriesa/"
+        },
+        {
+          "field": "traction",
+          "claim": "Pixate 1.0 for iOS launched publicly in January 2013",
+          "date": "2013-01",
+          "url": "https://techcrunch.com/2013/07/01/pixate-seriesa/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
-    "research_notes": "WEAK SPOTS: (1) Press-only entry round (no Form D found), so the $3.8M is the TechCrunch figure. (2) Total funding counts only the $3.8M Series A; the YC seed (accelerator deal, amount not stated) and $60K Kickstarter backing are left out, as in earlier records; no later round was found in TechCrunch's archive (search was capped, so a later round could be missing). (3) Undisclosed acquisition price; no source hints at a good outcome. (4) Founded about 2012 (CEO post in 2015 says 'started three years ago'; YC S12). (5) Small entry round, under the $5M target."
+    "research_notes": "WEAK SPOTS: (1) Press-only entry round (no Form D found), so the $3.8M is the TechCrunch figure. (2) Total funding counts only the $3.8M Series A; the YC seed (accelerator deal, amount not stated) and $60K Kickstarter backing are left out, as in earlier records; no later round was found in TechCrunch's archive (search was capped, so a later round could be missing). (3) Undisclosed acquisition price; no source hints at a good outcome. (4) Founded about 2012 (CEO post in 2015 says 'started three years ago'; YC S12). (5) Small entry round, under the $5M target.",
+    "pitch_facts": [
+      {
+        "date": "2013-01",
+        "metric": "product launch",
+        "value": "version 1.0 for iOS launched publicly",
+        "quote": "Pixate 1.0 for iOS launched publicly in January 2013",
+        "sources": [
+          "https://techcrunch.com/2013/07/01/pixate-seriesa/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0304",
@@ -434,7 +600,43 @@
       "Mesa+",
       "BBV"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Anemone",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Hardware",
+      "hook": "Jewelry that quietly lets you know when your phone needs you.",
+      "problem": "Many people carry their phones deep in a bag and miss important calls and texts.",
+      "product": "A fashion ring that lights up or buzzes for chosen phone alerts, set in a companion app. In development.",
+      "team": "Two co-founders; the CEO worked in product at a large e-commerce company.",
+      "pitch_time": true,
+      "later_sources": true,
+      "terms": "Raising $1M at a $5.1M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Founder's friends often couldn't reach her; some women keep phones deep in purses and miss calls and texts",
+          "date": "2013",
+          "published": "2014-06-10",
+          "url": "https://techcrunch.com/2014/06/10/know-whos-calling-by-the-buzz-of-your-finger"
+        },
+        {
+          "field": "product",
+          "claim": "Wearable fashion technology in the form of finger jewelry; alerts customized in a phone app by color or buzz pattern",
+          "date": "2013",
+          "published": "2014-06-10",
+          "url": "https://techcrunch.com/2014/06/10/know-whos-calling-by-the-buzz-of-your-finger"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founders Christina Mercando, who had worked in eBay's product department, and Logan Munro; raised about $1M in August 2013",
+          "date": "2013-08",
+          "published": "2014-06-10",
+          "url": "https://techcrunch.com/2014/06/10/know-whos-calling-by-the-buzz-of-your-finger"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
@@ -488,12 +690,54 @@
       "Foundation Capital",
       "Haystack"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Lupine",
+      "year": 2013,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "hook": "Walk into every meeting already knowing who you are about to meet.",
+      "problem": "Leaders get briefing books before meetings; everyone else walks in cold and wastes time on small talk.",
+      "product": "Phone app that reads your calendar and builds an instant profile of each person: career, email history, mutual friends and talking points.",
+      "team": "Seven staff led by two repeat founders.",
+      "terms": "Raising $10M at a $45.5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Aims to eliminate small talk; leaders, diplomats and executives have long used briefing books and dossiers",
+          "date": "2013-10",
+          "url": "https://techcrunch.com/2013/10/08/refresh-10m-redpoint-crv-foundation/"
+        },
+        {
+          "field": "product",
+          "claim": "Reads your calendar and creates instant dossiers: job, education, email history, mutual friends, shared interests, conversation prompts",
+          "date": "2013-10",
+          "url": "https://techcrunch.com/2013/10/08/refresh-10m-redpoint-crv-foundation/"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founders previously co-founded Gazillion Entertainment and Mailinator; seven employees",
+          "date": "2013-10",
+          "url": "https://techcrunch.com/2013/10/08/refresh-10m-redpoint-crv-foundation/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
     },
-    "research_notes": "WEAK SPOTS: (1) Acquired versus shutdown: SiliconAngle says LinkedIn acquired Refresh Inc., but TechCrunch calls it 'a talent and technology acquisition' and the app was closed. I used 0.5x ($5M) because sources say the company itself was acquired; if Tianyun reads it as team plus tech only, it becomes a $0 shutdown. (2) Press-only entry round, with no Form D found; the round type is assumed. (3) Founded 2011, so earlier angel money is possible, but SiliconAngle says '$10 million in one round', and no earlier round was found. (4) Haystack (founded 2013) is named only in the 2015 articles, so it may have joined the round late or been a small later investor; it is not counted as a separate round. (5) The exact HQ is uncertain: SiliconAngle says 'Mountview, CA' (read as Mountain View)."
+    "research_notes": "WEAK SPOTS: (1) Acquired versus shutdown: SiliconAngle says LinkedIn acquired Refresh Inc., but TechCrunch calls it 'a talent and technology acquisition' and the app was closed. I used 0.5x ($5M) because sources say the company itself was acquired; if Tianyun reads it as team plus tech only, it becomes a $0 shutdown. (2) Press-only entry round, with no Form D found; the round type is assumed. (3) Founded 2011, so earlier angel money is possible, but SiliconAngle says '$10 million in one round', and no earlier round was found. (4) Haystack (founded 2013) is named only in the 2015 articles, so it may have joined the round late or been a small later investor; it is not counted as a separate round. (5) The exact HQ is uncertain: SiliconAngle says 'Mountview, CA' (read as Mountain View).",
+    "pitch_facts": [
+      {
+        "date": "2013-10",
+        "metric": "employees",
+        "value": "7",
+        "quote": "seven employees",
+        "sources": [
+          "https://techcrunch.com/2013/10/08/refresh-10m-redpoint-crv-foundation/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0306",
@@ -572,7 +816,38 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Zaniah",
+      "year": 2013,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Fintech",
+      "hook": "Online stores know their customers. This gives physical stores the same insight.",
+      "problem": "Online retailers personalize well, but physical stores still lag in using customer data.",
+      "product": "Software plugged into checkout terminals that recognizes shoppers across channels, shows staff their purchase history, and sends tailored receipts, coupons and emails. Paid when sales run through it.",
+      "traction": "Live with one small local chain.",
+      "terms": "Raising $7M at a $31.8M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Online retailers personalize well; in-store retailers are still behind in using data",
+          "date": "2013-11",
+          "url": "https://techcrunch.com/2013/11/19/google-wallet-creators-raise-7m-from-eric-schmidt-khosla-to-bring-personalization-and-analytics-to-in-store-commerce/"
+        },
+        {
+          "field": "product",
+          "claim": "Plugs into POS terminals; recognizes customers across channels; shows cashiers past purchases; receipt suggestions, follow-up emails and targeted coupons; paid when retailers sell through its technology",
+          "date": "2013-11",
+          "url": "https://techcrunch.com/2013/11/19/google-wallet-creators-raise-7m-from-eric-schmidt-khosla-to-bring-personalization-and-analytics-to-in-store-commerce/"
+        },
+        {
+          "field": "traction",
+          "claim": "Used by a small chain of cupcake stores in San Francisco; no big-name retailers yet",
+          "date": "2013-11",
+          "url": "https://techcrunch.com/2013/11/19/google-wallet-creators-raise-7m-from-eric-schmidt-khosla-to-bring-personalization-and-analytics-to-in-store-commerce/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
@@ -652,7 +927,38 @@
     },
     "real_investors": [],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Reef",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "Elsewhere in the US",
+      "sector": "Fintech",
+      "hook": "Online personal loans for prime borrowers, funded by institutions hungry for yield.",
+      "problem": "Prime borrowers carry high-interest card debt, while institutions want consumer-loan yields.",
+      "product": "Online lender making personal loans to prime US borrowers and selling them to funds, community banks, endowments and family offices.",
+      "team": "The chief credit officer ran consumer risk at major card issuers.",
+      "terms": "Raising $1.9M at a $9.5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Borrowers want affordable loans to pay off high-interest credit card debt; rising investor demand for consumer debt yields",
+          "date": "2014-01",
+          "url": "https://www.prweb.com/releases/2014/01/prweb11466795.htm"
+        },
+        {
+          "field": "product",
+          "claim": "Internet-based personal loans to prime US consumers; loans sold to private funds, community banks, endowments and family offices",
+          "date": "2014-01",
+          "url": "https://www.prweb.com/releases/2014/01/prweb11466795.htm"
+        },
+        {
+          "field": "team",
+          "claim": "Chief Credit Officer held risk roles at Citicorp, Dean Witter and American Express",
+          "date": "2014-01",
+          "url": "https://www.prweb.com/releases/2014/01/prweb11466795.htm"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verifier 2026-12-08: entry date 2013-12 -> 2014-01 (PRWeb Jan 8, 2014); moves to the 2014 pool; leads added."
@@ -726,7 +1032,38 @@
       "General Catalyst"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Murrelet",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Apps depend on outside services. This shows developers what breaks between them.",
+      "problem": "Apps now run across many servers and outside services, but monitoring tools assume problems sit on a company's own servers.",
+      "product": "Watches an app's traffic to outside services and flags failures. Built for testing first; production use comes next.",
+      "team": "A three-person team with developer-platform and large-scale infrastructure experience.",
+      "terms": "Raising $1.1M at a $5.5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Apps are distributed across own servers, cloud and third-party APIs; existing monitoring tools assume problems are on your own servers",
+          "date": "2013-05",
+          "url": "https://techcrunch.com/2013/05/22/runscope-lands-1-1m-from-true-ventures-and-andreessen-horowitz-for-tools-that-address-the-broken-api-plague/"
+        },
+        {
+          "field": "product",
+          "claim": "Tools that monitor API traffic and surface broken APIs; first for testing and development, production use planned in coming months",
+          "date": "2013-05",
+          "url": "https://techcrunch.com/2013/05/22/runscope-lands-1-1m-from-true-ventures-and-andreessen-horowitz-for-tools-that-address-the-broken-api-plague/"
+        },
+        {
+          "field": "team",
+          "claim": "CEO a former developer evangelist, CTO a former lead engineer at a developer-platform company, plus an engineer who built fault-tolerant systems at a large consumer site",
+          "date": "2013-05",
+          "url": "https://techcrunch.com/2013/05/22/runscope-lands-1-1m-from-true-ventures-and-andreessen-horowitz-for-tools-that-address-the-broken-api-plague/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
@@ -790,7 +1127,40 @@
     },
     "real_investors": [],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Apatite",
+      "year": 2013,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "pitch_time": true,
+      "later_sources": true,
+      "hook": "Employees can't find what their company knows. This delivers it to them automatically.",
+      "problem": "Company content sits scattered across many systems, and getting the right pieces to each employee is manual and slow.",
+      "product": "Cloud software that gathers, organizes and delivers relevant content to each employee, aimed at sales and support teams.",
+      "team": "A repeat founder who built and sold a networking-equipment startup.",
+      "terms": "Raising $6.5M at a $29.6M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "(idea, described in the company's 2015 launch release) content spread across repositories and formats; turning it into usable knowledge is manual and slow",
+          "date": "2015-02",
+          "url": "https://www.prnewswire.com/news-releases/kaybus-introduces-knowledge-automation-a-category-defining-software-solution-for-enterprises-300035152.html"
+        },
+        {
+          "field": "product",
+          "claim": "(idea, described in the 2015 launch release) software that automatically collects, organizes and delivers content to each user; targets sales, marketing and customer service",
+          "date": "2015-02",
+          "url": "https://www.prnewswire.com/news-releases/kaybus-introduces-knowledge-automation-a-category-defining-software-solution-for-enterprises-300035152.html"
+        },
+        {
+          "field": "team",
+          "claim": "Founder founded and was CEO of a networking-equipment startup acquired by a large telecom-equipment maker in 2007; company in stealth and hiring software engineers",
+          "date": "2013-04",
+          "url": "https://ellemorrill.substack.com/p/seenu-banda-raises-6-5m-series-a-for-stealth-startup-kaybus"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
@@ -849,7 +1219,39 @@
       "Bono"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Nuthatch",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "Seattle area",
+      "sector": "Consumer",
+      "pitch_time": true,
+      "hook": "Planning a trip can take a whole weekend. Software should do the juggling.",
+      "problem": "Flights, dates and hotels depend on each other, so travelers stall and worry about overpaying.",
+      "product": "A site that plans and books a whole trip, with algorithms fitting the pieces together. Not live yet.",
+      "team": "Four people, led by an engineer-turned-manager with seven years at a large consumer-internet company.",
+      "terms": "Raising $1.6M at a $8M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Trip parts are interdependent, causing decision paralysis and fear of being gouged; planning is a weekend-long operation",
+          "date": "2013-07",
+          "url": "https://techcrunch.com/2013/07/18/vamo-travel/"
+        },
+        {
+          "field": "product",
+          "claim": "A site to book a full vacation or business trip, built on big data, machine learning and algorithms; not yet live, sign up for access",
+          "date": "2013-07",
+          "url": "https://techcrunch.com/2013/07/18/vamo-travel/"
+        },
+        {
+          "field": "team",
+          "claim": "Founder a seven-year veteran engineer and manager at a large social network; four people",
+          "date": "2013-07",
+          "url": "https://techcrunch.com/2013/07/18/vamo-travel/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
@@ -958,7 +1360,46 @@
       "Peter Thiel (Thiel Fellowship)"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Pictor",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "Elsewhere in the US",
+      "sector": "Hardware",
+      "pitch_time": true,
+      "later_sources": true,
+      "hook": "A drone built for speed, with a camera and apps built in.",
+      "product": "A fast, camera-equipped drone with built-in apps for flight control, follow-me filming and gaming. In development.",
+      "team": "A young founder who has built and flown model aircraft for years, including as a part-time test pilot building high-speed drone prototypes.",
+      "traction": "A small pre-revenue round got the company started.",
+      "terms": "Raising $2.8M at a $14M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "(plan, described at the 2016 launch) battery-powered camera drone built for high speed with three built-in apps: command and control, follow-me, gaming",
+          "date": "2016-07",
+          "url": "https://fortune.com/2016/07/20/this-teenage-entrepreneur-raised-2-8-million-for-his-drone-startup-in-between-high-school-classes/"
+        },
+        {
+          "field": "product",
+          "claim": "The December 2015 seed round was raised to accelerate growth; first drone not yet shipping",
+          "date": "2017-02",
+          "url": "https://universe.byu.edu/2017/02/09/19-year-old-raises-6m-for-the-worlds-fastest-production-drone/"
+        },
+        {
+          "field": "team",
+          "claim": "Founder became a part-time test pilot for a hobby-aircraft company as a middle schooler and built prototypes there, including a drone capable of more than 100 mph; began raising a seed round at 16",
+          "date": "2016-07",
+          "url": "https://fortune.com/2016/07/20/this-teenage-entrepreneur-raised-2-8-million-for-his-drone-startup-in-between-high-school-classes/"
+        },
+        {
+          "field": "traction",
+          "claim": "Founder raised a $150,000 pre-revenue round in 2014 to get started",
+          "date": "2017-02",
+          "url": "https://universe.byu.edu/2017/02/09/19-year-old-raises-6m-for-the-worlds-fastest-production-drone/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Tianyun 2026-12-08: value stays $10.87M (closing payment to shareholders after assumed debts), not the $14M headline."
@@ -1037,7 +1478,40 @@
     },
     "real_investors": [],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Canopus",
+      "year": 2015,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "pitch_time": true,
+      "later_sources": true,
+      "hook": "Factories are coming online. Computing should sit right next to the machines.",
+      "problem": "Connecting poorly managed factory equipment to IT systems and the cloud raises security worries.",
+      "product": "Edge computing nodes that combine computing, storage and networking close to where data is measured, for factories and farms.",
+      "team": "Founded by a senior networking engineer who championed edge computing inside a large equipment maker.",
+      "terms": "Raising $3.5M at a $16.1M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "(idea, from the company's 2017 launch release) concerns about connecting poorly managed OT devices to IT and cloud applications",
+          "date": "2017-02",
+          "url": "https://www.prnewswire.com/news-releases/nebbiolo-technologies-launches-its-fog-computing-offering-to-address-the-challenges-of-industrial-automation-300414618.html"
+        },
+        {
+          "field": "product",
+          "claim": "Recently founded company aims to design and build fog computing nodes (computing, storage and networking at the edge of IoT), for industrial automation and agriculture; nodes must sit close to where data is measured",
+          "date": "2015-04",
+          "url": "https://www.panorama.it/attualita/economia/silicon-valley-scommette-sul-fog-computing"
+        },
+        {
+          "field": "team",
+          "claim": "Founder built his career at a large networking company, where he promoted fog computing, then left to go independent",
+          "date": "2015-04",
+          "url": "https://www.panorama.it/attualita/economia/silicon-valley-scommette-sul-fog-computing"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Tianyun 2026-12-08: entry moved from the May 2015 $750K note (one unnamed investor, not shown to be outside) to the Oct 2015 $3.53M Series A-1. The May 2015 note ($750,000, Form D, one unnamed investor) is removed from the round list because it is not shown to be outside money; its money stays in total funding. Note source: https://www.sec.gov/Archives/edgar/data/1646988/000164698815000002/primary_doc.xml"
@@ -1121,7 +1595,39 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Siskin",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "Seattle area",
+      "sector": "Enterprise Software",
+      "pitch_time": true,
+      "hook": "Virtual reality is finally arriving. Its builders still work on flat screens.",
+      "problem": "VR developers keep switching between 2D tools and 3D environments, which slows them down.",
+      "product": "Software for building VR content from inside 3D, plus tools for businesses to work in VR.",
+      "team": "A serial-entrepreneur CEO who studied VR in the 1990s and a CTO with two decades in video-game graphics.",
+      "terms": "Raising $2M at a $10M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Developers must constantly switch between 2D tools and 3D environments",
+          "date": "2015-06",
+          "url": "https://vcnewsdaily.com/envelop-vr/venture-capital-funding/rfrdgwyjbk"
+        },
+        {
+          "field": "product",
+          "claim": "Software for businesses and consumers to create, work and play in VR; developers build content inside their own 3D environment; funds go to design and development",
+          "date": "2015-06",
+          "url": "https://vcnewsdaily.com/envelop-vr/venture-capital-funding/rfrdgwyjbk"
+        },
+        {
+          "field": "team",
+          "claim": "CEO a serial entrepreneur who studied VR in Japan in the late 1990s; CTO spent two decades in video games developing rendering technologies",
+          "date": "2015-06",
+          "url": "https://vcnewsdaily.com/envelop-vr/venture-capital-funding/rfrdgwyjbk"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verified 2026-12-08 (fresh verifier): entry round and outcome confirmed."
@@ -1230,8 +1736,55 @@
       "Rakuten",
       "Sony"
     ],
-    "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_facts": [
+      {
+        "date": "2015-04",
+        "metric": "product launch",
+        "value": "free airspace map released in beta at the end of April 2015",
+        "quote": "Currently in its beta stage, AirMap is free to use.",
+        "sources": [
+          "https://dronelife.com/2015/04/30/airmap-launches-tool-for-safe-legal-drone-flying/"
+        ]
+      }
+    ],
+    "pitch_card": {
+      "codename": "Project Shaula",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "Los Angeles area",
+      "sector": "Hardware",
+      "hook": "New drone pilots need to know where they may fly. This shows them.",
+      "problem": "Many drone fliers have no aviation background and no reliable tool showing restricted airspace.",
+      "product": "A free web map of low-altitude airspace: controlled zones, commercial-operator areas and property owners' no-fly requests. In beta since spring.",
+      "team": "An aircraft-brokerage founder and a law professor who studies drone regulation.",
+      "terms": "Raising $2.6M at a $12.8M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "No accurate visuals or reliable electronic tools for airspace rules; aimed at consumers with little or no aviation experience",
+          "date": "2015-06",
+          "url": "https://aopa.org/news-and-media/all-news/2015/june/03/no-fly-maps-for-drones"
+        },
+        {
+          "field": "problem",
+          "claim": "No accurate visuals or reliable electronic tools existed",
+          "date": "2015-04",
+          "url": "https://dronelife.com/2015/04/30/airmap-launches-tool-for-safe-legal-drone-flying/"
+        },
+        {
+          "field": "product",
+          "claim": "Free digital airspace map with layers for recreational airspace, blanket COA areas for commercial exemption holders, controlled airspace and voluntary no-fly zones; beta, free; released end of April 2015",
+          "date": "2015-04",
+          "url": "https://dronelife.com/2015/04/30/airmap-launches-tool-for-safe-legal-drone-flying/"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founder co-founded an aircraft brokerage; co-founder an associate law professor and UAV law expert",
+          "date": "2015-04",
+          "url": "https://dronelife.com/2015/04/30/airmap-launches-tool-for-safe-legal-drone-flying/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Verifier 2026-12-08: entry date 2015-06 -> 2015-07 (first press report); same year."

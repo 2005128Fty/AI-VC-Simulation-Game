@@ -126,12 +126,54 @@
       "WebMD",
       "Axel Springer"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Sweetgum",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Media",
+      "hook": "Young adults feel left out of the news. Here they write it and debate it.",
+      "product": "Political news and opinion by young contributors. Readers award points for thoughtful comments and level up, with live sessions featuring professors and politicians.",
+      "team": "Two recent-graduate co-founders; one left an investment bank to launch it.",
+      "traction": "Several hundred thousand monthly unique visitors last fall.",
+      "terms": "Raising $1.2M at a $6.1M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Political commentary and discussion site; mostly opinion pieces and comments; users award \"mics\" for good comments and level up to \"pundit\"; live \"office hours\" with professors and politicians",
+          "date": "2011-10",
+          "url": "https://thecrimson.com/article/2011/10/3/site-altchek-discussions-harvard"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founders are recent graduates; one left his job at a large investment bank to launch the site",
+          "date": "2011-10",
+          "url": "https://thecrimson.com/article/2011/10/3/site-altchek-discussions-harvard"
+        },
+        {
+          "field": "traction",
+          "claim": "comScore: 3.6 million uniques in September 2013, up 523 percent from September 2012, which implies roughly 580,000 in September 2012 (read in an Oct 2013 article)",
+          "date": "2012-09",
+          "url": "https://techcrunch.com/2013/10/15/policymic-funding-redesign/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
-    "research_notes": "WEAK SPOTS: (1) entry round has no press report; amount and date are from the Jan 2013 Form D ($1,225,001 sold of $2.5M offered; no amendment found); (2) the Oct 2013 round has no series label; (3) the Apr 2014 round and the 2017 Series C rely on Wikipedia (citing CNN and WSJ) (WSJ is paywalled); (4) total funding = sum of Form Ds ($300,000 2012 + 2013-2016 rounds) + $21M 2017 = 53025934; Nieman Lab says $60M, Wikipedia $52M as of Apr 2017; (5) Bustle bought 'what's left of the company' at a reported price, so the reported-price rule (upper bound) is used, not the asset-sale $0 rule. Founded 2011 as PolicyMic by Chris Altchek and Jake Horowitz (Wikipedia). No pre-entry business metrics found (the comScore figures in TechCrunch are from Sept 2013, after the entry round)."
+    "research_notes": "WEAK SPOTS: (1) entry round has no press report; amount and date are from the Jan 2013 Form D ($1,225,001 sold of $2.5M offered; no amendment found); (2) the Oct 2013 round has no series label; (3) the Apr 2014 round and the 2017 Series C rely on Wikipedia (citing CNN and WSJ) (WSJ is paywalled); (4) total funding = sum of Form Ds ($300,000 2012 + 2013-2016 rounds) + $21M 2017 = 53025934; Nieman Lab says $60M, Wikipedia $52M as of Apr 2017; (5) Bustle bought 'what's left of the company' at a reported price, so the reported-price rule (upper bound) is used, not the asset-sale $0 rule. Founded 2011 as PolicyMic by Chris Altchek and Jake Horowitz (Wikipedia). No pre-entry business metrics found (the comScore figures in TechCrunch are from Sept 2013, after the entry round).",
+    "pitch_facts": [
+      {
+        "date": "2012-09",
+        "metric": "monthly unique visitors (comScore)",
+        "value": "about 580,000 (implied: 3.6 million in Sep 2013 was up 523% year over year); reported in Oct 2013",
+        "quote": "its data shows 3.6 million uniques for September 2013, up 523 percent from the same period last year",
+        "sources": [
+          "https://techcrunch.com/2013/10/15/policymic-funding-redesign/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0161",
@@ -247,7 +289,38 @@
       "Google",
       "Enterprise Holdings"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Steppe",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Transportation",
+      "hook": "Same-day delivery for store chains' online orders, priced like standard shipping.",
+      "problem": "Same-day delivery is a premium service, and chains struggle to match online giants.",
+      "product": "A same-day option at checkout on the retailer's own site, with live tracking. Rated crowdsourced drivers; top-rated drivers get jobs first.",
+      "traction": "Trials done locally; launch planned in 14 metro areas.",
+      "terms": "Raising $1M at a $5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Same-day delivery traditionally a premium service; a large online retailer has disrupted US retail; offering lets multichannel retailers compete",
+          "date": "2013-03",
+          "url": "https://www.prnewswire.com/news-releases/deliv-raises-1m-from-general-catalyst-redpoint-trinity-and-others-to-fuel-new-same-day-delivery-service-for-multichannel-retailers-200458191.html"
+        },
+        {
+          "field": "product",
+          "claim": "Same-day option at checkout on the retailer’s site or app; real-time map tracking; crowdsourced drivers rated by customers and operations staff, highest-rated drivers get jobs first; priced the same or lower than standard delivery",
+          "date": "2013-03",
+          "url": "https://www.prnewswire.com/news-releases/deliv-raises-1m-from-general-catalyst-redpoint-trinity-and-others-to-fuel-new-same-day-delivery-service-for-multichannel-retailers-200458191.html"
+        },
+        {
+          "field": "traction",
+          "claim": "Completed same-day trials in its home metro; planned rollout in 14 metro areas",
+          "date": "2013-03",
+          "url": "https://www.prnewswire.com/news-releases/deliv-raises-1m-from-general-catalyst-redpoint-trinity-and-others-to-fuel-new-same-day-delivery-service-for-multichannel-retailers-200458191.html"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -317,12 +390,60 @@
       "SV Angel",
       "Forerunner Ventures"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Tarn",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Enterprise Software",
+      "hook": "Stores know who buys. They don't know who walks in, browses and leaves.",
+      "product": "Builds a profile of each shopper across web, mobile and store visits from data stores already collect, including phone location signals.",
+      "team": "A former chief technical architect at a big business-software firm and two social-marketing software veterans.",
+      "traction": "Six months old; pilots with several major chains.",
+      "terms": "Raising $3M at a $15M post-money valuation",
+      "sources": [
+        {
+          "field": "hook",
+          "claim": "Stores see in-store purchases but not visitors who leave without buying or passersby",
+          "date": "2013-02",
+          "url": "https://techcrunch.com/2013/02/11/nomi-seed-funding/"
+        },
+        {
+          "field": "product",
+          "claim": "CRM-style profiles of each customer across web, mobile and in-store, layered on passive data retailers already collect; mobile location data tracks visits without purchase; could personalize mobile loyalty programs",
+          "date": "2013-02",
+          "url": "https://techcrunch.com/2013/02/11/nomi-seed-funding/"
+        },
+        {
+          "field": "team",
+          "claim": "CEO formerly chief technical architect at a large business-software company; co-founder was a sales director at a social-marketing software company; president co-founded a startup acquired by that company",
+          "date": "2013-02",
+          "url": "https://techcrunch.com/2013/02/11/nomi-seed-funding/"
+        },
+        {
+          "field": "traction",
+          "claim": "Founded in August 2012; pilot programs with several major retailers",
+          "date": "2013-02",
+          "url": "https://techcrunch.com/2013/02/11/nomi-seed-funding/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
-    "research_notes": "WEAK SPOTS: (1) no Form D found, so round amounts and dates are press figures; (2) the exit was an all-stock merger into private Brickstream with no value disclosed, coded as an undisclosed-price acquisition (0.5x); Nomi holders received equity in the combined company, whose later value is unknown. Team: CEO was a chief technical architect at a large enterprise-software company; co-founders came from a social-marketing software company sold to a large tech firm (TechCrunch Feb 2013). No pre-entry business metrics (pilots only)."
+    "research_notes": "WEAK SPOTS: (1) no Form D found, so round amounts and dates are press figures; (2) the exit was an all-stock merger into private Brickstream with no value disclosed, coded as an undisclosed-price acquisition (0.5x); Nomi holders received equity in the combined company, whose later value is unknown. Team: CEO was a chief technical architect at a large enterprise-software company; co-founders came from a social-marketing software company sold to a large tech firm (TechCrunch Feb 2013). No pre-entry business metrics (pilots only).",
+    "pitch_facts": [
+      {
+        "date": "2013-02",
+        "metric": "pilots",
+        "value": "pilot programs with several major retailers",
+        "quote": "is currently working on pilot programs with several major retailers",
+        "sources": [
+          "https://techcrunch.com/2013/02/11/nomi-seed-funding/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0163",
@@ -390,7 +511,39 @@
       "Felicis Ventures",
       "Brooklyn Bridge Ventures"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Bauxite",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Real Estate",
+      "pitch_time": true,
+      "later_sources": true,
+      "hook": "Floor plans haven't changed in decades. This turns real spaces into explorable 3D models.",
+      "problem": "Commercial property is still marketed with flat floor plans that say little about fit.",
+      "product": "Scans offices and homes with 3D cameras into models people walk through on the web or a tablet, adding furniture to test fit. Priced per square foot.",
+      "terms": "Raising $1M at a $5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Idea as described at the Apr 2013 launch: commercial real estate marketing \"absolutely abysmal\"; \"The two-dimensional floor plan has not evolved in decades.\"",
+          "date": "2013-04",
+          "url": "https://techcrunch.com/2013/04/29/floored-generates-customizable-3d-models-for-real-estate/"
+        },
+        {
+          "field": "product",
+          "claim": "Idea and plan as described at the Apr 2013 launch: scans offices, apartments and houses with a 3D sensor device; customizable models to move through in real time and add furniture, on the web and iPad; charges per square foot for scanning and cleanup (no customer or launch results used)",
+          "date": "2013-04",
+          "url": "https://techcrunch.com/2013/04/29/floored-generates-customizable-3d-models-for-real-estate/"
+        },
+        {
+          "field": "product",
+          "claim": "Clients view a virtual model of a property and can add furniture, change materials and move walls",
+          "date": "2013-12",
+          "url": "https://www.vcpost.com/articles/20015/20131219/nycs-floored-secures-5-3m-series-round-develop-3d-modeling.htm"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. Correction (wrong date): entry 2013-04 -> 2013-01, seed close announced in January 2013 per VC Post (Dec 2013)."
@@ -495,7 +648,31 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Magnolia",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "hook": "Snap a photo of your parking ticket and let someone else fight it.",
+      "product": "An app checks the ticket for common errors, writes a custom contest letter and files it with the city.",
+      "traction": "Launched this year in one city: 35,000 sign-ups, about 1% of weekly tickets, volume up 25–35% a week, 20–30% of contests won.",
+      "terms": "Raising $1.2M at a $6M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "User photographs a ticket; app checks for common errors, writes a customized contest letter and sends it to the city; 10-12 street staff check incoming tickets for errors",
+          "date": "2014-07",
+          "url": "https://techcrunch.com/2014/07/24/fixed-raises-1-2-million-for-a-mobile-app-that-fights-your-parking-tickets-for-you/"
+        },
+        {
+          "field": "traction",
+          "claim": "Launched January 2014; 35,000 users signed up; about 1% of the city’s ~28,000 weekly tickets; volume growing 25-35% week over week; win rates 20-30%",
+          "date": "2014-07",
+          "url": "https://techcrunch.com/2014/07/24/fixed-raises-1-2-million-for-a-mobile-app-that-fights-your-parking-tickets-for-you/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed. Tianyun 2026-12-06: keep; entry amount may include YC's standard deal (not broken out)."
@@ -546,12 +723,54 @@
       "SV Angel",
       "CrunchFund"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Veery",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Fintech",
+      "hook": "Contract workers handle their own taxes and health insurance. This does it for them.",
+      "problem": "Drivers, couriers and freelancers get no HR department, and contractors could reach 40% of US workers by 2020.",
+      "product": "Free bookkeeping and tax tools, plus vetted health plans that earn it broker commissions.",
+      "traction": "Used by contractors from several major on-demand apps.",
+      "terms": "Raising $2.5M at a $12.5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Contractors handle their own taxes and benefits and must find and pay for health insurance; government estimate of about 30% contractors in 2006, a study projecting 40% by 2020",
+          "date": "2014-11",
+          "url": "https://venturebeat.com/technology/y-combinator-backed-zen99-raises-2-5m-to-save-freelancers-from-hr-hell"
+        },
+        {
+          "field": "product",
+          "claim": "Free bookkeeping tools for expenses and taxes plus vetted health insurance; earns commissions on insurance brokered; partnership expanded coverage from California to 47 states",
+          "date": "2014-11",
+          "url": "https://venturebeat.com/technology/y-combinator-backed-zen99-raises-2-5m-to-save-freelancers-from-hr-hell"
+        },
+        {
+          "field": "traction",
+          "claim": "Contractors from several large ride-sharing and delivery apps are already users",
+          "date": "2014-11",
+          "url": "https://venturebeat.com/technology/y-combinator-backed-zen99-raises-2-5m-to-save-freelancers-from-hr-hell"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
-    "research_notes": "WEAK SPOTS: (1) Amount: VentureBeat says 'just under $2.5 million'; 2,500,000 is used (no Form D to give the exact figure). (2) Round date is the VentureBeat report (Nov 2014); no Form D, so no first-sale date. (3) YC is among the listed investors; 'new funding since graduating' should exclude YC's standard deal. Founded 2014 by Tristan Zier (former Deloitte CPA, operations at an on-demand cleaning startup) and Yan Lhert (software developer) (VentureBeat, TechCrunch 2014). Free tax and expense tools for independent contractors, paid for by commissions on health insurance sales; insurance in 47 states (VentureBeat). Users included contractors for ride-sharing and delivery apps; no user count reported, so no pitch_facts."
+    "research_notes": "WEAK SPOTS: (1) Amount: VentureBeat says 'just under $2.5 million'; 2,500,000 is used (no Form D to give the exact figure). (2) Round date is the VentureBeat report (Nov 2014); no Form D, so no first-sale date. (3) YC is among the listed investors; 'new funding since graduating' should exclude YC's standard deal. Founded 2014 by Tristan Zier (former Deloitte CPA, operations at an on-demand cleaning startup) and Yan Lhert (software developer) (VentureBeat, TechCrunch 2014). Free tax and expense tools for independent contractors, paid for by commissions on health insurance sales; insurance in 47 states (VentureBeat). Users included contractors for ride-sharing and delivery apps; no user count reported, so no pitch_facts.",
+    "pitch_facts": [
+      {
+        "date": "2014-11",
+        "metric": "users",
+        "value": "contractors from several major ride-sharing and delivery apps",
+        "quote": "the startup is already counting contractors from Lyft, Uber, Caviar, Doordash, and more as users",
+        "sources": [
+          "https://venturebeat.com/technology/y-combinator-backed-zen99-raises-2-5m-to-save-freelancers-from-hr-hell"
+        ]
+      }
+    ]
   },
   {
     "id": "c0166",
@@ -618,7 +837,38 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Sassafras",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Predict which users are about to quit, and why, without hiring analysts.",
+      "problem": "Many software companies use analytics dashboards but lack experts to forecast churn or upgrades.",
+      "product": "Machine-learning models on app and website usage flag users likely to leave or pay for premium.",
+      "traction": "Out of beta: 600+ companies signed up, sending about 2 billion events a month.",
+      "terms": "Raising $2M at a $10M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Targets SaaS companies that use analytics services but lack their own data scientists or engineers",
+          "date": "2014-12",
+          "url": "https://techcrunch.com/2014/12/11/framed-data-seed/"
+        },
+        {
+          "field": "product",
+          "claim": "Runs customer data through machine learning to predict when users will leave and why, and which users are likely to upsell or pay for premium",
+          "date": "2014-12",
+          "url": "https://techcrunch.com/2014/12/11/framed-data-seed/"
+        },
+        {
+          "field": "traction",
+          "claim": "Launched out of closed beta; over 600 companies signed up as customers; 2 billion events processed each month",
+          "date": "2014-12",
+          "url": "https://techcrunch.com/2014/12/11/framed-data-seed/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. Pitch-fact quotes changed to the source's exact wording."
@@ -708,12 +958,55 @@
       "SV Angel",
       "Fidelity"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Heather",
+      "year": 2014,
+      "stage": "Series A",
+      "region": "New York area",
+      "sector": "Consumer",
+      "pitch_time": true,
+      "later_sources": true,
+      "hook": "Fashion brands want to sell straight to shoppers' phones. This app lets them.",
+      "product": "Brands post their own lifestyle shots and shoppers buy straight from the post. Brands fulfill orders; the app takes a small fee. Major brand partnerships under negotiation.",
+      "team": "Twenty-six staff, including 14 engineers; co-founded by a seasoned startup investor.",
+      "terms": "Raising $7.5M at a $34.2M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "In stealth; mobile commerce product; exclusive partnerships being negotiated with major fashion and retail brands",
+          "date": "2014-07",
+          "url": "https://techcrunch.com/2014/07/09/david-tischs-stealthy-mobile-commerce-product-spring-closes-7-5m-series-a/"
+        },
+        {
+          "field": "product",
+          "claim": "Plan as described at the Aug 2014 launch: brands sell directly to shoppers through their own posts with lifestyle imagery; buy directly from a post; relies on each brand’s own ecommerce systems; minimal transaction fee (no launch figures used)",
+          "date": "2014-08",
+          "url": "https://venturebeat.com/2014/08/14/spring-a-new-mobile-marketplace-from-david-tisch-connects-you-directly-with-fashion-brands/"
+        },
+        {
+          "field": "team",
+          "claim": "26 full-time employees including 14 engineers; chairman runs a seed fund after leading an accelerator; CEO is his brother",
+          "date": "2014-07",
+          "url": "https://techcrunch.com/2014/07/09/david-tischs-stealthy-mobile-commerce-product-spring-closes-7-5m-series-a/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
-    "research_notes": "WEAK SPOTS: (1) Lane exception: found while screening 2014 TechCrunch funding stories, not from an accelerator cohort; co-founder David Tisch was formerly Techstars NY managing director, but the company itself was not an accelerator company. Check it isn't in another agent's lane (claimed in claims.txt before research). (2) Outcome coding: the ShopRunner article headline says 'ShopRunner acquires Spring', but the Compass article says Compass took a portion and 'the rest of Spring's assets' went to ShopRunner; coded as an asset sale = $0 shutdown. If Tianyun reads it as a company acquisition, it becomes acquired / funding_0_5x = 52,500,000 (still a failure). (3) Total funding $105M is TechCrunch's figure ('Backed with $105 million'; the other article says 'more than $100 million'); the listed rounds add to 97.5M, so about $7.5M of rounds between 2015 and 2017 were not found. (4) 2017 post-money is 'nearly $152 million' (PitchBook via TechCrunch). Entry round in stealth (pitch-time card): mobile shopping app with exclusive brand partnerships, 26 full-time staff including 14 engineers; CEO plus co-founder/chairman who ran a seed fund, CTO formerly at a large search company (TechCrunch 2014). Entry round >= $5M."
+    "research_notes": "WEAK SPOTS: (1) Lane exception: found while screening 2014 TechCrunch funding stories, not from an accelerator cohort; co-founder David Tisch was formerly Techstars NY managing director, but the company itself was not an accelerator company. Check it isn't in another agent's lane (claimed in claims.txt before research). (2) Outcome coding: the ShopRunner article headline says 'ShopRunner acquires Spring', but the Compass article says Compass took a portion and 'the rest of Spring's assets' went to ShopRunner; coded as an asset sale = $0 shutdown. If Tianyun reads it as a company acquisition, it becomes acquired / funding_0_5x = 52,500,000 (still a failure). (3) Total funding $105M is TechCrunch's figure ('Backed with $105 million'; the other article says 'more than $100 million'); the listed rounds add to 97.5M, so about $7.5M of rounds between 2015 and 2017 were not found. (4) 2017 post-money is 'nearly $152 million' (PitchBook via TechCrunch). Entry round in stealth (pitch-time card): mobile shopping app with exclusive brand partnerships, 26 full-time staff including 14 engineers; CEO plus co-founder/chairman who ran a seed fund, CTO formerly at a large search company (TechCrunch 2014). Entry round >= $5M.",
+    "pitch_facts": [
+      {
+        "date": "2014-07",
+        "metric": "employees",
+        "value": "26 full-time, including 14 engineers",
+        "quote": "Spring has 26 full-time employees, including 14 full-time engineers",
+        "sources": [
+          "https://techcrunch.com/2014/07/09/david-tischs-stealthy-mobile-commerce-product-spring-closes-7-5m-series-a/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0170",
@@ -766,7 +1059,32 @@
       "Google Ventures",
       "Dentsu Ventures"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Bluff",
+      "year": 2014,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Hardware",
+      "pitch_time": true,
+      "hook": "Veteran builders of a major mobile platform want to rethink how a smartphone works.",
+      "product": "A new core user experience for smartphone software. Kept in stealth so bigger rivals can’t copy it. Pre-product and pre-revenue; may launch this year.",
+      "team": "Early mobile-platform insiders: one ran carrier and handset-maker deals and sold a mobile startup; the other led power management.",
+      "terms": "Raising $17.8M at a $80.7M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Idea for changing the core user experience of a mobile OS; stealth to avoid larger competitors copying; pre-product and pre-revenue; might launch in 2014",
+          "date": "2014-01",
+          "url": "https://techcrunch.com/2014/01/14/nextbit/"
+        },
+        {
+          "field": "team",
+          "claim": "One co-founder brokered carrier and handset-maker relationships for a major mobile OS at launch and sold an enterprise mobile startup; the other led power management for that OS in its early days",
+          "date": "2014-01",
+          "url": "https://techcrunch.com/2014/01/14/nextbit/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -876,7 +1194,44 @@
       "Leica Camera",
       "Foxconn (FIH Mobile)"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Pumice",
+      "year": 2014,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Hardware",
+      "pitch_time": true,
+      "hook": "Phone cameras still can't match big cameras. This team wants to reinvent photography.",
+      "product": "Shrinks lenses and cameras without losing quality, with software that merges several shots into one image: less noise, wider dynamic range, depth. In stealth.",
+      "team": "A former CEO of a mobile speech-recognition company and a wireless pioneer who sold his last company to a chipmaker.",
+      "terms": "Raising $8M at a $36.4M post-money valuation",
+      "sources": [
+        {
+          "field": "hook",
+          "claim": "Founders saw increasing demand for better cameras in smartphones (founded 2013)",
+          "date": "2013-01",
+          "url": "https://en.wikipedia.org/wiki/Light_(company)"
+        },
+        {
+          "field": "hook",
+          "claim": "Company describes its mission only as reimagining the art and science of photography",
+          "date": "2014-06",
+          "url": "https://prnewswire.com/news-releases/light-raises-97mm-series-a-to-reimagine-photography-262571251.html"
+        },
+        {
+          "field": "product",
+          "claim": "Co-founder’s company described as developing technology that miniaturizes lenses/cameras while preserving quality; job posting for algorithms to combine multiple recorded images into one, noise reduction, dynamic range and depth extraction",
+          "date": "2014-06",
+          "url": "https://spectrum.ieee.org/view-from-the-valley/consumer-electronics/audiovideo/piecing-together-a-picture-of-photography-startup-light"
+        },
+        {
+          "field": "team",
+          "claim": "CEO formerly ran a mobile speech-recognition company; CTO founded a wireless company acquired by a large chipmaker in 2006",
+          "date": "2014-06",
+          "url": "https://prnewswire.com/news-releases/light-raises-97mm-series-a-to-reimagine-photography-262571251.html"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -949,7 +1304,38 @@
       "Bessemer Venture Partners",
       "BMW i Ventures"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Saiph",
+      "year": 2014,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "hook": "Skip the parking hunt: tap an app and a valet takes your car.",
+      "problem": "Garage parking in the city is pricey, and event parking more so.",
+      "product": "A valet meets you, parks the car in a secured partner garage and returns it on request in minutes. Flat fee per use.",
+      "traction": "Live in parts of one city; adding garages to expand.",
+      "terms": "Raising $6.6M at a $29.8M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Fee is comparable to or cheaper than garages and much cheaper than event parking",
+          "date": "2014-09",
+          "url": "https://techcrunch.com/2014/09/05/zirx/"
+        },
+        {
+          "field": "product",
+          "claim": "App-summoned valet parks the car in a secured partner garage and returns it on request; pickup and drop-off take about 5-7 minutes; flat per-use fee; optional car wash or gas top-off",
+          "date": "2014-09",
+          "url": "https://techcrunch.com/2014/09/05/zirx/"
+        },
+        {
+          "field": "traction",
+          "claim": "Available in select parts of San Francisco, with plans to expand as it signs garage partnerships",
+          "date": "2014-09",
+          "url": "https://techcrunch.com/2014/09/05/zirx/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed. Tianyun 2026-12-06: keep $23.3M (net of cash acquired, flagged estimate; gross not disclosed)."
@@ -1055,7 +1441,38 @@
       "Two Sigma Ventures",
       "DCM Ventures"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Chert",
+      "year": 2014,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Enterprise Software",
+      "hook": "Copy an AI assistant on the email, and it schedules the meeting for you.",
+      "product": "It reads the thread, negotiates a time and place with the other people, and adds the meeting to the calendar. Nothing to install.",
+      "team": "Founder-CEO with three earlier startup exits.",
+      "traction": "Closed beta; early users already book meetings through it.",
+      "terms": "Raising $2.1M at a $10.4M post-money valuation",
+      "sources": [
+        {
+          "field": "product",
+          "claim": "Users copy the AI assistant on email threads; it finds proposed times and places, negotiates with the other parties and adds the meeting to the calendar; no app, sign-in or download; works with email and popular calendars",
+          "date": "2014-05",
+          "url": "https://techcrunch.com/2014/05/21/x-ai-lands-2m-to-build-amy-an-ai-powered-personal-assistant-for-meetings/"
+        },
+        {
+          "field": "team",
+          "claim": "CEO founded and sold Visual Revenue and Canvas Interactive, and was a shareholder and COO of Indextools, sold to Yahoo",
+          "date": "2014-05",
+          "url": "https://techcrunch.com/2014/05/21/x-ai-lands-2m-to-build-amy-an-ai-powered-personal-assistant-for-meetings/"
+        },
+        {
+          "field": "traction",
+          "claim": "Closed beta; early-access users already using it to set up meetings",
+          "date": "2014-05",
+          "url": "https://techcrunch.com/2014/05/21/x-ai-lands-2m-to-build-amy-an-ai-powered-personal-assistant-for-meetings/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -1169,12 +1586,60 @@
       "Capital One Growth Ventures",
       "Hasso Plattner Ventures"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Manzanita",
+      "year": 2014,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Files leave the shared folder constantly. This keeps the controls attached to them.",
+      "problem": "File-sharing services protect documents only while they stay inside.",
+      "product": "Attaches rules to documents and emails wherever they go: block forwarding or screenshots, track use, revoke access anytime. Aimed at law, healthcare and other regulated industries.",
+      "traction": "Piloting with a 15-person team; public release planned early next year.",
+      "terms": "Raising $14M at a $63.7M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Rights in cloud file-sharing services only apply to data stored inside these services",
+          "date": "2014-11",
+          "url": "https://techcrunch.com/2014/11/18/veradocs-scores-14m-to-help-secure-documents-across-file-sharing-services/"
+        },
+        {
+          "field": "product",
+          "claim": "Policies attached to a document, image or email govern sharing and screenshots, with tracking and revocation at any time; rights travel with the data; target markets law firms, medical settings and regulated industries",
+          "date": "2014-11",
+          "url": "https://techcrunch.com/2014/11/18/veradocs-scores-14m-to-help-secure-documents-across-file-sharing-services/"
+        },
+        {
+          "field": "product",
+          "claim": "Senders can control forwarding and access, revoke access after sending and block screen captures, wherever the file is stored",
+          "date": "2014-11",
+          "url": "https://venturebeat.com/business/document-security-startup-veradocs-raises-14m-in-preparation-for-2015-launch"
+        },
+        {
+          "field": "traction",
+          "claim": "No official product yet; piloting now, public release expected early 2015; 15 employees",
+          "date": "2014-11",
+          "url": "https://techcrunch.com/2014/11/18/veradocs-scores-14m-to-help-secure-documents-across-file-sharing-services/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
-    "research_notes": "WEAK SPOTS: (1) Entry round structure: the April 2014 $4M closing has no Form D and is counted with the October Series A closing as one $14.0M round (both sources call it one $14M Series A). If Tianyun prefers to treat the April $4M as a separate seed (entry 2014-04, $4M), the entry round changes; still 2014 either way. (2) Total funding = $4M + five Form D amounts = 73,686,354; SiliconANGLE (citing Crunchbase) says $50M, which is below the SEC filings, so the SEC sum is used. (3) Rounds after 2014 use Form D first-sale dates and amounts; press dates not looked up (web search budget ran out). The 2017 round label is not sourced. (4) Founded: VentureBeat says founded January 2014; the Form D lists Delaware incorporation in 2013. Leak note: founder previously co-founded an enterprise-mobility company (not checked in detail). Product in private beta at the round, no metrics, so no pitch_facts. HQ Mountain View per the 2014 Form D (later Palo Alto)."
+    "research_notes": "WEAK SPOTS: (1) Entry round structure: the April 2014 $4M closing has no Form D and is counted with the October Series A closing as one $14.0M round (both sources call it one $14M Series A). If Tianyun prefers to treat the April $4M as a separate seed (entry 2014-04, $4M), the entry round changes; still 2014 either way. (2) Total funding = $4M + five Form D amounts = 73,686,354; SiliconANGLE (citing Crunchbase) says $50M, which is below the SEC filings, so the SEC sum is used. (3) Rounds after 2014 use Form D first-sale dates and amounts; press dates not looked up (web search budget ran out). The 2017 round label is not sourced. (4) Founded: VentureBeat says founded January 2014; the Form D lists Delaware incorporation in 2013. Leak note: founder previously co-founded an enterprise-mobility company (not checked in detail). Product in private beta at the round, no metrics, so no pitch_facts. HQ Mountain View per the 2014 Form D (later Palo Alto).",
+    "pitch_facts": [
+      {
+        "date": "2014-11",
+        "metric": "employees",
+        "value": "15",
+        "quote": "15 employees; piloting the product now, public release expected early 2015",
+        "sources": [
+          "https://techcrunch.com/2014/11/18/veradocs-scores-14m-to-help-secure-documents-across-file-sharing-services/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0176",
@@ -1223,7 +1688,38 @@
       "8VC",
       "SV Angel"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Lacerta",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Fintech",
+      "hook": "Business banking rebuilt for software: no hidden fees, and an API for everything.",
+      "product": "A banking layer on top of a partner bank: free domestic wires, ACH and checks, low-cost international payments and a developer API. A recurring fee.",
+      "team": "Founders from an earlier digital-banking startup that was acquired.",
+      "traction": "In beta since early this year; new businesses are approved case by case.",
+      "terms": "Raising $5M at a $25M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, product",
+          "claim": "Business banking is opaque, expensive and behind the times; aims to bring banking into the API era and remove unnecessary fees; a banking service on top of an existing bank; free domestic wires, ACH and check sending, low-cost international payments; banking API for beta customers; recurring charge planned",
+          "date": "2015-02",
+          "url": "https://techcrunch.com/2015/02/17/yc-backed-seed-wants-to-reinvent-business-banking"
+        },
+        {
+          "field": "team",
+          "claim": "CEO and co-founder are former employees of a consumer banking tech firm that sold in 2014 for more than $100 million",
+          "date": "2015-02",
+          "url": "https://techcrunch.com/2015/02/17/yc-backed-seed-wants-to-reinvent-business-banking"
+        },
+        {
+          "field": "traction",
+          "claim": "US-only beta launched Feb 2015; new business users accepted case by case",
+          "date": "2015-02",
+          "url": "https://techcrunch.com/2015/02/17/yc-backed-seed-wants-to-reinvent-business-banking"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -1311,11 +1807,53 @@
       "SV Angel",
       "Sound Ventures"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Bellatrix",
+      "year": 2015,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Describe the app you need; get a guaranteed quote in minutes and a finished product.",
+      "problem": "Good engineers are hard to hire, and freelance marketplaces leave buyers to vet and manage them.",
+      "product": "A project manager runs a vetted team of freelance engineers and designers, with weekly reports and maintenance. Paid per project.",
+      "traction": "Accepts fewer than one in ten freelance applicants.",
+      "terms": "Raising $2.5M at a $12.5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Startups struggle to hire strong engineers; marketplaces leave buyers to vet and manage developers",
+          "date": "2015-07",
+          "url": "https://techcrunch.com/2015/07/22/uber-for-developers/"
+        },
+        {
+          "field": "product",
+          "claim": "Guaranteed quote for cost and timeline in about 10 minutes; a project manager manages the freelance engineers and designer; weekly status reports; code maintained afterward; pay per project",
+          "date": "2015-07",
+          "url": "https://techcrunch.com/2015/07/22/uber-for-developers/"
+        },
+        {
+          "field": "traction",
+          "claim": "Just 7.7 percent of freelancers who apply are accepted",
+          "date": "2015-07",
+          "url": "https://techcrunch.com/2015/07/22/uber-for-developers/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed. Tianyun 2026-12-06: keep; entry amount may include YC's standard deal (not broken out)."
     },
-    "research_notes": "WEAK SPOTS: (1) The $2.5M seed figure includes Y Combinator's money ('from the accelerator, Greylock...'); YC's share is not broken out, so the entry amount may overstate the outside round by roughly YC's standard deal. (2) Total funding $32.5M is as of Aug 2017 (TechCrunch); no later round before the 2021 sale was found (a Jan 2019 TechCrunch headline in the TC archive calls it '$32M-funded', not opened). (3) Acquisition price undisclosed; distressed per the buyer's own release. YC S15 company. Founded by two engineers (one a former growth/product lead at a large social-gaming company) about a year before Dec 2015 (TechCrunch), so founded 2014. Launched Jul 22, 2015; entry round dated to the launch-day report. Post-entry metrics (US$1M booked within two weeks of launch, 300+ customers by Dec 2015) are after the entry date, so no pitch_facts. Entry round $2.5M (< $5M)."
+    "research_notes": "WEAK SPOTS: (1) The $2.5M seed figure includes Y Combinator's money ('from the accelerator, Greylock...'); YC's share is not broken out, so the entry amount may overstate the outside round by roughly YC's standard deal. (2) Total funding $32.5M is as of Aug 2017 (TechCrunch); no later round before the 2021 sale was found (a Jan 2019 TechCrunch headline in the TC archive calls it '$32M-funded', not opened). (3) Acquisition price undisclosed; distressed per the buyer's own release. YC S15 company. Founded by two engineers (one a former growth/product lead at a large social-gaming company) about a year before Dec 2015 (TechCrunch), so founded 2014. Launched Jul 22, 2015; entry round dated to the launch-day report. Post-entry metrics (US$1M booked within two weeks of launch, 300+ customers by Dec 2015) are after the entry date, so no pitch_facts. Entry round $2.5M (< $5M).",
+    "pitch_facts": [
+      {
+        "date": "2015-07",
+        "metric": "freelancer acceptance rate",
+        "value": "7.7%",
+        "quote": "Just 7.7 percent of freelancers who apply to work with Gigster are accepted.",
+        "sources": [
+          "https://techcrunch.com/2015/07/22/uber-for-developers/"
+        ]
+      }
+    ]
   }
 ]

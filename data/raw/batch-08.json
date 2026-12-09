@@ -74,7 +74,32 @@
       "Columbus Nova Technology Partners"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Hornbeam",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Real Estate",
+      "hook": "Online search for office space, with photos of the actual interiors.",
+      "problem": "Brokers all share one listings database, and photos usually show only building exteriors.",
+      "product": "Free search for leases, coworking and sublets, aimed at startups needing small spaces. Staff photograph interiors and book tours.",
+      "team": "Founder earned a broker's license first; ten real-estate veterans invested.",
+      "terms": "Raising $5M at a $22.7M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, problem, product, team",
+          "claim": "Brokers return the same results from the same listing database; broker listings show only exteriors, 42Floors photographs interiors free; handles tour scheduling; lease, co-working and shared listings; aimed at startups, 80% of deals under 5,000 sq ft; founder got a broker's license and shadowed a broker six months; ten commercial real estate veterans joined as angels",
+          "date": "2012-03",
+          "url": "https://techcrunch.com/2012/03/19/42floors-takes-commercial-real-estate-online-because-searching-for-office-space-sucks"
+        },
+        {
+          "field": "product",
+          "claim": "Core user is a startup CEO and office manager; launched March 2012",
+          "date": "2012-05",
+          "url": "https://techcrunch.com/2012/05/03/42floors-showroom"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. Correction (wrong date): entry 2012-11 -> 2012-09, first press report PandoDaily 2012-09-10 per TechCrunch 2012-11-16. Removed two pitch facts dated 2012-11 (after the corrected entry date)."
@@ -188,9 +213,36 @@
         "sources": [
           "https://techcrunch.com/2012/04/26/messaging-startup-sendhub-raises-2m-from-kapor-menlo-ventures-500-startups-angels-others/"
         ]
+      },
+      {
+        "date": "2012-04",
+        "metric": "self-serve growth",
+        "value": "about 40% average week-over-week self-serve growth in April (about 12% excluding one outlier)",
+        "quote": "40% average week-over-week",
+        "sources": [
+          "https://techcrunch.com/2012/04/26/messaging-startup-sendhub-raises-2m-from-kapor-menlo-ventures-500-startups-angels-others/"
+        ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Rutile",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Text messaging to customers, students and parents, sent from a simple web or phone dashboard.",
+      "product": "Contacts opt in by texting a keyword. Free for teachers; businesses pay for premium plans with more messages and contacts.",
+      "traction": "Premium plans earned over $60,000 in their first month. Messages grew from 30,000 a month to 30,000 a week between February and March.",
+      "terms": "Raising $2M at a $10M post-money valuation",
+      "sources": [
+        {
+          "field": "hook, product, traction",
+          "claim": "Businesses text customers via web or mobile; customers opt in by texting a keyword; free for teachers to message students and parents; premium plans for more messages and contacts; $62,000 in the premium plan's first month; 30,000 messages per month in February, that volume per week by March",
+          "date": "2012-04",
+          "url": "https://techcrunch.com/2012/04/26/messaging-startup-sendhub-raises-2m-from-kapor-menlo-ventures-500-startups-angels-others/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -260,12 +312,54 @@
       "Alex Rampell",
       "True Ventures"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Baobab",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "hook": "Vacation-rental owners still market homes by hand. This puts one listing everywhere.",
+      "problem": "Millions of vacation homes, a market worth tens of billions a year, are still marketed with little software.",
+      "product": "A website for each property with one calendar, synced to the big listing sites. Low monthly fee, no booking commission.",
+      "team": "Founders are rental owners who interviewed hundreds of owners.",
+      "terms": "Raising $1.4M at a $7M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Vacation rentals generate over $85 billion a year in the US and Europe; about six million active rentals; most owners are not using technology to market, manage or share their properties",
+          "date": "2012-09",
+          "url": "https://techcrunch.com/2012/09/28/myvr-raises-1-4m-from-sv-angel-chris-dixon-to-attack-the-85b-vacation-rental-industry/"
+        },
+        {
+          "field": "product",
+          "claim": "Website builder with full-page photos and a central availability calendar; syndicates listings, calendar, rates and photos to major listing sites from one account; plans start at $12/month after a 30-day free trial (contrasted with a rival taking 10% of bookings)",
+          "date": "2012-09",
+          "url": "https://techcrunch.com/2012/09/28/myvr-raises-1-4m-from-sv-angel-chris-dixon-to-attack-the-85b-vacation-rental-industry/"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founders are both rental owners who built it as a side project and interviewed hundreds of other owners before launching",
+          "date": "2012-09",
+          "url": "https://techcrunch.com/2012/09/28/myvr-raises-1-4m-from-sv-angel-chris-dixon-to-attack-the-85b-vacation-rental-industry/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
-    "research_notes": "WEAK SPOTS: (1) no Form D found, so press amounts are used; (2) the seed includes YC's re-up (not the standard YC deal); (3) outcome uses 0.5x total funding (undisclosed price; total $7.5M = $1.4M + $6.1M, stated by the company in 2017 and by Skift in 2021). Founded 2012 per YC's page (W12). No pre-entry business metrics reported (TechCrunch gives only pricing from $12/month and a team of seven)."
+    "research_notes": "WEAK SPOTS: (1) no Form D found, so press amounts are used; (2) the seed includes YC's re-up (not the standard YC deal); (3) outcome uses 0.5x total funding (undisclosed price; total $7.5M = $1.4M + $6.1M, stated by the company in 2017 and by Skift in 2021). Founded 2012 per YC's page (W12). No pre-entry business metrics reported (TechCrunch gives only pricing from $12/month and a team of seven).",
+    "pitch_facts": [
+      {
+        "date": "2012-09",
+        "metric": "pricing",
+        "value": "plans from $12/month after a 30-day free trial",
+        "quote": "plans start at $12/month after a 30-day free trial",
+        "sources": [
+          "https://techcrunch.com/2012/09/28/myvr-raises-1-4m-from-sv-angel-chris-dixon-to-attack-the-85b-vacation-rental-industry/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0144",
@@ -334,12 +428,60 @@
       "500 Startups",
       "David Cohen"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Wezen",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "Elsewhere in the US",
+      "sector": "Hardware",
+      "hook": "Turn the old smartphone in a drawer into a talking companion for kids.",
+      "product": "A plush toy with a pocket for a phone or music player; an app adds a voice, games and speech recognition, with new content every two weeks.",
+      "team": "Husband-and-wife founders who run a design agency.",
+      "traction": "Beat its crowdfunding goal; shipping began last week.",
+      "terms": "Raising $1.8M at a $9M post-money valuation",
+      "sources": [
+        {
+          "field": "hook",
+          "claim": "Plush toy that uses an iPhone or iPod touch; reuses older devices sitting unused in drawers",
+          "date": "2012-09",
+          "url": "https://techcrunch.com/2012/09/24/ubooly-the-plush-toy-with-an-iphone-brain-grabs-1-5m-in-seed-funding/"
+        },
+        {
+          "field": "product",
+          "claim": "Interactive games and speech recognition; new content every two weeks; plans for an app ecosystem",
+          "date": "2012-09",
+          "url": "https://techcrunch.com/2012/09/24/ubooly-the-plush-toy-with-an-iphone-brain-grabs-1-5m-in-seed-funding/"
+        },
+        {
+          "field": "team",
+          "claim": "Husband-and-wife founders, both founders of a design agency",
+          "date": "2012-09",
+          "url": "https://techcrunch.com/2012/09/24/ubooly-the-plush-toy-with-an-iphone-brain-grabs-1-5m-in-seed-funding/"
+        },
+        {
+          "field": "traction",
+          "claim": "Passed its $25,000 Kickstarter goal; began shipping the week before the article",
+          "date": "2012-09",
+          "url": "https://techcrunch.com/2012/09/24/ubooly-the-plush-toy-with-an-iphone-brain-grabs-1-5m-in-seed-funding/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
     },
-    "research_notes": "WEAK SPOTS: (1) total funding $2,825,790 is the sum of every company Form D: May 2012 $100,000 note + $18,000 equity (likely TechStars' standard deal) + $180,000 notes (5 investors; Form D shows $180K sold of $500K offered, not amended), Sep 2012 seed $1,799,952 (latest D/A), Nov 2012 $700,000 notes, and a Dec 2013 $27,838 'option / security to be acquired' sale; if the May 2012 notes converted into the seed amendment, money would be double counted by up to $280K (the D/A added only 2 investors, which suggests new cash); TechCrunch's '$335,000' of prior VC money does not match the Form D sum ($298K); (2) entry amount uses the amended SEC figure ($1,799,952) instead of the press $1.5M (rule b); (3) the Nov 2012 notes have no press report; (4) outcome uses 0.5x total funding. Lane: TechStars Boulder 2012 (Demo Day Aug 2012, TechCrunch). HQ: TechCrunch 'Boulder-based'; 2012 Form Ds give a Brighton, CO address; 2013 Form D Boulder. Kickstarter pre-orders are not equity and are excluded. No pre-entry business metrics (shipping began the week before the seed article)."
+    "research_notes": "WEAK SPOTS: (1) total funding $2,825,790 is the sum of every company Form D: May 2012 $100,000 note + $18,000 equity (likely TechStars' standard deal) + $180,000 notes (5 investors; Form D shows $180K sold of $500K offered, not amended), Sep 2012 seed $1,799,952 (latest D/A), Nov 2012 $700,000 notes, and a Dec 2013 $27,838 'option / security to be acquired' sale; if the May 2012 notes converted into the seed amendment, money would be double counted by up to $280K (the D/A added only 2 investors, which suggests new cash); TechCrunch's '$335,000' of prior VC money does not match the Form D sum ($298K); (2) entry amount uses the amended SEC figure ($1,799,952) instead of the press $1.5M (rule b); (3) the Nov 2012 notes have no press report; (4) outcome uses 0.5x total funding. Lane: TechStars Boulder 2012 (Demo Day Aug 2012, TechCrunch). HQ: TechCrunch 'Boulder-based'; 2012 Form Ds give a Brighton, CO address; 2013 Form D Boulder. Kickstarter pre-orders are not equity and are excluded. No pre-entry business metrics (shipping began the week before the seed article).",
+    "pitch_facts": [
+      {
+        "date": "2012-09",
+        "metric": "crowdfunding",
+        "value": "passed its $25,000 Kickstarter goal",
+        "quote": "The company passed its $25,000 goal",
+        "sources": [
+          "https://techcrunch.com/2012/09/24/ubooly-the-plush-toy-with-an-iphone-brain-grabs-1-5m-in-seed-funding/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0146",
@@ -404,12 +546,55 @@
       "Advancit Capital",
       "Highland Capital Partners"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Madrone",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Consumer",
+      "pitch_time": true,
+      "hook": "Music and video went to unlimited subscriptions. Reading is next, starting on phones.",
+      "problem": "Ebooks are bought one at a time; lending programs allow one book at a time.",
+      "product": "Unlimited reading for a monthly fee, with curated titles and social features. Publishers are paid by how much their titles are read.",
+      "traction": "Pre-launch, with deals signed with several publishers.",
+      "terms": "Raising $3M at a $15M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Digital entertainment offers buy-everything or unlimited subscription, but ebooks lag; the leading lending library allows one book at a time and many popular titles are missing",
+          "date": "2012-10",
+          "url": "https://techcrunch.com/2012/10/10/oyster-raises-3-million-from-founders-fund-to-finally-create-an-unlimited-subscription-service-for-books/"
+        },
+        {
+          "field": "product",
+          "claim": "Subscription service for books focused on smartphone apps; books selected algorithmically and by people; community features; revenue shared with publishers based on how often their books are read",
+          "date": "2012-10",
+          "url": "https://techcrunch.com/2012/10/10/oyster-raises-3-million-from-founders-fund-to-finally-create-an-unlimited-subscription-service-for-books/"
+        },
+        {
+          "field": "traction",
+          "claim": "Not yet launched; sign-ups for updates on its website; \"several deals in place with several great publishers\"",
+          "date": "2012-10",
+          "url": "https://techcrunch.com/2012/10/10/oyster-raises-3-million-from-founders-fund-to-finally-create-an-unlimited-subscription-service-for-books/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. Tianyun 2026-12-06: keep as a $0 shutdown. Fortune's unnamed sources put a Google IP/licensing-plus-team deal at $10-25M and say investors got a return; no official price, so not used."
     },
-    "research_notes": "WEAK SPOTS: (1) Outcome coded shutdown $0: TechCrunch describes an acqui-hire of the team with the service closing; verifier should confirm no source says Google acquired the company itself (that would make it 0.5x total funding = $8.5M, still a failure). (2) Total funding $17M is TechCrunch citing CrunchBase and equals the sum of the two sourced rounds. (3) No Form D found for either round. (4) Round labels (Seed, Series A) are not stated in the articles. Pre-launch at the entry round (sign-ups only; launched Sep 2013), so no pitch_facts; a card would need pitch_time. Forge Global not checked (its pages return 403 to this agent)."
+    "research_notes": "WEAK SPOTS: (1) Outcome coded shutdown $0: TechCrunch describes an acqui-hire of the team with the service closing; verifier should confirm no source says Google acquired the company itself (that would make it 0.5x total funding = $8.5M, still a failure). (2) Total funding $17M is TechCrunch citing CrunchBase and equals the sum of the two sourced rounds. (3) No Form D found for either round. (4) Round labels (Seed, Series A) are not stated in the articles. Pre-launch at the entry round (sign-ups only; launched Sep 2013), so no pitch_facts; a card would need pitch_time. Forge Global not checked (its pages return 403 to this agent).",
+    "pitch_facts": [
+      {
+        "date": "2012-10",
+        "metric": "publisher deals",
+        "value": "several (unnamed)",
+        "quote": "We have several deals in place with several great publishers",
+        "sources": [
+          "https://techcrunch.com/2012/10/10/oyster-raises-3-million-from-founders-fund-to-finally-create-an-unlimited-subscription-service-for-books/"
+        ]
+      }
+    ]
   },
   {
     "id": "c0147",
@@ -512,7 +697,39 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Moraine",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Hardware",
+      "pitch_time": true,
+      "hook": "A Wi-Fi card the size of a memory card that puts any appliance online.",
+      "problem": "Each maker builds custom connectivity, so connected devices cost too much and don't work together.",
+      "product": "Makers add a slot for under a dollar; cards cost about $25 plus a small monthly fee. Developer kits ship next month.",
+      "team": "Seven staff, led by a former smartphone engineering manager.",
+      "terms": "Raising $7.9M at a $35.9M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Connected devices rely on proprietary hardware and software added by each vendor, so they are expensive and do not work well with other products",
+          "date": "2012-05",
+          "url": "https://techcrunch.com/2012/05/16/electric-imp/"
+        },
+        {
+          "field": "product",
+          "claim": "SD-card-sized chip with Wi-Fi and an embedded processor; adding a slot costs vendors less than a dollar; cards about $25 each; small monthly subscription planned; developer preview bundle shipping late June 2012",
+          "date": "2012-05",
+          "url": "https://techcrunch.com/2012/05/16/electric-imp/"
+        },
+        {
+          "field": "team",
+          "claim": "Seven employees; CEO was engineering manager on the first four generations of a leading smartphone",
+          "date": "2012-05",
+          "url": "https://techcrunch.com/2012/05/16/electric-imp/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -610,7 +827,37 @@
         ]
       }
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Cattail",
+      "year": 2012,
+      "stage": "Seed",
+      "region": "SF Bay Area",
+      "sector": "Consumer",
+      "hook": "A virtual clothing swap: sell your closet's designer pieces to women who share your taste.",
+      "problem": "Fashion resale between people is hard to get right, and big auction sites feel impersonal.",
+      "product": "Buy and sell higher-end clothes, shoes and bags, with profiles and curated picks. Sellers ship from home or send a box for full service, and pay a 15% fee.",
+      "terms": "Raising $1.6M at a $8M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Peer-to-peer marketplaces are hard to balance; the article calls the largest auction site impersonal",
+          "date": "2012-04",
+          "url": "https://techcrunch.com/2012/04/17/threadflip-gets-1-6-million-from-frc-baseline-a16z-dave-morin-and-others-to-virtualize-the-clothing-swap/"
+        },
+        {
+          "field": "product",
+          "claim": "Higher-end clothing, shoes, bags and accessories; profiles, recommendations, following users, curated picks; end-to-end shipping from home and a white-glove service where sellers send a box; website live, phone app in weeks",
+          "date": "2012-04",
+          "url": "https://techcrunch.com/2012/04/17/threadflip-gets-1-6-million-from-frc-baseline-a16z-dave-morin-and-others-to-virtualize-the-clothing-swap/"
+        },
+        {
+          "field": "product",
+          "claim": "Charges sellers a 15% fee",
+          "date": "2012-04",
+          "url": "https://techcrunch.com/2012/04/17/threadflip-gets-1-6-million-from-frc-baseline-a16z-dave-morin-and-others-to-virtualize-the-clothing-swap/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -721,7 +968,40 @@
       "Eduardo Saverin",
       "Audi"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Ocotillo",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "Elsewhere in the US",
+      "sector": "Consumer",
+      "pitch_time": true,
+      "later_sources": true,
+      "hook": "Airport car rental without the counter: book ahead, unlock with your phone, drive.",
+      "problem": "Airport rentals mean lines, paperwork and a lottery of car models.",
+      "product": "An airport rental fleet of identical premium sedans. Book ahead, unlock with a phone, skip the counter, at prices near a standard full-size rental.",
+      "team": "Led by a car-sharing technology and fleet veteran.",
+      "terms": "Raising $11.5M at a $52.4M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Airport rental experience described as a major hassle; incumbents offer a variety of makes and models (idea as published Oct 2012, before launch)",
+          "date": "2012-10",
+          "url": "https://techcrunch.com/2012/10/10/silvercar-raise/"
+        },
+        {
+          "field": "product",
+          "claim": "Airport rentals managed by smartphone: book in advance, unlock by scanning the car, skip check-in lines; every car the same premium model; prices comparable to standard and full-sized cars from large rental companies; launching \"this winter\" (plan only)",
+          "date": "2012-10",
+          "url": "https://techcrunch.com/2012/10/10/silvercar-raise/"
+        },
+        {
+          "field": "team",
+          "claim": "CEO formerly CTO of a large car-sharing company and head of its fleet division; earlier worked at another car-sharing company",
+          "date": "2012-10",
+          "url": "https://techcrunch.com/2012/10/10/silvercar-raise/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. Added Skift (Feb 2018): 'Audi acquired Silvercar in 2017' confirms completion."
@@ -819,7 +1099,39 @@
       "Lightspeed Venture Partners",
       "Jafco Ventures"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Barite",
+      "year": 2012,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "pitch_time": true,
+      "hook": "Marketers sit on piles of data they can't use. This turns it into one view.",
+      "problem": "Marketing data is scattered across customer, social, email, survey and ad tools.",
+      "product": "One platform that turns those sources into insights for planning and measuring campaigns. In stealth with trial customers; launch early next year.",
+      "team": "Led by a networking founder who sold his last company.",
+      "terms": "Raising $8M at a $36.2M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Marketing staff largely cut out of big data; marketers face data silos (CRM, social, email, surveys)",
+          "date": "2012-11",
+          "url": "https://techcrunch.com/2012/11/14/still-in-stealth-origami-logic-gets-9-3m-for-a-platform-to-help-marketers-unfold-and-make-sense-of-big-data/"
+        },
+        {
+          "field": "product",
+          "claim": "Platform pulling disparate marketing data into one place and processing it into insights for new campaigns or measuring past ones; in stealth; some trial customers; launch planned early 2013",
+          "date": "2012-11",
+          "url": "https://techcrunch.com/2012/11/14/still-in-stealth-origami-logic-gets-9-3m-for-a-platform-to-help-marketers-unfold-and-make-sense-of-big-data/"
+        },
+        {
+          "field": "team",
+          "claim": "CEO founded and sold a networking company; CTO helped commercialize a big-data framework at a large web company; VP product ran ad-engine products at a large social network",
+          "date": "2012-11",
+          "url": "https://techcrunch.com/2012/11/14/still-in-stealth-origami-logic-gets-9-3m-for-a-platform-to-help-marketers-unfold-and-make-sense-of-big-data/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. Correction: missed 2018 round added (total funding and 0.5x value updated). Tianyun 2026-12-06: keep at the failure value (no official price; only an unnamed source suggests break-even)."
@@ -936,7 +1248,39 @@
       "Y Combinator"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Goshawk",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Hardware",
+      "pitch_time": true,
+      "later_sources": true,
+      "hook": "Glasses that place 3D virtual objects in the real world, moved with your hands.",
+      "product": "A see-through headset with 3D displays and a depth camera that tracks hand gestures. A developer version comes first; a lighter, sunglasses-style model is the goal.",
+      "team": "A computer science and neuroscience student who built a working prototype from off-the-shelf parts.",
+      "terms": "Raising $3.4M at a $17M post-money valuation",
+      "sources": [
+        {
+          "field": "team",
+          "claim": "In 2012, while studying computer science and neuroscience, the founder built a prototype AR headset from a pair of 3D glasses and a hand-tracking camera",
+          "date": "2012-01",
+          "url": "https://en.wikipedia.org/wiki/Meron_Gribetz"
+        },
+        {
+          "field": "hook",
+          "claim": "Plan (published May 2013): wearers see virtual 3D objects over the real world and manipulate them with bare hands",
+          "date": "2013-05",
+          "url": "https://www.theregister.com/2013/05/22/meta_steve_mann_project/"
+        },
+        {
+          "field": "product",
+          "claim": "Plan (published May 2013): two 3D screens and a depth camera; first-generation devices for developers; consumer version resembling sunglass frames planned; size and weight to shrink over time",
+          "date": "2013-05",
+          "url": "https://www.theregister.com/2013/05/22/meta_steve_mann_project/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -996,7 +1340,38 @@
       "Y Combinator"
     ],
     "pitch_facts": [],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Grus",
+      "year": 2013,
+      "stage": "Seed",
+      "region": "New York area",
+      "sector": "Fintech",
+      "pitch_time": true,
+      "hook": "Migrants send hundreds of billions home a year and can lose 10% to fees.",
+      "product": "Cross-border transfers over a digital currency, with a local exchange in each country. Licensed local transfer firms handle compliance for half the fees. First country within three months.",
+      "team": "Co-founders who sold an analytics company, plus a staff economist.",
+      "terms": "Raising $1.6M at a $8M post-money valuation",
+      "sources": [
+        {
+          "field": "hook",
+          "claim": "World Bank estimate: about $515 billion sent by migrants to developing countries by 2015; traditional services can charge around 10% per transaction",
+          "date": "2013-08",
+          "url": "https://techcrunch.com/2013/08/20/buttercoin/"
+        },
+        {
+          "field": "product",
+          "claim": "Bitcoin-based remittances with a local exchange in each target country; local money-transfer partners handle regulatory compliance for a 50% share of fees; India planned within about three months, six countries within about nine months; not yet launched",
+          "date": "2013-08",
+          "url": "https://techcrunch.com/2013/08/20/buttercoin/"
+        },
+        {
+          "field": "team",
+          "claim": "Co-founders previously sold an analytics company; economist formerly at a credit-rating agency",
+          "date": "2013-08",
+          "url": "https://techcrunch.com/2013/08/20/buttercoin/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
@@ -1106,7 +1481,40 @@
       "Future Fund",
       "Quadrille Capital"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Loon",
+      "year": 2013,
+      "stage": "Series A",
+      "region": "SF Bay Area",
+      "sector": "Enterprise Software",
+      "pitch_time": true,
+      "later_sources": true,
+      "hook": "Company data is moving to cloud apps and personal phones. Security hasn't kept up.",
+      "problem": "Current tools need software on every device, and employees resist it.",
+      "product": "A cloud service that secures corporate data in cloud apps and on phones, with nothing to install.",
+      "team": "A serial founder with two security and networking exits, and a network-security engineering leader.",
+      "terms": "Raising $10M at a $45.5M post-money valuation",
+      "sources": [
+        {
+          "field": "problem",
+          "claim": "Idea as described at the Jan 2014 unveiling: data security is the gap as businesses move to cloud services; existing tools required client software that employees resisted",
+          "date": "2014-01",
+          "url": "https://techcrunch.com/2014/01/29/backed-by-10m-stealthy-startup-bitglass-reveals-its-enterprise-security-solution-for-mobile-cloud/"
+        },
+        {
+          "field": "product",
+          "claim": "Idea as described at the Jan 2014 unveiling: SaaS security for enterprise data in cloud apps and on mobile devices, including personal devices, without installing an agent (no pricing or customer facts used)",
+          "date": "2014-01",
+          "url": "https://techcrunch.com/2014/01/29/backed-by-10m-stealthy-startup-bitglass-reveals-its-enterprise-security-solution-for-mobile-cloud/"
+        },
+        {
+          "field": "team",
+          "claim": "Founded January 2013; CEO founded two earlier companies acquired by large software and networking firms; CTO was a director of engineering at a networking firm and spent 11 years at another, working on network security (backgrounds predate the round)",
+          "date": "2013-01",
+          "url": "https://techcrunch.com/2014/01/29/backed-by-10m-stealthy-startup-bitglass-reveals-its-enterprise-security-solution-for-mobile-cloud/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. Tianyun 2026-12-06: keep at 0.5x total funding. Forrester analysts estimated $200-300M; an analyst estimate is not used as a reported price."
@@ -1163,7 +1571,38 @@
       "Ted Leonsis",
       "Dave Morin"
     ],
-    "pitch_card": null,
+    "pitch_card": {
+      "codename": "Project Sumac",
+      "year": 2013,
+      "stage": "Series A",
+      "region": "Elsewhere in the US",
+      "sector": "Consumer",
+      "pitch_time": true,
+      "hook": "Open your phone in any room and see who's there and how you know them.",
+      "product": "Location app showing nearby people and how you're linked, such as coworkers or classmates. Users choose public, friends-only or anonymous, and set alerts. Beta in weeks.",
+      "team": "Ten people, led by a repeat founder who built a large software company.",
+      "terms": "Raising $13.2M at a $60.2M post-money valuation",
+      "sources": [
+        {
+          "field": "hook",
+          "claim": "No simple way to walk into a room, open an app, and see who is there and how you are connected",
+          "date": "2013-06",
+          "url": "https://techcrunch.com/2013/06/19/blackboard-co-founder-michael-chasen-raises-12-75m-series-a-for-socialradar-a-new-take-on-location-based-people-discovery-apps/"
+        },
+        {
+          "field": "product",
+          "claim": "Location-based people discovery; shows how you know nearby people; share with everyone, friends only or stay anonymous; custom alerts; iPhone beta in a couple of weeks",
+          "date": "2013-06",
+          "url": "https://techcrunch.com/2013/06/19/blackboard-co-founder-michael-chasen-raises-12-75m-series-a-for-socialradar-a-new-take-on-location-based-people-discovery-apps/"
+        },
+        {
+          "field": "team",
+          "claim": "About 10 people; formally founded about eight weeks earlier; founder co-founded and ran a large education-software company",
+          "date": "2013-06",
+          "url": "https://techcrunch.com/2013/06/19/blackboard-co-founder-michael-chasen-raises-12-75m-series-a-for-socialradar-a-new-take-on-location-based-people-discovery-apps/"
+        }
+      ]
+    },
     "verification": {
       "status": "verified",
       "notes": "Fresh verifier 2026-12-06. All game-driving checks confirmed."
