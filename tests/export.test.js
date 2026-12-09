@@ -39,7 +39,8 @@ test('cards show no real names, cities or investors; placeholder cards also hide
   const { companies } = X.build(source, []);
   for (const c of companies) {
     const src = source.find((s) => s.id === c.id);
-    const text = JSON.stringify(c.card).toLowerCase();
+    // stage is a fixed label ("Seed", "Series A"); one company is named Seed, so stage is left out of the name check
+    const text = JSON.stringify({ ...c.card, stage: undefined }).toLowerCase();
     const word = (w) => new RegExp(`\\b${w.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`).test(text);
     const core = src.real_name.replace(/\s*\(.*?\)/g, '').replace(/,? (inc\.?|llc|corp\.?|corporation|holdings|co\.)\b.*$/i, '').trim();
     assert.ok(!word(core), `${src.real_name} appears on its card`);
@@ -61,7 +62,7 @@ test('region mapping', () => {
   assert.equal(X.region('Somewhere, XX'), 'United States');
 });
 
-test('game/data.js decodes, has 100 companies, and plays exactly like the source data', () => {
+test('game/data.js decodes, has every verified company, and plays exactly like the source data', () => {
   const w = loadDataJs();
   assert.equal(w.COMPANIES.length, source.filter((c) => c.verification.status === 'verified').length);
   assert.ok(Array.isArray(w.BENCHMARKS));
@@ -92,7 +93,7 @@ test('game/data.js decodes, has 100 companies, and plays exactly like the source
 test('market briefings: one per year 2012–2016, every line sourced before the year, no game company named', () => {
   const file = path.join(ROOT, 'data', 'briefings.json');
   const sample = (year) => ({ year, as_of: `January ${year}`, headline: 'Money keeps flowing', indicators: [],
-    bullets: [1, 2, 3].map(() => ({ text: 'Seed funds multiplied.', sources: ['https://example.com/a'], source_date: `${year - 1}-12` })) });
+    bullets: [1, 2, 3].map(() => ({ text: 'Early-stage funds multiplied.', sources: ['https://example.com/a'], source_date: `${year - 1}-12` })) });
   const good = [2012, 2013, 2014, 2015, 2016].map(sample);
   assert.deepEqual(X.checkBriefings(good, source), []);
   const late = JSON.parse(JSON.stringify(good)); late[2].bullets[0].source_date = '2014-07';

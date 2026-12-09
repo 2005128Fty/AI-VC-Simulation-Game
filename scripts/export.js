@@ -28,7 +28,7 @@ const BENCHMARKS = path.join(ROOT, 'data', 'benchmarks.json');
 const BRIEFINGS = path.join(ROOT, 'data', 'briefings.json');
 const OUT = path.join(ROOT, 'game', 'data.js');
 
-// Neutral codenames (trees, birds, minerals, stars, weather). Any word that appears in a real
+// Neutral codenames (trees, plants, birds, minerals, stars, weather, landforms; list extended 2026-12-09 for 266 companies). Any word that appears in a real
 // company name is dropped automatically, so no codename hints at its company.
 const CODENAMES = `Alder Birch Cedar Cypress Elm Hazel Hemlock Juniper Larch Linden Rowan Spruce Sycamore Willow Yew
 Aspen Hawthorn Hickory Laurel Magnolia Olive Poplar Sequoia Tamarack Acacia Baobab Banyan Catalpa Ginkgo Mesquite
@@ -37,7 +37,23 @@ Condor Crane Gannet Grebe Kingfisher Lapwing Magpie Nightjar Oriole Petrel Puffi
 Warbler Agate Basalt Beryl Garnet Jasper Onyx Opal Quartz Topaz Zircon Feldspar Granite Obsidian Pyrite Mica
 Jade Amber Coral Flint Gypsum Marble Shale Talc Cinnabar Malachite Azurite Sirius Vega Rigel Altair Deneb Antares
 Polaris Capella Arcturus Spica Mira Castor Pollux Lyra Orion Cygnus Draco Hydra Pavo Tucana Monsoon Zephyr Mistral
-Sirocco Squall Drizzle Tundra Delta Fjord Mesa Butte Canyon Glacier Lagoon Atoll Steppe Savanna`.split(/\s+/);
+Sirocco Squall Drizzle Tundra Delta Fjord Mesa Butte Canyon Glacier Lagoon Atoll Steppe Savanna
+Beech Hornbeam Buckeye Butternut Chestnut Dogwood Ironwood Locust Mulberry Persimmon Redbud Sassafras Sweetgum Tupelo
+Wingnut Boxelder Basswood Cottonwood Ocotillo Saguaro Manzanita Madrone Tanoak Bayberry Buttonbush Elderberry Hackberry
+Juneberry Serviceberry Sumac Viburnum Witchhazel Yucca Agave Bluestem Sedge Thistle Yarrow Sorrel Tansy Vetch Clover
+Heather Bracken Fescue Bulrush Cattail Milkweed Goldenrod Aster Lupine Primrose Trillium Bloodroot Columbine Foxglove
+Larkspur Snowdrop Crocus Anemone Albatross Bobolink Bunting Bushtit Chickadee Cowbird Dipper Flicker Gadwall Godwit
+Goshawk Grackle Grosbeak Junco Killdeer Kinglet Loon Mallard Meadowlark Merganser Murrelet Nuthatch Phoebe Pintail
+Pipit Sanderling Scaup Shrike Siskin Skylark Snipe Sora Stilt Tanager Towhee Turnstone Veery Vireo Whimbrel Wigeon
+Willet Woodcock Yellowlegs Alabaster Andesite Apatite Aragonite Barite Bauxite Calcite Chalcedony Chert Corundum Diorite
+Dolomite Epidote Fluorite Gabbro Galena Gneiss Graphite Hematite Ilmenite Kyanite Limonite Magnetite Olivine Peridot
+Pumice Rhyolite Rutile Schist Serpentine Slate Spinel Tourmaline Travertine Tuff Turquoise Wollastonite Achernar
+Albireo Aldebaran Alnilam Alphard Bellatrix Betelgeuse Canopus Elnath Fomalhaut Hadar Izar Kochab Markab Megrez Menkar
+Mintaka Mirach Nunki Procyon Regulus Sabik Saiph Scheat Shaula Thuban Wezen Zaniah Andromeda Aquila Auriga Bootes
+Carina Cepheus Columba Corvus Dorado Fornax Grus Lacerta Lepus Lupus Mensa Musca Norma Octans Pictor Puppis Pyxis
+Sagitta Scutum Sextans Vela Volans Chinook Haboob Khamsin Bora Foehn Levanter Graupel Hailstone Rime Sleet Nimbus
+Cirrus Stratus Cumulus Gale Archipelago Bayou Bluff Caldera Cove Dune Estuary Geyser Gorge Inlet Isthmus Knoll Marsh
+Moraine Oasis Peninsula Plateau Prairie Ravine Reef Shoal Tarn Wetland`.split(/\s+/);
 
 // Region from HQ city, kept broad so it can't name a company.
 const REGIONS = [
@@ -94,9 +110,11 @@ function shuffled(list, seed) {
 function build(companies, benchmarks) {
   const verified = companies.filter((c) => c.verification && c.verification.status === 'verified');
   const nameText = verified.map((c) => `${c.real_name} ${(c.real_investors || []).join(' ')}`).join(' ').toLowerCase();
-  const names = shuffled([...new Set(CODENAMES)].filter((w) => !new RegExp(`\\b${w.toLowerCase()}\\b`).test(nameText)), 20121226);
-  if (names.length < verified.length) throw new Error(`Only ${names.length} codenames for ${verified.length} companies`);
-  const ids = verified.map((c) => c.id).sort();
+  // Words already used by written pitch cards are kept out of the placeholder pool, so no two cards share one.
+  const onCards = new Set(verified.map((c) => c.pitch_card && c.pitch_card.codename).filter(Boolean).map((n) => n.replace(/^Project /, '')));
+  const names = shuffled([...new Set(CODENAMES)].filter((w) => !onCards.has(w) && !new RegExp(`\\b${w.toLowerCase()}\\b`).test(nameText)), 20121226);
+  const ids = verified.filter((c) => !(c.pitch_card && c.pitch_card.codename)).map((c) => c.id).sort();
+  if (names.length < ids.length) throw new Error(`Only ${names.length} codenames for ${ids.length} companies without a card codename`);
   const codename = Object.fromEntries(ids.map((id, i) => [id, `Project ${names[i]}`]));
 
   // A region with only one or two companies would point to them, so small regions are merged.

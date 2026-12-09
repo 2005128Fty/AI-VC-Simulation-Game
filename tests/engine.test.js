@@ -398,13 +398,13 @@ function playRandomly(seed) {
 }
 
 test('real data: pools, seeds, and deals', () => {
-  // about 20 per year (CLAUDE.md); Tally moved to 2015 after a date fix, so 2015 has 21 and 2016 has 19
+  // about 60 per year at 300 companies (CLAUDE.md); research stopped at 266 (Tianyun, 2026-12-09): 51–60 per year
   let total = 0;
   for (let y = 2012; y <= 2016; y++) {
     total += realDb.pools[y].length;
-    assert.ok(realDb.pools[y].length >= 18 && realDb.pools[y].length <= 22, `${y}: ${realDb.pools[y].length}`);
+    assert.ok(realDb.pools[y].length >= 50 && realDb.pools[y].length <= 62, `${y}: ${realDb.pools[y].length}`);
   }
-  assert.equal(total, 100);
+  assert.equal(total, companies.length);
   const a = E.newGame(realDb, 42);
   const b = E.newGame(realDb, 42);
   const c = E.newGame(realDb, 43);
