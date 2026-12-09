@@ -1,0 +1,21 @@
+# Difficulty simulation, 2026-12-09 (scripts/difficulty-sim.js, 1000 games per style)
+
+## First 100 companies
+Companies: 100 (2012: 20, 2013: 20, 2014: 20, 2015: 21, 2016: 19); 1000 games per style
+  random   net TVPI p10/25/50/75/90 0.7x / 1.6x / 3.5x / 6.4x / 10.0x   gross median 5.1x   ≥3x net 57%   <1x net 15%   median invested $40M
+  spray    net TVPI p10/25/50/75/90 3.3x / 5.2x / 7.4x / 11.2x / 15.9x   gross median 10.9x   ≥3x net 93%   <1x net 0%   median invested $100M
+  biggest  net TVPI p10/25/50/75/90 8.9x / 11.5x / 15.4x / 18.9x / 22.9x   gross median 22.8x   ≥3x net 100%   <1x net 0%   median invested $100M
+  steady   net TVPI p10/25/50/75/90 3.0x / 5.1x / 7.8x / 12.4x / 17.8x   gross median 11.4x   ≥3x net 90%   <1x net 0%   median invested $100M
+
+Good player (beats 75% of random funds): 6.4x net   (median random fund 3.5x)
+Good player among 5-a-year sprayers: 11.2x net
+
+## All 266 companies
+Companies: 266 (2012: 60, 2013: 52, 2014: 52, 2015: 51, 2016: 51); 1000 games per style
+  random   net TVPI p10/25/50/75/90 0.0x / 0.2x / 0.8x / 2.4x / 5.0x   gross median 1.0x   ≥3x net 20%   <1x net 55%   median invested $23M
+  spray    net TVPI p10/25/50/75/90 0.5x / 1.2x / 2.6x / 4.9x / 8.7x   gross median 3.7x   ≥3x net 45%   <1x net 21%   median invested $95M
+  biggest  net TVPI p10/25/50/75/90 1.6x / 3.0x / 6.0x / 8.8x / 12.5x   gross median 8.7x   ≥3x net 75%   <1x net 5%   median invested $100M
+  steady   net TVPI p10/25/50/75/90 0.4x / 1.4x / 3.0x / 5.3x / 9.9x   gross median 4.2x   ≥3x net 49%   <1x net 18%   median invested $99M
+
+Good player (beats 75% of random funds): 2.4x net   (median random fund 0.8x)
+Good player among 5-a-year sprayers: 4.9x net
