@@ -1,0 +1,215 @@
+[
+  {
+    "id": "c0374",
+    "real_name": "Numerify, Inc.",
+    "founded": 2012,
+    "hq": "Cupertino, CA",
+    "sector": "Enterprise / Analytics",
+    "entry_round_index": 0,
+    "total_funding": 88250000,
+    "total_funding_sources": [
+      "https://www.prnewswire.com/news-releases/numerify-partners-with-sequoia-capital-and-raises-15m-in-series-b-276900501.html",
+      "https://techcrunch.com/2015/10/22/cloud-based-it-monitoring-software-numerify-raise-37-5m/",
+      "https://pulse2.com/numerify-raises-27-5-million-to-build-on-its-it-business-analytics-platform/amp/"
+    ],
+    "rounds": [
+      {
+        "date": "2013-10",
+        "type": "Series A",
+        "amount": 8250000,
+        "post_money": 37500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Lightspeed Venture Partners"
+        ],
+        "sources": [
+          "https://www.theregister.com/2013/10/02/numerify_funding/",
+          "https://techcrunch.com/2013/10/07/numerifys-stealth-mode-status-poses-a-paradox-for-the-cloud-analytics-company/",
+          "https://www.prnewswire.com/news-releases/numerify-partners-with-sequoia-capital-and-raises-15m-in-series-b-276900501.html"
+        ],
+        "notes": "The Register (Oct 2, 2013): Lightspeed Venture Partners put '$8m' into the 50-person company, announced that day. TechCrunch (Oct 7, 2013): Numerify 'announced it had raised $8 million in an oversubscribed Series A round' last week, and 'actually raised its funding late last year' (i.e. late 2012); angels named: Frank Slootman, Amit Singh, Deep Nishar. The company's Sept 2014 release gives the Series A as '$8.25M' led by Lightspeed; that later, more precise company figure is used (the 2013 press rounded to $8M). No Form D found on EDGAR (full-text search and company search for 'Numerify' return nothing), so there is no SEC amount or first-sale date. Dated to the first press report (2013-10) per the round-date rule; the money itself reportedly closed in late 2012 (see weak spots). No earlier round is reported: the 2014 release says total raised was 'more than $23M', which equals the $8.25M A plus the $15M B. Valuation not reported: 8,250,000 / 0.22 = 37,500,000 (no later round reports a valuation, so no cap)."
+      },
+      {
+        "date": "2014-09",
+        "type": "Series B",
+        "amount": 15000000,
+        "post_money": 83333333,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Sequoia Capital"
+        ],
+        "sources": [
+          "https://www.prnewswire.com/news-releases/numerify-partners-with-sequoia-capital-and-raises-15m-in-series-b-276900501.html"
+        ],
+        "notes": "Company release (Sep 24, 2014): '$15M' oversubscribed Series B led by Sequoia Capital, with Lightspeed and individuals Amit Singh, Deep Nishar and Lane Bess; total raised 'more than $23M'; HQ Cupertino, founded 2012. No Form D found. Valuation not reported: max(15,000,000 / 0.18 = 83,333,333, 37,500,000 + 15,000,000 = 52,500,000) = 83,333,333."
+      },
+      {
+        "date": "2015-10",
+        "type": "Series C",
+        "amount": 37500000,
+        "post_money": 250000000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "Tenaya Capital"
+        ],
+        "sources": [
+          "https://techcrunch.com/2015/10/22/cloud-based-it-monitoring-software-numerify-raise-37-5m/"
+        ],
+        "notes": "TechCrunch (Oct 22, 2015): 'raised $37.5 million in venture financing led by Tenaya Capital', with Sequoia and Lightspeed participating. Series C label from the order of rounds (the article gives no letter). No Form D found. Valuation not reported: max(37,500,000 / 0.15 = 250,000,000, 83,333,333 + 37,500,000 = 120,833,333) = 250,000,000."
+      },
+      {
+        "date": "2018-10",
+        "type": "Series D",
+        "amount": 27500000,
+        "post_money": 277500000,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "leads": [
+          "DAG Ventures"
+        ],
+        "sources": [
+          "https://pulse2.com/numerify-raises-27-5-million-to-build-on-its-it-business-analytics-platform/amp/"
+        ],
+        "notes": "Pulse 2.0 (Oct 18, 2018), reporting the company's announcement that week: '$27.5 million in funding led by DAG Ventures', with existing investors Lightspeed, Sequoia and Tenaya; DAG's Nick Pianim joined the board. Series D label from the order of rounds. No Form D found. Valuation not reported: max(27,500,000 / 0.15 = 183,333,333, 250,000,000 + 27,500,000 = 277,500,000) = 277,500,000."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2020,
+      "date": "2020-06",
+      "value": 44125000,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://www.devopsdigest.com/digitalai-acquires-numerify-and-experitest",
+        "https://dallasinnovates.com/?p=161392"
+      ],
+      "notes": "DevOps Digest (June 16, 2020): Digital.ai (TPG Capital-backed) acquired Numerify, 'an artificial intelligence (AI) analytics solutions firm', together with Experitest; 'Financial terms of the transactions were not disclosed.' Dallas Innovates (June 16, 2020) also reports the two acquisitions with no price. The company itself was acquired. Digital.ai is private, so there is no SEC filing with a price. Undisclosed price: 0.5 x total funding = 0.5 x 88,250,000 = 44,125,000. No source found that reports a price or suggests a good outcome for investors."
+    },
+    "real_investors": [
+      "Lightspeed Venture Partners",
+      "Sequoia Capital",
+      "Tenaya Capital",
+      "DAG Ventures",
+      "Frank Slootman",
+      "Amit Singh",
+      "Deep Nishar",
+      "Lane Bess"
+    ],
+    "pitch_facts": [
+      {
+        "date": "2013-10",
+        "metric": "employees",
+        "value": "about 50",
+        "quote": "the 50-person company",
+        "sources": [
+          "https://www.theregister.com/2013/10/02/numerify_funding/"
+        ]
+      }
+    ],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Entry date. No Form D exists, so the round is dated to its first press report (Oct 2, 2013), but TechCrunch says the money was 'actually raised ... late last year' (late 2012). By the literal round-date rule (the 6-month rule only applies to an SEC first-sale date) this is a 2013 entry; if Tianyun prefers the reported close, it would move to the 2012 pool. (2) Entry amount: 2013 press says $8M; the company's 2014 release says $8.25M (used). No SEC amount. (3) Total funding $88.25M is the sum of four press-reported rounds; no source states the total directly, and Silicon Valley Bank (named as an investor in 2018 coverage) may have been a lender (debt is excluded). (4) Outcome uses the 0.5x undisclosed-price rule; Digital.ai is private and no price or hint of a good outcome was found. (5) All post-money values use the estimate rule. Product: a cloud analytics platform that combines data from a company's separate SaaS and IT applications (later focused on IT service analytics). Founders: CEO Gaurav Rewari (ex-Oracle VP of product management) and Srikant Gokulnatha; the pitch card must describe the team by roles only. The company was in stealth at the round (product launch expected in Q1 2014), so the card should be written as a pitch-time card."
+  },
+  {
+    "id": "c0380",
+    "real_name": "Fleetsmith, Inc.",
+    "founded": 2014,
+    "hq": "San Francisco, CA",
+    "sector": "Enterprise / IT Device Management",
+    "entry_round_index": 0,
+    "total_funding": 39097045,
+    "total_funding_sources": [
+      "https://www.sec.gov/Archives/edgar/data/1669507/000166950716000003/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1669507/000166950718000001/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1669507/000166950719000001/primary_doc.xml",
+      "https://techcrunch.com/2020/06/24/apple-has-acquired-fleetsmith-a-startup-that-helps-it-manage-apple-devices-remotely/"
+    ],
+    "rounds": [
+      {
+        "date": "2016-03",
+        "type": "Seed",
+        "amount": 3099997,
+        "post_money": 15499985,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "equity",
+        "leads": [
+          "Index Ventures"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1669507/000166950716000003/primary_doc.xml",
+          "https://techcrunch.com/2018/04/10/fleetsmith-secures-7-7m-investment-to-manage-apple-devices/"
+        ],
+        "notes": "Form D (Fleetsmith, Inc., formerly Techmate, Inc., Delaware, incorporated 2014, 548 Market St, San Francisco): equity, 'Series Seed Preferred Stock', date of first sale 2016-03-14, total offering $3,099,997, all sold, 7 investors, filed 2016-12-07; directors include Ilya Fushman (Index Ventures) and Kenneth Kouot. This is the company's first Form D. No contemporary press report of the seed was found; TechCrunch (Apr 10, 2018) names 'Seed investors Index Ventures and Harrison Metal' and says the company 'launched in 2016', so the round is dated by the SEC first sale (2016-03). Lead not reported; Index Ventures listed as lead because its partner joined the board (judgment call). Post-money not reported (Forge Global page returned HTTP 403): 3,099,997 / 0.20 = 15,499,985. The next round's pre-money is not reported, so no cap."
+      },
+      {
+        "date": "2017-09",
+        "type": "Series A",
+        "amount": 6699995,
+        "post_money": 30454523,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "equity",
+        "leads": [
+          "Upfront Ventures"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1669507/000166950718000001/primary_doc.xml",
+          "https://techcrunch.com/2018/04/10/fleetsmith-secures-7-7m-investment-to-manage-apple-devices/"
+        ],
+        "notes": "Form D: equity, 'Series A Preferred Stock', date of first sale 2017-09-12, offering $6,699,995, all sold, 12 investors, filed 2018-06-19. TechCrunch (Apr 10, 2018): 'a $7.7 million Series A round today led by Upfront Ventures', with seed investors Index Ventures and Harrison Metal; 'The company has raised a total of $11 million.' SEC amount used per rule (b) (press $7.7M). The press date is more than 6 months after the SEC first sale, so the round is dated 2017-09. Estimate: max(6,699,995 / 0.22 = 30,454,523, 15,499,985 + 6,699,995 = 22,199,980) = 30,454,523."
+      },
+      {
+        "date": "2019-04",
+        "type": "Series B",
+        "amount": 29297053,
+        "post_money": 162761406,
+        "post_money_estimated": true,
+        "post_money_basis": "estimate_rule",
+        "instrument": "equity",
+        "leads": [
+          "Menlo Ventures"
+        ],
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1669507/000166950719000001/primary_doc.xml",
+          "https://techcrunch.com/2019/04/08/fleetsmith-lands-30m-series-b-to-grow-apple-device-management-platform/"
+        ],
+        "notes": "Form D: equity, 'Series B and Series B-1 Preferred Stock', date of first sale 2019-04-05, offering $29,297,053, all sold, 20 investors; 'The offering amount includes conversion of outstanding promissory notes.' TechCrunch (Apr 8, 2019): 'a $30 million Series B round led by Menlo Ventures', with Tiger Global Management, Upfront Ventures and Harrison Metal; 'the startup has now raised more than $40 million, according to data supplied by the company.' SEC amount used. Estimate: max(29,297,053 / 0.18 = 162,761,406, 30,454,523 + 29,297,053 = 59,751,576) = 162,761,406."
+      }
+    ],
+    "outcome": {
+      "type": "acquired",
+      "year": 2020,
+      "date": "2020-06",
+      "value": 19548523,
+      "value_basis": "funding_0_5x",
+      "estimated": true,
+      "sources": [
+        "https://techcrunch.com/2020/06/24/apple-has-acquired-fleetsmith-a-startup-that-helps-it-manage-apple-devices-remotely/",
+        "https://techcrunch.com/2020/06/26/fleetsmith-customers-unhappy-with-loss-of-third-party-app-support-after-apple-acquisition/"
+      ],
+      "notes": "TechCrunch (Jun 24, 2020): Apple 'acquired Fleetsmith today'; Apple confirmed the deal to TechCrunch and Fleetsmith announced it in a blog post; 'Neither company was sharing the purchase price.' Apple's filings do not break out the price. No source opened suggests a good or bad outcome for investors. Undisclosed price: 0.5 x total funding = 0.5 x 39,097,045 = 19,548,523."
+    },
+    "real_investors": [
+      "Index Ventures",
+      "Harrison Metal",
+      "Upfront Ventures",
+      "Menlo Ventures",
+      "Tiger Global Management"
+    ],
+    "pitch_facts": [],
+    "pitch_card": null,
+    "verification": {
+      "status": "unverified",
+      "notes": ""
+    },
+    "research_notes": "WEAK SPOTS: (1) Entry round is under $5M ($3.1M seed). (2) The seed was never reported in the press at the time; it is dated by the Form D first sale (2016-03-14) and its lead is a judgment call (Index Ventures' Ilya Fushman is a director on the Form D; TechCrunch names Index and Harrison Metal as seed investors). (3) The company was incorporated in 2014 as Techmate, Inc.; no earlier outside round was found in any source opened (TechCrunch says it 'launched in 2016'; the 2016 Form D is its first), but a verifier should check for pre-2016 angel money. (4) Total funding is the sum of the three Form Ds ($39.10M); TechCrunch says 'more than $40 million' (press Series A $7.7M vs SEC $6.70M; the Series B Form D includes converted notes). (5) Acquisition price undisclosed; 0.5x rule applies because Apple acquired the company itself. Founders Zack Blum and Jesse Endahl came from Dropbox and Fandom (pitch card must not name them or those companies, or Apple)."
+  }
+]
