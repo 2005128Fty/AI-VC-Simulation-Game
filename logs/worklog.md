@@ -549,3 +549,9 @@
 - **What went wrong:** no GitHub login was saved on this computer, and the token was shared in the chat.
 - **How it was fixed:** the token was used once for the push and the Pages setup and not saved; Tianyun should delete it on GitHub.
 - **Tianyun's time:**
+
+## 2026-12-09 — Fix the Share QR code after the deploy
+- **What I did:** pointed `game/config.js` at the GitHub Pages address, so the Share QR code and the poster open the live game.
+- **What went wrong:** the QR code still opened the old Claude artifact. I had said it would follow the served address without checking `config.js`; Tianyun found it by scanning.
+- **How it was fixed:** set the address, checked `gameUrl()` in the browser (plain and with a seed), tests pass; logged as a code bug.
+- **Tianyun's time:**
