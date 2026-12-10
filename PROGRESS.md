@@ -92,7 +92,7 @@ Tianyun-only tasks are marked **(Tianyun)**. Claude does not do these.
 ## Weeks 8–9 — Playtest, check, deploy
 - [ ] Playtests with at least 2 players and fixes
 - [ ] Spreadsheet math check (separate session, built from `docs/rules.md`) → `checks/math-check.xlsx`
-- [ ] Deploy to GitHub Pages (needs a GitHub repo; the share QR code and poster `game/qr.html` are ready and use whatever address the game is served from)
+- [x] Deploy to GitHub Pages (2026-12-09): repo https://github.com/2005128Fty/AI-VC-Simulation-Game (public), live at https://2005128fty.github.io/AI-VC-Simulation-Game/ (root page opens `game/`). Commit emails replaced with the GitHub no-reply address before the first push.
 - [x] **UI redesign (2026-11-30):** new look (type, colors, a colored band per year), year screen with steps (follow-ons, new deals, end year), market briefing screen for 2012–2016, "See pitch" on every follow-on offer and portfolio company (the original pitch plus your position and the rounds since), compact stats on phones. Artifact republished (version 6).
 - [x] QR code: in-game Share button (QR + link, optional seed) and printable poster `game/qr.html` with SVG/PNG download (2026-11-22)
 

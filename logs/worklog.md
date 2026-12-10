@@ -543,3 +543,9 @@
 - **What went wrong:** tests assumed 100 companies and 20 per year; export ran out of placeholder codenames and reused card codenames; a company named "Seed" tripped the name check on the stage label; writers used about 30 sector labels; one writer guessed a source's publish date. The "back the biggest rounds" strategy still earns 6.0x median, so round size still signals the outcome.
 - **How it was fixed:** tests updated for the larger dataset; codename list extended and card codenames excluded from placeholders; name checks skip the stage field; sectors mapped to 9 groups; the guessed date replaced with "no date shown". The round-size signal is reported to Tianyun as an open decision (no rule changed).
 - **Tianyun's time:**
+
+## 2026-12-09 — Deploy to GitHub Pages
+- **What I did:** added a root `index.html` that opens `game/`, removed a stray SEC search page (`im.html`), replaced the school email in all 81 commits (author, committer, and three research-brief files) with Tianyun's GitHub no-reply address, kept the old history in a local backup branch, pushed `main` to https://github.com/2005128Fty/AI-VC-Simulation-Game and turned on Pages (branch `main`, root). Live at https://2005128fty.github.io/AI-VC-Simulation-Game/; every game file served matches the local copy.
+- **What went wrong:** no GitHub login was saved on this computer, and the token was shared in the chat.
+- **How it was fixed:** the token was used once for the push and the Pages setup and not saved; Tianyun should delete it on GitHub.
+- **Tianyun's time:**
